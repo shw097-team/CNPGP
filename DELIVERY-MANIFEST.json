@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-20T18:29:47Z",
+  "created_at": "2026-12-20T18:33:34Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -35,8 +35,8 @@
     },
     {
       "path": "AMBP/acceptance/cases.tsv",
-      "bytes": 1710,
-      "sha256": "e5d562e2aa25358f3b9ad3f09eb07b214b90b80f35213060277d6d59406ce4f5"
+      "bytes": 1713,
+      "sha256": "2547662e09b7a21d3583d3db91ac7452e01256bdb1fa5e83dfedebfe9fbeb959"
     },
     {
       "path": "AMBP/bundle/bundle.json",
@@ -100,13 +100,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 9610,
-      "sha256": "0dc95388cb5bf771d3d36019372de288e1b3c6f9b07a9c1b22516f8abb25ad89"
+      "bytes": 9715,
+      "sha256": "e01313b16412ce82759da58487879f6099e965dbecb08cdb543da68492889057"
     },
     {
       "path": "TASKS.md",
-      "bytes": 1440,
-      "sha256": "aed3f1fc6adf5c7566f151057ed8961b2549b8878d3c99675240f9ce2087b66d"
+      "bytes": 1493,
+      "sha256": "dafcc5185058c7daeb5c3653c5463e7d0e6e404b43a98c490fea912d10ff2406"
     },
     {
       "path": "aes-dogfood/AES-SEAM-FINDING.md",
@@ -467,6 +467,11 @@
       "path": "evidence/delivery/reinstall-receipt.json",
       "bytes": 418,
       "sha256": "1c08ebdb7d8d8fa1f71f4c934f763fc750684fafc6e3bba84d85694b4b877981"
+    },
+    {
+      "path": "evidence/delivery/remote-readback.json",
+      "bytes": 2206,
+      "sha256": "35a527eed2f5ec9d598a4df9ba5e061ed3f93928625b927a2ebdc5e0c5ecf945"
     },
     {
       "path": "evidence/delivery/restore-instructions.md",
@@ -1584,5 +1589,5 @@
       "sha256": "8c6321d7d5d938e3fe50e522e86c42c2d001ce7fd96d6e0380c1d622ba210991"
     }
   ],
-  "manifest_digest": "d526e0868db9e202fdeec8e1c2e51ccfce58f168fbd1372d368b9ed1c9767920"
+  "manifest_digest": "3f6e01e21f092f8e9db49609f24769b2f3baad7e30c92ea4301fdca2542906c3"
 }

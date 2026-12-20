@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_GITHUB_REMOTE_READBACK",
+  "at": "2026-12-20T18:33:02Z",
+  "repository": "shw097-team/CNPGP",
+  "html_url": "https://github.com/shw097-team/CNPGP",
+  "private": true,
+  "default_branch": "main",
+  "remote_main_sha": "c534b700ea138ca83c762bfc0bbe97ea146a1f86",
+  "remote_tree_sha": "3811616e28c20629018a764e8e80735aead708bd",
+  "tag_name": "v0.1.0-engineering-candidate",
+  "tag_target_sha": "c534b700ea138ca83c762bfc0bbe97ea146a1f86",
+  "remote_blob_count": 317,
+  "key_files": [
+    {
+      "path": "README.md",
+      "size": 9610,
+      "sha256": "0dc95388cb5bf771d3d36019372de288e1b3c6f9b07a9c1b22516f8abb25ad89",
+      "github_blob_sha": "3241fc816573f0ffd105dc2a1009b8d10af36024"
+    },
+    {
+      "path": "DELIVERY-MANIFEST.json",
+      "size": 55377,
+      "sha256": "2e83dd8b7c0980634627b8d022934d4d3fd04a7a40773d24ba949d2cfcf0ab7c",
+      "github_blob_sha": "1a70544c55590b8063cc9c49c5f5cca426518a02"
+    },
+    {
+      "path": "dist/ARTIFACTS.json",
+      "size": 3152,
+      "sha256": "8109f48db63a215758f3f94cd57780b814112d8809f0c8781ef522854e06ebc3",
+      "github_blob_sha": "a3051ed802c2979888e75a8da9743474b2f3fe14"
+    },
+    {
+      "path": "dist/SHA256SUMS.txt",
+      "size": 314,
+      "sha256": "b9989891fce17ff36a0d3ad94f98926f4ccc9dea9e84336c99a902525627a602",
+      "github_blob_sha": "d60927d200ebdc8d9188f7712fa94432afbbbfc4"
+    },
+    {
+      "path": "AMBP/bundle/bundle.json",
+      "size": 1985,
+      "sha256": "f9a00abb3ce4f71f5622e1ca0be93c93b503dcee0fb0bd0166b93dea24f5f1b4",
+      "github_blob_sha": "156aab05c2ceac3f1093464fcb9db81492280014"
+    },
+    {
+      "path": "aes-dogfood/summary.json",
+      "size": 3072,
+      "sha256": "1ded2e27e81c0d62ae823b44f5a3deb60425b3bf030d1e8815b12c87c243eea5",
+      "github_blob_sha": "57d3f7948be28524d42b0057eedc93a9523a79a1"
+    },
+    {
+      "path": "skills/cnpgp/SKILL.md",
+      "size": 2319,
+      "sha256": "5197d3ca438056b1350b5a0b7a061113a0470c84cb413a695ae325f126178b48",
+      "github_blob_sha": "d5a2ee036683c4a65f2eda52f65ff1a3f65afff3"
+    }
+  ],
+  "notes": "Readback of remote main before adding this evidence receipt; not a formal qualification or public release."
+}

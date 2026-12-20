@@ -4,6 +4,8 @@
 
 CNPGP 把任何經授權的原創遊戲構想，接成「意圖 → GDD → 真 PA-ASES AMBP → AAF-CN 資產 recipe → playable runtime → 真瀏覽器/玩家旅程 → Multi-Oracle 證據 → 受管 LOOP B 演化」的工程管線。
 
+GitHub（private engineering candidate，非 public release）：<https://github.com/shw097-team/CNPGP>
+
 > **重要邊界：** 本 repo 是 `ENGINEERING_CANDIDATE_TEST_ENV_ONLY`。它可安裝、可實跑、有真測試與原始證據；但不是 host attestation、不是 PA-ASES J5、不是 formal qualification，也不是公開發布授權。`LicenseRef-CNPGP-Proprietary-Pending`。
 
 ## 為何是泛用引擎，而不是單一遊戲工具

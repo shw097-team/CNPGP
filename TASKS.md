@@ -15,5 +15,5 @@
 | T09 AES control-plane dogfood | VERIFIED_LOCAL_M1 | M1 receipts、effect reconcile、round drills；B5 CR-16 HOLD |
 | T10 real browser E2E | VERIFIED_LOCAL_BROWSER | 15 screenshots、console/runtime/HTTP error 0 |
 | T11 assurance/fault/RCA | VERIFIED_LOCAL_LIMITED | F/NL/T matrix；natural dogfood NOT_OBSERVED；F12 NOT_RUN |
-| T12 delivery/GitHub | RUNNING | `DELIVERY-MANIFEST.json`、remote readback 待完成 |
+| T12 delivery/GitHub | VERIFIED_LOCAL_REMOTE | `DELIVERY-MANIFEST.json`、`evidence/delivery/remote-readback.json`、private repo readback |
 
