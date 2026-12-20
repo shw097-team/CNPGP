@@ -1,0 +1,14 @@
+{
+  "scope_id": "cnpgp-authorized-source-corpus",
+  "allowed_sources": [
+    {
+      "family": "knowledge",
+      "root_id": "cnpgp-source"
+    }
+  ],
+  "exclusions": [
+    "all other local/private paths",
+    "no direct web fetch",
+    "historical images/videos not present in the workspace"
+  ]
+}

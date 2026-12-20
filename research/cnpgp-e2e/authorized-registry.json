@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope_id": "cnpgp-authorized-source-corpus",
+  "allowed_base": "../..",
+  "roots": [
+    {
+      "root_id": "cnpgp-source",
+      "family": "knowledge",
+      "owner": "user-authorized-workspace",
+      "scope": "C:/Projects/Agent_Workspace/CNPGP_Workspace/source read-only corpus",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "user-turn-2026-12-21",
+      "path": "source",
+      "kind": "directory"
+    }
+  ]
+}

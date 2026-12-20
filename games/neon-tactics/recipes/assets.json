@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "recipe_id": "neon-tactics-glyphs",
+  "generator": "cnpgp.svg-glyph.v1",
+  "license": "LicenseRef-CNPGP-Original",
+  "source_refs": [
+    "generators/svg-glyph-v1.md",
+    "games/neon-tactics/AMBP.md"
+  ],
+  "assets": [
+    {
+      "id": "r2_aegis",
+      "kind": "banner",
+      "seed": 8201,
+      "palette": ["#ffe7c2", "#e0a052", "#4c2e23", "#ffd166"],
+      "label": "鐵壁衛隊旗"
+    },
+    {
+      "id": "r2_vector",
+      "kind": "token",
+      "seed": 8202,
+      "palette": ["#e4fbff", "#70e0d0", "#153f58", "#ffe29a"],
+      "label": "疾風打擊徽"
+    },
+    {
+      "id": "r2_cipher",
+      "kind": "emblem",
+      "seed": 8203,
+      "palette": ["#ffe0c2", "#ff9a71", "#612b36", "#ffd166"],
+      "label": "諧振支援核"
+    },
+    {
+      "id": "r2_crest",
+      "kind": "crest",
+      "seed": 8205,
+      "palette": ["#fff1d6", "#c0a062", "#302848", "#70e0d0"],
+      "label": "遠征隊紋章"
+    },
+    {
+      "id": "r2_signal",
+      "kind": "beacon",
+      "seed": 8204,
+      "palette": ["#e6ffd9", "#7ed87c", "#133e3a", "#ffcc7a"],
+      "label": "前哨訊號塔"
+    }
+  ]
+}

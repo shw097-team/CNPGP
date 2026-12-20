@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="星光結晶" data-asset-id="r1_star">
+  <title>星光結晶</title>
+  <desc>Original CNPGP code-generated token; seed 7106.</desc>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="#071724" opacity=".88"/>
+  <circle cx="128" cy="128" r="69" fill="none" stroke="#fff5bd" stroke-width="3" stroke-dasharray="18 25" opacity="0.20"/>
+  <circle cx="128" cy="128" r="68" fill="none" stroke="#fff5bd" stroke-width="4" stroke-dasharray="10 17" opacity="0.29"/>
+  <circle cx="128" cy="128" r="56" fill="none" stroke="#fff5bd" stroke-width="5" stroke-dasharray="17 24" opacity="0.38"/>
+  <circle cx="128" cy="128" r="102" fill="#654321"/>
+  <polygon points="128,30 212,84 196,184 128,226 60,184 44,84" fill="#ffd166" stroke="#fffdf0" stroke-width="6"/>
+  <polygon points="128,52 182,91 169,161 128,192 87,161 74,91" fill="#fff5bd" opacity=".72"/>
+  <path d="M128 52 L128 192 M74 91 L182 91 M87 161 L169 161" stroke="#fffdf0" stroke-width="5" opacity=".65"/>
+  <circle cx="128" cy="128" r="118" fill="none" stroke="#fffdf0" stroke-width="3" opacity=".45"/>
+</svg>

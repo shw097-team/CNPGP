@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "recipe_id": "spectrum-harbor-glyphs",
+  "generator": "cnpgp.svg-glyph.v1",
+  "license": "LicenseRef-CNPGP-Original",
+  "source_refs": [
+    "generators/svg-glyph-v1.md",
+    "games/spectrum-harbor/AMBP.md"
+  ],
+  "assets": [
+    {
+      "id": "r1_beacon",
+      "kind": "beacon",
+      "seed": 7101,
+      "palette": ["#ffe29a", "#ffbd59", "#ff7e6b", "#fff4cf"],
+      "label": "光譜港燈塔"
+    },
+    {
+      "id": "r1_lantern",
+      "kind": "lantern",
+      "seed": 7102,
+      "palette": ["#d8fff8", "#6fe7d8", "#0b5d72", "#ffe29a"],
+      "label": "潮汐燈籠"
+    },
+    {
+      "id": "r1_tide",
+      "kind": "token",
+      "seed": 7103,
+      "palette": ["#d9f3ff", "#4f9dd9", "#123c64", "#ffd166"],
+      "label": "潮汐印記"
+    },
+    {
+      "id": "r1_crest",
+      "kind": "crest",
+      "seed": 7104,
+      "palette": ["#fff4cf", "#ffbd59", "#8f3f4f", "#ff7e6b"],
+      "label": "港務徽章"
+    },
+    {
+      "id": "r1_compass",
+      "kind": "emblem",
+      "seed": 7105,
+      "palette": ["#d8fff8", "#6fe7d8", "#0b3a4b", "#ffe29a"],
+      "label": "潮汐羅盤"
+    },
+    {
+      "id": "r1_star",
+      "kind": "token",
+      "seed": 7106,
+      "palette": ["#fff5bd", "#ffd166", "#654321", "#fffdf0"],
+      "label": "星光結晶"
+    }
+  ]
+}

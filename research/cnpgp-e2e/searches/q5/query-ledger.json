@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-20T17:20:07.206971+00:00",
+  "scope_id": "cnpgp-authorized-source-corpus",
+  "registry_ref": "authorized-registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "反證 自我演進 退化",
+  "engine": "none",
+  "roots": [
+    {
+      "root_id": "cnpgp-source",
+      "family": "knowledge",
+      "owner": "user-authorized-workspace",
+      "scope": "C:/Projects/Agent_Workspace/CNPGP_Workspace/source read-only corpus",
+      "evidence_ref": "user-turn-2026-12-21",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "反證 自我演進 退化",
+      "attempted": true,
+      "outcome": "ACCESS_DENIED",
+      "result_count": 0,
+      "locators": [],
+      "reason": "PATH_OUTSIDE_ALLOWED_BASE",
+      "blocked_reparse": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "ACCESS_DENIED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [
+        {
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "owner": "user-authorized-workspace",
+          "scope": "C:/Projects/Agent_Workspace/CNPGP_Workspace/source read-only corpus",
+          "evidence_ref": "user-turn-2026-12-21",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "反證 自我演進 退化",
+          "attempted": true,
+          "outcome": "ACCESS_DENIED",
+          "result_count": 0,
+          "locators": [],
+          "reason": "PATH_OUTSIDE_ALLOWED_BASE",
+          "blocked_reparse": [],
+          "locators_total": 0,
+          "locators_truncated": false
+        }
+      ],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [],
+  "findings_total": 0,
+  "findings_returned": 0,
+  "findings_truncated": false,
+  "findings_ref": null,
+  "drilldown": {
+    "required": false,
+    "materialized": false,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": null
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "none",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "1 root(s) unauthorized/disabled"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "1 root(s) unauthorized/disabled"
+  ]
+}

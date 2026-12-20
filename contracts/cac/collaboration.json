@@ -1,0 +1,59 @@
+{
+  "kind": "CNPGP_AES_COLLABORATION",
+  "schemaVersion": 1,
+  "version": "0.1.0-candidate",
+  "status": "LOCAL_CANDIDATE_ONLY",
+  "controller": {
+    "required": true,
+    "provider": "AES",
+    "candidateAdmittedVersion": "0.5.0",
+    "candidateActiveProfile": "aes-joint",
+    "ambpRevision": "2026.12.20-r6",
+    "requireHostAttestation": true,
+    "requireLicenseAuthorization": true,
+    "hostAttestationVerified": false
+  },
+  "authority": {
+    "product": "canonical-gdd",
+    "blueprint": "actual-pa-ases-compiler",
+    "tasks": "actual-aes-openspec",
+    "canonicalWriter": "main",
+    "duplicateScheduler": false
+  },
+  "activation": {
+    "autoDiscover": true,
+    "autoLoadWorkflow": false,
+    "managedGrantRequired": true,
+    "silentFallback": false,
+    "localCandidateExplicitOnly": true
+  },
+  "capabilities": {
+    "mandatory": [
+      "identity",
+      "host-attestation",
+      "authorization",
+      "goal",
+      "plan",
+      "grant",
+      "compiler",
+      "execution",
+      "assurance",
+      "delivery",
+      "manifest",
+      "research"
+    ],
+    "optional": ["SBB", "AIKD", "OIRP", "RCA-extension", "CEE", "CI-extension"],
+    "optionalStatus": {
+      "SBB": "NOT_CONFIGURED",
+      "AIKD": "NOT_CONFIGURED",
+      "OIRP": "NOT_CONFIGURED",
+      "RCA-extension": "LOCAL_CANDIDATE_ONLY",
+      "CEE": "DESCRIPTIVE_ONLY",
+      "CI-extension": "LOCAL_TEMPLATE_NOT_PROTECTED"
+    }
+  },
+  "localConservativeCaps": {"parallel": 3, "deliveryRounds": 3, "strategiesPerRoot": 2},
+  "state": "LOCAL_CANDIDATE_ONLY_FORMAL_ADMISSION_HOLD",
+  "release": "separate-owner-approval",
+  "publicReleaseAuthorized": false
+}

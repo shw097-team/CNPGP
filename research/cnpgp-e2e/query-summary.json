@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "kind": "QuerySummary",
+  "computed_from_ledgers": true,
+  "generated_at": "2026-12-20T17:23:28.827928+00:00",
+  "state_dir_ref": ".",
+  "ledger_count": 17,
+  "total_hits": 442,
+  "by_operation_status": {
+    "SUCCESS": 17
+  },
+  "by_retrieval_mode": {
+    "exact_lexical_ripgrep": 6,
+    "none": 11
+  },
+  "queries": [
+    {
+      "ledger_ref": "searches/q1/query-ledger.json",
+      "query": "CAC 條款 拒絕 驗收",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:20:06.056465+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "none",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/q2/query-ledger.json",
+      "query": "雙 LOOP checkpoint 原子 切換",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:20:06.336238+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "none",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/q3/query-ledger.json",
+      "query": "G00-G09 測試 F01-NL15",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:20:06.609028+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "none",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/q4/query-ledger.json",
+      "query": "口牙爭霸 原始 GDD 缺少 權威",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:20:06.873332+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "none",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/q5/query-ledger.json",
+      "query": "反證 自我演進 退化",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:20:07.206971+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "none",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/kw01/query-ledger.json",
+      "query": "CAC",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:22:50.954934+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "none",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/kw02/query-ledger.json",
+      "query": "checkpoint",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:22:51.451632+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "none",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/kw03/query-ledger.json",
+      "query": "G00",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:22:51.721909+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "none",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/kw04/query-ledger.json",
+      "query": "口牙爭霸",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:22:52.006149+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "none",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/kw05/query-ledger.json",
+      "query": "反證",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:22:52.290388+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "none",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/kw06/query-ledger.json",
+      "query": "UNVERIFIED",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:22:52.569642+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "none",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/v2kw01/query-ledger.json",
+      "query": "CAC",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:23:11.075103+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 119,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/v2kw02/query-ledger.json",
+      "query": "checkpoint",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:23:11.483766+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 59,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/v2kw03/query-ledger.json",
+      "query": "G00",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:23:11.860516+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 62,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/v2kw04/query-ledger.json",
+      "query": "口牙爭霸",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:23:12.293552+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 158,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/v2kw05/query-ledger.json",
+      "query": "反證",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:23:12.654389+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 22,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/v2kw06/query-ledger.json",
+      "query": "UNVERIFIED",
+      "scope_id": "cnpgp-authorized-source-corpus",
+      "created_at": "2026-12-20T17:23:13.005245+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 22,
+      "findings_truncated": true,
+      "findings_ref": null
+    }
+  ],
+  "errors": [],
+  "ok": true
+}

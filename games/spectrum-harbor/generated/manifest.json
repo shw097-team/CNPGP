@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_ASSET_MANIFEST",
+  "recipe_id": "spectrum-harbor-glyphs",
+  "recipe_digest": "c9ca40edc7d009cc15937bf5da885e339d64422c99cd9d205c1c99dacff7893b",
+  "generator": "cnpgp.svg-glyph.v1",
+  "license": "LicenseRef-CNPGP-Original",
+  "source_refs": [
+    "generators/svg-glyph-v1.md",
+    "games/spectrum-harbor/AMBP.md"
+  ],
+  "assets": [
+    {
+      "id": "r1_beacon",
+      "kind": "beacon",
+      "label": "光譜港燈塔",
+      "seed": 7101,
+      "cnClass": "CN-2",
+      "path": "r1_beacon.svg",
+      "sha256": "770e70c101b25b574c59bf3992a7224aedb5493acd1a46a70508f3255bd265fb",
+      "bytes": 1893,
+      "width": 256,
+      "height": 256,
+      "finite": true,
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "source": "code-generated",
+      "generator": "cnpgp.svg-glyph.v1"
+    },
+    {
+      "id": "r1_lantern",
+      "kind": "lantern",
+      "label": "潮汐燈籠",
+      "seed": 7102,
+      "cnClass": "CN-2",
+      "path": "r1_lantern.svg",
+      "sha256": "ed9fccd569027df90e7de69b5d91d8f0a65e752e7cc5a08fc6531a0ef536f685",
+      "bytes": 1227,
+      "width": 256,
+      "height": 256,
+      "finite": true,
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "source": "code-generated",
+      "generator": "cnpgp.svg-glyph.v1"
+    },
+    {
+      "id": "r1_tide",
+      "kind": "token",
+      "label": "潮汐印記",
+      "seed": 7103,
+      "cnClass": "CN-2",
+      "path": "r1_tide.svg",
+      "sha256": "58158a7443c8d406a5693b51f09025c69dd5949e5ce8bfa133e3503ff5993453",
+      "bytes": 1172,
+      "width": 256,
+      "height": 256,
+      "finite": true,
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "source": "code-generated",
+      "generator": "cnpgp.svg-glyph.v1"
+    },
+    {
+      "id": "r1_crest",
+      "kind": "crest",
+      "label": "港務徽章",
+      "seed": 7104,
+      "cnClass": "CN-2",
+      "path": "r1_crest.svg",
+      "sha256": "aa4146817f100c845544d58be144bd7793d8ab5f7b76d4df842e488fe90ebd9e",
+      "bytes": 1281,
+      "width": 256,
+      "height": 256,
+      "finite": true,
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "source": "code-generated",
+      "generator": "cnpgp.svg-glyph.v1"
+    },
+    {
+      "id": "r1_compass",
+      "kind": "emblem",
+      "label": "潮汐羅盤",
+      "seed": 7105,
+      "cnClass": "CN-2",
+      "path": "r1_compass.svg",
+      "sha256": "59129432dad4aa9a99c9333de7b4d700dbf0259708a2c7854fc9b3d21eff97ca",
+      "bytes": 1197,
+      "width": 256,
+      "height": 256,
+      "finite": true,
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "source": "code-generated",
+      "generator": "cnpgp.svg-glyph.v1"
+    },
+    {
+      "id": "r1_star",
+      "kind": "token",
+      "label": "星光結晶",
+      "seed": 7106,
+      "cnClass": "CN-2",
+      "path": "r1_star.svg",
+      "sha256": "3b599b00f66834d33b0a6a1698feec51cf6a41ba75498a9c21b798a0fee29ff7",
+      "bytes": 1172,
+      "width": 256,
+      "height": 256,
+      "finite": true,
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "source": "code-generated",
+      "generator": "cnpgp.svg-glyph.v1"
+    }
+  ],
+  "manifest_digest": "865f9a403de49075295d5397f9416838722a561dd43756c950021d0a9d86a669"
+}

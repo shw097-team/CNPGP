@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "kind": "ReportAudit",
+  "at": "2026-12-20T17:23:28.433981+00:00",
+  "report_ref": "research-report.md",
+  "report_sha256": "f74dbd36629b3f4b68b1a76ad87cedd925f8de17187676fb2fb60af1a18747a9",
+  "report_bytes": 8567,
+  "report_lines": 47,
+  "non_whitespace_chars": 5051,
+  "requested_dimensions": [
+    "requirements",
+    "counterevidence",
+    "evidence",
+    "limitations"
+  ],
+  "covered_dimensions": [
+    "requirements",
+    "counterevidence",
+    "evidence",
+    "limitations"
+  ],
+  "missing_dimensions": [],
+  "locator_count": 25,
+  "distinct_locator_count": 25,
+  "locator_pattern_counts": {
+    "file_ref": 0,
+    "bracket_ref": 0,
+    "L_ref": 0,
+    "line_cn": 0,
+    "filename_line": 25
+  },
+  "distinct_locator_sample": [
+    "CNPGP_藍圖.md:134-192",
+    "CNPGP_藍圖.md:222-273",
+    "CNPGP_藍圖.md:274-332",
+    "CNPGP_藍圖.md:781-860",
+    "CNPGP_藍圖.md:861-868",
+    "CNPGP_討論.md:3452-3483",
+    "CNPGP_討論.md:3606-3652",
+    "CNPGP_討論.md:4933-4962",
+    "CNPGP_討論.md:5225-5304",
+    "CNPGP_討論.md:5476-5512",
+    "完整工程執行方案.md:124-146",
+    "完整工程執行方案.md:147-172",
+    "完整工程執行方案.md:321-360",
+    "完整工程執行方案.md:329-343",
+    "完整工程執行方案.md:361-467",
+    "完整工程執行方案.md:394-467",
+    "完整工程執行方案.md:468-651",
+    "完整工程執行方案.md:48-76",
+    "完整工程執行方案.md:577-647",
+    "完整工程執行方案.md:661-691",
+    "完整工程執行方案.md:697-709",
+    "雙LOOP_討論.md:1047-1119",
+    "雙LOOP_討論.md:1121-1163",
+    "雙LOOP_討論.md:1220-1294",
+    "雙LOOP_討論.md:1847-1872"
+  ],
+  "explicit_file_locators": {
+    "checked": 10,
+    "valid": 10,
+    "invalid": [],
+    "unresolved": [
+      {
+        "ref": "雙LOOP_討論.md:1047-1119",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "雙LOOP_討論.md:1121-1163",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "完整工程執行方案.md:361-467",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "雙LOOP_討論.md:1220-1294",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "完整工程執行方案.md:394-467",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "完整工程執行方案.md:468-651",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "完整工程執行方案.md:321-360",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "完整工程執行方案.md:48-76",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "完整工程執行方案.md:697-709",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "完整工程執行方案.md:577-647",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "完整工程執行方案.md:661-691",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "完整工程執行方案.md:147-172",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "雙LOOP_討論.md:1847-1872",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "完整工程執行方案.md:329-343",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "完整工程執行方案.md:124-146",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      }
+    ]
+  },
+  "source_inventory": {
+    "source_root_basename": "source",
+    "inventory_file_count": 4,
+    "referenced_source_files": 4,
+    "source_coverage_ratio": 1.0,
+    "referenced_sample": [
+      "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+      "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+      "CNPGP_藍圖.md",
+      "CNPGP_討論.md"
+    ],
+    "unreferenced_sample": [],
+    "scan_errors": []
+  },
+  "thresholds": {
+    "min_locators": 12,
+    "min_distinct_source_files": 3,
+    "min_source_coverage_ratio": 0.25,
+    "strict_coverage": true
+  },
+  "errors": [],
+  "warnings": [],
+  "ok": true,
+  "limitations": [
+    "Deterministic coverage audit only; it does not prove semantic truth or completeness of every cited passage.",
+    "Source coverage detects filename mentions, not necessarily substantive reading."
+  ]
+}

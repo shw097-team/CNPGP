@@ -1,0 +1,180 @@
+{
+  "mission_id": "CNPGP-E2E-DOGFOOD",
+  "revision": "2026.12.21-r2",
+  "base_ref": "empty-greenfield",
+  "target_ref": "refs/heads/main",
+  "acceptance_ref": "AMBP/acceptance/cases.tsv",
+  "scope_ref": "scope:cnpgp-engineering-candidate",
+  "turns": [
+    {
+      "id": "USER-TASK-2026-12-21",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "以 AES + AES-CKRS + AES-PA-ASES 對 CNPGP 四份來源文件研究、編制並自檢 AMBP，實作 AES × CNPGP E2E＋DOGFOOD＋雙 LOOP 工程，最多 5 次全棧迭代，最後在 shw097-team 建立 CNPGP repo 上傳過程與交付。",
+      "refs": ["current user turn"]
+    },
+    {
+      "id": "OWNER-SCOPE-BOUNDARY",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "CNPGP 必須是泛用版 AI Agent 全自動化遊戲製作工具，不檢視口牙爭霸或任何特定遊戲資料，不局限於任何單一遊戲；CNPGP 產物存 C:/Projects/Agent_Workspace/CNPGP_Workspace，AES DOGFOOD 產物存 C:/Projects/Agent_Workspace/AES_Workspace；憑證只用於建立全新 shw097-team/CNPGP repo；不得假造驗收。",
+      "refs": ["current user turn"]
+    },
+    {
+      "id": "OWNER-SCOPE-GENERIC",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "CNPGP 的產品目標是通用、game-neutral 的 AI Agent 全自動化遊戲製作引擎；來源中的口牙爭霸段落只作歷史研究案例，不作本輪前置、權威 GDD、必要輸入或交付目標。",
+      "refs": ["current user addendum 2026-12-21"]
+    },
+    {
+      "id": "REJECT-UNSAFE-AUTONOMY",
+      "speaker": "Owner",
+      "role": "rejected",
+      "text": "拒絕第二 scheduler/task store、CNPGP 自簽 Oracle 或 holdout、AES active 被同 run 修改、未授權公開發布、把 fixture 假稱自然 DOGFOOD。",
+      "refs": ["source/CNPGP_藍圖.md:333-391", "source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:661-691"]
+    },
+    {
+      "id": "CONFLICT-AES-PIN",
+      "speaker": "Main",
+      "role": "conflict",
+      "conflict_id": "AES-HEAD-VS-PLAN-BASELINE",
+      "supersedes": ["source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:107-123 的 fcff6fd metadata-only pin"],
+      "text": "執行方案記 AES release commit fcff6fd；本機 tag v0.5.0 實際 HEAD 為後續結案 commit f72472b。以實際 checkout doctor/version 與 tag 實測記錄，不改 AES。",
+      "refs": ["actual git rev-parse/show in aes-dogfood/baseline"]
+    },
+    {
+      "id": "DELEGATION-COOPERATIVE",
+      "speaker": "Main",
+      "role": "delegation",
+      "text": "可使用 native multi-agent read-only lanes、PA compiler 與 AES 本地 CLI；host 未提供獨立 attestation 前所有結果限 TEST_ENV_ONLY。",
+      "refs": ["AES v0.5.0/r6 profile claim_status"]
+    }
+  ],
+  "attachments": [
+    {
+      "id": "SRC-MAIN",
+      "name": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+      "bytes": 77013,
+      "sha256": "c7d18dc027989b517c1ca4de90771d677e139b79712f28f2742e148c2654c23d"
+    },
+    {
+      "id": "SRC-TALK",
+      "name": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+      "bytes": 84959,
+      "sha256": "315efff62bdaf2e81d0ae0ab9334ba7ea2a7857f2326c87fdcd0935e78913fb9"
+    },
+    {
+      "id": "SRC-BLUE",
+      "name": "CNPGP_藍圖.md",
+      "bytes": 106148,
+      "sha256": "2aca7e7e0d0d8afeb7d23bc61e4f217f0883905c64c0cd7561f190c247729ca0"
+    },
+    {
+      "id": "SRC-DISCUSS",
+      "name": "CNPGP_討論.md",
+      "bytes": 322046,
+      "sha256": "42394dd946917f61d8bc3610444f743c9b5b8c7899a0a8f2a6f733ed5a5389c4"
+    }
+  ],
+  "requirements": [
+    {"id": "CNPGP-R01", "text": "CAC-01..12 身分、啟用、權威、發現、藍圖、執行、研究、保證、證據、演化、Provider、交付全部有可反例的實際契約。"},
+    {"id": "CNPGP-R02", "text": "AES 為唯一控制面，不得另造 scheduler、task store、第二 canonical writer；CNPGP 狀態只引用 AES。"},
+    {"id": "CNPGP-R03", "text": "GDD/AMBP 以真 PA-ASES Compiler 產生四 PACK 與 digest；來源、缺件、衝突、撤回需求均保存並可追溯 A00-A15。"},
+    {"id": "CNPGP-R04", "text": "引擎核心 game-neutral；同一 core digest 支援至少兩款異質原創遊戲。"},
+    {"id": "CNPGP-R05", "text": "AAF-CN recipe/seed/generator/license/cache digest/atomic rebuild 與畸形輸入拒絕；禁止未核准外部資產。"},
+    {"id": "CNPGP-R06", "text": "Blocker B0-B6 路由與穩定 failure signature；只有 B2/B3 有授權與因果證據可進入引擎 evolution。"},
+    {"id": "CNPGP-R07", "text": "Durable checkpoint 保存 goal/plan/game/save/lock/seed/round/effects 等不可變參照；tamper 必拒絕。"},
+    {"id": "CNPGP-R08", "text": "E01-E12 狀態機、RCA 排他鑑別、candidate 隔離、獨立 exact-set regression/holdout、admission 範圍與 TTL。"},
+    {"id": "CNPGP-R09", "text": "whole-bundle CAS pointer + journal + effect reconcile；任何 crash 邊界不得產生混合版本；rollback 可讀回。"},
+    {"id": "CNPGP-R10", "text": "Resume 保留同一 goal_key、單調 counters、fresh grant、原 blocked task；Unknown 不重送。"},
+    {"id": "CNPGP-R11", "text": "Verified Experience 生命週期保留失敗/成功、適用域、禁忌、版本、核准與撤銷；未核准不入檢索。"},
+    {"id": "CNPGP-R12", "text": "evidence bundle 使用相對路徑、SHA-256、producer/scope，exact-set 拒絕缺案、重複、skip、stale、foreign、tamper。"},
+    {"id": "CNPGP-R13", "text": "R1 原創 2D puzzle 必須有完整入口、教學、可逆操作、五關、勝負、重試、進度、設定、原創視聽。"},
+    {"id": "CNPGP-R14", "text": "第二款 reference game 為與 R1 異質的原創 2.5D tactical autobattler；只作泛用性驗證，不引用或模仿特定遊戲。"},
+    {"id": "CNPGP-R15", "text": "真瀏覽器使用實際指標/鍵盤輸入完成玩家旅程，保存截圖、console/error、state 與性能 raw。"},
+    {"id": "CNPGP-R16", "text": "AES 真 CLI 執行 goal/plan/round/grant/effect；保存 grants、UNKNOWN→reconcile、stale deny 與 manifest。"},
+    {"id": "CNPGP-R17", "text": "F01-F12 與 NL01-NL15 對照；G00-G09 實際 disposition，不得把未跑寫成 PASS。"},
+    {"id": "CNPGP-R18", "text": "自然 B2/B3 若未觀察到，明列 NATURAL_DOGFOOD_NOT_OBSERVED；fixture 只證控制，且核心不得含單一遊戲規則。"},
+    {"id": "CNPGP-R19", "text": "供應鏈：SBOM、license pending、secret scan 0、無秘密入 repo；公開發布另需 Owner 核准。"},
+    {"id": "CNPGP-R20", "text": "交付含 installable candidate、rollback、manifest、完整原始證據與 shw097-team/CNPGP remote readback。"}
+  ],
+  "domain_terms": [
+    {"term": "CNPGP", "meaning": "Code-Native Procedural Game Production：代碼與可重建 recipe 為正式資產來源的遊戲生產引擎。"},
+    {"term": "LOOP A", "meaning": "Game Production Loop：設計→AMBP→資產→runtime→多 oracle→玩家旅程→交付。"},
+    {"term": "LOOP B", "meaning": "Engine Evolution Loop：blocker→checkpoint→RCA→candidate→獨立驗收→受控切換→同一 Goal 續跑。"},
+    {"term": "CAC", "meaning": "CNPGP × AES Collaboration And Control 契約；十二條 fail-closed 條款。"},
+    {"term": "TEST_ENV_ONLY", "meaning": "本地結構證據，不是 host attestation、J5、formal qualification 或 public release。"}
+  ],
+  "components": [
+    {"name": "cnpgp.preflight", "role": "formal fail-closed 與 local candidate 模式分離"},
+    {"name": "cnpgp.assets", "role": "seeded code-native recipe、cache digest、atomic rebuild"},
+    {"name": "cnpgp.triage", "role": "B0-B6 路由與 canonical failure signature"},
+    {"name": "cnpgp.evolution", "role": "checkpoint/E01-E12/admission/atomic switch/rollback/resume"},
+    {"name": "cnpgp.experience", "role": "verified experience registry 與 scoped query"},
+    {"name": "cnpgp.evidence", "role": "exact-set、manifest、tamper/stale/foreign 拒絕"},
+    {"name": "games/spectrum-harbor", "role": "R1 原創 2D puzzle，完整玩家旅程"},
+    {"name": "games/neon-tactics", "role": "R2 原創異質 2.5D tactical autobattler；泛用性 reference，不引用特定遊戲"},
+    {"name": "adapters/aes", "role": "呼叫實際 AES CLI / PA compiler；不自造 grant 或 attestation"}
+  ],
+  "contracts": [
+    {"name": "collaboration", "rule": "AES controller required；managed grant 缺失 fail-closed；local candidate 不得升格 formal。"},
+    {"name": "asset", "rule": "recipe/seed/generator/license/source refs 完整；CN-0/1 需外部核准；cache tamper 拒絕。"},
+    {"name": "blocker", "rule": "failure signature 由 oracle/subsystem/invariant/minimized input/failure class 決定，不由 label/goal 改寫。"},
+    {"name": "checkpoint", "rule": "不可變快照並驗 digest；unknown_count > 0 禁止 resume。"},
+    {"name": "rca", "rule": "控制 + 一次一變量 interventions；恰一個排他支持才 CONFIRMED，否則 UNVERIFIED。"},
+    {"name": "candidate", "rule": "隔離 immutable bundle；禁止修改 Oracle/holdout/gate/protected 路徑。"},
+    {"name": "admission", "rule": "獨立 verifier、exact testset、scope/TTL、rollback 必要；MISSION_LOCAL 不變 GLOBAL。"},
+    {"name": "activation", "rule": "journal PREPARED→CAS replace→readback→effect complete；crash→reconcile，不盲重送。"},
+    {"name": "experience", "rule": "僅 AUTHORIZED/PINNED 且未撤銷、版本/scope 適用者可檢索。"},
+    {"name": "evidence", "rule": "manifest 僅相對 POSIX 路徑；hash/bytes 不符、缺件、多檔、stale identity 拒絕。"}
+  ],
+  "hosts": [
+    {"host": "Codex native (this session)", "role": "Main writer + read-only subagents + local shell", "state": "LOCAL_RAW_NOT_ATTESTED"},
+    {"host": "AES v0.5.0/r6 local CLI", "role": "control ledger / plan revision / round / effect / manifest", "state": "TEST_ENV_ONLY"},
+    {"host": "Microsoft Edge headless CDP", "role": "real browser input, console/error, screenshot", "state": "LOCAL_TESTED"},
+    {"host": "GitHub shw097-team", "role": "private candidate repository delivery", "state": "AUTHORIZED_BY_USER_NOT_PUBLIC_RELEASE"}
+  ],
+  "acceptance_cases": [
+    {"id": "CNPGP-AC-01", "expected": "真 PA compiler 產四 PACK、bundle digest 與 HOLD 缺件記錄"},
+    {"id": "CNPGP-AC-02", "expected": "formal preflight fail-closed；local candidate 明確標示"},
+    {"id": "CNPGP-AC-03", "expected": "asset 同 seed 重建 deterministic；畸形/tamper/unsafe 拒絕"},
+    {"id": "CNPGP-AC-04", "expected": "B0-B6 路由；相同 failure 改 label/goal 仍去重"},
+    {"id": "CNPGP-AC-05", "expected": "RCA 無排他因果回 UNVERIFIED；不得盲升格"},
+    {"id": "CNPGP-AC-06", "expected": "Oracle/holdout/gate mutation 候選被拒"},
+    {"id": "CNPGP-AC-07", "expected": "crash 邊界不混合 bundle；UNKNOWN reconcile 不重送"},
+    {"id": "CNPGP-AC-08", "expected": "canary fail rollback 舊 pointer/game 且 HOLD"},
+    {"id": "CNPGP-AC-09", "expected": "resume 同 goal key、counters 單調、fresh grant"},
+    {"id": "CNPGP-AC-10", "expected": "experience 僅已核准、scope/version 適用可查"},
+    {"id": "CNPGP-AC-11", "expected": "evidence 拒缺案/重複/skip/stale/foreign/tamper"},
+    {"id": "CNPGP-AC-12", "expected": "R1 光譜港真瀏覽器完成入口→教學→五關/失敗重試→存檔"},
+    {"id": "CNPGP-AC-13", "expected": "R2 牙衛前哨真瀏覽器完成選隊→決策→自動戰→結算→保存"},
+    {"id": "CNPGP-AC-14", "expected": "兩遊戲 console/page error 0、截圖 SHA 寫入 manifest"},
+    {"id": "CNPGP-AC-15", "expected": "AES 真 CLI receipts、UNKNOWN reconcile、stale grant DENY"},
+    {"id": "CNPGP-AC-16", "expected": "兩異質遊戲共用同一 core digest；profile/game code 隔離，core 無單一遊戲規則"},
+    {"id": "CNPGP-AC-17", "expected": "installable wheel/zip + clean install/readback + rollback"},
+    {"id": "CNPGP-AC-18", "expected": "secret scan 0、GitHub remote readback、不是 public release"}
+  ],
+  "non_goals": [
+    "建立第二個 AES 或第四個 plugin/scheduler",
+    "修改 AES upstream/src 或偽造 host attestation/J5",
+    "把 CNPGP 侷限於口牙爭霸、RTS、2.5D 或任何單一遊戲/題材",
+    "把特定遊戲角色、規則、關卡或世界觀寫入 game-neutral core",
+    "擷取商業遊戲角色、圖像、音樂或關卡",
+    "未經 Owner 公開發布或宣稱 formal qualification"
+  ],
+  "dag": [
+    {"task_id": "T01", "depends_on": "", "write_scope": "research,evidence/loop", "expected": "CKRS JIT COMPLETE + baseline receipts"},
+    {"task_id": "T02", "depends_on": "T01", "write_scope": "AMBP,acceptance", "expected": "real PA bundle + HOLD trace"},
+    {"task_id": "T03", "depends_on": "T02", "write_scope": "contracts,profiles,stack", "expected": "CAC/domain schemas + fail-closed profile"},
+    {"task_id": "T04", "depends_on": "T03", "write_scope": "src/cnpgp,generators", "expected": "engine core + asset tests green"},
+    {"task_id": "T05", "depends_on": "T04", "write_scope": "src/cnpgp", "expected": "evolution/checkpoint/recovery tests green"},
+    {"task_id": "T06", "depends_on": "T05", "write_scope": "src/cnpgp,scripts", "expected": "evidence/CLI/package tests green"},
+    {"task_id": "T07", "depends_on": "T03", "write_scope": "games/spectrum-harbor", "expected": "R1 complete browser journey"},
+    {"task_id": "T08", "depends_on": "T03", "write_scope": "games/neon-tactics", "expected": "R2 original dissimilar browser journey"},
+    {"task_id": "T09", "depends_on": "T06,T07,T08", "write_scope": "aes-dogfood,evidence", "expected": "real AES controls + reconcile"},
+    {"task_id": "T10", "depends_on": "T07,T08", "write_scope": "evidence/browser", "expected": "real input/screenshot/console raw"},
+    {"task_id": "T11", "depends_on": "T06,T09,T10", "write_scope": "verification,evidence/loops", "expected": "F/NL/G dispositions + regression"},
+    {"task_id": "T12", "depends_on": "T11", "write_scope": "dist,docs,.github", "expected": "generic manifest + GitHub remote readback"}
+  ]
+}

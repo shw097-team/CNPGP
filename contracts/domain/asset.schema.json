@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CNPGP Asset Recipe",
+  "type": "object",
+  "required": ["schema_version", "recipe_id", "generator", "license", "source_refs", "assets"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "recipe_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,63}$"},
+    "generator": {"const": "cnpgp.svg-glyph.v1"},
+    "license": {"type": "string", "pattern": "^LicenseRef-CNPGP-Original"},
+    "source_refs": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "assets": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "seed", "palette", "label"],
+        "properties": {
+          "id": {"type": "string"},
+          "kind": {"enum": ["lantern", "banner", "emblem", "token", "beacon", "crest"]},
+          "seed": {"type": "integer", "minimum": 0, "maximum": 4294967295},
+          "palette": {"type": "array", "minItems": 2, "maxItems": 6, "items": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"}},
+          "label": {"type": "string", "minLength": 1},
+          "cnClass": {"enum": ["CN-0", "CN-1", "CN-2", "CN-3", "CN-4", "CN-5"]},
+          "externalApprovalRef": {"type": "string"}
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

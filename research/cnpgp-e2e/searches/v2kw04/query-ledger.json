@@ -1,0 +1,594 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-20T17:23:12.293552+00:00",
+  "scope_id": "cnpgp-authorized-source-corpus",
+  "registry_ref": "authorized-registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "口牙爭霸",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "cnpgp-source",
+      "family": "knowledge",
+      "owner": "user-authorized-workspace",
+      "scope": "C:/Projects/Agent_Workspace/CNPGP_Workspace/source read-only corpus",
+      "evidence_ref": "user-turn-2026-12-21",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "口牙爭霸",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 158,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 56,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 57,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 58,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 59,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 60,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 198,
+          "column": 353
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 325,
+          "column": 262
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 327,
+          "column": 1
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 287,
+          "column": 21
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 297,
+          "column": 103
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 407,
+          "column": 4
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 409,
+          "column": 13
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 411,
+          "column": 96
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 762,
+          "column": 62
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 959,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 1033,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 1034,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 1035,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 1036,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 1037,
+          "column": 3
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 158,
+      "locators_truncated": true
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 158,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 56,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 57,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 58,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 59,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 60,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 198,
+          "column": 353
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 325,
+          "column": 262
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+          "line": 327,
+          "column": 1
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 287,
+          "column": 21
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 297,
+          "column": 103
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 407,
+          "column": 4
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 409,
+          "column": 13
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 411,
+          "column": 96
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 762,
+          "column": 62
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 959,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 1033,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 1034,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 1035,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 1036,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+          "line": 1037,
+          "column": 3
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "owner": "user-authorized-workspace",
+          "scope": "C:/Projects/Agent_Workspace/CNPGP_Workspace/source read-only corpus",
+          "evidence_ref": "user-turn-2026-12-21",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "口牙爭霸",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 158,
+          "locators": [
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+              "line": 56,
+              "column": 6
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+              "line": 57,
+              "column": 6
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+              "line": 58,
+              "column": 6
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+              "line": 59,
+              "column": 6
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+              "line": 60,
+              "column": 6
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+              "line": 198,
+              "column": 353
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+              "line": 325,
+              "column": 262
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+              "line": 327,
+              "column": 1
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+              "line": 287,
+              "column": 21
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+              "line": 297,
+              "column": 103
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+              "line": 407,
+              "column": 4
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+              "line": 409,
+              "column": 13
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+              "line": 411,
+              "column": 96
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+              "line": 762,
+              "column": 62
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+              "line": 959,
+              "column": 29
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+              "line": 1033,
+              "column": 3
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+              "line": 1034,
+              "column": 3
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+              "line": 1035,
+              "column": 3
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+              "line": 1036,
+              "column": 3
+            },
+            {
+              "kind": "directory",
+              "root_id": "cnpgp-source",
+              "family": "knowledge",
+              "path": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+              "line": 1037,
+              "column": 3
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 158,
+          "locators_truncated": true
+        }
+      ],
+      "locators_total": 158,
+      "locators_truncated": true
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [],
+  "findings_total": 158,
+  "findings_returned": 0,
+  "findings_truncated": true,
+  "findings_ref": null,
+  "drilldown": {
+    "required": true,
+    "materialized": false,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": null
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "exact_lexical_ripgrep",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "summary-only: returned 0 of 158 findings; full findings deferred until explicit --drilldown"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "summary-only: returned 0 of 158 findings; full findings deferred until explicit --drilldown"
+  ]
+}

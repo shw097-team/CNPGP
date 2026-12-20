@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "status": "LOCAL_TESTED_CANDIDATE",
+  "formalAdmission": false,
+  "requiredFields": ["id", "capabilities", "version", "digest", "origin", "license", "schemaDigest", "smokeReceiptRef", "rollbackRef"],
+  "providers": [
+    {
+      "id": "cnpgp-local-engine",
+      "capabilities": ["assets.build", "assets.verify", "triage", "checkpoint", "evolution", "experience", "evidence", "preflight"],
+      "version": "0.1.0",
+      "digest": "d05c1f08b3cdf199f6b00593214c2d405c118907c7d115c19c69209b9fb19a28",
+      "origin": "code-generated in this repository",
+      "license": "LicenseRef-CNPGP-Proprietary-Pending",
+      "schemaDigest": "contracts/domain",
+      "smokeReceiptRef": "evidence/loops/",
+      "rollbackRef": "evidence/delivery/restore-instructions.md",
+      "localTested": true
+    },
+    {
+      "id": "edge-cdp-local",
+      "capabilities": ["game.launch", "game.playtest", "game.capture"],
+      "version": "installed-local-edheadless",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "origin": "locally installed Microsoft Edge; no download",
+      "license": "Local host browser; not redistributed",
+      "schemaDigest": "scripts/browser-e2e.mjs",
+      "smokeReceiptRef": "evidence/browser/",
+      "rollbackRef": "evidence/delivery/restore-instructions.md",
+      "localTested": true,
+      "limitations": "Local browser driver only; no GPU/hardware SLA or formal qualification."
+    }
+  ]
+}

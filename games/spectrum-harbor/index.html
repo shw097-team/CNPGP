@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#071724" />
+    <title>光譜港 · Spectrum Harbor</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="ambient" aria-hidden="true"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <div id="app">
+      <header class="topbar">
+        <button id="brandBtn" class="brand" type="button" aria-label="回到光譜港主選單">
+          <img src="./generated/r1_crest.svg" alt="" />
+          <span><b>光譜港</b><small>SPECTRUM HARBOR</small></span>
+        </button>
+        <div class="top-actions">
+          <button id="sfxToggle" class="chip" type="button" data-testid="sfx-toggle">♪ 音效：開</button>
+          <button id="settingsBtn" class="chip" type="button" data-testid="settings">⚙ 設定</button>
+        </div>
+      </header>
+
+      <main>
+        <section id="screen-menu" class="screen active" aria-labelledby="heroTitle">
+          <div class="hero">
+            <div class="hero-copy">
+              <p class="kicker"><span></span> 原創航海燈謎 · 五段旅程</p>
+              <h1 id="heroTitle">把整座港灣<br /><em>重新點亮</em></h1>
+              <p class="lede">
+                黃昏後，潮霧吞沒了港口的燈火。每次觸動一盞燈籠，它與上下左右相鄰的燈籠都會翻轉。
+                在有限步數內，讓每一扇窗重新亮起。
+              </p>
+              <div class="hero-actions">
+                <button id="startBtn" class="btn primary" type="button" data-testid="start">
+                  <span>開始航程</span><span aria-hidden="true">→</span>
+                </button>
+                <button id="levelsBtn" class="btn ghost" type="button" data-testid="levels">選擇關卡</button>
+              </div>
+              <div class="progress-line">
+                <img src="./generated/r1_tide.svg" alt="" />
+                <span id="progressText">已點亮 0 / 5 段港灣</span>
+              </div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="halo"></div>
+              <img class="beacon-img" src="./generated/r1_beacon.svg" alt="" />
+              <div class="float-card card-a"><img src="./generated/r1_lantern.svg" alt="" /><span><b>十字共鳴</b><small>一次翻轉五盞燈</small></span></div>
+              <div class="float-card card-b"><img src="./generated/r1_compass.svg" alt="" /><span><b>可逆操作</b><small>每一步都能撤回</small></span></div>
+            </div>
+          </div>
+          <div class="feature-strip">
+            <div><b>5</b><span>原創關卡</span></div>
+            <div><b>∞</b><span>可重複挑戰</span></div>
+            <div><b>0</b><span>外部素材依賴</span></div>
+            <div><b>100%</b><span>程序化原創視聽</span></div>
+          </div>
+        </section>
+
+        <section id="screen-levels" class="screen" hidden aria-labelledby="levelsTitle">
+          <div class="section-head">
+            <div>
+              <p class="kicker"><span></span> 航程地圖</p>
+              <h2 id="levelsTitle">選擇一段港灣</h2>
+            </div>
+            <button id="levelsBackBtn" class="btn small ghost" type="button">← 返回</button>
+          </div>
+          <div id="levelGrid" class="level-grid"></div>
+        </section>
+
+        <section id="screen-game" class="screen" hidden aria-labelledby="levelLabel">
+          <div class="game-head">
+            <button id="gameMenuBtn" class="btn small ghost" type="button" data-testid="game-menu">← 主選單</button>
+            <div class="level-heading">
+              <span id="levelIndex" class="eyebrow">第 1 章</span>
+              <h2 id="levelLabel">潮汐閘口</h2>
+              <p id="levelBlurb">先從最小的港門熱身。</p>
+            </div>
+            <div class="hud" aria-live="polite">
+              <div><small>剩餘步數</small><b id="movesLeft" data-testid="moves-left">6</b></div>
+              <div><small>用時</small><b id="timer">00:00</b></div>
+            </div>
+          </div>
+
+          <div class="play-layout">
+            <aside class="brief-card">
+              <img class="brief-icon" src="./generated/r1_lantern.svg" alt="" />
+              <h3>燈火規則</h3>
+              <p>點擊任一燈籠，會翻轉它自己與上下左右的燈籠。把整面燈陣點亮即可通關。</p>
+              <div id="coach" class="coach" hidden>
+                <b>第一次出航？</b>
+                <span>亮著的燈會發光，熄滅的燈呈灰藍色。先觀察哪些燈是暗的，再決定落點。</span>
+              </div>
+              <dl class="mini-stats">
+                <div><dt>建議步數</dt><dd id="parLabel">2</dd></div>
+                <div><dt>已用步數</dt><dd id="usedLabel">0</dd></div>
+              </dl>
+              <div class="control-row">
+                <button id="undoBtn" class="btn small secondary" type="button" data-testid="undo">↶ 復原</button>
+                <button id="resetBtn" class="btn small ghost" type="button" data-testid="reset">↺ 重來</button>
+              </div>
+              <p class="key-hint"><kbd>U</kbd> 復原 · <kbd>R</kbd> 重來 · <kbd>Esc</kbd> 主選單</p>
+            </aside>
+
+            <div class="board-stage">
+              <div id="board" class="board" role="grid" aria-label="燈籠解謎盤面"></div>
+              <p class="board-caption"><span class="dot"></span> 每次觸動都會引發十字共鳴</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <span>CNPGP Reference 01</span>
+        <span>原創代碼生成視聽 · 本機存檔 · 無連線依賴</span>
+      </footer>
+    </div>
+
+    <div id="overlay" class="overlay" hidden role="dialog" aria-modal="true" aria-labelledby="overlayTitle">
+      <div class="overlay-panel">
+        <img id="overlayIcon" class="overlay-icon" src="./generated/r1_star.svg" alt="" />
+        <p id="overlayKicker" class="eyebrow">航段完成</p>
+        <h2 id="overlayTitle">燈火重明</h2>
+        <p id="overlayBody" class="overlay-body"></p>
+        <div id="overlayStats" class="overlay-stats"></div>
+        <div id="overlayActions" class="overlay-actions"></div>
+      </div>
+    </div>
+
+    <div id="settingsModal" class="overlay modal" hidden role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <div class="overlay-panel settings-panel">
+        <p class="eyebrow">港務控制台</p>
+        <h2 id="settingsTitle">設定</h2>
+        <label class="setting-row">
+          <span><b>音效</b><small>點燈、通關與失敗回饋</small></span>
+          <input id="settingSfx" type="checkbox" data-testid="setting-sfx" />
+        </label>
+        <label class="setting-row">
+          <span><b>環境聲景</b><small>低音量程序化潮聲</small></span>
+          <input id="settingMusic" type="checkbox" data-testid="setting-music" />
+        </label>
+        <label class="setting-row">
+          <span><b>降低動態</b><small>停止背景波浪動畫</small></span>
+          <input id="settingMotion" type="checkbox" data-testid="setting-motion" />
+        </label>
+        <div class="overlay-actions">
+          <button id="settingsCloseBtn" class="btn primary" type="button" data-testid="settings-close">完成</button>
+        </div>
+        <p class="settings-note">設定與通關進度只儲存在此瀏覽器。</p>
+      </div>
+    </div>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

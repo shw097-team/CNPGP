@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-20T17:22:52.569642+00:00",
+  "scope_id": "cnpgp-authorized-source-corpus",
+  "query": "UNVERIFIED",
+  "roots": [
+    {
+      "root_id": "cnpgp-source",
+      "family": "knowledge",
+      "owner": "user-authorized-workspace",
+      "scope": "C:/Projects/Agent_Workspace/CNPGP_Workspace/source read-only corpus",
+      "evidence_ref": "user-turn-2026-12-21",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "UNVERIFIED",
+      "attempted": true,
+      "outcome": "ACCESS_DENIED",
+      "result_count": 0,
+      "locators": [],
+      "reason": "PATH_OUTSIDE_ALLOWED_BASE",
+      "blocked_reparse": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ]
+}

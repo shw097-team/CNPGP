@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_BROWSER_E2E_REPORT",
+  "started_at": "2026-12-20T18:00:51.519Z",
+  "status": "PASS",
+  "evidence_scope": "TEST_ENV_ONLY_LOCAL_EDGE_CDP",
+  "viewport": {
+    "desktop": [
+      1440,
+      1040
+    ],
+    "mobile": [
+      390,
+      844
+    ]
+  },
+  "input_mode": "CDP Input.dispatchMouseEvent real pointer events; no DOM click() and no game debug hooks",
+  "limitations": [
+    "Local headless browser evidence is not formal qualification, not human review, not hardware SLA.",
+    "Frame timings are advisory local rAF samples in the headless environment."
+  ],
+  "games": [
+    {
+      "id": "spectrum-harbor",
+      "ok": true,
+      "steps": [
+        "menu loaded with original generated SVG assets",
+        "settings modal toggled and persisted through real pointer input",
+        "cell press decremented moves; undo restored exact initial board and move count",
+        "solved all five original levels using independent solution fixture; unlocked and completed campaign",
+        "exhausted move budget; fail overlay appeared; retry reset board and budget",
+        "reload retained progress; corrupt localStorage recovered to safe default without crash"
+      ],
+      "screenshots": [
+        {
+          "name": "r1-01-menu.png",
+          "path": "screenshots/r1-01-menu.png",
+          "bytes": 952132,
+          "sha256": "05b8f081df00d62a1c177f2db8f86e6e7e4339ffd1e36d178a3585bea4027ed9"
+        },
+        {
+          "name": "r1-02-level1.png",
+          "path": "screenshots/r1-02-level1.png",
+          "bytes": 986808,
+          "sha256": "7cff0caedd788f7b4bc401955a2cfe304c3164735de1955b64c7b641ff1eacae"
+        },
+        {
+          "name": "r1-04-win.png",
+          "path": "screenshots/r1-04-win.png",
+          "bytes": 318986,
+          "sha256": "c67da6555155fd4de6afa36ccf2d1f55479a309d031457b6358caa19c4a29ee7"
+        },
+        {
+          "name": "r1-03-level3.png",
+          "path": "screenshots/r1-03-level3.png",
+          "bytes": 979774,
+          "sha256": "5387a3ef71ec298bcd5ac86a96cdb0970cb7296ac63767a6dc011cba6102e942"
+        },
+        {
+          "name": "r1-05-campaign-complete.png",
+          "path": "screenshots/r1-05-campaign-complete.png",
+          "bytes": 940415,
+          "sha256": "dcd0c11be26685b5bc81affb810723e513dc09e1bb7fe2c63d8d2214a25f5d6c"
+        },
+        {
+          "name": "r1-06-fail.png",
+          "path": "screenshots/r1-06-fail.png",
+          "bytes": 301216,
+          "sha256": "7fce72230679bb8e745e8936c651d0f60fbeee2e9f6077383ab5a1305a4ef192"
+        },
+        {
+          "name": "r1-07-mobile-menu.png",
+          "path": "screenshots/r1-07-mobile-menu.png",
+          "bytes": 290568,
+          "sha256": "5df7fd9acc6cb6c7d7550f113b2015bdcd3828a3acd9f8c69ff73143da394cf7"
+        }
+      ],
+      "metrics": {
+        "desktop": {
+          "viewport": {
+            "width": 1440,
+            "height": 1040,
+            "dpr": 1
+          },
+          "scroll": {
+            "width": 1440,
+            "height": 1040
+          },
+          "horizontalOverflow": false,
+          "domElements": 182
+        },
+        "frameSample": {
+          "frames": 75,
+          "p50": 17.9,
+          "p95": 18,
+          "max": 18.1
+        },
+        "mobile": {
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 1
+          },
+          "scroll": {
+            "width": 390,
+            "height": 1137
+          },
+          "horizontalOverflow": false,
+          "domElements": 182
+        }
+      }
+    },
+    {
+      "id": "neon-tactics",
+      "ok": true,
+      "steps": [
+        "sector 1: selected squad, decision and pulse; real playback won; debrief -> armor upgrade -> sector 2",
+        "sector 2: skipped playback via real button, won and applied strike upgrade -> sector 3",
+        "sector 3: final decision/pulse won; campaign clear overlay and return to completed menu",
+        "reload retained campaign; corrupt localStorage recovered safely"
+      ],
+      "screenshots": [
+        {
+          "name": "r2-01-menu.png",
+          "path": "screenshots/r2-01-menu.png",
+          "bytes": 676537,
+          "sha256": "78e5c7ad5e5108d173aa73a5cec25a733bdeca804303d2b9156a0ae92a0aa9ac"
+        },
+        {
+          "name": "r2-02-sector1.png",
+          "path": "screenshots/r2-02-sector1.png",
+          "bytes": 647145,
+          "sha256": "6bfca4806d6cb6f40ff230d4deaf03df499bc9a0a60f0a3193f37771bc17da9a"
+        },
+        {
+          "name": "r2-03-playback.png",
+          "path": "screenshots/r2-03-playback.png",
+          "bytes": 660628,
+          "sha256": "2512444477dcb50a11ec04cab021da85f84be38eaa7df2abc438e1941ea2e7f6"
+        },
+        {
+          "name": "r2-04-debrief.png",
+          "path": "screenshots/r2-04-debrief.png",
+          "bytes": 301135,
+          "sha256": "18aeace46fecf02c3f65feab0bfd9f226eb5195d80e0fbdf2246865783530fbb"
+        },
+        {
+          "name": "r2-05-sector2-debrief.png",
+          "path": "screenshots/r2-05-sector2-debrief.png",
+          "bytes": 303051,
+          "sha256": "af04c39751c4999ca9e13cb5a6a98867e595926a725855bacb4c7d21b85c3221"
+        },
+        {
+          "name": "r2-06-campaign-complete.png",
+          "path": "screenshots/r2-06-campaign-complete.png",
+          "bytes": 291522,
+          "sha256": "2f0ef5ed01e7cbd4cd5435a8177442fd99f183729c3f17bf64aeec91306e0afd"
+        },
+        {
+          "name": "r2-07-menu-complete.png",
+          "path": "screenshots/r2-07-menu-complete.png",
+          "bytes": 676787,
+          "sha256": "771bcebc547e113ee3b39e8aa2a86bed018b00bc9a87d6af958c8aa248fbe73a"
+        },
+        {
+          "name": "r2-08-mobile-menu.png",
+          "path": "screenshots/r2-08-mobile-menu.png",
+          "bytes": 215636,
+          "sha256": "d95454ca0517bf82d7b7944273478c3548a4b38f11318c4a83acab82fdfe17d3"
+        }
+      ],
+      "metrics": {
+        "desktop": {
+          "viewport": {
+            "width": 1440,
+            "height": 1040,
+            "dpr": 1
+          },
+          "scroll": {
+            "width": 1440,
+            "height": 1040
+          },
+          "horizontalOverflow": false,
+          "domElements": 187
+        },
+        "frameSample": {
+          "frames": 75,
+          "p50": 17.9,
+          "p95": 18.1,
+          "max": 18.5
+        },
+        "mobile": {
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 1
+          },
+          "scroll": {
+            "width": 390,
+            "height": 1635
+          },
+          "horizontalOverflow": false,
+          "domElements": 187
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "spectrum-harbor": {
+      "desktop": {
+        "viewport": {
+          "width": 1440,
+          "height": 1040,
+          "dpr": 1
+        },
+        "scroll": {
+          "width": 1440,
+          "height": 1040
+        },
+        "horizontalOverflow": false,
+        "domElements": 182
+      },
+      "mobile": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1
+        },
+        "scroll": {
+          "width": 390,
+          "height": 1137
+        },
+        "horizontalOverflow": false,
+        "domElements": 182
+      },
+      "frameSample": {
+        "frames": 75,
+        "p50": 17.9,
+        "p95": 18,
+        "max": 18.1
+      }
+    },
+    "neon-tactics": {
+      "desktop": {
+        "viewport": {
+          "width": 1440,
+          "height": 1040,
+          "dpr": 1
+        },
+        "scroll": {
+          "width": 1440,
+          "height": 1040
+        },
+        "horizontalOverflow": false,
+        "domElements": 187
+      },
+      "mobile": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1
+        },
+        "scroll": {
+          "width": 390,
+          "height": 1635
+        },
+        "horizontalOverflow": false,
+        "domElements": 187
+      },
+      "frameSample": {
+        "frames": 75,
+        "p50": 17.9,
+        "p95": 18.1,
+        "max": 18.5
+      }
+    }
+  },
+  "browser": "Edg/159.0.4402.72",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+  "ended_at": "2026-12-20T18:01:32.706Z"
+}

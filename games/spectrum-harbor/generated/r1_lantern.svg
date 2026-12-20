@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="潮汐燈籠" data-asset-id="r1_lantern">
+  <title>潮汐燈籠</title>
+  <desc>Original CNPGP code-generated lantern; seed 7102.</desc>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="#071724" opacity=".88"/>
+  <circle cx="128" cy="128" r="79" fill="none" stroke="#d8fff8" stroke-width="3" stroke-dasharray="12 19" opacity="0.20"/>
+  <circle cx="128" cy="128" r="65" fill="none" stroke="#d8fff8" stroke-width="4" stroke-dasharray="14 21" opacity="0.29"/>
+  <circle cx="128" cy="128" r="70" fill="none" stroke="#d8fff8" stroke-width="5" stroke-dasharray="15 22" opacity="0.38"/>
+  <circle cx="128" cy="128" r="88" fill="#0b5d72" opacity=".28"/>
+  <circle cx="128" cy="128" r="64" fill="#d8fff8" opacity=".28"/>
+  <path d="M92 80 Q128 42 164 80 L151 176 Q128 210 105 176 Z" fill="#6fe7d8" stroke="#ffe29a" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M128 78 C106 102 106 148 128 172 C150 148 150 102 128 78Z" fill="#d8fff8"/>
+  <circle cx="128" cy="124" r="12" fill="#ffe29a" opacity=".92"/>
+  <circle cx="128" cy="128" r="118" fill="none" stroke="#ffe29a" stroke-width="3" opacity=".45"/>
+</svg>

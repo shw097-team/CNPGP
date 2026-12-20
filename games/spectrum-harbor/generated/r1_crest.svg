@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="港務徽章" data-asset-id="r1_crest">
+  <title>港務徽章</title>
+  <desc>Original CNPGP code-generated crest; seed 7104.</desc>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="#071724" opacity=".88"/>
+  <circle cx="128" cy="128" r="70" fill="none" stroke="#fff4cf" stroke-width="3" stroke-dasharray="19 26" opacity="0.20"/>
+  <circle cx="128" cy="128" r="68" fill="none" stroke="#fff4cf" stroke-width="4" stroke-dasharray="10 17" opacity="0.29"/>
+  <circle cx="128" cy="128" r="80" fill="none" stroke="#fff4cf" stroke-width="5" stroke-dasharray="15 22" opacity="0.38"/>
+  <path d="M128 26 L210 62 L194 170 L128 230 L62 170 L46 62 Z" fill="#8f3f4f" stroke="#ff7e6b" stroke-width="6"/>
+  <path d="M128 54 L178 78 L168 148 L128 186 L88 148 L78 78 Z" fill="#ffbd59"/>
+  <polygon points="128.0,87.0 137.2,112.0 163.5,107.5 146.4,128.0 163.5,148.5 137.2,144.0 128.0,169.0 118.8,144.0 92.5,148.5 109.5,128.0 92.5,107.5 118.8,112.0" fill="#fff4cf"/>
+  <path d="M80 143 Q128 171 176 143" fill="none" stroke="#ff7e6b" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="118" fill="none" stroke="#ff7e6b" stroke-width="3" opacity=".45"/>
+</svg>
