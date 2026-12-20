@@ -1,18 +1,11 @@
-# CNPGP 泛用性 Scope（Owner 2026-12-21 追加要求）
+# CNPGP 泛用性 Scope
 
-## 裁決
+CNPGP 是**泛用版 AI Agent 全自動化遊戲製作引擎**，不以任何單一遊戲或題材為前提。
 
-CNPGP 是**泛用版 AI Agent 全自動化遊戲製作工具／引擎**。它必須能承接不同類型、題材、平台與資產需求的遊戲製作；不以「口牙爭霸」或其他單一遊戲為前提、權威或交付邊界。
+1. 四份來源研究中的單一遊戲段落只作歷史資料；本輪不讀取、不需求、不驗收任何特定遊戲的 GDD。
+2. `src/cnpgp` 為 game-neutral core：不含特定遊戲的規則、角色、關卡、品牌或世界觀。
+3. 每款遊戲的內容、規則、存檔與品質目標住在 `games/<game>/` 與 `profiles/games/<game>.json`；新增遊戲不需修改 core。
+4. 兩款原創參考遊戲（2D 燈謎、2.5D 戰術自動戰鬥）只證明 core 可跨 genre 共用；不把它們當作引擎的預設題材。
+5. 「泛用」不代表已覆蓋所有遊戲類型或已取得 formal qualification；provider 准入、人評與 holdout 仍明列限制。
 
-## 工程含義
-
-1. 四份研究文件中的口牙爭霸段落只保留為歷史來源；本輪不讀取、不需求、不驗收其 GDD 或特定玩法。
-2. `src/cnpgp` 為 game-neutral core：只含身分／前綴、AMBP、契約、procedural assets、blocker/checkpoint/evolution、experience、evidence、packaging；不得含特定遊戲的規則、角色、關卡或品牌。
-3. 遊戲規格住在 `games/<game>/` 與 `profiles/games/<game>.json`；新增一款遊戲不需修改 core。
-4. 兩個原創 reference games（2D puzzle `光譜港`、2.5D tactical autobattler `霓虹戰術：電路前哨`）只作異質泛用性候選證據：共享同一 `core_digest`，各自有獨立 profile、內容、存檔與玩家旅程。
-5. 引擎的自動化閉環仍受 AES 授權、Oracle、holdout、rollback 與 `TEST_ENV_ONLY` 限制；不把「泛用」宣成 formal qualification 或已覆蓋所有遊戲類型。
-
-## 追溯
-
-- 此要求取代 AMBP r1 中所有「口牙爭霸為 scoped missing authority」之字句（AMBP r2 已修正）。
-- 原 CKRS 研究報告仍保留，作為來源閱讀之歷史證據；其關於口牙附件的「MISSING」只描述歷史文件完整性，不再是 CNPGP 工程的 blocking scope。
+本文件對應 Owner 2026-12-21 的追加要求；取代 AMBP r1 的單一遊戲 scope 措辭，r2 `scope_state=OPEN`。

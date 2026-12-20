@@ -1,3 +1,7 @@
 Processing c:\projects\agent_workspace\cnpgp_workspace\dist\wheel\cnpgp-0.1.0-py3-none-any.whl
 Installing collected packages: cnpgp
+  Attempting uninstall: cnpgp
+    Found existing installation: cnpgp 0.1.0
+    Uninstalling cnpgp-0.1.0:
+      Successfully uninstalled cnpgp-0.1.0
 Successfully installed cnpgp-0.1.0

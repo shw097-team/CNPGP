@@ -21,8 +21,8 @@
     },
     {
       "path": "AMBP/acceptance/cases.tsv",
-      "bytes": 1655,
-      "sha256": "002f639b6c9f2894189f491fb3f307e86066a9a0c2f15bc2f86823ff0156fc29"
+      "bytes": 1733,
+      "sha256": "9774a6022e5c86c9cd7a506fe8d23e936e3f674945576c78dd2afce54a3573b7"
     },
     {
       "path": "AMBP/bundle/bundle.json",
@@ -125,9 +125,19 @@
       "sha256": "23d1ec23f096b67769ba9a8ab0392cc549988ac09908576952873a8f0472e31f"
     },
     {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 2586,
+      "sha256": "ac5af1a52ca5517fb6b66e3753e83989b9e1d7f43b9a9ab03936b953c99e9f9a"
+    },
+    {
+      "path": "docs/PLUGIN-INSTALL.md",
+      "bytes": 1539,
+      "sha256": "6bc9b8911b276a0d476a6e54bc12ad9695bec1ac4f49a99ef4d745853021d346"
+    },
+    {
       "path": "docs/SCOPE-GENERIC.md",
-      "bytes": 1542,
-      "sha256": "6840a454d537e93254a3f9d30ebadcddfcfde2999e16370d2a13a417f7157bc9"
+      "bytes": 941,
+      "sha256": "375947b0e7c092af9b6a82fd9f5523004ca2f4f47adb64868eba636d990263a5"
     },
     {
       "path": "games/neon-tactics/AMBP.md",
@@ -285,6 +295,11 @@
       "sha256": "5a04fc7ac5f6d644e7bff89a534a82b16ebed0aa07ea344f89ec23445feb3ef6"
     },
     {
+      "path": "LICENSE-PENDING.md",
+      "bytes": 504,
+      "sha256": "ed0966672197801af293158412bc843cdb65a24d3619f48842756f3e5c9fe0b5"
+    },
+    {
       "path": "plugin.json",
       "bytes": 1107,
       "sha256": "556bfa1d73334dec73bfe72a4cf973fca8583acd01411927bc37311aad2483c9"
@@ -303,6 +318,16 @@
       "path": "profiles/production.json",
       "bytes": 915,
       "sha256": "966a4d3b538c47d36db3603e1171b7d45eced7ca58e79d504b346ef41e5dd16c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9610,
+      "sha256": "0dc95388cb5bf771d3d36019372de288e1b3c6f9b07a9c1b22516f8abb25ad89"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 60,
+      "sha256": "f4051ef5ffd2f068874a1ff7f2cf47d3f4e866a4883fa144d097af05c21cd88f"
     },
     {
       "path": "scripts/browser-e2e.mjs",
@@ -420,5 +445,5 @@
       "sha256": "094375e2b9b363d209fdbb58e99fdc076c339e9a12ae50e5e125bbd2f5cf96e3"
     }
   ],
-  "tree_digest": "62f7e0fcc3aae808e326f2fe0cdace690108c82835d07448355487d3eb705a1d"
+  "tree_digest": "b8469069979f2d3704bac02822808d72d9f8fa4d5b065532a8681567aa9a6080"
 }
