@@ -15,5 +15,5 @@
 | T09 AES control-plane dogfood | VERIFIED_LOCAL_M1 | M1 receipts、effect reconcile、round drills；B5 CR-16 HOLD |
 | T10 real browser E2E | VERIFIED_LOCAL_BROWSER | 15 screenshots、console/runtime/HTTP error 0 |
 | T11 assurance/fault/RCA | VERIFIED_LOCAL | 自然 B3 resume/rollback DOGFOOD（strategy1/2a 被拒並回滾；strategy2-final VERIFIED_LOCAL）；F12 local holdout gate；NL02/06/09 實證 |
-| T12 delivery/GitHub | RUNNING | 新 iteration 04/05 之 artifacts/manifest/remote readback 待更新 |
+| T12 delivery/GitHub | VERIFIED_LOCAL_REMOTE | rebuilt artifacts、519→manifest、natural B3 DOGFOOD exports、private repo readback |
 

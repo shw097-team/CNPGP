@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-20T19:24:07Z",
+  "created_at": "2026-12-20T19:25:48Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -105,8 +105,8 @@
     },
     {
       "path": "TASKS.md",
-      "bytes": 1535,
-      "sha256": "b5fb5e8aa451985fcc141ca4f1c3d5d3a58111b09f653d549e6896d50e282dcd"
+      "bytes": 1568,
+      "sha256": "53033689b446cf99529525b6518da66422a1d8feef271cfff51b0bf85a2ea642"
     },
     {
       "path": "aes-dogfood/AES-SEAM-FINDING.md",
@@ -470,8 +470,8 @@
     },
     {
       "path": "evidence/delivery/remote-readback.json",
-      "bytes": 2206,
-      "sha256": "35a527eed2f5ec9d598a4df9ba5e061ed3f93928625b927a2ebdc5e0c5ecf945"
+      "bytes": 2711,
+      "sha256": "dce92bf024c195bab80ff3e65d073daddc8d85e2dbb0ba5bb346a46db3083db7"
     },
     {
       "path": "evidence/delivery/restore-instructions.md",
@@ -2599,5 +2599,5 @@
       "sha256": "58437298b80212c59014186ca9ea4e787ec76ffc7e6ed6295bca7278ff00377c"
     }
   ],
-  "manifest_digest": "8437a2d6b7837c844860104d9909a5e6922cbc164d1d6e574b12f696d40114ab"
+  "manifest_digest": "eebaff41fa50418e83fb47101b1d15c3795af1c664a309c8b4d1ff5d666dc11f"
 }
