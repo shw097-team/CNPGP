@@ -21,13 +21,13 @@
     },
     {
       "path": "AMBP/acceptance/cases.tsv",
-      "bytes": 1733,
-      "sha256": "9774a6022e5c86c9cd7a506fe8d23e936e3f674945576c78dd2afce54a3573b7"
+      "bytes": 1835,
+      "sha256": "6ff2983728b0ce9f1c4c0acd15f837615762388220ce97d2592a2f60e514c879"
     },
     {
       "path": "AMBP/bundle/bundle.json",
-      "bytes": 1985,
-      "sha256": "f9a00abb3ce4f71f5622e1ca0be93c93b503dcee0fb0bd0166b93dea24f5f1b4"
+      "bytes": 2058,
+      "sha256": "705eab7a2230cb8d22ec6fe6f4e6ef7214444042652982d1771383b4c4b8c1a6"
     },
     {
       "path": "AMBP/bundle/dag.tsv",
@@ -36,18 +36,18 @@
     },
     {
       "path": "AMBP/bundle/discovery.json",
-      "bytes": 3801,
-      "sha256": "21f87878b80fa9118d7409d7b580babdc6efc9e1b99cdff7c45a9c847fa2366e"
+      "bytes": 4454,
+      "sha256": "ae187d15be327277c39a8bd574c74f7009337b2750bc739b367a97441ae4fa5f"
     },
     {
       "path": "AMBP/bundle/packs/01-intent-outcomes.md",
-      "bytes": 2365,
-      "sha256": "d4343118bb2de78dc6f724ceb4d90adb17402c5dd3cc82430c38c36ad143e395"
+      "bytes": 2822,
+      "sha256": "4d9d7f5d295ae366bac42594a15d941bfbf942f29cb6bc22cb6432b342b839b8"
     },
     {
       "path": "AMBP/bundle/packs/02-domain-requirements.md",
-      "bytes": 3434,
-      "sha256": "f2e3ed3c158442d366f04c4aaff6f3d112590db9613c1a0e3d4ee8d65a3325aa"
+      "bytes": 3699,
+      "sha256": "fb9dcb4e9840a396da0684d1a925a36347f19b6b31e4da7b7f250010b2ce73b8"
     },
     {
       "path": "AMBP/bundle/packs/03-architecture-contracts.md",
@@ -56,8 +56,8 @@
     },
     {
       "path": "AMBP/bundle/packs/04-implementation-verification.md",
-      "bytes": 2226,
-      "sha256": "c6028194ea2b9a7bb28dc0b08386631e947704736aebaded26658c598eed2878"
+      "bytes": 2395,
+      "sha256": "f682785d02ef1f67c02dcdfdc061db289c4d3fa24d5eeb5025e2d83a0589bc52"
     },
     {
       "path": "AMBP/intent-ledger.tsv",
@@ -66,18 +66,18 @@
     },
     {
       "path": "AMBP/MASTER-BLUEPRINT.md",
-      "bytes": 3854,
-      "sha256": "accacee82969444bda3ec8f81fcb3bf96a420bea399dc7a4d456c5d5bcd606c8"
+      "bytes": 4015,
+      "sha256": "58e4ac45a3a060d956362d948cd2b5c2fd9edec2417b4f60744129df401f60b2"
     },
     {
       "path": "AMBP/README.md",
-      "bytes": 960,
-      "sha256": "e5f86534b0de99bd73dc52c9e846c067a306aafc352f7d308981cb1767ba8230"
+      "bytes": 1132,
+      "sha256": "2fd1d41e9b840c319a77dfe6c63490a6691906d9dcfb8161884754717a2b62f2"
     },
     {
       "path": "AMBP/sources.json",
-      "bytes": 14213,
-      "sha256": "623ce29b52b535f481de9a984747cd1acb73b90ae9525d798682a8779aaffbb2"
+      "bytes": 15318,
+      "sha256": "f2525570c983be2e8871e9ad5fac44275932324b7212136342e2685ccb2d7623"
     },
     {
       "path": "contracts/cac/collaboration.json",
@@ -321,8 +321,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9610,
-      "sha256": "0dc95388cb5bf771d3d36019372de288e1b3c6f9b07a9c1b22516f8abb25ad89"
+      "bytes": 10643,
+      "sha256": "480e5f854ac030adad10387cb6bdb5cf2d414ca264ae2f81bd97bc9e312d7eff"
     },
     {
       "path": "requirements.txt",
@@ -401,13 +401,13 @@
     },
     {
       "path": "src/cnpgp/checkpoint.py",
-      "bytes": 9413,
-      "sha256": "e7facaaf31f2692a900ec4b19b93a38e2ab27a13b33b3ab8a629ddb11e4d5626"
+      "bytes": 9672,
+      "sha256": "5821d01e8252ff6c633136680f5f2cf0a8eeccd717b811511c328632ef1fe199"
     },
     {
       "path": "src/cnpgp/cli.py",
-      "bytes": 13676,
-      "sha256": "88c6a7ccd5c433596500f0e93a38f29255537b51f5dff0816e61059d1527391b"
+      "bytes": 13874,
+      "sha256": "6c9bc8050843a2d0efc50658a7025fcd883d84d2595937e1d0cf13ff4583840a"
     },
     {
       "path": "src/cnpgp/evidence.py",
@@ -416,8 +416,8 @@
     },
     {
       "path": "src/cnpgp/evolution.py",
-      "bytes": 41401,
-      "sha256": "827ff07643a3bc11a22b62a52acfd26f94e249ec642e8611ec6f84aae01d1948"
+      "bytes": 48922,
+      "sha256": "7dc3ea3a82ed87d3a891cde00adfae340a028c02636d9f3d74a57effbc2291c3"
     },
     {
       "path": "src/cnpgp/experience.py",
@@ -442,8 +442,8 @@
     {
       "path": "stack/toolchain.lock.json",
       "bytes": 1478,
-      "sha256": "094375e2b9b363d209fdbb58e99fdc076c339e9a12ae50e5e125bbd2f5cf96e3"
+      "sha256": "102f3d4c3ae5e9b19fcb6502b39553086d5aeb1360e212b35b25b93476558ab1"
     }
   ],
-  "tree_digest": "b8469069979f2d3704bac02822808d72d9f8fa4d5b065532a8681567aa9a6080"
+  "tree_digest": "65b2c5e5522eae16b329e6e65f85062dc3569f056c2a2b07c5a65dc54d97c037"
 }

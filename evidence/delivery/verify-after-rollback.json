@@ -2,7 +2,7 @@
   "ok": true,
   "kind": "CNPGP_INSTALL_VERIFY",
   "version": "0.1.0",
-  "tree_digest": "2458fddd3f75e2aef25166e58790ebfe274b6d230bdcb308c6be3042ecc625d9",
+  "tree_digest": "e30b956c4364040d0410a07ddc3bfe0b59c07eaadae52885ec015e8ddc0df6ac",
   "file_count": 87,
   "readback_ok": true
 }

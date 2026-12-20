@@ -4,8 +4,8 @@
   "version": "0.1.0",
   "status": "ENGINEERING_CANDIDATE_TEST_ENV_ONLY",
   "public_release_authorized": false,
-  "built_at": "2026-12-20T18:23:15Z",
-  "source_commit": "e5e31d9df95eff79ebae44a0ce511dc490edd02a",
+  "built_at": "2026-12-20T19:21:57Z",
+  "source_commit": "641f5c388d5d5fb5792c6bc986857dcd1c32b7cf",
   "core": {
     "schema_version": 1,
     "kind": "CNPGP_CORE_MANIFEST",
@@ -31,13 +31,13 @@
       },
       {
         "path": "checkpoint.py",
-        "bytes": 9413,
-        "sha256": "e7facaaf31f2692a900ec4b19b93a38e2ab27a13b33b3ab8a629ddb11e4d5626"
+        "bytes": 9672,
+        "sha256": "5821d01e8252ff6c633136680f5f2cf0a8eeccd717b811511c328632ef1fe199"
       },
       {
         "path": "cli.py",
-        "bytes": 13676,
-        "sha256": "88c6a7ccd5c433596500f0e93a38f29255537b51f5dff0816e61059d1527391b"
+        "bytes": 13874,
+        "sha256": "6c9bc8050843a2d0efc50658a7025fcd883d84d2595937e1d0cf13ff4583840a"
       },
       {
         "path": "evidence.py",
@@ -46,8 +46,8 @@
       },
       {
         "path": "evolution.py",
-        "bytes": 41401,
-        "sha256": "827ff07643a3bc11a22b62a52acfd26f94e249ec642e8611ec6f84aae01d1948"
+        "bytes": 48922,
+        "sha256": "7dc3ea3a82ed87d3a891cde00adfae340a028c02636d9f3d74a57effbc2291c3"
       },
       {
         "path": "experience.py",
@@ -70,9 +70,9 @@
         "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
       }
     ],
-    "core_digest": "5e507504618e3a863dda32a6c1803df06c927254e065d32d40c71328c422e78d"
+    "core_digest": "60d069a6c87a43a5c8ff4d59e23f8a04875fa242de608c526a5d023f5c71e1c7"
   },
-  "plugin_tree_digest": "b8469069979f2d3704bac02822808d72d9f8fa4d5b065532a8681567aa9a6080",
+  "plugin_tree_digest": "65b2c5e5522eae16b329e6e65f85062dc3569f056c2a2b07c5a65dc54d97c037",
   "skills": [
     "cnpgp",
     "cnpgp-ambp-domain",
@@ -86,18 +86,18 @@
   "artifacts": [
     {
       "path": "dist/wheel/cnpgp-0.1.0-py3-none-any.whl",
-      "bytes": 40729,
-      "sha256": "dc29ce2e06e09a478b4df07282fe7d6782611727a1a02c6147b25d4182f575af"
+      "bytes": 43042,
+      "sha256": "3cc938a8116f84fb0cfa1dd2b64a30a1ff9c4096bedd48c5b59685412623d5b2"
     },
     {
       "path": "dist/cnpgp-0.1.0-plugin.zip",
-      "bytes": 155662,
-      "sha256": "cbadda044621542cf9faa39a93f89f31b5be1f30edffe65aba16a65595313dfa"
+      "bytes": 159462,
+      "sha256": "91fae0bb8459b5f6468bfaa156b154d8c1eb9f354906b23b7abfed373fe5aee6"
     },
     {
       "path": "dist/cnpgp-0.1.0-engineering-candidate-full.zip",
-      "bytes": 9338115,
-      "sha256": "1ba02bb756353f5e5fc40e4667a2b17ae555dd7061da40448adf742201e36da8"
+      "bytes": 9706223,
+      "sha256": "297ff53ec59c26a69d7c2890b4339d02ab572d7568b3169548accf38f04f2816"
     }
   ]
 }

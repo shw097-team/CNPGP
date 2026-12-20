@@ -43,7 +43,7 @@ CNPGP 是 game-neutral、code-native 的外部 domain engine，受 AES 單一控
 - G05 sensory/perf：本地 rubric 自檢 + 截圖/音訊事件/performance raw；非獨立人評。
 - G06 journey：真瀏覽器輸入完整 loop；非真玩家盲評。
 - G07 assurance：本機 exact-set/raw/manifest；非獨立 protected verifier。
-- G08 evolution：受管 fixture 可測；自然 B2/B3 是否觀察到照實記。
+- G08 evolution：自然 B3 resume/rollback binding 已在 hardening 任務 observation→RCA→rejected candidates→rollback→fix→resumed；local holdout regression gate 可測；獨立 unseen-game holdout 與 GLOBAL promotion 仍 HOLD。
 - G09 supply/release：local package/SBOM/secret scan；GitHub candidate repo，非公開發布。
 
 ## 5. 不可違反

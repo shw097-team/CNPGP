@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import json
+import math
 import os
+import re
 import shutil
 import tempfile
 import uuid
@@ -36,6 +38,7 @@ PROTECTED_PREFIXES = (
     ".github/workflows",
     "profiles/gates",
 )
+RESUME_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$")
 
 
 class SimulatedCrash(RuntimeError):
@@ -295,6 +298,81 @@ def evaluate_rca(payload: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def evaluate_holdout(payload: dict[str, Any]) -> dict[str, Any]:
+    """F12/GLOBAL promotion gate: primary improvement with zero hard regression."""
+    if not isinstance(payload, dict):
+        raise CnpgpError("HOLDOUT_INVALID", "holdout payload must be object")
+    require_keys(
+        payload,
+        (
+            "candidate_bundle_digest",
+            "oracle_digest",
+            "baseline",
+            "candidate",
+            "primary_metric",
+            "primary_margin",
+            "hard_metrics",
+        ),
+        "holdout",
+    )
+    require_hex64(payload["candidate_bundle_digest"], "candidate_bundle_digest")
+    require_hex64(payload["oracle_digest"], "oracle_digest")
+    baseline = payload["baseline"]
+    candidate = payload["candidate"]
+    if not isinstance(baseline, dict) or not isinstance(candidate, dict) or not baseline:
+        raise CnpgpError("HOLDOUT_METRICS_INVALID", "baseline/candidate must be non-empty objects")
+    if set(baseline) != set(candidate):
+        raise CnpgpError("HOLDOUT_METRICS_MISMATCH", "baseline and candidate metric keys must match")
+    for name, value in {**{"baseline:" + k: v for k, v in baseline.items()}, **{"candidate:" + k: v for k, v in candidate.items()}}.items():
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value):
+            raise CnpgpError("HOLDOUT_METRICS_INVALID", f"{name} must be a finite number")
+    primary = payload["primary_metric"]
+    if primary not in baseline:
+        raise CnpgpError("HOLDOUT_PRIMARY_INVALID", primary)
+    margin = payload["primary_margin"]
+    if isinstance(margin, bool) or not isinstance(margin, (int, float)) or not math.isfinite(margin) or margin < 0:
+        raise CnpgpError("HOLDOUT_MARGIN_INVALID", "primary_margin must be finite and >= 0")
+    hard = payload["hard_metrics"]
+    if not isinstance(hard, list) or not hard or len(set(hard)) != len(hard):
+        raise CnpgpError("HOLDOUT_HARD_METRICS_INVALID", "hard_metrics must be unique non-empty list")
+    for metric in hard:
+        if metric not in baseline:
+            raise CnpgpError("HOLDOUT_HARD_METRICS_INVALID", f"unknown hard metric: {metric}")
+    holdout_refs = _ref_list(payload.get("holdout_refs", []), "holdout_refs", allow_empty=True)
+    deltas = {key: candidate[key] - baseline[key] for key in baseline}
+    regressions = [metric for metric in hard if candidate[metric] < baseline[metric] - 1e-12]
+    primary_delta = deltas[primary]
+    if payload.get("leaked") is True or payload.get("contaminated") is True:
+        decision, reason = "REJECT", "HOLDOUT_CONTAMINATED"
+    elif regressions:
+        decision, reason = "REJECT", "HOLDOUT_REGRESSION"
+    elif primary_delta + 1e-12 < margin:
+        decision, reason = "REJECT", "HOLDOUT_PRIMARY_NOT_IMPROVED"
+    else:
+        decision, reason = "PROMOTE_ALLOWED", None
+    record = {
+        "schema_version": 1,
+        "kind": "CNPGP_HOLDOUT_EVALUATION",
+        "candidate_bundle_digest": payload["candidate_bundle_digest"],
+        "oracle_digest": payload["oracle_digest"],
+        "holdout_refs": holdout_refs,
+        "baseline": {k: baseline[k] for k in sorted(baseline)},
+        "candidate": {k: candidate[k] for k in sorted(candidate)},
+        "deltas": {k: deltas[k] for k in sorted(deltas)},
+        "primary_metric": primary,
+        "primary_margin": margin,
+        "primary_delta": primary_delta,
+        "hard_metrics": hard,
+        "regressions": regressions,
+        "decision": decision,
+        "reason": reason,
+        "ok": decision == "PROMOTE_ALLOWED",
+        "scope": "LOCAL_STRUCTURAL_HOLDOUT_GATE_NOT_INDEPENDENT_QUALIFICATION",
+    }
+    record["holdout_digest"] = object_digest(record, exclude=("holdout_digest",))
+    return record
+
+
 # ---------------------------------------------------------------------------
 # Candidate isolation and admission
 # ---------------------------------------------------------------------------
@@ -455,6 +533,22 @@ def admit_candidate(payload: dict[str, Any], out_root: str | Path) -> dict[str, 
         safe_refs = _ref_list(payload["holdout_refs"], "holdout_refs")
         if not set(safe_refs).issubset(set(candidate["holdout_refs"])):
             raise CnpgpError("GLOBAL_HOLDOUT_NOT_BOUND", "holdout refs not bound to candidate")
+        evaluation = payload.get("holdout_evaluation")
+        if not isinstance(evaluation, dict):
+            raise CnpgpError("GLOBAL_HOLDOUT_EVALUATION_REQUIRED", "global admission requires a holdout evaluation record")
+        if evaluation.get("kind") != "CNPGP_HOLDOUT_EVALUATION":
+            raise CnpgpError("HOLDOUT_EVALUATION_INVALID", "wrong holdout evaluation kind")
+        if evaluation.get("holdout_digest") != object_digest(evaluation, exclude=("holdout_digest",)):
+            raise CnpgpError("HOLDOUT_EVALUATION_TAMPER", "holdout digest mismatch")
+        if evaluation.get("decision") != "PROMOTE_ALLOWED" or evaluation.get("ok") is not True:
+            raise CnpgpError("GLOBAL_HOLDOUT_REGRESSION", f"holdout decision is {evaluation.get('decision')}")
+        if evaluation.get("candidate_bundle_digest") != candidate["new_bundle_digest"]:
+            raise CnpgpError("HOLDOUT_CANDIDATE_MISMATCH", "holdout evaluation is for another candidate bundle")
+        if evaluation.get("oracle_digest") != payload["oracle_digest"]:
+            raise CnpgpError("HOLDOUT_ORACLE_MISMATCH", "holdout evaluation oracle differs")
+        ev_refs = evaluation.get("holdout_refs")
+        if not isinstance(ev_refs, list) or not ev_refs or not set(_ref_list(ev_refs, "holdout_refs")).issubset(set(safe_refs)):
+            raise CnpgpError("HOLDOUT_REFS_NOT_BOUND", "evaluation holdout refs not bound to admission")
     allowed_paths = _ref_list(payload["allowed_paths"], "allowed_paths")
     caps = payload["allowed_capabilities"]
     if not isinstance(caps, list) or not caps or any(not isinstance(c, str) or not c for c in caps):
@@ -690,6 +784,7 @@ def activate_candidate(
         "expected_generation": pointer["generation"],
         "expected_plan_revision": pointer["plan_revision"],
         "checkpoint_ref": checkpoint["checkpoint_id"],
+        "checkpoint_digest": checkpoint["checkpoint_digest"],
         "checkpoint_path": str(Path(checkpoint_path).resolve()),
         "admission_ref": admission["admission_id"],
         "admission_path": str(Path(admission_path).resolve()),
@@ -822,6 +917,29 @@ def _rollback(
     pointer = load_pointer(root)
     old = journal["old_bundle"]
     verify_bundle(root, old)
+    expected_checkpoint_digest = journal.get("checkpoint_digest")
+    expected_checkpoint_id = journal.get("checkpoint_ref")
+    if not isinstance(expected_checkpoint_digest, str) or not isinstance(expected_checkpoint_id, str):
+        raise CnpgpError(
+            "ROLLBACK_CHECKPOINT_BINDING_MISSING",
+            "switch journal lacks checkpoint_digest/checkpoint_ref; fail closed",
+        )
+    ckpt_path = checkpoint_path or journal.get("checkpoint_path")
+    if not ckpt_path or not Path(ckpt_path).is_file():
+        raise CnpgpError("ROLLBACK_CHECKPOINT_MISSING", "bound checkpoint file is missing")
+    record = verify_checkpoint(ckpt_path, require_resumable=True)
+    if (
+        record["checkpoint_digest"] != expected_checkpoint_digest
+        or record["checkpoint_id"] != expected_checkpoint_id
+        or record["old_bundle"] != old
+    ):
+        raise CnpgpError(
+            "ROLLBACK_CHECKPOINT_MISMATCH",
+            "checkpoint is not the exact sealed checkpoint bound by the switch journal",
+        )
+    restored = restore_checkpoint(ckpt_path)
+    # Validate the checkpoint binding BEFORE any pointer mutation. A rejected
+    # rollback must leave pointer and journal unchanged.
     pointer_writes = 0
     if pointer["current"] == journal["new_bundle"]:
         pointer = _write_pointer_cas(
@@ -834,8 +952,6 @@ def _rollback(
         pointer_writes = 1
     elif pointer["current"] != old:
         raise CnpgpError("ROLLBACK_POINTER_INVALID", "pointer is neither new nor old")
-    ckpt_path = checkpoint_path or journal["checkpoint_path"]
-    restored = restore_checkpoint(ckpt_path) if ckpt_path and Path(ckpt_path).exists() else None
     journal["state"] = "ROLLED_BACK"
     journal["completed_at"] = now_utc()
     _save_journal(root, journal)
@@ -889,8 +1005,24 @@ def resume_from_checkpoint(
     verify_bundle(root_path, pointer["current"])
     if pointer["current"] != journal["new_bundle"]:
         raise CnpgpError("RESUME_POINTER_MISMATCH", "active pointer is not new bundle")
-    if pointer["current"] != checkpoint["old_bundle"] and journal["state"] != "APPLIED":
-        raise CnpgpError("RESUME_STATE_INVALID", "unexpected pointer state")
+    # Resume must bind to the exact sealed checkpoint referenced by the applied
+    # switch journal. Goal/counter checks alone would allow a different
+    # checkpoint from the same goal (or another old bundle) to be substituted.
+    if journal.get("checkpoint_digest") != checkpoint["checkpoint_digest"]:
+        raise CnpgpError(
+            "RESUME_CHECKPOINT_MISMATCH",
+            "checkpoint digest differs from the applied switch journal",
+        )
+    if checkpoint["old_bundle"] != journal["old_bundle"]:
+        raise CnpgpError(
+            "RESUME_CHECKPOINT_MISMATCH",
+            "checkpoint old_bundle differs from the applied switch journal",
+        )
+    if checkpoint["checkpoint_id"] != journal["checkpoint_ref"]:
+        raise CnpgpError(
+            "RESUME_CHECKPOINT_MISMATCH",
+            "checkpoint id differs from the applied switch journal",
+        )
     if canary_result != "pass":
         raise CnpgpError("RESUME_CANARY_FAILED", "canary must pass before resume")
     _nonempty_str(fresh_grant_ref, "fresh_grant_ref")
@@ -910,7 +1042,11 @@ def resume_from_checkpoint(
         if isinstance(new_count, bool) or not isinstance(new_count, int) or new_count < old_count:
             raise CnpgpError("COUNTERS_RESET_REJECTED", f"strategy counter reset: {key}")
     for key, count in strategies_used.items():
-        if isinstance(count, bool) or not isinstance(count, int) or count > 2:
+        if not isinstance(key, str) or not key:
+            raise CnpgpError("COUNTERS_INVALID", "strategy key must be non-empty text")
+        if isinstance(count, bool) or not isinstance(count, int) or count < 0:
+            raise CnpgpError("COUNTERS_INVALID", f"strategy counter must be non-negative: {key}")
+        if count > 2:
             raise CnpgpError("STRATEGY_CAP_EXCEEDED", f"{key}: {count}")
 
     base = {
@@ -935,7 +1071,9 @@ def resume_from_checkpoint(
         "created_at": now_utc(),
     }
     if resume_id is not None:
-        base["resume_id"] = _nonempty_str(resume_id, "resume_id")
+        if not isinstance(resume_id, str) or not RESUME_ID_RE.fullmatch(resume_id):
+            raise CnpgpError("RESUME_ID_INVALID", "resume_id must be a safe 1..64 character basename")
+        base["resume_id"] = resume_id
     else:
         digest = object_digest(base, exclude=("resume_digest",))
         base["resume_id"] = f"RES-{digest[:16]}"

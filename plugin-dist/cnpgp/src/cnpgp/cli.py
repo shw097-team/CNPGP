@@ -18,6 +18,7 @@ from .evolution import (
     activate_candidate,
     admit_candidate,
     create_candidate,
+    evaluate_holdout,
     evaluate_rca,
     initialize_pointer,
     load_pointer,
@@ -89,6 +90,8 @@ def _parser() -> argparse.ArgumentParser:
     ev = sub.add_parser("evolve").add_subparsers(dest="action", required=True)
     rr = ev.add_parser("rca")
     rr.add_argument("--input", required=True)
+    ho = ev.add_parser("holdout")
+    ho.add_argument("--input", required=True)
     cc = ev.add_parser("candidate")
     cc.add_argument("--input", required=True)
     cc.add_argument("--root", required=True)
@@ -238,6 +241,8 @@ def run(args: argparse.Namespace) -> Any:
     if args.group == "evolve":
         if args.action == "rca":
             return evaluate_rca(load_json(args.input))
+        if args.action == "holdout":
+            return evaluate_holdout(load_json(args.input))
         if args.action == "candidate":
             return create_candidate(load_json(args.input), args.root)
         if args.action == "admit":

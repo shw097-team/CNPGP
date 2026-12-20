@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mission_id": "CNPGP-E2E-DOGFOOD",
-  "revision": "2026.12.21-r2",
+  "revision": "2026.12.21-r3",
   "base_ref": "empty-greenfield",
   "target_ref": "refs/heads/main",
   "acceptance_ref": "AMBP/acceptance/cases.tsv",
@@ -30,6 +30,10 @@
     {
       "turn": "DELEGATION-COOPERATIVE",
       "role": "delegation"
+    },
+    {
+      "turn": "DOGFOOD-ITER04-B3",
+      "role": "inferred"
     }
   ],
   "scope_state": "OPEN",
@@ -37,12 +41,12 @@
     {
       "path": "packs/01-intent-outcomes.md",
       "role": "pack01",
-      "sha256": "d4343118bb2de78dc6f724ceb4d90adb17402c5dd3cc82430c38c36ad143e395"
+      "sha256": "4d9d7f5d295ae366bac42594a15d941bfbf942f29cb6bc22cb6432b342b839b8"
     },
     {
       "path": "packs/02-domain-requirements.md",
       "role": "pack02",
-      "sha256": "f2e3ed3c158442d366f04c4aaff6f3d112590db9613c1a0e3d4ee8d65a3325aa"
+      "sha256": "fb9dcb4e9840a396da0684d1a925a36347f19b6b31e4da7b7f250010b2ce73b8"
     },
     {
       "path": "packs/03-architecture-contracts.md",
@@ -52,7 +56,7 @@
     {
       "path": "packs/04-implementation-verification.md",
       "role": "pack04",
-      "sha256": "c6028194ea2b9a7bb28dc0b08386631e947704736aebaded26658c598eed2878"
+      "sha256": "f682785d02ef1f67c02dcdfdc061db289c4d3fa24d5eeb5025e2d83a0589bc52"
     },
     {
       "path": "dag.tsv",
@@ -62,10 +66,10 @@
     {
       "path": "discovery.json",
       "role": "discovery",
-      "sha256": "21f87878b80fa9118d7409d7b580babdc6efc9e1b99cdff7c45a9c847fa2366e"
+      "sha256": "ae187d15be327277c39a8bd574c74f7009337b2750bc739b367a97441ae4fa5f"
     }
   ],
-  "created_at": "2026-12-21T01:44:42+0800",
-  "content_digest": "b3801976bf0263de95b2d4412743d383c65f6ac0bd35e9624c914ea88223b420",
-  "bundle_digest": "354addad453cd0ea73f140c98f1f4296116b39bd9d2baaa81f1c2c2ef185da06"
+  "created_at": "2026-12-21T03:00:08+0800",
+  "content_digest": "f84a49b2f421098a1e4819ab92d23ae0ced336b590d12de3651baf2bebbf72e3",
+  "bundle_digest": "0432c2dbf1f8e30d9cfcf75d1792d04257a5c2e3fcd40f61dfc861e8fa66cddd"
 }

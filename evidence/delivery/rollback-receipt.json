@@ -2,8 +2,8 @@
   "ok": true,
   "kind": "CNPGP_ROLLBACK_RECEIPT",
   "state": "RESTORED",
-  "restored_tree_digest": "2458fddd3f75e2aef25166e58790ebfe274b6d230bdcb308c6be3042ecc625d9",
-  "failed_tree_digest": "2458fddd3f75e2aef25166e58790ebfe274b6d230bdcb308c6be3042ecc625d9",
+  "restored_tree_digest": "e30b956c4364040d0410a07ddc3bfe0b59c07eaadae52885ec015e8ddc0df6ac",
+  "failed_tree_digest": "e30b956c4364040d0410a07ddc3bfe0b59c07eaadae52885ec015e8ddc0df6ac",
   "lkg_consumed": true,
-  "at": "2026-12-20T18:23:28Z"
+  "at": "2026-12-20T19:22:09Z"
 }

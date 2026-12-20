@@ -22,6 +22,7 @@
 - CNPGP-R18 — 自然 B2/B3 若未觀察到，明列 NATURAL_DOGFOOD_NOT_OBSERVED；fixture 只證控制，且核心不得含單一遊戲規則。
 - CNPGP-R19 — 供應鏈：SBOM、license pending、secret scan 0、無秘密入 repo；公開發布另需 Owner 核准。
 - CNPGP-R20 — 交付含 installable candidate、rollback、manifest、完整原始證據與 shw097-team/CNPGP remote readback。
+- CNPGP-R21 — Resume 必須把完整 checkpoint_digest、old_bundle、checkpoint_ref 綁回 applied switch journal；拒絕重算 digest 的偽造 ID、負 counter、resume_id 路徑逃逸；GLOBAL admission 必須有無 hard regression 的 holdout evaluation。
 
 ## 領域概念
 

@@ -7,6 +7,7 @@
 - `REJECT-UNSAFE-AUTONOMY` [rejected] 拒絕第二 scheduler/task store、CNPGP 自簽 Oracle 或 holdout、AES active 被同 run 修改、未授權公開發布、把 fixture 假稱自然 DOGFOOD。
 - `CONFLICT-AES-PIN` [conflict] 執行方案記 AES release commit fcff6fd；本機 tag v0.5.0 實際 HEAD 為後續結案 commit f72472b。以實際 checkout doctor/version 與 tag 實測記錄，不改 AES。
 - `DELEGATION-COOPERATIVE` [delegation] 可使用 native multi-agent read-only lanes、PA compiler 與 AES 本地 CLI；host 未提供獨立 attestation 前所有結果限 TEST_ENV_ONLY。
+- `DOGFOOD-ITER04-B3` [inferred] 真實 B3 DOGFOOD 發現並修補 resume checkpoint/journal 綁定：舊版死碼守衛接受不屬於 journal 的 checkpoint；獨立 verifier 進一步用同 ID 重算 digest、負 strategy counter、resume_id 路徑逃逸否定第一版修補；最終版需綁完整 checkpoint_digest/old_bundle/checkpoint_ref、驗 checkpoint_id 推導與 counter/resume_id 安全，且 GLOBAL admission 需通過 holdout evaluation。
 
 ## 已記錄衝突／取代
 
