@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="光譜港燈塔" data-asset-id="r1_beacon">
+  <title>光譜港燈塔</title>
+  <desc>Original CNPGP code-generated beacon; seed 7101.</desc>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="#071724" opacity=".88"/>
+  <circle cx="128" cy="128" r="80" fill="none" stroke="#ffe29a" stroke-width="3" stroke-dasharray="17 24" opacity="0.20"/>
+  <circle cx="128" cy="128" r="55" fill="none" stroke="#ffe29a" stroke-width="4" stroke-dasharray="14 21" opacity="0.29"/>
+  <circle cx="128" cy="128" r="78" fill="none" stroke="#ffe29a" stroke-width="5" stroke-dasharray="23 30" opacity="0.38"/>
+  <circle cx="128" cy="120" r="100" fill="#ff7e6b" opacity=".25"/>
+  <path d="M183.0 130.7 L232.1 140.2" stroke="#ff7e6b" stroke-width="8" stroke-linecap="round" opacity=".58"/>
+  <path d="M159.3 166.4 L187.3 207.9" stroke="#ff7e6b" stroke-width="8" stroke-linecap="round" opacity=".58"/>
+  <path d="M117.3 175.0 L107.8 224.1" stroke="#ff7e6b" stroke-width="8" stroke-linecap="round" opacity=".58"/>
+  <path d="M81.6 151.3 L40.1 179.3" stroke="#ff7e6b" stroke-width="8" stroke-linecap="round" opacity=".58"/>
+  <path d="M73.0 109.3 L23.9 99.8" stroke="#ff7e6b" stroke-width="8" stroke-linecap="round" opacity=".58"/>
+  <path d="M96.7 73.6 L68.7 32.1" stroke="#ff7e6b" stroke-width="8" stroke-linecap="round" opacity=".58"/>
+  <path d="M138.7 65.0 L148.2 15.9" stroke="#ff7e6b" stroke-width="8" stroke-linecap="round" opacity=".58"/>
+  <path d="M174.4 88.7 L215.9 60.7" stroke="#ff7e6b" stroke-width="8" stroke-linecap="round" opacity=".58"/>
+  <path d="M88 214 L128 46 L168 214 Z" fill="#ffbd59" stroke="#fff4cf" stroke-width="6"/>
+  <circle cx="128" cy="108" r="29" fill="#ffe29a"/>
+  <circle cx="128" cy="128" r="118" fill="none" stroke="#fff4cf" stroke-width="3" opacity=".45"/>
+</svg>

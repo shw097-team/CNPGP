@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="遠征隊紋章" data-asset-id="r2_crest">
+  <title>遠征隊紋章</title>
+  <desc>Original CNPGP code-generated crest; seed 8205.</desc>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="#071724" opacity=".88"/>
+  <circle cx="128" cy="128" r="74" fill="none" stroke="#fff1d6" stroke-width="3" stroke-dasharray="12 19" opacity="0.20"/>
+  <circle cx="128" cy="128" r="79" fill="none" stroke="#fff1d6" stroke-width="4" stroke-dasharray="12 19" opacity="0.29"/>
+  <circle cx="128" cy="128" r="61" fill="none" stroke="#fff1d6" stroke-width="5" stroke-dasharray="16 23" opacity="0.38"/>
+  <path d="M128 26 L210 62 L194 170 L128 230 L62 170 L46 62 Z" fill="#302848" stroke="#70e0d0" stroke-width="6"/>
+  <path d="M128 54 L178 78 L168 148 L128 186 L88 148 L78 78 Z" fill="#c0a062"/>
+  <polygon points="128.0,92.0 136.1,114.0 159.2,110.0 144.2,128.0 159.2,146.0 136.1,142.0 128.0,164.0 119.9,142.0 96.8,146.0 111.8,128.0 96.8,110.0 119.9,114.0" fill="#fff1d6"/>
+  <path d="M80 144 Q128 172 176 144" fill="none" stroke="#70e0d0" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="118" fill="none" stroke="#70e0d0" stroke-width="3" opacity=".45"/>
+</svg>

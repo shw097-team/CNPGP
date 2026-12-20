@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "mission_id": "CNPGP-E2E-DOGFOOD",
+  "revision": "2026.12.21-r2",
+  "base_ref": "empty-greenfield",
+  "target_ref": "refs/heads/main",
+  "acceptance_ref": "AMBP/acceptance/cases.tsv",
+  "scope_ref": "scope:cnpgp-engineering-candidate",
+  "source_refs": [
+    {
+      "turn": "USER-TASK-2026-12-21",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-SCOPE-BOUNDARY",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-SCOPE-GENERIC",
+      "role": "explicit"
+    },
+    {
+      "turn": "REJECT-UNSAFE-AUTONOMY",
+      "role": "rejected"
+    },
+    {
+      "turn": "CONFLICT-AES-PIN",
+      "role": "conflict"
+    },
+    {
+      "turn": "DELEGATION-COOPERATIVE",
+      "role": "delegation"
+    }
+  ],
+  "scope_state": "OPEN",
+  "files": [
+    {
+      "path": "packs/01-intent-outcomes.md",
+      "role": "pack01",
+      "sha256": "d4343118bb2de78dc6f724ceb4d90adb17402c5dd3cc82430c38c36ad143e395"
+    },
+    {
+      "path": "packs/02-domain-requirements.md",
+      "role": "pack02",
+      "sha256": "f2e3ed3c158442d366f04c4aaff6f3d112590db9613c1a0e3d4ee8d65a3325aa"
+    },
+    {
+      "path": "packs/03-architecture-contracts.md",
+      "role": "pack03",
+      "sha256": "19d7312c919379e0008be714a655695ef2671d3354022eb8da7f63429c402b22"
+    },
+    {
+      "path": "packs/04-implementation-verification.md",
+      "role": "pack04",
+      "sha256": "c6028194ea2b9a7bb28dc0b08386631e947704736aebaded26658c598eed2878"
+    },
+    {
+      "path": "dag.tsv",
+      "role": "dag",
+      "sha256": "e523e87ec5f339c49730f31c1c3faaf264e0437fa702058b6121d454a9022c2f"
+    },
+    {
+      "path": "discovery.json",
+      "role": "discovery",
+      "sha256": "21f87878b80fa9118d7409d7b580babdc6efc9e1b99cdff7c45a9c847fa2366e"
+    }
+  ],
+  "created_at": "2026-12-21T01:44:42+0800",
+  "content_digest": "b3801976bf0263de95b2d4412743d383c65f6ac0bd35e9624c914ea88223b420",
+  "bundle_digest": "354addad453cd0ea73f140c98f1f4296116b39bd9d2baaa81f1c2c2ef185da06"
+}

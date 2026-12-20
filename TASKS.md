@@ -4,16 +4,16 @@
 
 | ID | 狀態 | 證據 |
 |---|---|---|
-| T01 CKRS research + generic scope + baseline | RUNNING | `research/cnpgp-e2e/`、`docs/SCOPE-GENERIC.md`、`aes-dogfood/baseline/` |
-| T02 real AMBP compile | PENDING | `AMBP/bundle/` |
-| T03 CAC/schema/profile | PENDING | `contracts/`、`profiles/`、`stack/` |
-| T04 engine core + assets | PENDING | `src/cnpgp/`、`tests/` |
-| T05 evolution/checkpoint/experience | PENDING | `src/cnpgp/evolution.py`、`tests/` |
-| T06 evidence/CLI/package | PENDING | `scripts/`、`dist/` |
-| T07 R1 Spectrum Harbor | PENDING | `games/spectrum-harbor/` |
-| T08 R2 Neon Tactics | PENDING | `games/neon-tactics/` |
-| T09 AES control-plane dogfood | PENDING | `aes-dogfood/` |
-| T10 real browser E2E | PENDING | `evidence/browser/` |
-| T11 assurance/fault/RCA | PENDING | `verification/`、`evidence/loops/` |
-| T12 delivery/GitHub | PENDING | `DELIVERY-MANIFEST.json`、remote readback |
+| T01 CKRS research + generic scope + baseline | VERIFIED_LOCAL | `research/cnpgp-e2e/` JIT COMPLETE、`docs/SCOPE-GENERIC.md`、AES doctor/CKRS binding |
+| T02 real AMBP compile | VERIFIED_LOCAL | `AMBP/bundle/` r2 OPEN、digest 354addad… |
+| T03 CAC/schema/profile | VERIFIED_LOCAL | `contracts/`、`profiles/`、`stack/`、preflight tests |
+| T04 engine core + assets | VERIFIED_LOCAL | 41 pytest、2 asset cache verifies |
+| T05 evolution/checkpoint/experience | VERIFIED_LOCAL | crash boundaries/rollback/resume/admission tests |
+| T06 evidence/CLI/package | VERIFIED_LOCAL | wheel/plugin/full ZIP、install/readback/rollback |
+| T07 R1 Spectrum Harbor | VERIFIED_LOCAL_BROWSER | 5 Node tests + 7 browser screenshots/journey |
+| T08 R2 Neon Tactics | VERIFIED_LOCAL_BROWSER | 7 Node tests + 8 browser screenshots/journey |
+| T09 AES control-plane dogfood | VERIFIED_LOCAL_M1 | M1 receipts、effect reconcile、round drills；B5 CR-16 HOLD |
+| T10 real browser E2E | VERIFIED_LOCAL_BROWSER | 15 screenshots、console/runtime/HTTP error 0 |
+| T11 assurance/fault/RCA | VERIFIED_LOCAL_LIMITED | F/NL/T matrix；natural dogfood NOT_OBSERVED；F12 NOT_RUN |
+| T12 delivery/GitHub | RUNNING | `DELIVERY-MANIFEST.json`、remote readback 待完成 |
 

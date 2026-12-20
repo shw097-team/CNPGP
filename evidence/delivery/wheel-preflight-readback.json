@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "status": "LOCAL_CANDIDATE_ONLY",
+  "scope": "TEST_ENV_ONLY",
+  "profileId": "game-spectrum-harbor",
+  "gameId": "spectrum-harbor",
+  "providerIds": [
+    "cnpgp-local-engine",
+    "edge-cdp-local"
+  ],
+  "formalAdmission": false,
+  "hostAuthenticityVerified": false,
+  "blockersRemain": [
+    "AES_HOST_ATTESTATION_NOT_PROVIDED",
+    "PA_ASES_J5_PENDING",
+    "PROVIDER_FORMAL_ADMISSION_PENDING"
+  ],
+  "limitations": [
+    "Not host attestation, not PA-ASES J5, not formal qualification.",
+    "Not a public release authorization."
+  ]
+}

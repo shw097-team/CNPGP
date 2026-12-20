@@ -1,0 +1,26 @@
+{
+  "profileId": "game-neon-tactics",
+  "isAesActiveProfile": false,
+  "controllerRef": "contracts/cac/collaboration.json",
+  "gameId": "neon-tactics",
+  "genre": "original-2.5d-tactical-autobattler",
+  "runtimeCapability": "browser-canvas-pseudo-2.5d",
+  "targets": ["web-desktop", "web-mobile-responsive"],
+  "assetPolicy": {
+    "preferredClasses": ["CN-3", "CN-2", "CN-5"],
+    "externalRequiresApproval": ["CN-0", "CN-1"],
+    "reconstructibleSource": true,
+    "requireProvenance": true
+  },
+  "quality": {
+    "target": "release-quality-demo-candidate",
+    "rubricRef": "verification/QUALITY.md",
+    "hardwareProfileRef": "verification/hardware.local.json",
+    "requiredOracleIds": ["R2-G02", "R2-G03", "R2-G04", "R2-G05", "R2-G06"],
+    "requiredJourneys": ["R2-FULL-JOURNEY"],
+    "noCriticalDefects": true
+  },
+  "limits": {"wallSeconds": 3600, "costBudget": 1, "maxRetries": 2},
+  "publicRelease": false,
+  "genericityBoundary": "Original generic reference only; no external game IP, rules, or narrative imported into core."
+}

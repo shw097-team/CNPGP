@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "version": "0.1.0",
+  "skills": 8,
+  "plugin_tree_digest": "62f7e0fcc3aae808e326f2fe0cdace690108c82835d07448355487d3eb705a1d",
+  "artifacts": [
+    {
+      "path": "dist/wheel/cnpgp-0.1.0-py3-none-any.whl",
+      "bytes": 35209,
+      "sha256": "aff9c1c35aed777c5f57635d127ffe4263077c9d91dae0c0b89d8187d1aa81a4"
+    },
+    {
+      "path": "dist/cnpgp-0.1.0-plugin.zip",
+      "bytes": 147323,
+      "sha256": "341511c37216da6e992861ae0ce1bc8949e11f51445aad1b3e99196b9e3810e2"
+    },
+    {
+      "path": "dist/cnpgp-0.1.0-engineering-candidate-full.zip",
+      "bytes": 9308130,
+      "sha256": "6a73c579be2d65398345bb69cbbf50d5b6df6196ddc5944c9deca5334670766a"
+    }
+  ]
+}

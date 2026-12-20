@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cnpgp",
+  "version": "0.1.0",
+  "description": "CNPGP — generic code-native AI-agent game production engine with governed loop contracts.",
+  "author": { "name": "CNPGP Engineering Candidate" },
+  "keywords": ["games", "code-native", "procedural", "agents", "aes", "dogfood"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CNPGP",
+        "shortDescription": "Generic AI-agent game production engine",
+        "longDescription": "CNPGP turns an authorized game idea into intent, AAF-CN recipes, playable runtimes, observatory evidence, multi-oracle acceptance, and bounded experience-driven improvement under an AES control plane. It is game-neutral and not tied to any single title or genre.",
+        "developerName": "CNPGP Engineering Candidate",
+        "category": "Game Development",
+        "capabilities": [],
+        "defaultPrompt": "Use CNPGP to plan, generate, run, observe, test, and improve an original game through its game-neutral contracts."
+      }
+    }
+  }
+}

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#09061b" />
+    <title>霓虹戰術：電路前哨 · Neon Tactics</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow glow-a" aria-hidden="true"></div>
+    <div class="bg-glow glow-b" aria-hidden="true"></div>
+    <div id="app">
+      <header class="topbar">
+        <button id="brandBtn" class="brand" type="button" aria-label="回到霓虹戰術主選單">
+          <img src="./generated/r2_crest.svg" alt="" />
+          <span><b>霓虹戰術</b><small>NEON TACTICS · CIRCUIT OUTPOST</small></span>
+        </button>
+        <div class="top-actions">
+          <button id="sfxToggle" class="chip" type="button" data-testid="sfx-toggle">♪ 音效：開</button>
+          <button id="settingsBtn" class="chip" type="button" data-testid="settings">⚙ 設定</button>
+        </div>
+      </header>
+
+      <main>
+        <section id="screen-menu" class="screen active" aria-labelledby="heroTitle">
+          <div class="hero">
+            <div class="hero-copy">
+              <p class="kicker"><span></span> 原創戰術自動戰鬥 · 三區段遠征</p>
+              <h1 id="heroTitle">霓虹戰術<br /><em>電路前哨</em></h1>
+              <p class="lede">
+                訊號塔沉默後，外環電路只剩下敵方哨兵的低頻嗡鳴。挑選你的戰術小隊，
+                在每一道閘門前做一個關鍵決策，讓演算替你把勇氣變成勝利。
+              </p>
+              <div class="hero-badges">
+                <span>3 種原創小隊</span><span>5 種戰術決策</span><span>固定 seed 可重播</span>
+              </div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="ring ring-a"></div>
+              <div class="ring ring-b"></div>
+              <img class="signal-img" src="./generated/r2_signal.svg" alt="" />
+              <div class="float-card fc-a">
+                <img src="./generated/r2_aegis.svg" alt="" />
+                <span><b>小隊構築</b><small>護甲 · 攻擊 · 士氣</small></span>
+              </div>
+              <div class="float-card fc-b">
+                <img src="./generated/r2_vector.svg" alt="" />
+                <span><b>確定性演算</b><small>同 seed 同戰局</small></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="squad-section">
+            <div class="section-line">
+              <div>
+                <p class="eyebrow">MISSION LOADOUT</p>
+                <h2>選擇遠征小隊</h2>
+              </div>
+              <span class="section-note">每個小隊都有獨立的支援鏈與戰場定位</span>
+            </div>
+            <div id="squadGrid" class="squad-grid"></div>
+          </div>
+
+          <div class="launch-row">
+            <div class="launch-actions">
+              <button id="startBtn" class="btn primary" type="button" data-testid="start-expedition">
+                <span>開始新遠征</span><span aria-hidden="true">→</span>
+              </button>
+              <button id="continueBtn" class="btn secondary" type="button" data-testid="continue-expedition" hidden>
+                繼續遠征
+              </button>
+            </div>
+            <div class="record-line">
+              <img src="./generated/r2_crest.svg" alt="" />
+              <span id="progressText">尚未出征 · 選擇一支小隊開始</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="screen-campaign" class="screen" hidden aria-labelledby="sectorName">
+          <div class="campaign-head">
+            <button id="campaignMenuBtn" class="btn small ghost" type="button" data-testid="campaign-menu">← 主選單</button>
+            <div class="sector-heading">
+              <span id="sectorCodename" class="eyebrow">SECTOR 01 · OUTER GATE</span>
+              <h2 id="sectorName">外環閘門</h2>
+            </div>
+            <div class="hud">
+              <div><small>信用點</small><b id="creditsHud" data-testid="credits">0</b></div>
+              <div><small>區段</small><b id="sectorHud">1 / 3</b></div>
+            </div>
+          </div>
+
+          <div class="campaign-layout">
+            <div class="battle-column">
+              <div class="battle-frame">
+                <canvas
+                  id="battleCanvas"
+                  width="960"
+                  height="600"
+                  role="img"
+                  aria-label="戰術戰場：左側為我軍，右側為敵軍，血量顯示於各單位上方"
+                ></canvas>
+                <div class="battle-overlay-ui">
+                  <div class="team-meter player-meter">
+                    <small>我方編隊</small>
+                    <b id="playerHp">—</b>
+                    <span id="playerMorale">士氣 —</span>
+                  </div>
+                  <div class="team-meter enemy-meter">
+                    <small>敵方訊號</small>
+                    <b id="enemyHp">—</b>
+                    <span id="enemyMorale">士氣 —</span>
+                  </div>
+                </div>
+                <button id="skipBtn" class="skip-btn" type="button" data-testid="skip-animation" hidden>跳過演出 ▸</button>
+                <div id="battleBanner" class="battle-banner" hidden>戰術演算中<span>• • •</span></div>
+              </div>
+              <div class="battle-log-card">
+                <div class="log-head">
+                  <h3>戰鬥紀錄</h3>
+                  <span id="roundLabel">待命</span>
+                </div>
+                <div id="battleLog" class="battle-log" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <aside class="tactical-panel">
+              <p id="sectorBrief" class="sector-brief"></p>
+              <div class="intel-grid">
+                <div><small>出戰小隊</small><b id="squadName">鐵壁衛隊</b></div>
+                <div><small>勝利報酬</small><b id="sectorReward">+120</b></div>
+              </div>
+              <h3>本區段戰術決策</h3>
+              <div id="decisionList" class="decision-list" role="group" aria-label="戰術決策"></div>
+              <button id="pulseBtn" class="command-btn" type="button" data-testid="pulse" aria-pressed="false">
+                <span class="command-glyph">⌁</span>
+                <span>
+                  <b>震盪指令</b>
+                  <small>每場一次 · 對全體敵軍造成傷害，依支援鏈增幅</small>
+                </span>
+                <em id="pulseState">待命</em>
+              </button>
+              <button id="executeBtn" class="btn primary wide" type="button" data-testid="execute" disabled>
+                執行戰術 ▸
+              </button>
+              <p class="panel-hint">先選一張決策卡；演出期間不接收新指令。</p>
+            </aside>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <span>CNPGP Reference 02</span>
+        <span>Game-neutral core · 原創程序化資產 · 本機存檔</span>
+      </footer>
+    </div>
+
+    <div id="overlay" class="overlay" hidden role="dialog" aria-modal="true" aria-labelledby="overlayTitle">
+      <div class="overlay-panel">
+        <img id="overlayIcon" class="overlay-icon" src="./generated/r2_crest.svg" alt="" />
+        <p id="overlayKicker" class="eyebrow">戰鬥演算完成</p>
+        <h2 id="overlayTitle">區段突破</h2>
+        <p id="overlayBody" class="overlay-body"></p>
+        <div id="overlayStats" class="overlay-stats"></div>
+        <div id="upgradeChoices" class="upgrade-choices" hidden></div>
+        <div id="overlayActions" class="overlay-actions"></div>
+      </div>
+    </div>
+
+    <div id="settingsModal" class="overlay modal" hidden role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <div class="overlay-panel settings-panel">
+        <p class="eyebrow">SYSTEM CONSOLE</p>
+        <h2 id="settingsTitle">設定</h2>
+        <label class="setting-row">
+          <span><b>音效</b><small>介面、戰鬥與勝敗合成音</small></span>
+          <input id="settingSfx" type="checkbox" data-testid="setting-sfx" />
+        </label>
+        <label class="setting-row">
+          <span><b>環境低頻</b><small>程序化霓虹低頻聲景</small></span>
+          <input id="settingMusic" type="checkbox" data-testid="setting-music" />
+        </label>
+        <label class="setting-row">
+          <span><b>降低動態</b><small>停止待機漂浮與光線掃描</small></span>
+          <input id="settingMotion" type="checkbox" data-testid="setting-motion" />
+        </label>
+        <div class="overlay-actions">
+          <button id="settingsCloseBtn" class="btn primary" type="button" data-testid="settings-close">完成</button>
+        </div>
+        <p class="settings-note">進度、設定與最佳戰報只存在此瀏覽器。</p>
+      </div>
+    </div>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

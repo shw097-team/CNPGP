@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_LOCAL_QUALITY_HARDWARE_PROFILE",
+  "status": "LOCAL_TEST_ENV_ONLY",
+  "scope": "local headless Edge CDP evidence; NOT a certified hardware target",
+  "os": "Windows",
+  "browser": "Microsoft Edge 159.0.4402.72 (headless)",
+  "browser_engine": "HeadlessChrome/159.0.0.0",
+  "viewport": {
+    "desktop": [1440, 1040],
+    "mobile": [390, 844],
+    "dpr": 1
+  },
+  "measurement_limits": [
+    "No physical GPU attestation, display calibration, audio capture, thermal data, or memory telemetry.",
+    "Frame samples are advisory rAF intervals in the headless environment and do not replace target-device p95 budgets."
+  ]
+}

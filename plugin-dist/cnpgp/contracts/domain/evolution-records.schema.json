@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CNPGP Evolution Records (resume / rollback / experience)",
+  "$defs": {
+    "resume": {
+      "type": "object",
+      "required": ["kind", "goal_key", "old_bundle", "new_bundle", "checkpoint_ref", "admission_ref", "fresh_grant_ref", "session_id", "canary", "rounds_used", "result", "resume_digest"],
+      "properties": {
+        "kind": {"const": "CNPGP_RESUME"},
+        "goal_key": {"pattern": "^[a-f0-9]{64}$"},
+        "fresh_grant_ref": {"type": "string", "minLength": 1},
+        "canary": {"const": "PASS"},
+        "result": {"const": "RESUMED"}
+      }
+    },
+    "rollback": {
+      "type": "object",
+      "required": ["kind", "effect_id", "reason", "old_pointer", "current_pointer", "state", "residual_effects"],
+      "properties": {
+        "kind": {"const": "CNPGP_ROLLBACK"},
+        "state": {"enum": ["HOLD", "RESTORED"]}
+      }
+    },
+    "experience": {
+      "type": "object",
+      "required": ["failure_signature", "version", "scope_games", "capabilities", "status", "lifecycle", "minimum_fix_ref", "contraindications"],
+      "properties": {
+        "status": {"enum": ["OBSERVED", "REPRODUCED", "VERIFIED", "DOCUMENTED", "SKILLIZED", "COMPILED", "ADAPTER", "AUTHORIZED", "PINNED", "REJECTED", "ROLLBACK", "REVOKED"]},
+        "lifecycle": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

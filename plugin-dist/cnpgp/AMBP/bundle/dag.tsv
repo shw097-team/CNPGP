@@ -1,0 +1,13 @@
+task_id	depends_on	write_scope	expected
+T01		research,evidence/loop	CKRS JIT COMPLETE + baseline receipts
+T02	T01	AMBP,acceptance	real PA bundle + HOLD trace
+T03	T02	contracts,profiles,stack	CAC/domain schemas + fail-closed profile
+T04	T03	src/cnpgp,generators	engine core + asset tests green
+T05	T04	src/cnpgp	evolution/checkpoint/recovery tests green
+T06	T05	src/cnpgp,scripts	evidence/CLI/package tests green
+T07	T03	games/spectrum-harbor	R1 complete browser journey
+T08	T03	games/neon-tactics	R2 original dissimilar browser journey
+T09	T06,T07,T08	aes-dogfood,evidence	real AES controls + reconcile
+T10	T07,T08	evidence/browser	real input/screenshot/console raw
+T11	T06,T09,T10	verification,evidence/loops	F/NL/G dispositions + regression
+T12	T11	dist,docs,.github	generic manifest + GitHub remote readback

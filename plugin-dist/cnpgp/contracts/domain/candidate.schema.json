@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CNPGP Isolated Candidate",
+  "type": "object",
+  "required": ["parent_digest", "producer_ref", "patch_ref", "changed_paths", "new_bundle_digest", "change_authority", "oracle_digest", "old_fail_ref", "new_pass_ref", "regression_refs", "compatibility_refs", "holdout_refs", "required_test_ids", "rollback_ref", "status"],
+  "properties": {
+    "parent_digest": {"pattern": "^[a-f0-9]{64}$"},
+    "new_bundle_digest": {"pattern": "^[a-f0-9]{64}$"},
+    "oracle_digest": {"pattern": "^[a-f0-9]{64}$"},
+    "producer_ref": {"type": "string"},
+    "patch_ref": {"type": "string"},
+    "changed_paths": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "change_authority": {"type": "string"},
+    "old_fail_ref": {"type": "string"},
+    "new_pass_ref": {"type": "string"},
+    "regression_refs": {"type": "array", "minItems": 1},
+    "compatibility_refs": {"type": "array", "minItems": 1},
+    "holdout_refs": {"type": "array"},
+    "required_test_ids": {"type": "array", "minItems": 1},
+    "rollback_ref": {"type": "string"},
+    "status": {"enum": ["CANDIDATE", "REJECTED", "ADMITTED", "APPLIED", "ROLLED_BACK"]}
+  }
+}

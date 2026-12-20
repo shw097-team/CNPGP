@@ -1,0 +1,25 @@
+{
+  "profileId": "cnpgp-production",
+  "isAesActiveProfile": false,
+  "controllerRef": "contracts/cac/collaboration.json",
+  "gameId": "spectrum-harbor",
+  "genre": "original-2d-puzzle",
+  "runtimeCapability": "browser-canvas2d",
+  "targets": ["web-desktop", "web-mobile-responsive"],
+  "assetPolicy": {
+    "preferredClasses": ["CN-3", "CN-2", "CN-5", "CN-4"],
+    "externalRequiresApproval": ["CN-0", "CN-1"],
+    "reconstructibleSource": true,
+    "requireProvenance": true
+  },
+  "quality": {
+    "target": "release-quality-demo-candidate",
+    "rubricRef": "verification/QUALITY.md",
+    "hardwareProfileRef": "verification/hardware.local.json",
+    "requiredOracleIds": ["G02", "G03", "G04", "G05", "G06", "G07"],
+    "requiredJourneys": ["R1-FULL-JOURNEY", "R2-FULL-JOURNEY"],
+    "noCriticalDefects": true
+  },
+  "limits": {"wallSeconds": 3600, "costBudget": 1, "maxRetries": 2},
+  "publicRelease": false
+}

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "QuerySummary",
   "computed_from_ledgers": true,
-  "generated_at": "2026-12-20T17:23:28.827928+00:00",
+  "generated_at": "2026-12-20T18:08:48.246281+00:00",
   "state_dir_ref": ".",
   "ledger_count": 17,
   "total_hits": 442,

@@ -1,0 +1,157 @@
+# CNPGP — Code-Native Procedural Game Production
+
+**泛用版 AI Agent 全自動化遊戲製作引擎（工程候選 `0.1.0`）**
+
+CNPGP 把任何經授權的原創遊戲構想，接成「意圖 → GDD → 真 PA-ASES AMBP → AAF-CN 資產 recipe → playable runtime → 真瀏覽器/玩家旅程 → Multi-Oracle 證據 → 受管 LOOP B 演化」的工程管線。
+
+> **重要邊界：** 本 repo 是 `ENGINEERING_CANDIDATE_TEST_ENV_ONLY`。它可安裝、可實跑、有真測試與原始證據；但不是 host attestation、不是 PA-ASES J5、不是 formal qualification，也不是公開發布授權。`LicenseRef-CNPGP-Proprietary-Pending`。
+
+## 為何是泛用引擎，而不是單一遊戲工具
+
+- **Game-neutral core**：`src/cnpgp` 不含任何遊戲的規則、角色、關卡、世界觀或品牌；只有身分/前綴、AMBP、契約、程序化資產、blocker/RCA、checkpoint/evolution、experience、evidence。
+- **Game profiles 隔離**：遊戲規格住在 `games/<game>/` 與 `profiles/games/<game>.json`；新增遊戲不需修改 core。
+- **兩個異質 reference games** 只用來證明泛用性：
+  1. `games/spectrum-harbor`：原創 2D 燈謎（五關、教學、undo/reset、勝負、重試、進度、設定、合成音效）。
+  2. `games/neon-tactics`：原創 2.5D 風格戰術自動戰鬥（三小隊、三區段、五種決策、震盪指令、升級、確定性 seed 戰鬥、存檔）。
+- CNPGP **不檢視、不依賴「口牙爭霸」或任何特定遊戲資料**；見 `docs/SCOPE-GENERIC.md`。
+
+## 目前狀態向量
+
+| 維度 | 狀態 |
+|---|---|
+| package release | `ENGINEERING_CANDIDATE_LOCAL_PACKAGED`（wheel / plugin ZIP / full ZIP；非公開發布） |
+| host authenticity | `NOT_VERIFIED`（`host_authenticity_verified=false`） |
+| AES native E2E | `LOCAL_M1_TEST_ENV_ONLY`（真 AES CLI 收據；M3 strict/J5 HOLD） |
+| cnpgp engine | `LOCAL_CANDIDATE_IMPLEMENTED_TESTED`（41 Python tests + 12 Node tests + Edge CDP E2E） |
+| game R1 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
+| game R2 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
+| nested DOGFOOD | `CONTRACT_FIXTURES_LOCAL_PASS` / `NATURAL_DOGFOOD_NOT_OBSERVED` |
+| global promotion | `NOT_AUTHORIZED` |
+| qualification | `NOT_ACHIEVED`（PA-ASES J5 / formal provider lock pending） |
+| public release | `NOT_AUTHORIZED` |
+
+完整 Gate/NL/F 矩陣見 [`verification/ACCEPTANCE.md`](verification/ACCEPTANCE.md)。
+
+## 八項能力導向 Skills
+
+| Skill | 用途 |
+|---|---|
+| [`cnpgp`](skills/cnpgp/SKILL.md) | 入口、CAC admission、host/tool 發現、fail-closed 路由 |
+| [`cnpgp-game-design`](skills/cnpgp-game-design/SKILL.md) | 授權意圖→GDD、設計缺口、D0–D4 權限 |
+| [`cnpgp-ambp-domain`](skills/cnpgp-ambp-domain/SKILL.md) | A00–A15→真 PA compiler 四 PACK AMBP |
+| [`cnpgp-procedural-assets`](skills/cnpgp-procedural-assets/SKILL.md) | AAF-CN recipe/seed/license/cache/atomic rebuild |
+| [`cnpgp-game-runtime`](skills/cnpgp-game-runtime/SKILL.md) | 規則/狀態機/replay/save/重試/打包 |
+| [`cnpgp-experience`](skills/cnpgp-experience/SKILL.md) | 原創視覺/音訊/UX/可及性/回饋 |
+| [`cnpgp-observatory-qa`](skills/cnpgp-observatory-qa/SKILL.md) | 真輸入、觀測、exact-set、tamper/stale 拒絕 |
+| [`cnpgp-evolution`](skills/cnpgp-evolution/SKILL.md) | B0–B6、checkpoint、RCA、candidate、admission、切換、resume、rollback |
+
+Plugin manifest：根目錄 `plugin.json`、`.codex-plugin/plugin.json`；可安裝 ZIP 在 `dist/`。
+
+## 核心功能
+
+- `python -B -m cnpgp preflight`：formal 模式 fail-closed；`--local-candidate` 只給明示的 `TEST_ENV_ONLY` 工程候選。
+- `assets build|verify`：seed 決定性生成原創 SVG glyph，recipe digest 綁 cache，tamper 拒絕、staging 驗證、`--repair` 重建。
+- `triage classify|signature|record`：B0–B6 路由；failure signature 由 oracle/subsystem/invariant/input/class 正規化，改名不改 signature。
+- `checkpoint seal|verify|restore`：不可變 checkpoint；`unknown_count>0` 禁止 resume。
+- `evolve rca|candidate|admit|verify-admission`：排他因果、protected path 拒絕、獨立 verifier/signer、exact testset、scope/TTL。
+- `switch stage|activate|reconcile|resume|rollback`：whole-bundle digest、PREPARED journal、pointer CAS、crash 對帳、fresh grant、同 goal resume、LKG rollback。
+- `experience register|advance|query`：只有 `AUTHORIZED/PINNED`、未撤銷且 scope/version 適用才可重用。
+- `evidence exact-set|manifest-build|manifest-verify`：相對 POSIX 路徑、SHA-256/bytes、缺/多/重複/stale/foreign/tamper 拒絕；本地結果只能是 `STRUCTURAL_OK_NOT_FORMAL`。
+
+## 快速開始
+
+```powershell
+$env:PYTHONDONTWRITEBYTECODE = "1"
+$env:PYTHONPATH = "$PWD\src"
+python -B -m cnpgp version
+python -B -m pytest -q -p no:cacheprovider
+
+# 正式模式應 fail-closed；本地候選需明示 flag
+python -B -m cnpgp preflight --profile profiles/games/spectrum-harbor.json --lock stack/toolchain.lock.json
+python -B -m cnpgp preflight --profile profiles/games/spectrum-harbor.json --lock stack/toolchain.lock.json --local-candidate
+
+# 遊戲（任一靜態 HTTP server；不要用 file://）
+python -m http.server 8080
+# http://127.0.0.1:8080/games/spectrum-harbor/
+# http://127.0.0.1:8080/games/neon-tactics/
+```
+
+### 測試
+
+```powershell
+$env:PYTHONPATH = "$PWD\src"
+python -B -m pytest -q -p no:cacheprovider
+Push-Location games\spectrum-harbor; node --test tests/*.test.mjs; Pop-Location
+Push-Location games\neon-tactics;   node --test tests/*.test.mjs; Pop-Location
+node .\scripts\browser-e2e.mjs --out evidence/browser
+python -B .\scripts\secret_scan.py --root .
+```
+
+Edge CDP E2E 使用真實 `Input.dispatchMouseEvent`，不是 `element.click()` 或遊戲 debug hook；結果在 `evidence/browser/browser-report.json`，15 張截圖在 `evidence/browser/screenshots/`。
+
+## 安裝
+
+```powershell
+# Wheel（乾淨 venv 已實測）
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install --no-index --no-deps dist\wheel\cnpgp-0.1.0-py3-none-any.whl
+.venv\Scripts\python.exe -m cnpgp version
+
+# 解壓 plugin ZIP 後直接跑 bundled CLI
+Expand-Archive dist\cnpgp-0.1.0-plugin.zip -DestinationPath .\plugin-install
+python -B .\plugin-install\cnpgp\scripts\cnpgp_cli.py version
+```
+
+Plugin 安裝、private install 與 rollback 詳見 [`docs/PLUGIN-INSTALL.md`](docs/PLUGIN-INSTALL.md)。
+
+## AMBP 與真編譯
+
+`AMBP/sources.json` 由真正的 PA-ASES Blueprint Compiler 0.3.4 編譯：
+
+```powershell
+$env:PYTHONPATH = "C:\Projects\Agent_Workspace\AES_Workspace\AES-PA-ASES\src"
+python -B -m pa_ases compile --sources AMBP\sources.json --out AMBP\bundle
+```
+
+目前 bundle：`2026.12.21-r2`、`scope_state=OPEN`、digest `354addad453cd0ea73f140c98f1f4296116b39bd9d2baaa81f1c2c2ef185da06`。不得手改 `AMBP/bundle/`。
+
+## AES DOGFOOD 與雙 LOOP
+
+- **LOOP A**：遊戲生產、真輸入、結果/重試/存檔、觀測證據。
+- **LOOP B**：B2/B3 blocker → checkpoint → RCA → candidate → exact regression → admission → whole-bundle switch → fresh-grant resume → rollback；B0 只修遊戲、B5 只提案不碰 AES。
+- 真 AES v0.5.0/r6 CLI 收據（M1）與原始 logs 在 `C:\Projects\Agent_Workspace\AES_Workspace\cnpgp-dogfood\`；repo 匯出摘要見 [`aes-dogfood/README.md`](aes-dogfood/README.md)。
+- 實際觀察到 AES `plan import-native` 與 `RoundGuard.init` 在同一 state DB 的 goal_bindings seam 有 `GOAL_KEY_CONFLICT`；本輪不改 AES，分 DB workaround 並以 B5 / CR-16 保留 HOLD，詳見 `aes-dogfood/AES-SEAM-FINDING.md`。
+- **沒有觀察到自然的 CNPGP B2/B3 遊戲生產阻斷**，因此 full DOGFOOD 的 `NATURAL_DOGFOOD_NOT_OBSERVED` 保持。故障注入只證控制契約，不算自然 DOGFOOD。
+
+## 目錄
+
+```text
+src/cnpgp/             game-neutral engine
+skills/                8 capability skills
+contracts/             CAC + domain JSON schemas
+profiles/              production + per-game profiles
+stack/                 local candidate toolchain lock
+generators/            original AAF-CN generator contract
+games/                 2 heterogeneous original reference games + tests + evidence
+AMBP/                  real compiled blueprint package
+verification/          gate/quality/genericity/acceptance matrices
+evidence/              tests, browser screenshots, delivery, loops
+aes-dogfood/           exported AES dogfood summary & references
+research/cnpgp-e2e/    sealed CKRS research run (JIT, audit, manifest)
+scripts/               browser E2E, packaging, install, secret scan
+dist/                  wheel + plugin ZIP + full source ZIP + hashes
+```
+
+## 已知限制 / HOLD
+
+- `host_authenticity_verified=false`；無 protected host attestation、PA-ASES J5、formal verifier、protected CI required check。
+- `LicenseRef-Proprietary-Pending`；不可視為 OSS；公開發布不在本輪授權。
+- 自然 B2/B3 DOGFOOD 未觀察到；holdout 自動排名/F12 未實作完整 runner，維持 NOT_RUN。
+- 視覺/音訊/「好玩」無獨立人評；headless frame sample 只作本地 advisory。
+- 第三方遊戲引擎（Three.js/Blender）與外部 provider 未安裝/未准入；本候選用零依賴 Python + Canvas + Edge CDP。
+- PA-ASES J5、formal provider admission、protected release 仍由原權面決定；本 repo 不放寬任何 HOLD。
+
+## License
+
+`LicenseRef-CNPGP-Proprietary-Pending` — 見 [`LICENSE-PENDING.md`](LICENSE-PENDING.md)。不得散布、再授權或商業發布，直到 Owner/權利人另有書面決定。
+

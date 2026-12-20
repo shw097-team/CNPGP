@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="諧振支援核" data-asset-id="r2_cipher">
+  <title>諧振支援核</title>
+  <desc>Original CNPGP code-generated emblem; seed 8203.</desc>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="#071724" opacity=".88"/>
+  <circle cx="128" cy="128" r="62" fill="none" stroke="#ffe0c2" stroke-width="3" stroke-dasharray="14 21" opacity="0.20"/>
+  <circle cx="128" cy="128" r="66" fill="none" stroke="#ffe0c2" stroke-width="4" stroke-dasharray="21 28" opacity="0.29"/>
+  <circle cx="128" cy="128" r="64" fill="none" stroke="#ffe0c2" stroke-width="5" stroke-dasharray="11 18" opacity="0.38"/>
+  <circle cx="128" cy="128" r="100" fill="#612b36" stroke="#ffd166" stroke-width="5"/>
+  <circle cx="128" cy="128" r="82" fill="#ff9a71"/>
+  <polygon points="128.0,83.0 138.1,110.5 167.0,105.5 148.2,128.0 167.0,150.5 138.1,145.5 128.0,173.0 117.9,145.5 89.0,150.5 107.8,128.0 89.0,105.5 117.9,110.5" fill="#ffe0c2" stroke="#ffd166" stroke-width="4"/>
+  <circle cx="130" cy="128" r="11" fill="#ffd166" opacity=".9"/>
+  <circle cx="128" cy="128" r="118" fill="none" stroke="#ffd166" stroke-width="3" opacity=".45"/>
+</svg>

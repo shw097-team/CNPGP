@@ -1,0 +1,17 @@
+intent_id	source_locator	role	precedence	strictness	status	supersedes	decision	acceptance	negative
+I01	source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:48-76	explicit	owner	MUST	ACTIVE		scope visible corpus only	CNPGP-AC-01	missing P1-P5 cannot be invented
+I02	source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:173-268	explicit	owner	MUST	ACTIVE		AES single control plane	CNPGP-AC-15	second scheduler rejected
+I03	source/CNPGP_藍圖.md:134-192	explicit	owner	MUST	ACTIVE		CAC-01..12 + A00-A15	CNPGP-AC-01	unmapped mandatory gap fails
+I04	source/AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md:1047-1119	explicit	owner	MUST	ACTIVE		dual loops no self-rewrite	CNPGP-AC-07	self-approval rejected
+I05	source/AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md:1121-1163	explicit	owner	MUST	ACTIVE		B0-B6 triage	CNPGP-AC-04	game bug must not trigger engine evolution
+I06	source/AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md:1164-1294	explicit	owner	MUST	ACTIVE		durable checkpoint + isolated RCA	CNPGP-AC-07	hot reload first version rejected
+I07	source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:361-467	explicit	owner	MUST	ACTIVE		E01-E12 + CAS/journal + resume	CNPGP-AC-07	UNKNOWN blind retry rejected
+I08	source/CNPGP_藍圖.md:274-332	explicit	owner	MUST	ACTIVE		AAF-CN recipe/cache + observatory	CNPGP-AC-03	external unlicensed asset rejected
+I09	source/CNPGP_討論.md:5476-5512	explicit	owner	MUST	ACTIVE		release-quality demo not greybox	CNPGP-AC-12	placeholder delivery rejected
+I10	source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:468-651	explicit	owner	MUST	ACTIVE		G00-G09/T/F/NL actual disposition	CNPGP-AC-11	NOT_RUN cannot be PASS
+I11	current user addendum 2026-12-21	explicit	owner	MUST	ACTIVE	supersedes single-game Kouya framing	generic AI-agent game production engine	CNPGP-AC-16	single-game coupling rejected
+I12	source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:124-146	explicit	owner	MUST	ACTIVE		TEST_ENV_ONLY / no fake attestation	CNPGP-AC-15	formal/HOST claim rejected
+I13	source/CNPGP_討論.md:3606-3652	explicit	evidence	SHOULD	ACTIVE		bounded evolution + rollback	CNPGP-AC-08	unbounded self-promotion rejected
+I14	current user turn	explicit	owner	MUST	ACTIVE		new shw097-team/CNPGP repo delivery	CNPGP-AC-18	public release not implied
+I15	source/CNPGP_藍圖.md:333-391	explicit	owner	MUST	ACTIVE		permissions/least privilege	CNPGP-AC-11	secret in repo rejected
+

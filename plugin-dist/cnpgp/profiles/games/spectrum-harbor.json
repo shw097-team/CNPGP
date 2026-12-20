@@ -1,0 +1,25 @@
+{
+  "profileId": "game-spectrum-harbor",
+  "isAesActiveProfile": false,
+  "controllerRef": "contracts/cac/collaboration.json",
+  "gameId": "spectrum-harbor",
+  "genre": "original-2d-lights-out-puzzle",
+  "runtimeCapability": "browser-canvas2d",
+  "targets": ["web-desktop", "web-mobile-responsive"],
+  "assetPolicy": {
+    "preferredClasses": ["CN-3", "CN-2", "CN-5"],
+    "externalRequiresApproval": ["CN-0", "CN-1"],
+    "reconstructibleSource": true,
+    "requireProvenance": true
+  },
+  "quality": {
+    "target": "release-quality-demo-candidate",
+    "rubricRef": "verification/QUALITY.md",
+    "hardwareProfileRef": "verification/hardware.local.json",
+    "requiredOracleIds": ["R1-G02", "R1-G03", "R1-G04", "R1-G05", "R1-G06"],
+    "requiredJourneys": ["R1-FULL-JOURNEY"],
+    "noCriticalDefects": true
+  },
+  "limits": {"wallSeconds": 3600, "costBudget": 1, "maxRetries": 2},
+  "publicRelease": false
+}

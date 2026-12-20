@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CNPGP Durable Checkpoint",
+  "type": "object",
+  "required": ["schema_version", "kind", "goal_key", "game_goal_id", "plan_ref", "plan_revision", "game", "old_bundle", "provider_lock_digest", "generator", "oracle_digest", "testset_digest", "tasks", "aes_refs", "rounds_used", "strategies_used", "budget", "unknown_count", "evidence_manifest_digest", "migration_policy", "checkpoint_digest"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "kind": {"const": "CNPGP_CHECKPOINT"},
+    "goal_key": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "game_goal_id": {"type": "string", "minLength": 1},
+    "plan_ref": {"type": "string", "minLength": 1},
+    "plan_revision": {"type": "integer", "minimum": 1},
+    "game": {"type": "object"},
+    "old_bundle": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "provider_lock_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "generator": {"type": "object"},
+    "oracle_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "testset_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "tasks": {"type": "object"},
+    "aes_refs": {"type": "object"},
+    "rounds_used": {"type": "integer", "minimum": 0, "maximum": 3},
+    "strategies_used": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0, "maximum": 2}},
+    "budget": {"type": "object"},
+    "unknown_count": {"type": "integer", "minimum": 0},
+    "evidence_manifest_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "migration_policy": {"type": "string", "minLength": 1},
+    "checkpoint_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  },
+  "additionalProperties": false
+}

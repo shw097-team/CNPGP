@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "kind": "CNPGP_ROLLBACK_RECEIPT",
+  "state": "RESTORED",
+  "restored_tree_digest": "5c32350c2b99f20ff9e33cdf6d92955c621542b5984c56ab4d02ec5f20ca7d2d",
+  "failed_tree_digest": "5c32350c2b99f20ff9e33cdf6d92955c621542b5984c56ab4d02ec5f20ca7d2d",
+  "lkg_consumed": true,
+  "at": "2026-12-20T18:17:04Z"
+}

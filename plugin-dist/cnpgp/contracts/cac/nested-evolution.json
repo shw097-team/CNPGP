@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_NESTED_EVOLUTION_POLICY",
+  "status": "CANDIDATE_LOCAL_TEST_ONLY",
+  "authority": {"controller": "AES", "canonical_writer": "main", "duplicate_scheduler": false},
+  "escalation": {"supported_classes": ["B2", "B3"], "require_evidence": true, "deduplicate": true},
+  "checkpoint": {
+    "require_reconciled_effects": true,
+    "preserve_goal_identity": true,
+    "preserve_round_history": true
+  },
+  "admission": {
+    "independent_verifier": true,
+    "allow_oracle_mutation": false,
+    "mission_local_scope_only": true,
+    "global_holdout_required": true
+  },
+  "activation": {
+    "strategy": "CHECKPOINT_RESTART_RESUME",
+    "fresh_grant": true,
+    "rollback_required": true
+  },
+  "budget": {"inherit_aes": true, "reset_on_resume": false, "unbounded_evolution": false},
+  "release": {"automatic_public_release": false}
+}

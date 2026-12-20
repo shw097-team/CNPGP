@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_RELEASE_ARTIFACTS",
+  "version": "0.1.0",
+  "status": "ENGINEERING_CANDIDATE_TEST_ENV_ONLY",
+  "public_release_authorized": false,
+  "built_at": "2026-12-20T18:16:50Z",
+  "source_commit": "a9eed93764fdb92a530d99a1789cafab7e79ed57",
+  "core": {
+    "schema_version": 1,
+    "kind": "CNPGP_CORE_MANIFEST",
+    "name": "cnpgp",
+    "version": "0.1.0",
+    "status": "ENGINEERING_CANDIDATE_TEST_ENV_ONLY",
+    "game_specific_rules": false,
+    "files": [
+      {
+        "path": "__main__.py",
+        "bytes": 49,
+        "sha256": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7"
+      },
+      {
+        "path": "assets.py",
+        "bytes": 15934,
+        "sha256": "fef4596f46f22a51590899cd78acfc4d99e87e7959fe3af2bf8215fd9cc4c1b1"
+      },
+      {
+        "path": "canon.py",
+        "bytes": 8213,
+        "sha256": "6a8344dae461d389e41319414f275a4f5ba4bbb067f1235304bef6c33015bf21"
+      },
+      {
+        "path": "checkpoint.py",
+        "bytes": 9413,
+        "sha256": "e7facaaf31f2692a900ec4b19b93a38e2ab27a13b33b3ab8a629ddb11e4d5626"
+      },
+      {
+        "path": "cli.py",
+        "bytes": 13676,
+        "sha256": "88c6a7ccd5c433596500f0e93a38f29255537b51f5dff0816e61059d1527391b"
+      },
+      {
+        "path": "evidence.py",
+        "bytes": 7253,
+        "sha256": "880eb8753e896a4cae695f89e3d4e6715e3da6d6a86edca30ea6d92a1a79d8bd"
+      },
+      {
+        "path": "evolution.py",
+        "bytes": 41401,
+        "sha256": "827ff07643a3bc11a22b62a52acfd26f94e249ec642e8611ec6f84aae01d1948"
+      },
+      {
+        "path": "experience.py",
+        "bytes": 7671,
+        "sha256": "aad79c89f9db3eb55a0d83504065f06908c94f460977b876edea1bc1795c92b5"
+      },
+      {
+        "path": "identity.py",
+        "bytes": 2203,
+        "sha256": "871ebd3d96ebcb52edce46ba233281eaa77acae834ffc1fc930d06611ef70648"
+      },
+      {
+        "path": "preflight.py",
+        "bytes": 6086,
+        "sha256": "6c24d21f03241e159d8e17fbbd3a25687e04b29ed23572bbdae5e1fa5fd003b8"
+      },
+      {
+        "path": "triage.py",
+        "bytes": 7096,
+        "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
+      }
+    ],
+    "core_digest": "5e507504618e3a863dda32a6c1803df06c927254e065d32d40c71328c422e78d"
+  },
+  "plugin_tree_digest": "62f7e0fcc3aae808e326f2fe0cdace690108c82835d07448355487d3eb705a1d",
+  "skills": [
+    "cnpgp",
+    "cnpgp-ambp-domain",
+    "cnpgp-evolution",
+    "cnpgp-experience",
+    "cnpgp-game-design",
+    "cnpgp-game-runtime",
+    "cnpgp-observatory-qa",
+    "cnpgp-procedural-assets"
+  ],
+  "artifacts": [
+    {
+      "path": "dist/wheel/cnpgp-0.1.0-py3-none-any.whl",
+      "bytes": 35209,
+      "sha256": "aff9c1c35aed777c5f57635d127ffe4263077c9d91dae0c0b89d8187d1aa81a4"
+    },
+    {
+      "path": "dist/cnpgp-0.1.0-plugin.zip",
+      "bytes": 147323,
+      "sha256": "341511c37216da6e992861ae0ce1bc8949e11f51445aad1b3e99196b9e3810e2"
+    },
+    {
+      "path": "dist/cnpgp-0.1.0-engineering-candidate-full.zip",
+      "bytes": 9308130,
+      "sha256": "6a73c579be2d65398345bb69cbbf50d5b6df6196ddc5944c9deca5334670766a"
+    }
+  ]
+}

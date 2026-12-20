@@ -1,19 +1,19 @@
 id	status	scope	oracle	evidence
-CNPGP-AC-01	PENDING_LOCAL	AMB	real PA compile + bundle digest	AMBP/bundle/bundle.json
-CNPGP-AC-02	PENDING_LOCAL	engine	formal deny/local candidate TEST_ENV_ONLY	tests/test_preflight.py
-CNPGP-AC-03	PENDING_LOCAL	assets	determinism/tamper/malformed/CN-0 deny	tests/test_assets.py
-CNPGP-AC-04	PENDING_LOCAL	triage	B0-B6 + signature dedup	tests/test_triage.py
-CNPGP-AC-05	PENDING_LOCAL	rca	UNVERIFIED unless exclusive cause	tests/test_evolution.py
-CNPGP-AC-06	PENDING_LOCAL	candidate	protected path mutation rejected	tests/test_evolution.py
-CNPGP-AC-07	PENDING_LOCAL	evolution	crash boundary + reconcile no duplicate	tests/test_evolution.py
-CNPGP-AC-08	PENDING_LOCAL	rollback	canary fail -> old pointer + HOLD	tests/test_evolution.py
-CNPGP-AC-09	PENDING_LOCAL	resume	same goal key/monotonic counters	tests/test_evolution.py
-CNPGP-AC-10	PENDING_LOCAL	experience	authorized/scoped only	tests/test_experience.py
-CNPGP-AC-11	PENDING_LOCAL	evidence	exact-set/foreign/stale/tamper deny	tests/test_evidence.py
-CNPGP-AC-12	PENDING_LOCAL	R1	real Edge journey	evidence/browser/spectrum-harbor
-CNPGP-AC-13	PENDING_LOCAL	R2 scoped	real Edge journey	evidence/browser/kouya-outpost
-CNPGP-AC-14	PENDING_LOCAL	browser	console error 0 + screenshot digest	evidence/browser
-CNPGP-AC-15	PENDING_LOCAL	AES	real CLI receipts + UNKNOWN reconcile	aes-dogfood
-CNPGP-AC-16	PENDING_LOCAL	scope	generic two-game same-core check	verification/GENERICITY.md
-CNPGP-AC-17	PENDING_LOCAL	package	wheel/zip clean install/readback/rollback	evidence/delivery
-CNPGP-AC-18	PENDING_LOCAL	delivery	secret scan 0 + GitHub readback	evidence/delivery/remote-readback.json
+CNPGP-AC-01	PASS_LOCAL	AMB	real PA compile + bundle digest	AMBP/bundle/bundle.json
+CNPGP-AC-02	PASS_LOCAL	engine	formal deny/local candidate TEST_ENV_ONLY	tests/test_preflight.py
+CNPGP-AC-03	PASS_LOCAL	assets	determinism/tamper/malformed/CN-0 deny	evidence/assets
+CNPGP-AC-04	PASS_LOCAL	triage	B0-B6 + signature dedup	tests/test_triage_checkpoint.py
+CNPGP-AC-05	PASS_LOCAL	rca	UNVERIFIED unless exclusive cause	tests/test_evolution.py
+CNPGP-AC-06	PASS_LOCAL	candidate	protected path mutation rejected	tests/test_evolution.py
+CNPGP-AC-07	PASS_LOCAL	evolution	crash boundary + reconcile no duplicate	tests/test_evolution.py
+CNPGP-AC-08	PASS_LOCAL	rollback	canary fail -> old pointer + HOLD	tests/test_evolution.py
+CNPGP-AC-09	PASS_LOCAL	resume	same goal key/monotonic counters	tests/test_evolution.py
+CNPGP-AC-10	PASS_LOCAL	experience	authorized/scoped only	tests/test_experience_evidence.py
+CNPGP-AC-11	PASS_LOCAL	evidence	exact-set/foreign/stale/tamper deny	tests/test_experience_evidence.py
+CNPGP-AC-12	PASS_LOCAL_BROWSER	R1	real Edge journey	evidence/browser/browser-report.json
+CNPGP-AC-13	PASS_LOCAL_BROWSER	R2	real Edge journey	evidence/browser/browser-report.json
+CNPGP-AC-14	PASS_LOCAL_BROWSER	browser	console error 0 + screenshot digest	evidence/browser/browser-report.json
+CNPGP-AC-15	PASS_LOCAL_M1	AES	real CLI receipts + UNKNOWN reconcile	../AES_Workspace/cnpgp-dogfood/run/summary.json
+CNPGP-AC-16	PASS_LOCAL_LIMITED	scope	generic two-game same-core check	verification/GENERICITY.md
+CNPGP-AC-17	PASS_LOCAL_PACKAGE	package	wheel/zip clean install/readback/rollback	evidence/delivery
+CNPGP-AC-18	PENDING_REMOTE	delivery	secret scan 0 + GitHub readback	evidence/delivery/remote-readback.json

@@ -8,7 +8,7 @@
       "id": "cnpgp-local-engine",
       "capabilities": ["assets.build", "assets.verify", "triage", "checkpoint", "evolution", "experience", "evidence", "preflight"],
       "version": "0.1.0",
-      "digest": "d05c1f08b3cdf199f6b00593214c2d405c118907c7d115c19c69209b9fb19a28",
+      "digest": "5e507504618e3a863dda32a6c1803df06c927254e065d32d40c71328c422e78d",
       "origin": "code-generated in this repository",
       "license": "LicenseRef-CNPGP-Proprietary-Pending",
       "schemaDigest": "contracts/domain",

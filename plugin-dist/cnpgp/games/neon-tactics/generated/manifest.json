@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_ASSET_MANIFEST",
+  "recipe_id": "neon-tactics-glyphs",
+  "recipe_digest": "61c597f3360d8adb1230d405e55fb3b354a33a1a1234a10f12165effefa2894f",
+  "generator": "cnpgp.svg-glyph.v1",
+  "license": "LicenseRef-CNPGP-Original",
+  "source_refs": [
+    "generators/svg-glyph-v1.md",
+    "games/neon-tactics/AMBP.md"
+  ],
+  "assets": [
+    {
+      "id": "r2_aegis",
+      "kind": "banner",
+      "label": "鐵壁衛隊旗",
+      "seed": 8201,
+      "cnClass": "CN-2",
+      "path": "r2_aegis.svg",
+      "sha256": "f10a1ada905fee08b2c368fabc337b4404176e4becad1615b0d949f9a7310216",
+      "bytes": 1282,
+      "width": 256,
+      "height": 256,
+      "finite": true,
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "source": "code-generated",
+      "generator": "cnpgp.svg-glyph.v1"
+    },
+    {
+      "id": "r2_vector",
+      "kind": "token",
+      "label": "疾風打擊徽",
+      "seed": 8202,
+      "cnClass": "CN-2",
+      "path": "r2_vector.svg",
+      "sha256": "0d4043aa4328ed6ea7b322ef4683278a4ca225f5cb484d376331bc3c7ca90e09",
+      "bytes": 1180,
+      "width": 256,
+      "height": 256,
+      "finite": true,
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "source": "code-generated",
+      "generator": "cnpgp.svg-glyph.v1"
+    },
+    {
+      "id": "r2_cipher",
+      "kind": "emblem",
+      "label": "諧振支援核",
+      "seed": 8203,
+      "cnClass": "CN-2",
+      "path": "r2_cipher.svg",
+      "sha256": "071e817e09263034d6b901665c992bec876c9e76a1ccb001dbbc5ed457a06e2f",
+      "bytes": 1225,
+      "width": 256,
+      "height": 256,
+      "finite": true,
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "source": "code-generated",
+      "generator": "cnpgp.svg-glyph.v1"
+    },
+    {
+      "id": "r2_crest",
+      "kind": "crest",
+      "label": "遠征隊紋章",
+      "seed": 8205,
+      "cnClass": "CN-2",
+      "path": "r2_crest.svg",
+      "sha256": "33d5ecbe03a6b60877ec1088a03056abf97e02edb6cbf8f057d13b5c7a320ba3",
+      "bytes": 1287,
+      "width": 256,
+      "height": 256,
+      "finite": true,
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "source": "code-generated",
+      "generator": "cnpgp.svg-glyph.v1"
+    },
+    {
+      "id": "r2_signal",
+      "kind": "beacon",
+      "label": "前哨訊號塔",
+      "seed": 8204,
+      "cnClass": "CN-2",
+      "path": "r2_signal.svg",
+      "sha256": "4449db7452054166069874b03ee3de8d105d791f2b0b250046171796ae21da05",
+      "bytes": 1893,
+      "width": 256,
+      "height": 256,
+      "finite": true,
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "source": "code-generated",
+      "generator": "cnpgp.svg-glyph.v1"
+    }
+  ],
+  "manifest_digest": "afa01b3f13ba51910b2fa883df4c2f0ba7196c78fb25da86322a782b1380b987"
+}
