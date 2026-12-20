@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-20T18:33:34Z",
+  "created_at": "2026-12-20T19:24:07Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -25,23 +25,23 @@
     },
     {
       "path": "AMBP/MASTER-BLUEPRINT.md",
-      "bytes": 3854,
-      "sha256": "accacee82969444bda3ec8f81fcb3bf96a420bea399dc7a4d456c5d5bcd606c8"
+      "bytes": 4015,
+      "sha256": "58e4ac45a3a060d956362d948cd2b5c2fd9edec2417b4f60744129df401f60b2"
     },
     {
       "path": "AMBP/README.md",
-      "bytes": 960,
-      "sha256": "e5f86534b0de99bd73dc52c9e846c067a306aafc352f7d308981cb1767ba8230"
+      "bytes": 1132,
+      "sha256": "2fd1d41e9b840c319a77dfe6c63490a6691906d9dcfb8161884754717a2b62f2"
     },
     {
       "path": "AMBP/acceptance/cases.tsv",
-      "bytes": 1713,
-      "sha256": "2547662e09b7a21d3583d3db91ac7452e01256bdb1fa5e83dfedebfe9fbeb959"
+      "bytes": 1835,
+      "sha256": "6ff2983728b0ce9f1c4c0acd15f837615762388220ce97d2592a2f60e514c879"
     },
     {
       "path": "AMBP/bundle/bundle.json",
-      "bytes": 1985,
-      "sha256": "f9a00abb3ce4f71f5622e1ca0be93c93b503dcee0fb0bd0166b93dea24f5f1b4"
+      "bytes": 2058,
+      "sha256": "705eab7a2230cb8d22ec6fe6f4e6ef7214444042652982d1771383b4c4b8c1a6"
     },
     {
       "path": "AMBP/bundle/dag.tsv",
@@ -50,18 +50,18 @@
     },
     {
       "path": "AMBP/bundle/discovery.json",
-      "bytes": 3801,
-      "sha256": "21f87878b80fa9118d7409d7b580babdc6efc9e1b99cdff7c45a9c847fa2366e"
+      "bytes": 4454,
+      "sha256": "ae187d15be327277c39a8bd574c74f7009337b2750bc739b367a97441ae4fa5f"
     },
     {
       "path": "AMBP/bundle/packs/01-intent-outcomes.md",
-      "bytes": 2365,
-      "sha256": "d4343118bb2de78dc6f724ceb4d90adb17402c5dd3cc82430c38c36ad143e395"
+      "bytes": 2822,
+      "sha256": "4d9d7f5d295ae366bac42594a15d941bfbf942f29cb6bc22cb6432b342b839b8"
     },
     {
       "path": "AMBP/bundle/packs/02-domain-requirements.md",
-      "bytes": 3434,
-      "sha256": "f2e3ed3c158442d366f04c4aaff6f3d112590db9613c1a0e3d4ee8d65a3325aa"
+      "bytes": 3699,
+      "sha256": "fb9dcb4e9840a396da0684d1a925a36347f19b6b31e4da7b7f250010b2ce73b8"
     },
     {
       "path": "AMBP/bundle/packs/03-architecture-contracts.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "AMBP/bundle/packs/04-implementation-verification.md",
-      "bytes": 2226,
-      "sha256": "c6028194ea2b9a7bb28dc0b08386631e947704736aebaded26658c598eed2878"
+      "bytes": 2395,
+      "sha256": "f682785d02ef1f67c02dcdfdc061db289c4d3fa24d5eeb5025e2d83a0589bc52"
     },
     {
       "path": "AMBP/intent-ledger.tsv",
@@ -80,8 +80,8 @@
     },
     {
       "path": "AMBP/sources.json",
-      "bytes": 14213,
-      "sha256": "623ce29b52b535f481de9a984747cd1acb73b90ae9525d798682a8779aaffbb2"
+      "bytes": 15318,
+      "sha256": "f2525570c983be2e8871e9ad5fac44275932324b7212136342e2685ccb2d7623"
     },
     {
       "path": "GOAL.md",
@@ -100,13 +100,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 9715,
-      "sha256": "e01313b16412ce82759da58487879f6099e965dbecb08cdb543da68492889057"
+      "bytes": 10643,
+      "sha256": "480e5f854ac030adad10387cb6bdb5cf2d414ca264ae2f81bd97bc9e312d7eff"
     },
     {
       "path": "TASKS.md",
-      "bytes": 1493,
-      "sha256": "dafcc5185058c7daeb5c3653c5463e7d0e6e404b43a98c490fea912d10ff2406"
+      "bytes": 1535,
+      "sha256": "b5fb5e8aa451985fcc141ca4f1c3d5d3a58111b09f653d549e6896d50e282dcd"
     },
     {
       "path": "aes-dogfood/AES-SEAM-FINDING.md",
@@ -116,7 +116,7 @@
     {
       "path": "aes-dogfood/EXPORT-MANIFEST.json",
       "bytes": 4480,
-      "sha256": "ebd2c5d3aed97e36200cc38d8fe6307fdc76e2694c15e0ce657e40cbdeb67a0e"
+      "sha256": "77e41f22f6c485cd50598aeeb7f06a6590137b724eec7d33b081433895cd4547"
     },
     {
       "path": "aes-dogfood/ISSUES.md",
@@ -125,123 +125,123 @@
     },
     {
       "path": "aes-dogfood/README.md",
-      "bytes": 1826,
-      "sha256": "d74156aa020af1d491d3e2ce3da62753f20e0859a07906a612591830fd71b3c4"
+      "bytes": 1885,
+      "sha256": "6554f9b44ae90a637a1c00d4514a2986c750f75318e37045f7280a5e8540c183"
     },
     {
       "path": "aes-dogfood/manifest.json",
-      "bytes": 18575,
-      "sha256": "6e2930fe3568736b9334a3371f4e2e79272b55e5cfd31e51171b442ed9f9258f"
+      "bytes": 19147,
+      "sha256": "79020a53f6d2b5df2d81e120490d2ec67bc347e66e65b9d6d47ed8a27e2fa9ed"
     },
     {
       "path": "aes-dogfood/raw-key/00-aes-version.json",
-      "bytes": 690,
-      "sha256": "2a39efa5acf54479eeea148019b924ccd75f5d1740205dbf8b7f8c2908884b94"
+      "bytes": 719,
+      "sha256": "dfb8a61abdb040bd75160e75d07408420716786fcfe47e26a6e716b1f5ec66ea"
     },
     {
       "path": "aes-dogfood/raw-key/01-aes-doctor-ckrs.json",
-      "bytes": 2661,
-      "sha256": "517a631ebad48c2f80cfcfa6167f5c76e497b26ba7bbf782c9e0f6b90a0b43d0"
+      "bytes": 2717,
+      "sha256": "398278f8bfcff838c51b6997885aa7b9645633c5c569b1d1e5e3f96c51ab85a4"
     },
     {
       "path": "aes-dogfood/raw-key/02-plan-import-native.json",
-      "bytes": 4864,
-      "sha256": "f2b71e3e73d9e4d276d9395949ccfcc4fbf02534ddd2af589ab5ee9141e177a2"
+      "bytes": 4944,
+      "sha256": "80ac683e32005f7688d5f0955967744c6baac6bf0ae6a265728d7cd2c2619558"
     },
     {
       "path": "aes-dogfood/raw-key/02b-lanes-overlap-denied.json",
-      "bytes": 797,
-      "sha256": "b352a9963ac52a76ead5bac38bd2736cece2b3b33f921395561a1b65f0100aa4"
+      "bytes": 827,
+      "sha256": "0d3a70f7218ef74f2eb2940251ff89ffe27f58277d79deaf41c19ea1f13b6278"
     },
     {
       "path": "aes-dogfood/raw-key/02c-m3-missing-host-denied.json",
-      "bytes": 1177,
-      "sha256": "74eb4a70881d0f99a8a0c1cb79a81420c00cf45e65b1e27787cbd6ca45ec3ee8"
+      "bytes": 1216,
+      "sha256": "67bdd55a327c2dcd4ccb0164e69dde3e795c2f79b6780e323b4a7785bf7a9dab"
     },
     {
       "path": "aes-dogfood/raw-key/03-round-init-main-conflict.json",
-      "bytes": 1110,
-      "sha256": "8020667883db0d93b60454ea6995a8519fa79e7658bb17d5a1916384f058ba5a"
+      "bytes": 1150,
+      "sha256": "5be6b45157db86caa9163ffaeea46529e71485a493c709b7dd1d604e4b002062"
     },
     {
       "path": "aes-dogfood/raw-key/04-bind-ckrs-v050.json",
-      "bytes": 5205,
-      "sha256": "0128205b09dfe7b06dee7a81fc573986ff07551fbafa1aafd32f1484fcddd908"
+      "bytes": 5281,
+      "sha256": "d818b882321bab37e823f8bad7834b3d1db9fdce929f12f507065d6918cb3983"
     },
     {
       "path": "aes-dogfood/raw-key/05-orchestrate-activate-m1.json",
-      "bytes": 4677,
-      "sha256": "cadcf0542fa8d277e811f7bd49e37e9d379a9bf907934dcbb5a9fd7cf9b46865"
+      "bytes": 4758,
+      "sha256": "06fbd4d066779afd0798da33df7ee31ac6bfcc4582d6aa75c23a80d0ad189a49"
     },
     {
       "path": "aes-dogfood/raw-key/07-next-T01.json",
-      "bytes": 2912,
-      "sha256": "d88ad6b8a1b9b607e2ff3452d90b2a948b855a4ff99a4e5b0fbdb92ff16e1911"
+      "bytes": 2969,
+      "sha256": "cf5d54f8f92542ca25f38fe5ce67fdcd7ad6f5c50f7991f27ecebaa463bc046e"
     },
     {
       "path": "aes-dogfood/raw-key/08-grant-T01.json",
-      "bytes": 4980,
-      "sha256": "bf5594a245683f789b8329be983eb343d4e98abb3493672e204852ef7916206c"
+      "bytes": 5056,
+      "sha256": "895fcdff9b9e2c31a5f642d21ca69c6ec869ed55b2183812487fab69f38a71a7"
     },
     {
       "path": "aes-dogfood/raw-key/10-verify-grant-deny-T01.json",
-      "bytes": 2548,
-      "sha256": "403cb9a395c5f7c46b220fe0be513deecfa3dfc0bcec48a456a6d70c048320df"
+      "bytes": 2607,
+      "sha256": "e0943748452fc639aebf2c0f41e7bdbca3334d6f941318bec791941a20246fb5"
     },
     {
       "path": "aes-dogfood/raw-key/11-record-result-T01.json",
-      "bytes": 2264,
-      "sha256": "6d4259338aac8fc00604d3b9c2b83b98cf0912faa77161df7e6ed3b25e7748cb"
+      "bytes": 2310,
+      "sha256": "a0b33df021607234e0d4e983d5f3ac9970afedf227fe665725ed46ef043f4f07"
     },
     {
       "path": "aes-dogfood/raw-key/14-effect-retry-denied.json",
-      "bytes": 934,
-      "sha256": "d395c9ab0f0fd93d0f53a3a85e3a920e941b15e18c594e619d50d9d201e0378e"
+      "bytes": 970,
+      "sha256": "eb41e0234d0dce9c64c2f5e27676d46824f7715aa8896dd7d68eaa5b7ac6906f"
     },
     {
       "path": "aes-dogfood/raw-key/15-effect-reconcile.json",
-      "bytes": 1053,
-      "sha256": "0439ed223322c15b6f49a26eba9070de5a8cb3125672a475ea35c9f35fca3083"
+      "bytes": 1064,
+      "sha256": "b4636444f11847fb758492c896b23cf711098e337d9ab5599b5da9c1bc28cdb5"
     },
     {
       "path": "aes-dogfood/raw-key/16-effect-status.json",
-      "bytes": 1574,
-      "sha256": "a47ca281fef2d2e8143449af17c89a3773c94e8a283d13359fac70a3e6ba9b76"
+      "bytes": 1562,
+      "sha256": "d5ac4e5bf1dc4798b2add23ea9749bf7793438a05777a51e65ea2dcad49209dc"
     },
     {
       "path": "aes-dogfood/raw-key/17-round-finish-main-accepted-local.json",
-      "bytes": 1646,
-      "sha256": "63c91a5493446e44cdf01f4d0172c1f7d6dda9bfe1851362b374ba2c9fe0739e"
+      "bytes": 1694,
+      "sha256": "13c1bc70610d76cb3935f3a50b3c8562c1ec65b327b8daba8c9324d9f9c8ae93"
     },
     {
       "path": "aes-dogfood/raw-key/18-round-status-main.json",
-      "bytes": 4259,
-      "sha256": "67553645997294c00587d70fe375706b7fd04ac06dd6ae40290a5587fd5eecad"
+      "bytes": 4285,
+      "sha256": "27f1259bb625e38187bae58a26ad68245e200bcd71c0575f45cbb42ca3fc8ca1"
     },
     {
       "path": "aes-dogfood/raw-key/24-drill-fourth-round-denied.json",
-      "bytes": 886,
-      "sha256": "5b2d7c365e0c0d27b60d02939e7b91f7f72ae94cbb1f97d7e4a5c4b8595d3b60"
+      "bytes": 920,
+      "sha256": "236f51c21e7f3e5b32befbe7e683129e9529c3a5aa23c41ce235379652cce247"
     },
     {
       "path": "aes-dogfood/raw-key/27-drill-strategy-3-denied.json",
-      "bytes": 920,
-      "sha256": "0828a4198e370f27244b8ceb3586521603244d32df595a258bcf782a30af9398"
+      "bytes": 956,
+      "sha256": "07e8b7bd9fa421d61a653fe0a01ae3488effb5359e44a6b11b79f94dec4b84d2"
     },
     {
       "path": "aes-dogfood/raw-key/28-drill-round-status.json",
-      "bytes": 4788,
-      "sha256": "3004385cd666d6a53b47c5d42c4701d9bd3aef902e8648b593e435bc00fe1377"
+      "bytes": 4886,
+      "sha256": "6f8165067c4d556ec17bc7f9163f0c8a7ba51da5e839ae6813038b793c36fd11"
     },
     {
       "path": "aes-dogfood/raw-key/34-unknown-drill-status.json",
-      "bytes": 2955,
-      "sha256": "8c469f4c9285d3160cbd9d5e434992959dc42f8e95bd657c1b0595d363e31f19"
+      "bytes": 3024,
+      "sha256": "1dfbbc8a6dfd9a491d58a3ff2d8a8333b29d493f015d5e7b62b5cbda1ed5bcf6"
     },
     {
       "path": "aes-dogfood/summary.json",
-      "bytes": 3072,
-      "sha256": "1ded2e27e81c0d62ae823b44f5a3deb60425b3bf030d1e8815b12c87c243eea5"
+      "bytes": 3138,
+      "sha256": "a077a33d5019d543c7d3ebf5ed0cf13c48a053dad61c9f67a8fbfd6371011397"
     },
     {
       "path": "contracts/cac/collaboration.json",
@@ -290,33 +290,33 @@
     },
     {
       "path": "dist/ARTIFACTS.json",
-      "bytes": 3152,
-      "sha256": "8109f48db63a215758f3f94cd57780b814112d8809f0c8781ef522854e06ebc3"
+      "bytes": 3255,
+      "sha256": "a56d03baf975874bac24d00dfc4feac37ba24b5c84aa152a607b4618022b9ec3"
     },
     {
       "path": "dist/SHA256SUMS.txt",
-      "bytes": 314,
-      "sha256": "b9989891fce17ff36a0d3ad94f98926f4ccc9dea9e84336c99a902525627a602"
+      "bytes": 317,
+      "sha256": "7bb1f997b0c24b34c2bb7a50636b5b9ec93ddaf82c0555b895bfcd57cc9395ca"
     },
     {
       "path": "dist/cnpgp-0.1.0-engineering-candidate-full.zip",
-      "bytes": 9338115,
-      "sha256": "1ba02bb756353f5e5fc40e4667a2b17ae555dd7061da40448adf742201e36da8"
+      "bytes": 9706223,
+      "sha256": "297ff53ec59c26a69d7c2890b4339d02ab572d7568b3169548accf38f04f2816"
     },
     {
       "path": "dist/cnpgp-0.1.0-plugin.zip",
-      "bytes": 155662,
-      "sha256": "cbadda044621542cf9faa39a93f89f31b5be1f30edffe65aba16a65595313dfa"
+      "bytes": 159462,
+      "sha256": "91fae0bb8459b5f6468bfaa156b154d8c1eb9f354906b23b7abfed373fe5aee6"
     },
     {
       "path": "dist/wheel-build.log",
-      "bytes": 757,
-      "sha256": "c3380873fc605ec2868527ae2dec911ab81c24268ed035a1f5c63f0deeae6936"
+      "bytes": 767,
+      "sha256": "9be053c6c279fa9e3d0cdc0690ad1c6e49ffc01736952bc152f4316e1126ecab"
     },
     {
       "path": "dist/wheel/cnpgp-0.1.0-py3-none-any.whl",
-      "bytes": 40729,
-      "sha256": "dc29ce2e06e09a478b4df07282fe7d6782611727a1a02c6147b25d4182f575af"
+      "bytes": 43042,
+      "sha256": "3cc938a8116f84fb0cfa1dd2b64a30a1ff9c4096bedd48c5b59685412623d5b2"
     },
     {
       "path": "docs/ARCHITECTURE.md",
@@ -335,8 +335,8 @@
     },
     {
       "path": "evidence/ambp-bundle-info.json",
-      "bytes": 177,
-      "sha256": "32bf6a4c8185c3abb313ac9d8083c344f3edd054604fa147b733d69a9679f1f6"
+      "bytes": 183,
+      "sha256": "7f2492eff959c64420e78150efc2a0619acdd3b322ec7ceac52f6c8777afcf6d"
     },
     {
       "path": "evidence/assets/r1-assets-verify.json",
@@ -350,8 +350,8 @@
     },
     {
       "path": "evidence/browser/browser-report.json",
-      "bytes": 8330,
-      "sha256": "6c5ff2b473a745a3e52c0f070cff7306c3718d2a4f05a2bb0b65c91ba9cb9a4a"
+      "bytes": 8326,
+      "sha256": "2062877087eac40a028ca181bbb5a1a845ba51b3405484f4760043d1856a36ad"
     },
     {
       "path": "evidence/browser/screenshots/failure.png",
@@ -360,83 +360,83 @@
     },
     {
       "path": "evidence/browser/screenshots/r1-01-menu.png",
-      "bytes": 952132,
-      "sha256": "05b8f081df00d62a1c177f2db8f86e6e7e4339ffd1e36d178a3585bea4027ed9"
+      "bytes": 952891,
+      "sha256": "c6ff619bfff33f39204a3c25bf19078fb042430e89ca765958067b389cca9a65"
     },
     {
       "path": "evidence/browser/screenshots/r1-02-level1.png",
-      "bytes": 986808,
-      "sha256": "7cff0caedd788f7b4bc401955a2cfe304c3164735de1955b64c7b641ff1eacae"
+      "bytes": 986743,
+      "sha256": "305830b13f96152ac69f88a87816ebfdebcf94aa5aee35776868732b40fc6209"
     },
     {
       "path": "evidence/browser/screenshots/r1-03-level3.png",
-      "bytes": 979774,
-      "sha256": "5387a3ef71ec298bcd5ac86a96cdb0970cb7296ac63767a6dc011cba6102e942"
+      "bytes": 979866,
+      "sha256": "3a16cdb1a3372084afcc4ca17c511bff4003d3568d371333eed973df0277ad0a"
     },
     {
       "path": "evidence/browser/screenshots/r1-04-win.png",
-      "bytes": 318986,
-      "sha256": "c67da6555155fd4de6afa36ccf2d1f55479a309d031457b6358caa19c4a29ee7"
+      "bytes": 318708,
+      "sha256": "d9fa82aebe56d3404f62a2ae59dc1ddff84bb70871c6a2607f2ba888aaf65964"
     },
     {
       "path": "evidence/browser/screenshots/r1-05-campaign-complete.png",
-      "bytes": 940415,
-      "sha256": "dcd0c11be26685b5bc81affb810723e513dc09e1bb7fe2c63d8d2214a25f5d6c"
+      "bytes": 939886,
+      "sha256": "07834508eb9ee6c77d76fac35422e12a077e17f6cdcd75cf7ed383fb3da25ab4"
     },
     {
       "path": "evidence/browser/screenshots/r1-06-fail.png",
-      "bytes": 301216,
-      "sha256": "7fce72230679bb8e745e8936c651d0f60fbeee2e9f6077383ab5a1305a4ef192"
+      "bytes": 301725,
+      "sha256": "adc9291923ede93a6df95e94c31231f51b9a999d5a1a7101d47815aa552bac8a"
     },
     {
       "path": "evidence/browser/screenshots/r1-07-mobile-menu.png",
-      "bytes": 290568,
-      "sha256": "5df7fd9acc6cb6c7d7550f113b2015bdcd3828a3acd9f8c69ff73143da394cf7"
+      "bytes": 290777,
+      "sha256": "a506ae6111bf441f527f13f7701133615dde7190b4c5d48952f82a01384d2f66"
     },
     {
       "path": "evidence/browser/screenshots/r2-01-menu.png",
-      "bytes": 676537,
-      "sha256": "78e5c7ad5e5108d173aa73a5cec25a733bdeca804303d2b9156a0ae92a0aa9ac"
+      "bytes": 676341,
+      "sha256": "f421aeb3203d73e3190a3198a766fe8927f14ecee50d5176e13c664f7e75b589"
     },
     {
       "path": "evidence/browser/screenshots/r2-02-sector1.png",
-      "bytes": 647145,
-      "sha256": "6bfca4806d6cb6f40ff230d4deaf03df499bc9a0a60f0a3193f37771bc17da9a"
+      "bytes": 647268,
+      "sha256": "ca24cdf6e5222ecceca1da3d1ed5cc7694e8157e9729ee829efabf53bf9a0582"
     },
     {
       "path": "evidence/browser/screenshots/r2-03-playback.png",
-      "bytes": 660628,
-      "sha256": "2512444477dcb50a11ec04cab021da85f84be38eaa7df2abc438e1941ea2e7f6"
+      "bytes": 660760,
+      "sha256": "8125605f7b7a8a078fed49777299eb42869c0ef502b0f1fe677765695b681ad7"
     },
     {
       "path": "evidence/browser/screenshots/r2-04-debrief.png",
-      "bytes": 301135,
-      "sha256": "18aeace46fecf02c3f65feab0bfd9f226eb5195d80e0fbdf2246865783530fbb"
+      "bytes": 301260,
+      "sha256": "a7507b6908f8267b3031b57546a5731f19b2bd51656b592c2c39525afb836e95"
     },
     {
       "path": "evidence/browser/screenshots/r2-05-sector2-debrief.png",
-      "bytes": 303051,
-      "sha256": "af04c39751c4999ca9e13cb5a6a98867e595926a725855bacb4c7d21b85c3221"
+      "bytes": 303053,
+      "sha256": "13fff263629f053d84c32ed909bb49092c48395c51c6900df4c188e8b72946b9"
     },
     {
       "path": "evidence/browser/screenshots/r2-06-campaign-complete.png",
-      "bytes": 291522,
-      "sha256": "2f0ef5ed01e7cbd4cd5435a8177442fd99f183729c3f17bf64aeec91306e0afd"
+      "bytes": 291447,
+      "sha256": "a806a608213ec0e9aa5224d52fce82f46ead951519d7462ac295069e29f72538"
     },
     {
       "path": "evidence/browser/screenshots/r2-07-menu-complete.png",
-      "bytes": 676787,
-      "sha256": "771bcebc547e113ee3b39e8aa2a86bed018b00bc9a87d6af958c8aa248fbe73a"
+      "bytes": 676895,
+      "sha256": "bca2a750e82997c81fa23c564b79fa851ebf722e22df9f2a42c180946cc5ab6d"
     },
     {
       "path": "evidence/browser/screenshots/r2-08-mobile-menu.png",
-      "bytes": 215636,
-      "sha256": "d95454ca0517bf82d7b7944273478c3548a4b38f11318c4a83acab82fdfe17d3"
+      "bytes": 215609,
+      "sha256": "804772e542ee33733d86c171ada6b11232e3dcdf5eb2a0c4964fe03ef3a10541"
     },
     {
       "path": "evidence/delivery/build-dist.log",
-      "bytes": 691,
-      "sha256": "4f6c6cfad58a3be320b16491ad4772fc86e7d642890228f5cbfaeec205b8578b"
+      "bytes": 714,
+      "sha256": "bcf9d02c638db9a79bd73d94dfcb35d731676e455ddf56c57b9d712c353c055a"
     },
     {
       "path": "evidence/delivery/install-1-receipt.json",
@@ -445,13 +445,13 @@
     },
     {
       "path": "evidence/delivery/install-1.log",
-      "bytes": 418,
-      "sha256": "a48179825069f443979836c290c7a98d2518d84d55fe69588248c1765994a907"
+      "bytes": 430,
+      "sha256": "88e9df4d84e675037700eab2dd638ea233e3d86d5c39c3b753a3692dcd977586"
     },
     {
       "path": "evidence/delivery/install-2.log",
-      "bytes": 418,
-      "sha256": "dfb2665191071b071e743314d70e773994b5a2f3339038c72ffc8566a61a6a8f"
+      "bytes": 430,
+      "sha256": "0d8209e2da2cd7becc9e6b597e140f9b10f691590b226422fe72a8f57435e361"
     },
     {
       "path": "evidence/delivery/plugin-preflight-readback.json",
@@ -460,13 +460,13 @@
     },
     {
       "path": "evidence/delivery/plugin-version-readback.json",
-      "bytes": 145,
-      "sha256": "1addd3d7a3811505b39c49ce9d60208dbcfd4f7ccad63ea28fddcd321806df72"
+      "bytes": 152,
+      "sha256": "cc49a638c827dea594f08a344fd2a9256849d3d32e00d409816581c0cfb47cb6"
     },
     {
       "path": "evidence/delivery/reinstall-receipt.json",
-      "bytes": 418,
-      "sha256": "1c08ebdb7d8d8fa1f71f4c934f763fc750684fafc6e3bba84d85694b4b877981"
+      "bytes": 430,
+      "sha256": "26ee87906d1e06a7266bab29ddec9686e1380965f71efa8822c9d73889dd8b0c"
     },
     {
       "path": "evidence/delivery/remote-readback.json",
@@ -480,18 +480,18 @@
     },
     {
       "path": "evidence/delivery/rollback-receipt.json",
-      "bytes": 318,
-      "sha256": "b29ae07e9286b342af494ab683aaaa75e1129ac91b9cff183c0c5a6bdd0d09bc"
+      "bytes": 327,
+      "sha256": "f863ceda7aaf7f712a5455ec7340915c73a75c748970e74dd5050ec7ae45aebd"
     },
     {
       "path": "evidence/delivery/secret-scan.json",
-      "bytes": 247,
-      "sha256": "29779010330694209f99e2a9431be6937c82f4557dbf0dbfebb280b0962b8a57"
+      "bytes": 258,
+      "sha256": "8f2e49df62fef49a94c49faddf3399345d63d31a56d07c9dd9e873a03b242287"
     },
     {
       "path": "evidence/delivery/secret-scan.stdout.json",
-      "bytes": 247,
-      "sha256": "29779010330694209f99e2a9431be6937c82f4557dbf0dbfebb280b0962b8a57"
+      "bytes": 258,
+      "sha256": "8f2e49df62fef49a94c49faddf3399345d63d31a56d07c9dd9e873a03b242287"
     },
     {
       "path": "evidence/delivery/venv-create.log",
@@ -500,43 +500,888 @@
     },
     {
       "path": "evidence/delivery/verify-1.json",
-      "bytes": 201,
-      "sha256": "d91c6da2dc2871bfb64c93506c481325ef0190e4bc88b03b80309d229abdbac5"
+      "bytes": 209,
+      "sha256": "589b49211c28dfc08c8ccb1ff71a14457172aabe836f9ea85f5e6dac455d2b83"
     },
     {
       "path": "evidence/delivery/verify-after-rollback.json",
-      "bytes": 201,
-      "sha256": "d91c6da2dc2871bfb64c93506c481325ef0190e4bc88b03b80309d229abdbac5"
+      "bytes": 209,
+      "sha256": "589b49211c28dfc08c8ccb1ff71a14457172aabe836f9ea85f5e6dac455d2b83"
     },
     {
       "path": "evidence/delivery/verify-final.json",
-      "bytes": 201,
-      "sha256": "d91c6da2dc2871bfb64c93506c481325ef0190e4bc88b03b80309d229abdbac5"
+      "bytes": 209,
+      "sha256": "589b49211c28dfc08c8ccb1ff71a14457172aabe836f9ea85f5e6dac455d2b83"
     },
     {
       "path": "evidence/delivery/wheel-install.log",
-      "bytes": 315,
-      "sha256": "1b79e543d75dffce7a75bc5aaa617dc6cc7eab031e64c7ef00319448bd0c8282"
+      "bytes": 322,
+      "sha256": "2c22ca25c8de8ac1c7d26932e2af5f219b2d882e3425d30b99b2676f56b89789"
     },
     {
       "path": "evidence/delivery/wheel-preflight-readback.json",
-      "bytes": 558,
-      "sha256": "4a536dc55a6579c115fd09f8de0d77d2b35c97bfaf87abb504583eb4a6c8aa0d"
+      "bytes": 580,
+      "sha256": "12793ec19f52dae5d59727eede94ed18d27ef844c261c124dd814549c79f817a"
     },
     {
       "path": "evidence/delivery/wheel-version-readback.json",
-      "bytes": 145,
-      "sha256": "1addd3d7a3811505b39c49ce9d60208dbcfd4f7ccad63ea28fddcd321806df72"
+      "bytes": 152,
+      "sha256": "cc49a638c827dea594f08a344fd2a9256849d3d32e00d409816581c0cfb47cb6"
+    },
+    {
+      "path": "evidence/dogfood/iter04/activation.json",
+      "bytes": 2060,
+      "sha256": "f9cf099166f231a5afd58ac839957dc00162d30d0a4a79e98a412e2c5bb27156"
+    },
+    {
+      "path": "evidence/dogfood/iter04/admission-1.json",
+      "bytes": 2091,
+      "sha256": "7612df1f42ae7408d581661668aed49939c1a8540972ac05baff7c3300a01aa5"
+    },
+    {
+      "path": "evidence/dogfood/iter04/admission-2-input.json",
+      "bytes": 1606,
+      "sha256": "5664e43bb994ec267c1a181010157a4359e4a895a60f625c9998a5e5aaf00e57"
+    },
+    {
+      "path": "evidence/dogfood/iter04/admission-2.json",
+      "bytes": 2096,
+      "sha256": "61416f8bac85568bfc4f611879d23d81f11bed6da48b9504c19aaa8f439c738f"
+    },
+    {
+      "path": "evidence/dogfood/iter04/admission-h2-denied.json",
+      "bytes": 124,
+      "sha256": "a08377459a20c52eb114ce80d5df611959347259b0ca70f5a1a3b8a9dc56bed0"
+    },
+    {
+      "path": "evidence/dogfood/iter04/admission-h2-input.json",
+      "bytes": 1571,
+      "sha256": "0b7deb597823bf038e3257ae3aab2d4a6fb6f3770ad2255eb99656b8491e3429"
+    },
+    {
+      "path": "evidence/dogfood/iter04/admission-input.json",
+      "bytes": 1601,
+      "sha256": "6d45860bb725d4c1471fa00e8272fc0497995edf1f73e0a45ae87e99c07dbfec"
+    },
+    {
+      "path": "evidence/dogfood/iter04/candidate-h2-input.json",
+      "bytes": 1127,
+      "sha256": "970cefbb9d095f232c6415b60cbf1d8095d0eef4eccd6602a8cb8bc327c7c044"
+    },
+    {
+      "path": "evidence/dogfood/iter04/candidate-h2.json",
+      "bytes": 1410,
+      "sha256": "f1c229677fd609b801148ac62acea7f777ca55291b1abb9441f86227cf9cf52c"
+    },
+    {
+      "path": "evidence/dogfood/iter04/candidate-input.json",
+      "bytes": 1128,
+      "sha256": "1d0f9e2df2e68f73c59b2ba46b1a861cf07822331f6a8fb4cd04088d82d3cdbd"
+    },
+    {
+      "path": "evidence/dogfood/iter04/candidate.json",
+      "bytes": 1411,
+      "sha256": "0dc3f34086be25613eae0d25ee0c0758aa9c70c8d20fb6399b41b7c70d05e3f0"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/activations/ACT-3f8b0931ff21a0e6.json",
+      "bytes": 775,
+      "sha256": "262598408e05897e0076b23786c05f65bcf762ded27f933371d8e50508724260"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/activations/ACT-adee67310a87317e.json",
+      "bytes": 775,
+      "sha256": "b641a48965be5782c449cd9ef03056d8599f69e9e5a947988bcb77aacbd7660d"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/activations/ACT-fb7f53e6c2fc3f79.json",
+      "bytes": 775,
+      "sha256": "82212ece707310bae382403f8e1fc25277b34ce8663d340abde1be134eee0f37"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/admissions/ADM-2afcf2845c5f1c20.json",
+      "bytes": 2028,
+      "sha256": "c417fdce9387a1824640ce9af8079b06687c85b8bb4f8d7d91f7f49cf40f8178"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/admissions/ADM-a8e357f1c9b4b09d.json",
+      "bytes": 2342,
+      "sha256": "ce2a0955241059cd2ab0a9ca2393c8838f026bdeb814a9ea0196626520c968b4"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/admissions/ADM-ac10563cf2253558.json",
+      "bytes": 2187,
+      "sha256": "da4e35a55ce1f42eb4de4de822997f4cfb528f512484e5da65274e8a56593278"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/admissions/ADM-af5762ceee6b82ce.json",
+      "bytes": 2182,
+      "sha256": "ca832a50679788561430bf2f8e5eacfe4f01c0b7c8c4268f822bb40a7feafe0b"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/admissions/ADM-d3f3e879b0296061.json",
+      "bytes": 2033,
+      "sha256": "88a01f3055d58e8bc68cdc7be5d1083a1e92f6aa0d3cbe3e2dc6e68cfc0f709e"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/admissions/ADM-ed62329a52394bf2.json",
+      "bytes": 2347,
+      "sha256": "559886d966776cbad2ed4375ded217364b359eeab402073ec2b6d9812c3b727a"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/bundle.json",
+      "bytes": 2241,
+      "sha256": "b77b5e231c4f7b06ebea71eb4fce68f5b381ab4fe2c671ad4513ca235e2b4682"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/pyproject.toml",
+      "bytes": 612,
+      "sha256": "614fab8b1ab2e70536d83b23261c4715cec8e830f1790ae1604cdfbb6d85c73d"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/src/cnpgp/__init__.py",
+      "bytes": 154,
+      "sha256": "6562d9fd18f46f05887e8777a7cd0987569e7d3187c43da0ea5a76ba9eabe64f"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/src/cnpgp/__main__.py",
+      "bytes": 49,
+      "sha256": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/src/cnpgp/assets.py",
+      "bytes": 15934,
+      "sha256": "fef4596f46f22a51590899cd78acfc4d99e87e7959fe3af2bf8215fd9cc4c1b1"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/src/cnpgp/canon.py",
+      "bytes": 8213,
+      "sha256": "6a8344dae461d389e41319414f275a4f5ba4bbb067f1235304bef6c33015bf21"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/src/cnpgp/checkpoint.py",
+      "bytes": 9672,
+      "sha256": "5821d01e8252ff6c633136680f5f2cf0a8eeccd717b811511c328632ef1fe199"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/src/cnpgp/cli.py",
+      "bytes": 13676,
+      "sha256": "88c6a7ccd5c433596500f0e93a38f29255537b51f5dff0816e61059d1527391b"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/src/cnpgp/evidence.py",
+      "bytes": 7253,
+      "sha256": "880eb8753e896a4cae695f89e3d4e6715e3da6d6a86edca30ea6d92a1a79d8bd"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/src/cnpgp/evolution.py",
+      "bytes": 43045,
+      "sha256": "efa49301ca349be3fb32df7bf9181525235d2f86c4dafb6752f8483de6f03667"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/src/cnpgp/experience.py",
+      "bytes": 7671,
+      "sha256": "aad79c89f9db3eb55a0d83504065f06908c94f460977b876edea1bc1795c92b5"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/src/cnpgp/identity.py",
+      "bytes": 2203,
+      "sha256": "871ebd3d96ebcb52edce46ba233281eaa77acae834ffc1fc930d06611ef70648"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/src/cnpgp/preflight.py",
+      "bytes": 6086,
+      "sha256": "6c24d21f03241e159d8e17fbbd3a25687e04b29ed23572bbdae5e1fa5fd003b8"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af/src/cnpgp/triage.py",
+      "bytes": 7096,
+      "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/bundle.json",
+      "bytes": 2247,
+      "sha256": "8660b55ca2e0f5d414fe3cb7d86de666087b4ec3714210806ce324ca00ac470f"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/pyproject.toml",
+      "bytes": 612,
+      "sha256": "614fab8b1ab2e70536d83b23261c4715cec8e830f1790ae1604cdfbb6d85c73d"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/src/cnpgp/__init__.py",
+      "bytes": 154,
+      "sha256": "6562d9fd18f46f05887e8777a7cd0987569e7d3187c43da0ea5a76ba9eabe64f"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/src/cnpgp/__main__.py",
+      "bytes": 49,
+      "sha256": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/src/cnpgp/assets.py",
+      "bytes": 15934,
+      "sha256": "fef4596f46f22a51590899cd78acfc4d99e87e7959fe3af2bf8215fd9cc4c1b1"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/src/cnpgp/canon.py",
+      "bytes": 8213,
+      "sha256": "6a8344dae461d389e41319414f275a4f5ba4bbb067f1235304bef6c33015bf21"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/src/cnpgp/checkpoint.py",
+      "bytes": 9672,
+      "sha256": "5821d01e8252ff6c633136680f5f2cf0a8eeccd717b811511c328632ef1fe199"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/src/cnpgp/cli.py",
+      "bytes": 13874,
+      "sha256": "6c9bc8050843a2d0efc50658a7025fcd883d84d2595937e1d0cf13ff4583840a"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/src/cnpgp/evidence.py",
+      "bytes": 7253,
+      "sha256": "880eb8753e896a4cae695f89e3d4e6715e3da6d6a86edca30ea6d92a1a79d8bd"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/src/cnpgp/evolution.py",
+      "bytes": 48922,
+      "sha256": "7dc3ea3a82ed87d3a891cde00adfae340a028c02636d9f3d74a57effbc2291c3"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/src/cnpgp/experience.py",
+      "bytes": 7671,
+      "sha256": "aad79c89f9db3eb55a0d83504065f06908c94f460977b876edea1bc1795c92b5"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/src/cnpgp/identity.py",
+      "bytes": 2203,
+      "sha256": "871ebd3d96ebcb52edce46ba233281eaa77acae834ffc1fc930d06611ef70648"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/src/cnpgp/preflight.py",
+      "bytes": 6086,
+      "sha256": "6c24d21f03241e159d8e17fbbd3a25687e04b29ed23572bbdae5e1fa5fd003b8"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951/src/cnpgp/triage.py",
+      "bytes": 7096,
+      "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/bundle.json",
+      "bytes": 2228,
+      "sha256": "fd1e0680662bbeac9041f098f2f58c4416970a51e3ef3bac19cabbfefa09468d"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/pyproject.toml",
+      "bytes": 612,
+      "sha256": "614fab8b1ab2e70536d83b23261c4715cec8e830f1790ae1604cdfbb6d85c73d"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/src/cnpgp/__init__.py",
+      "bytes": 154,
+      "sha256": "6562d9fd18f46f05887e8777a7cd0987569e7d3187c43da0ea5a76ba9eabe64f"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/src/cnpgp/__main__.py",
+      "bytes": 49,
+      "sha256": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/src/cnpgp/assets.py",
+      "bytes": 15934,
+      "sha256": "fef4596f46f22a51590899cd78acfc4d99e87e7959fe3af2bf8215fd9cc4c1b1"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/src/cnpgp/canon.py",
+      "bytes": 8213,
+      "sha256": "6a8344dae461d389e41319414f275a4f5ba4bbb067f1235304bef6c33015bf21"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/src/cnpgp/checkpoint.py",
+      "bytes": 9413,
+      "sha256": "e7facaaf31f2692a900ec4b19b93a38e2ab27a13b33b3ab8a629ddb11e4d5626"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/src/cnpgp/cli.py",
+      "bytes": 13676,
+      "sha256": "88c6a7ccd5c433596500f0e93a38f29255537b51f5dff0816e61059d1527391b"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/src/cnpgp/evidence.py",
+      "bytes": 7253,
+      "sha256": "880eb8753e896a4cae695f89e3d4e6715e3da6d6a86edca30ea6d92a1a79d8bd"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/src/cnpgp/evolution.py",
+      "bytes": 41891,
+      "sha256": "f1388ac7e3d80f79754f2b1a13e6230ad6137ad0b8897d4c22d239e3164dfa62"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/src/cnpgp/experience.py",
+      "bytes": 7671,
+      "sha256": "aad79c89f9db3eb55a0d83504065f06908c94f460977b876edea1bc1795c92b5"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/src/cnpgp/identity.py",
+      "bytes": 2203,
+      "sha256": "871ebd3d96ebcb52edce46ba233281eaa77acae834ffc1fc930d06611ef70648"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/src/cnpgp/preflight.py",
+      "bytes": 6086,
+      "sha256": "6c24d21f03241e159d8e17fbbd3a25687e04b29ed23572bbdae5e1fa5fd003b8"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d/src/cnpgp/triage.py",
+      "bytes": 7096,
+      "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/bundle.json",
+      "bytes": 2224,
+      "sha256": "c9eaee57d6cda289f03dc69f7ab893dea848c6005922278fb07ec37bd777ce84"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/pyproject.toml",
+      "bytes": 612,
+      "sha256": "614fab8b1ab2e70536d83b23261c4715cec8e830f1790ae1604cdfbb6d85c73d"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/src/cnpgp/__init__.py",
+      "bytes": 154,
+      "sha256": "6562d9fd18f46f05887e8777a7cd0987569e7d3187c43da0ea5a76ba9eabe64f"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/src/cnpgp/__main__.py",
+      "bytes": 49,
+      "sha256": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/src/cnpgp/assets.py",
+      "bytes": 15934,
+      "sha256": "fef4596f46f22a51590899cd78acfc4d99e87e7959fe3af2bf8215fd9cc4c1b1"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/src/cnpgp/canon.py",
+      "bytes": 8213,
+      "sha256": "6a8344dae461d389e41319414f275a4f5ba4bbb067f1235304bef6c33015bf21"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/src/cnpgp/checkpoint.py",
+      "bytes": 9413,
+      "sha256": "e7facaaf31f2692a900ec4b19b93a38e2ab27a13b33b3ab8a629ddb11e4d5626"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/src/cnpgp/cli.py",
+      "bytes": 13676,
+      "sha256": "88c6a7ccd5c433596500f0e93a38f29255537b51f5dff0816e61059d1527391b"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/src/cnpgp/evidence.py",
+      "bytes": 7253,
+      "sha256": "880eb8753e896a4cae695f89e3d4e6715e3da6d6a86edca30ea6d92a1a79d8bd"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/src/cnpgp/evolution.py",
+      "bytes": 41401,
+      "sha256": "827ff07643a3bc11a22b62a52acfd26f94e249ec642e8611ec6f84aae01d1948"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/src/cnpgp/experience.py",
+      "bytes": 7671,
+      "sha256": "aad79c89f9db3eb55a0d83504065f06908c94f460977b876edea1bc1795c92b5"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/src/cnpgp/identity.py",
+      "bytes": 2203,
+      "sha256": "871ebd3d96ebcb52edce46ba233281eaa77acae834ffc1fc930d06611ef70648"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/src/cnpgp/preflight.py",
+      "bytes": 6086,
+      "sha256": "6c24d21f03241e159d8e17fbbd3a25687e04b29ed23572bbdae5e1fa5fd003b8"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f/src/cnpgp/triage.py",
+      "bytes": 7096,
+      "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/bundle.json",
+      "bytes": 2231,
+      "sha256": "c2498dbb2d943a09b1b0379b48b3ec3823516db512a9aa7dc4d144f4aa67a628"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/pyproject.toml",
+      "bytes": 612,
+      "sha256": "614fab8b1ab2e70536d83b23261c4715cec8e830f1790ae1604cdfbb6d85c73d"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/src/cnpgp/__init__.py",
+      "bytes": 154,
+      "sha256": "6562d9fd18f46f05887e8777a7cd0987569e7d3187c43da0ea5a76ba9eabe64f"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/src/cnpgp/__main__.py",
+      "bytes": 49,
+      "sha256": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/src/cnpgp/assets.py",
+      "bytes": 15934,
+      "sha256": "fef4596f46f22a51590899cd78acfc4d99e87e7959fe3af2bf8215fd9cc4c1b1"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/src/cnpgp/canon.py",
+      "bytes": 8213,
+      "sha256": "6a8344dae461d389e41319414f275a4f5ba4bbb067f1235304bef6c33015bf21"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/src/cnpgp/checkpoint.py",
+      "bytes": 9413,
+      "sha256": "e7facaaf31f2692a900ec4b19b93a38e2ab27a13b33b3ab8a629ddb11e4d5626"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/src/cnpgp/cli.py",
+      "bytes": 13676,
+      "sha256": "88c6a7ccd5c433596500f0e93a38f29255537b51f5dff0816e61059d1527391b"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/src/cnpgp/evidence.py",
+      "bytes": 7253,
+      "sha256": "880eb8753e896a4cae695f89e3d4e6715e3da6d6a86edca30ea6d92a1a79d8bd"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/src/cnpgp/evolution.py",
+      "bytes": 42348,
+      "sha256": "56a13a4d5c4ed8d6cbacffe8c1af1673335abfee498455b422a46e3c54ecc9ec"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/src/cnpgp/experience.py",
+      "bytes": 7671,
+      "sha256": "aad79c89f9db3eb55a0d83504065f06908c94f460977b876edea1bc1795c92b5"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/src/cnpgp/identity.py",
+      "bytes": 2203,
+      "sha256": "871ebd3d96ebcb52edce46ba233281eaa77acae834ffc1fc930d06611ef70648"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/src/cnpgp/preflight.py",
+      "bytes": 6086,
+      "sha256": "6c24d21f03241e159d8e17fbbd3a25687e04b29ed23572bbdae5e1fa5fd003b8"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/bundles/d3d8f6b0dc808fcc9852b0d94b4f52c5e40645814a516a539235de1a53eb15f8/src/cnpgp/triage.py",
+      "bytes": 7096,
+      "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/candidates/929e82702b67db5249dd63587ec97bd2b9751d204899bfd4fb148750755ec8ad.json",
+      "bytes": 1372,
+      "sha256": "dfd3f7c7d0c4adbb7d4b8fa5013bdded053fbbe420db62b02075fbc2acd04f99"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/candidates/97554b1cc73bc28048c43da8b4ea5e4065b9f29feedcbf0563b1c71ea8a7dd83.json",
+      "bytes": 1511,
+      "sha256": "927c9d19aede7b45661c1c48a8fb74357f65ac1c9a7c8b6ba6f4f3f8a86a0530"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/candidates/a1337e94a52eaa1de6e3c42645abbce5b46ed403fb38017dc92d7a2cc4320dc9.json",
+      "bytes": 1373,
+      "sha256": "de47e6c380c91cdc237cbde2266f2c050b4752276ffdaf3a93e6ba16c603ad63"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/candidates/bd8a7d0d7770d245fa159cfa3b56b18c68b761e92ac2ce3bdde072e638c4d5c5.json",
+      "bytes": 1454,
+      "sha256": "854fb8baf2df06a3b262e4ebdddb13489a142d64d53bfba87e9b311c19e0b49e"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/checkpoints/CKP-051007a8c42d9508/checkpoint.json",
+      "bytes": 2301,
+      "sha256": "1b891013ed9ffebb0a0758d99b7c980106e4f4f165f8f1dfcfbdd7a8787ed01f"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/checkpoints/CKP-793d5795c50d6df2/checkpoint.json",
+      "bytes": 1901,
+      "sha256": "f0b317ace7a75ae4ca461846b25473e96fe85a28bbe213da25b5308ad76ef070"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/checkpoints/CKP-e35b3aee36edc593/checkpoint.json",
+      "bytes": 2472,
+      "sha256": "343abc7fd5ea5f491a86c1525a2b09706a3fa2875679208549a3174ae8207609"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/checkpoints/CKP-ef10c14dde1c2266/checkpoint.json",
+      "bytes": 2457,
+      "sha256": "b71c5801d52631c1468dfea9fc293d4f1e6ea4ccec406e91738325511950acd1"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/events.jsonl",
+      "bytes": 4349,
+      "sha256": "2ae614b189cfb546b9be619525dedf98cfebdc9a4ab7bb2bd2e994e2a1b0119e"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/journal.json",
+      "bytes": 1209,
+      "sha256": "6a2f179ab6ce50aa7bfb904c7076022534e27da6fde15027c80f3d087ef9597f"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/pointer.json",
+      "bytes": 223,
+      "sha256": "04cb3b78d8b7ecb14ee5ed677d8b761c8aea69cedfc751cf5aaf090a75f4e5be"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/resumes/RES-3a83ea887f36544c.json",
+      "bytes": 1035,
+      "sha256": "db5151f44205b83f9ef0e174815101bde9b06a7098cb052eaa41d9bd32318a44"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/resumes/RES-52680c332db824eb.json",
+      "bytes": 1027,
+      "sha256": "b8754417201a539c3004a2ba42ee409468ba445af1a8e620a86011cdb83470f1"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/resumes/RES-88299b09f51a988d.json",
+      "bytes": 1015,
+      "sha256": "75a0018ea579ddd7331e4b288a525cc303d338f6f67e293c2851635b30fd68ab"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/rollbacks/505c4a0a12b1216e387f2f319b0e81b7d20e2f4053a6634d4e95f3ff1aaa3f88.json",
+      "bytes": 810,
+      "sha256": "68dacb1fe8cba8f28bcdbe90964f7b3fc299679f97dcfd9b932635a88e336703"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/rollbacks/555d5d88d646ddfbb2ef134cfb5816973bd26e497c03a680dc14e5e797cf3acf.json",
+      "bytes": 764,
+      "sha256": "27fe05909034f53602ef0c93ee0f31e7bf69390679e64a0bd2d1ce870fb7a8b9"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/rollbacks/7dbcfb2c1ee573ad80a5e5ff1f70c50b285dd2d11970978d6878c225f7320fcb.json",
+      "bytes": 764,
+      "sha256": "75a2ee797e2a2f53a357609db36db17117debc64f53ed9aac81c9bf1eca5f25c"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/rollbacks/cdbf318e447531bcf5414079eda684ee938b05a1ef0724dfaaa37447431858e0.json",
+      "bytes": 764,
+      "sha256": "cab499739f5c02c0d174670df6cb99873d1019d1391b3e87b1619b57d6179d0b"
+    },
+    {
+      "path": "evidence/dogfood/iter04/evolution/rollbacks/debbe9d2dac52daf011be2c54db67fb582d9afc7bc58cc86fb32b5e58bffdf2f.json",
+      "bytes": 800,
+      "sha256": "5293747edbb426ca18eef1e7778f6430d1fcb95317077abe543f1afeef2c920f"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-authorized-v2.json",
+      "bytes": 3548,
+      "sha256": "428a775ed1d85f7ac8c545a9f351474b54a800f9f9161a4e9e365c6a6fc8ee53"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-authorized-v3.json",
+      "bytes": 3890,
+      "sha256": "489e20a3c3fd531928d5205f06d4a58e233b3ec385715a932c8754af171d3320"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-authorized.json",
+      "bytes": 3148,
+      "sha256": "fdaf8f42b644255be96cfecc71d1805510190b414135e7914cd7eccac20373f3"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-input-v2.json",
+      "bytes": 1525,
+      "sha256": "99ab6640a5333f5b30a2aa1f5c8020fa3bb7b123765ba0130a373f794a93b35a"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-input-v3.json",
+      "bytes": 1867,
+      "sha256": "ffd7dd6eb782657b30c7153be0050553c36b8e5a7b17b1f5dc822f7cc40a8f0a"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-input.json",
+      "bytes": 1137,
+      "sha256": "0c3309e10516dc2cf60a74811443eb4c35555d3f64eb8f4d6df08c4ee8fe1913"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-observed-v2.json",
+      "bytes": 1865,
+      "sha256": "c4e5ab14e5729c094ae55372dcb9f3d342447dc39423f59cadae177535db7c6e"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-observed-v3.json",
+      "bytes": 2207,
+      "sha256": "6564d2d360ba89bacf4fbd61780c95922b53d7913409aba42d62fbcf85efae13"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-observed.json",
+      "bytes": 1477,
+      "sha256": "0402e20a8f602d1cb85c0a4ba40b83956cfbc8d784d16c6c9c2dabde20b376c1"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-query-v2.json",
+      "bytes": 1265,
+      "sha256": "d91c4841c9d675215bf4f234784b3ff1f68cd4cb3e809c48103651aa3bb3bb41"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-query-v3.json",
+      "bytes": 1529,
+      "sha256": "f98c1570fe066bcbb74cf61942131fa9bb891627e88a3cfea34feb5262d37c33"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-query.json",
+      "bytes": 1021,
+      "sha256": "1f61e09f641924f498af5f27d0df7cf337d1cbf7b83a11e58afda707caf097cf"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-revoked-strategy1.json",
+      "bytes": 3389,
+      "sha256": "e180796d7c2c01af9cefb34f1c6abf981133d601823b9ffc98514f6ac71ef943"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience-revoked-strategy2a.json",
+      "bytes": 3805,
+      "sha256": "2143b7bc729e004ba01a9a30bd83cc77771ef2db37d9c0f91380a5703d666536"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience/EXP-0dbeb7259b8d552b.json",
+      "bytes": 3786,
+      "sha256": "d2bb846db1d96f0c32538502e68f8c50be710377d3f2586ff97fd825625a533d"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience/EXP-5c6c850422a17dc1.json",
+      "bytes": 3282,
+      "sha256": "176fa8cf7845031bb7a866f33ef8e2194f1afbd7b039de20fa7d716c04e71e30"
+    },
+    {
+      "path": "evidence/dogfood/iter04/experience/EXP-dc40881e59b0773f.json",
+      "bytes": 3695,
+      "sha256": "31603f5be1a2e23e8b473f5b86b584e4eed18f5cb4ff701de1020f147bb75fb7"
+    },
+    {
+      "path": "evidence/dogfood/iter04/holdout-allowed.json",
+      "bytes": 1472,
+      "sha256": "5b624623324f9d3fb08cd85806be7ace6a9174b370ecdfd64543eab6e9a7c1f6"
+    },
+    {
+      "path": "evidence/dogfood/iter04/holdout-input-final.json",
+      "bytes": 955,
+      "sha256": "21beba39eb7031ca46a3f3a6a3f62aeb3ae7c03601bd60d723ee5da754468ee0"
+    },
+    {
+      "path": "evidence/dogfood/iter04/holdout-input.json",
+      "bytes": 955,
+      "sha256": "c190d3b4b8c46ded874bf748cda787064b29c180eea28dfb39263fe793e290e0"
+    },
+    {
+      "path": "evidence/dogfood/iter04/oracle-v2.json",
+      "bytes": 271,
+      "sha256": "72e902e13dd87fda666fee7024b4ce0cf00a3847e5a63e279ca423a0b99f8ce0"
+    },
+    {
+      "path": "evidence/dogfood/iter04/oracle-v3.json",
+      "bytes": 360,
+      "sha256": "870ae64bf2d069f170570c56b1ffb7b290eca7363d2a84c824a806639b3c6320"
+    },
+    {
+      "path": "evidence/dogfood/iter04/patch-v2.diff",
+      "bytes": 5515,
+      "sha256": "106e157b558b1966c2f21b9237b6d710563d065c324797d4b55075f1f7264b9a"
+    },
+    {
+      "path": "evidence/dogfood/iter04/patch-v3.diff",
+      "bytes": 14010,
+      "sha256": "47bca100ba38fc3fe6e605c265aaf46f0f1e6f05d3edc98381c7be313a73fa72"
+    },
+    {
+      "path": "evidence/dogfood/iter04/patch.diff",
+      "bytes": 1399,
+      "sha256": "b66d1413a6182eb2c817b493ac8b76d0c5845d43ee5f6d90a33d795ef1cc61cf"
+    },
+    {
+      "path": "evidence/dogfood/iter04/pointer-after-reject.json",
+      "bytes": 230,
+      "sha256": "ff739406c9638c579b30b70a798418888b541837577cc32178e5515d7900cff8"
+    },
+    {
+      "path": "evidence/dogfood/iter04/pointer-final.json",
+      "bytes": 230,
+      "sha256": "e3a4d7b75d19a3c6f83851a3fa134a88b9809192c28a152bd001f2c578326ccd"
+    },
+    {
+      "path": "evidence/dogfood/iter04/prepare-result-v2.json",
+      "bytes": 947,
+      "sha256": "e5088204cbcede62b42503b93d8efdb327b2d29e680c8bc5d0565d89c034606b"
+    },
+    {
+      "path": "evidence/dogfood/iter04/prepare-result-v3.json",
+      "bytes": 947,
+      "sha256": "f193792fd3f982d2302b96a29558e518f59d9d12d247f671416e6e55b24efb18"
+    },
+    {
+      "path": "evidence/dogfood/iter04/resume-stale-denied.json",
+      "bytes": 164,
+      "sha256": "7ce315dfc788003918665c5569b967736f7ab71fa815d6fa114c9540fb604811"
+    },
+    {
+      "path": "evidence/dogfood/iter04/resume.json",
+      "bytes": 1040,
+      "sha256": "e3f14785635111a705c34a0b998594a1422b576bd9a69eaa25ea3f3153617e60"
+    },
+    {
+      "path": "evidence/dogfood/iter04/rollback-canary-fail.json",
+      "bytes": 911,
+      "sha256": "232a47f17f78efc053cedebe21a19b8f9bfc6c9f9d24440d53e19657b7254768"
+    },
+    {
+      "path": "evidence/dogfood/iter04/rollback-instructions.md",
+      "bytes": 1103,
+      "sha256": "ac3d2c6bc31b95baf644f30b6c4bdfb6e52141448dbc0b0a90565e890bbd60b7"
+    },
+    {
+      "path": "evidence/dogfood/iter04/rollback-verifier-reject.json",
+      "bytes": 826,
+      "sha256": "b70472ea13cc7b9dab030aeb0fbde7a08c3cc08daa3e4322315604a3f1687156"
+    },
+    {
+      "path": "evidence/dogfood/iter04/stale-checkpoint.json",
+      "bytes": 359,
+      "sha256": "03ee200274248e8ae096fcc24d5b8fc14fff77c92989173499913d24b15a6ba3"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2-final/activation.json",
+      "bytes": 2172,
+      "sha256": "a9cfe034cc7f4b44e94ddc07d52d09c34c1de216f26139d8a0d8d56187429ea7"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2-final/admission-1-input.json",
+      "bytes": 1925,
+      "sha256": "a9c7e695bd276c86d03d89e4cdf85cd1a58ee9a5b6cf5cfab9e6994d22f87cf3"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2-final/admission-1.json",
+      "bytes": 2415,
+      "sha256": "fbb948460ed9c21a0fb5595f499933339e243f70a87dd29507514633c5c9f910"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2-final/admission-2-input.json",
+      "bytes": 1930,
+      "sha256": "a49deee3709788445100e189054aed27ee9a931a8b1dd374f8b2d852ac11cd1d"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2-final/admission-2.json",
+      "bytes": 2420,
+      "sha256": "a77e114e30a424c923fe733cb6481ce314f56fb8737907bc2e8630ff9c817d7a"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2-final/candidate-input.json",
+      "bytes": 1270,
+      "sha256": "849d89ceb447eb264134db9b2e5cf8498db4ba8c64142bfcd6f213aca5de4ebe"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2-final/candidate.json",
+      "bytes": 1553,
+      "sha256": "ca3d6c0533b7ab69528fd26d1c7b0166b3dc69820da425af083528fa5604a5ea"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2-final/pointer-final.json",
+      "bytes": 231,
+      "sha256": "34a6c95f5eb115b4e185944ed77ca216a9cf259850d0a0ed971c39bd4a7ce6d3"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2-final/resume-stale-denied.json",
+      "bytes": 160,
+      "sha256": "e960e0f91e40a280b703b6cfad358211096c5638e67e4d6f92eee7b353cf130c"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2-final/resume.json",
+      "bytes": 1052,
+      "sha256": "27ebadfd2885ce2c1699c42867da062a2de1f09798b3ee3fa91d7d417979a88c"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2-final/rollback-canary-fail.json",
+      "bytes": 911,
+      "sha256": "fab9ba54212a8dd1a041a64d7a80cd541d1097a79227aa1d34b58862d78e12ec"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2/activation.json",
+      "bytes": 2165,
+      "sha256": "294c8f66092d1ae48ae180caeb9d499faca19518b4f863910bbac93855cef240"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2/admission-1-input.json",
+      "bytes": 1760,
+      "sha256": "4bdb1a53884f0dc6e229c29e12bcea93b94778afd15e42a34db3b620da2d8f4e"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2/admission-1.json",
+      "bytes": 2250,
+      "sha256": "e7fe4e6f489032e1ad1e3f216b16e8efee78fab28745b58bdfa62abd5a736727"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2/admission-2-input.json",
+      "bytes": 1765,
+      "sha256": "e3804075541fa390f2b5161db5e1e3c3077d2bec4458c3cc9aec89866d5d11af"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2/admission-2.json",
+      "bytes": 2255,
+      "sha256": "c20e9b1c7fafb38c3bd5aa7f9099e8781d5fe20ad000a38c2a25f70a1b85ca8c"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2/candidate-input.json",
+      "bytes": 1211,
+      "sha256": "4d0cc41e91f1efeb5913218f3a8aa79473772c8d36e4428c2f4cb9d90f9eb59f"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2/candidate.json",
+      "bytes": 1494,
+      "sha256": "3d059b33d1f4b30f2bf67044a8397bfd68cc64493c592a2532e3ba66c7dc90e2"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2/pointer-final.json",
+      "bytes": 230,
+      "sha256": "ec8afa4d735bf6a775adef5ea26b90146497d8875c2d880de34c7152f5ebb210"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2/resume-stale-denied.json",
+      "bytes": 160,
+      "sha256": "e960e0f91e40a280b703b6cfad358211096c5638e67e4d6f92eee7b353cf130c"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2/resume.json",
+      "bytes": 1060,
+      "sha256": "0fd16b22a8de977e0147b186c6f132ca350a9490171f73a3f0646544a84511b2"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2/rollback-canary-fail.json",
+      "bytes": 911,
+      "sha256": "d388eb68bc98b1f6a246fc4ea650abb919599ed56ce7c6101e8f8352f2d86a49"
+    },
+    {
+      "path": "evidence/dogfood/iter04/strategy2/rollback-verifier-reject.json",
+      "bytes": 816,
+      "sha256": "b29d5cad8e282b942c1839a4874902b0a3768e03c96deb538242661eefda8e0b"
+    },
+    {
+      "path": "evidence/dogfood/iter04/summary.json",
+      "bytes": 6293,
+      "sha256": "6abd9d276244c76c2cd5f1577be4fa423601cff042afca4a4c1059347b388548"
+    },
+    {
+      "path": "evidence/dogfood/iter04/verifier-strategy2-final.md",
+      "bytes": 2551,
+      "sha256": "65267185ad4c297b4e391dcb91be2ea873e1aeb2f41e9698ff43ede11d9b5f6f"
     },
     {
       "path": "evidence/loops/LOOP-REPORT.md",
-      "bytes": 1809,
-      "sha256": "d0a388decfeeccee8b007f2122272042a21ba12373cf86a676f03cadd6836557"
+      "bytes": 3536,
+      "sha256": "950d4e8d5a35be99dd8c0396cb755a6a9d67b06af47678adaa931aa01c50bb13"
     },
     {
       "path": "evidence/loops/RCA.md",
-      "bytes": 4253,
-      "sha256": "e887122f673d75b741d6c7dfd964606ea0dea35e84ba31432357e0d4195421e8"
+      "bytes": 4678,
+      "sha256": "1556b4f1b78c8bc546ad34a84790a060a49f67f4ce4f95ede65d5b05e7bf728d"
     },
     {
       "path": "evidence/loops/iter01-python-tests.log",
@@ -552,6 +1397,136 @@
       "path": "evidence/loops/iter01-r2-node-tests.log",
       "bytes": 653,
       "sha256": "d930e3d0f798932e5e6f0538638a7739751ade6a53e5b3e622ad2ea20426e126"
+    },
+    {
+      "path": "evidence/loops/iter04-python-tests-final.log",
+      "bytes": 81,
+      "sha256": "feeba5f931a42b3eb97423d3ff87df70d7bfb9546e66502aa75144c629a76414"
+    },
+    {
+      "path": "evidence/loops/iter04-python-tests.log",
+      "bytes": 81,
+      "sha256": "dd030096a7f9022af7d39cc5b0cee24bd30f0c0946575dc6169ffb144f64e010"
+    },
+    {
+      "path": "evidence/loops/iter04-r1-node-tests.log",
+      "bytes": 510,
+      "sha256": "b086c453809c1ba31a8a7c70aa113cd6c8498744ed9ee22fd7d05875ec840b1a"
+    },
+    {
+      "path": "evidence/loops/iter04-r2-node-tests.log",
+      "bytes": 669,
+      "sha256": "edde97c1bfb92521fa94e8ad8c3733c88345e1338a7d1784bc302408fd4e7ad6"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/blocker-input.json",
+      "bytes": 1411,
+      "sha256": "aa944c8faff1479838384957635ed4e81d4fcddfeeaa8b562feaa55dca4e5774"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/blocker-result.json",
+      "bytes": 456,
+      "sha256": "0b97f587f74d7c2f5fe35ff4c667b2b0d5386a5766331d42b0e96695b28adab2"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/blocker-store/objects/61b5d8d7dc74fbed0b3bb94b3ae8961aa5090fe94d08fc88d26d5b464e523452.json",
+      "bytes": 1742,
+      "sha256": "4496bb425a9e06c7eecaa9aaacf9195478b31f7033525308c30334e4731a4d72"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/control.log",
+      "bytes": 2690,
+      "sha256": "738ae29d0b8a51bf29e6e9d8710fad33463195fb40e48806cd5a58a06daf2bdf"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/controlled-experiments.json",
+      "bytes": 557,
+      "sha256": "d59e10e4b008380dff4bf9f3752bafe05f46faa5c7e5d79c2464f779e2cdf620"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/h1.log",
+      "bytes": 83,
+      "sha256": "ed9e3cf30cad26a4b8db1a88e218ad08026331fa51b046ce25a679317c0949f1"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/h2.log",
+      "bytes": 1524,
+      "sha256": "a9221a9c584a6a6dc70586b845e36882507bc3eedcd3aad2d46b5f5edd850b5e"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/incomplete-fix-v2-fail.log",
+      "bytes": 3038,
+      "sha256": "d54c5f4946ac85e940ab6b2695d217223c816280f703d14cf02483ab12961dfa"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/new-pass-strategy2.log",
+      "bytes": 81,
+      "sha256": "e39c7c8495c11b3781a4116112e8edaad58e79f9e534b4818722b9eae3cfa6a2"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/new-pass.log",
+      "bytes": 81,
+      "sha256": "e39c7c8495c11b3781a4116112e8edaad58e79f9e534b4818722b9eae3cfa6a2"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/old-fail.log",
+      "bytes": 2688,
+      "sha256": "d47a50426ed0179eb1301391aed6b395ffa7884b6d5281fd2b0c05d434a4b7a8"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/prepare-result.json",
+      "bytes": 866,
+      "sha256": "a639287b16e303483123dba3ed8e325ad20ecc5dfbfb836723faeb7477ed3b47"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/rca-input.json",
+      "bytes": 1056,
+      "sha256": "72513d60a626234f03577edd2c4c08140f8031ba49785b871cf0a5aa5fef05a6"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/rca.json",
+      "bytes": 1371,
+      "sha256": "b1728a9b0322a6b4421d7be43a6f2e6ae04c1f645c3b184de34a7a1c32a78d38"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/v123-pass.log",
+      "bytes": 81,
+      "sha256": "55cf85556f9212aec3cf3688ddb048b901ad2536966113215358784c657a7532"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/v2-pass.log",
+      "bytes": 81,
+      "sha256": "a1ff7b18c450107a2b647ba9a8ab650d70cebe1a13a13684583ac4450ea9425a"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/v3-against-rejected-strategy2-fail.log",
+      "bytes": 3461,
+      "sha256": "c6ad8efdedaf79487cb9121849b625360debd251cd1c87aeb08e62081c6c5ebf"
+    },
+    {
+      "path": "evidence/loops/iter04-rca/v3-pass.log",
+      "bytes": 81,
+      "sha256": "9d5a2646cfea101970d3c6e3eb8c2650770734a095b2562b4c25cf9f554c913c"
+    },
+    {
+      "path": "evidence/loops/iter05-holdout-regression-input.json",
+      "bytes": 955,
+      "sha256": "b1d17183fe237036362c10eb23c484dff9539daa926f997ddfa6b157c2e9a94f"
+    },
+    {
+      "path": "evidence/loops/iter05-holdout-regression-rejected.json",
+      "bytes": 1537,
+      "sha256": "973518583a1aa2908bc63e88d632d9668f897b269ab40fd7f6d9eacd21a6931f"
+    },
+    {
+      "path": "evidence/loops/iter05-holdout-tests.log",
+      "bytes": 81,
+      "sha256": "9d5a2646cfea101970d3c6e3eb8c2650770734a095b2562b4c25cf9f554c913c"
+    },
+    {
+      "path": "evidence/loops/iter05-python-tests.log",
+      "bytes": 81,
+      "sha256": "f56ca56649f13edaa45e491838f4cb4aa425066c9a3366d147d65e1f0ac5cc0a"
     },
     {
       "path": "games/neon-tactics/AMBP.md",
@@ -715,23 +1690,23 @@
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/MASTER-BLUEPRINT.md",
-      "bytes": 3854,
-      "sha256": "accacee82969444bda3ec8f81fcb3bf96a420bea399dc7a4d456c5d5bcd606c8"
+      "bytes": 4015,
+      "sha256": "58e4ac45a3a060d956362d948cd2b5c2fd9edec2417b4f60744129df401f60b2"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/README.md",
-      "bytes": 960,
-      "sha256": "e5f86534b0de99bd73dc52c9e846c067a306aafc352f7d308981cb1767ba8230"
+      "bytes": 1132,
+      "sha256": "2fd1d41e9b840c319a77dfe6c63490a6691906d9dcfb8161884754717a2b62f2"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/acceptance/cases.tsv",
-      "bytes": 1733,
-      "sha256": "9774a6022e5c86c9cd7a506fe8d23e936e3f674945576c78dd2afce54a3573b7"
+      "bytes": 1835,
+      "sha256": "6ff2983728b0ce9f1c4c0acd15f837615762388220ce97d2592a2f60e514c879"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/bundle.json",
-      "bytes": 1985,
-      "sha256": "f9a00abb3ce4f71f5622e1ca0be93c93b503dcee0fb0bd0166b93dea24f5f1b4"
+      "bytes": 2058,
+      "sha256": "705eab7a2230cb8d22ec6fe6f4e6ef7214444042652982d1771383b4c4b8c1a6"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/dag.tsv",
@@ -740,18 +1715,18 @@
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/discovery.json",
-      "bytes": 3801,
-      "sha256": "21f87878b80fa9118d7409d7b580babdc6efc9e1b99cdff7c45a9c847fa2366e"
+      "bytes": 4454,
+      "sha256": "ae187d15be327277c39a8bd574c74f7009337b2750bc739b367a97441ae4fa5f"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/packs/01-intent-outcomes.md",
-      "bytes": 2365,
-      "sha256": "d4343118bb2de78dc6f724ceb4d90adb17402c5dd3cc82430c38c36ad143e395"
+      "bytes": 2822,
+      "sha256": "4d9d7f5d295ae366bac42594a15d941bfbf942f29cb6bc22cb6432b342b839b8"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/packs/02-domain-requirements.md",
-      "bytes": 3434,
-      "sha256": "f2e3ed3c158442d366f04c4aaff6f3d112590db9613c1a0e3d4ee8d65a3325aa"
+      "bytes": 3699,
+      "sha256": "fb9dcb4e9840a396da0684d1a925a36347f19b6b31e4da7b7f250010b2ce73b8"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/packs/03-architecture-contracts.md",
@@ -760,8 +1735,8 @@
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/packs/04-implementation-verification.md",
-      "bytes": 2226,
-      "sha256": "c6028194ea2b9a7bb28dc0b08386631e947704736aebaded26658c598eed2878"
+      "bytes": 2395,
+      "sha256": "f682785d02ef1f67c02dcdfdc061db289c4d3fa24d5eeb5025e2d83a0589bc52"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/intent-ledger.tsv",
@@ -770,8 +1745,8 @@
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/sources.json",
-      "bytes": 14213,
-      "sha256": "623ce29b52b535f481de9a984747cd1acb73b90ae9525d798682a8779aaffbb2"
+      "bytes": 15318,
+      "sha256": "f2525570c983be2e8871e9ad5fac44275932324b7212136342e2685ccb2d7623"
     },
     {
       "path": "plugin-dist/cnpgp/LICENSE-PENDING.md",
@@ -780,13 +1755,13 @@
     },
     {
       "path": "plugin-dist/cnpgp/PLUGIN-MANIFEST.json",
-      "bytes": 14689,
-      "sha256": "f6516c5c9de0e952879ec7058e62252315eb05b2e671ea3123759ed1ffabe724"
+      "bytes": 15140,
+      "sha256": "1edf548629a47d6196bbc77168d9dba9d3e571857039ca1291c42c08103978c8"
     },
     {
       "path": "plugin-dist/cnpgp/README.md",
-      "bytes": 9610,
-      "sha256": "0dc95388cb5bf771d3d36019372de288e1b3c6f9b07a9c1b22516f8abb25ad89"
+      "bytes": 10643,
+      "sha256": "480e5f854ac030adad10387cb6bdb5cf2d414ca264ae2f81bd97bc9e312d7eff"
     },
     {
       "path": "plugin-dist/cnpgp/contracts/cac/collaboration.json",
@@ -1100,13 +2075,13 @@
     },
     {
       "path": "plugin-dist/cnpgp/src/cnpgp/checkpoint.py",
-      "bytes": 9413,
-      "sha256": "e7facaaf31f2692a900ec4b19b93a38e2ab27a13b33b3ab8a629ddb11e4d5626"
+      "bytes": 9672,
+      "sha256": "5821d01e8252ff6c633136680f5f2cf0a8eeccd717b811511c328632ef1fe199"
     },
     {
       "path": "plugin-dist/cnpgp/src/cnpgp/cli.py",
-      "bytes": 13676,
-      "sha256": "88c6a7ccd5c433596500f0e93a38f29255537b51f5dff0816e61059d1527391b"
+      "bytes": 13874,
+      "sha256": "6c9bc8050843a2d0efc50658a7025fcd883d84d2595937e1d0cf13ff4583840a"
     },
     {
       "path": "plugin-dist/cnpgp/src/cnpgp/evidence.py",
@@ -1115,8 +2090,8 @@
     },
     {
       "path": "plugin-dist/cnpgp/src/cnpgp/evolution.py",
-      "bytes": 41401,
-      "sha256": "827ff07643a3bc11a22b62a52acfd26f94e249ec642e8611ec6f84aae01d1948"
+      "bytes": 48922,
+      "sha256": "7dc3ea3a82ed87d3a891cde00adfae340a028c02636d9f3d74a57effbc2291c3"
     },
     {
       "path": "plugin-dist/cnpgp/src/cnpgp/experience.py",
@@ -1141,7 +2116,7 @@
     {
       "path": "plugin-dist/cnpgp/stack/toolchain.lock.json",
       "bytes": 1478,
-      "sha256": "094375e2b9b363d209fdbb58e99fdc076c339e9a12ae50e5e125bbd2f5cf96e3"
+      "sha256": "102f3d4c3ae5e9b19fcb6502b39553086d5aeb1360e212b35b25b93476558ab1"
     },
     {
       "path": "plugin.json",
@@ -1490,13 +2465,13 @@
     },
     {
       "path": "src/cnpgp/checkpoint.py",
-      "bytes": 9413,
-      "sha256": "e7facaaf31f2692a900ec4b19b93a38e2ab27a13b33b3ab8a629ddb11e4d5626"
+      "bytes": 9672,
+      "sha256": "5821d01e8252ff6c633136680f5f2cf0a8eeccd717b811511c328632ef1fe199"
     },
     {
       "path": "src/cnpgp/cli.py",
-      "bytes": 13676,
-      "sha256": "88c6a7ccd5c433596500f0e93a38f29255537b51f5dff0816e61059d1527391b"
+      "bytes": 13874,
+      "sha256": "6c9bc8050843a2d0efc50658a7025fcd883d84d2595937e1d0cf13ff4583840a"
     },
     {
       "path": "src/cnpgp/evidence.py",
@@ -1505,8 +2480,8 @@
     },
     {
       "path": "src/cnpgp/evolution.py",
-      "bytes": 41401,
-      "sha256": "827ff07643a3bc11a22b62a52acfd26f94e249ec642e8611ec6f84aae01d1948"
+      "bytes": 48922,
+      "sha256": "7dc3ea3a82ed87d3a891cde00adfae340a028c02636d9f3d74a57effbc2291c3"
     },
     {
       "path": "src/cnpgp/experience.py",
@@ -1531,7 +2506,7 @@
     {
       "path": "stack/toolchain.lock.json",
       "bytes": 1478,
-      "sha256": "094375e2b9b363d209fdbb58e99fdc076c339e9a12ae50e5e125bbd2f5cf96e3"
+      "sha256": "102f3d4c3ae5e9b19fcb6502b39553086d5aeb1360e212b35b25b93476558ab1"
     },
     {
       "path": "tests/conftest.py",
@@ -1554,6 +2529,11 @@
       "sha256": "bfbaaca15dd36c0301e9929cbade708a555380c64fdd47553eb5e0bfa7a256a2"
     },
     {
+      "path": "tests/test_holdout.py",
+      "bytes": 4903,
+      "sha256": "12b0f891e0ef1aa2c852defd980726565403e6cc3a64ccf1023de3da10e68a1d"
+    },
+    {
       "path": "tests/test_negative_controls.py",
       "bytes": 3110,
       "sha256": "3d2ec13ab941a4d08eec7edaeaa50d28cb1183e24d57e5dfd32502c397c37668"
@@ -1564,19 +2544,39 @@
       "sha256": "0521590baf905492138a00bbb2176113dde7922fb75b71220e7b5c6765d13b72"
     },
     {
+      "path": "tests/test_resume_integrity.py",
+      "bytes": 2622,
+      "sha256": "a7f795f89f57b2d7042fed6a2e40a0992e84dbc271074f7e6ecf00f66e2c5e8c"
+    },
+    {
+      "path": "tests/test_resume_integrity_v2.py",
+      "bytes": 2418,
+      "sha256": "989ba325ca94827078b915cd5107ef3b94cf2ceb7da7fecf3eb1fa8ae1b1d19e"
+    },
+    {
+      "path": "tests/test_resume_integrity_v3.py",
+      "bytes": 3566,
+      "sha256": "811e54983b9e5185df18320a4a8270aa45309939bf04cb03255592ebdf81e55c"
+    },
+    {
       "path": "tests/test_triage_checkpoint.py",
       "bytes": 4455,
       "sha256": "9e9d83f44842aaa01aa2f36a544e294f37437129ee75c50320fd85c6d0edc241"
     },
     {
       "path": "verification/ACCEPTANCE.md",
-      "bytes": 8807,
-      "sha256": "af85433e57dce53ae9e3822ec86390d7f59092ba881e04f0299b7844f6b8e56c"
+      "bytes": 9744,
+      "sha256": "b3635818a7bf6ad3ff2e73b59b2d59279a04a7d444408d11acab3b150b496cc2"
+    },
+    {
+      "path": "verification/DOGFOOD-ITER04.md",
+      "bytes": 7451,
+      "sha256": "7bb1bf5e4f245587941493d9d314f7f253ae6b6998a667df2660aacc84b89f2d"
     },
     {
       "path": "verification/GENERICITY.md",
       "bytes": 1575,
-      "sha256": "a48584776c7a97ed382ea24fe45e9d9544caeecd25cce5cdb0e49a636d2c916f"
+      "sha256": "c474db09a9cfed6678520f7d4cd12606e523db3d2f3903648ee515a8feb1b839"
     },
     {
       "path": "verification/QUALITY.md",
@@ -1587,7 +2587,17 @@
       "path": "verification/hardware.local.json",
       "bytes": 662,
       "sha256": "8c6321d7d5d938e3fe50e522e86c42c2d001ce7fd96d6e0380c1d622ba210991"
+    },
+    {
+      "path": "verification/holdout/README.md",
+      "bytes": 751,
+      "sha256": "9989a6d2be16a6efb731501bfaa19a0daaccaeb09baac369f86dd42f31e3767d"
+    },
+    {
+      "path": "verification/holdout/resume-binding-holdout.json",
+      "bytes": 1683,
+      "sha256": "58437298b80212c59014186ca9ea4e787ec76ffc7e6ed6295bca7278ff00377c"
     }
   ],
-  "manifest_digest": "3f6e01e21f092f8e9db49609f24769b2f3baad7e30c92ea4301fdca2542906c3"
+  "manifest_digest": "8437a2d6b7837c844860104d9909a5e6922cbc164d1d6e574b12f696d40114ab"
 }
