@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-20T18:28:42Z",
+  "created_at": "2026-12-20T18:29:47Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -115,8 +115,8 @@
     },
     {
       "path": "aes-dogfood/EXPORT-MANIFEST.json",
-      "bytes": 4620,
-      "sha256": "7bfa3000911c6ea94cd3a6340ae5c714f2bf6bf16819a0901b389dbb891b7d0f"
+      "bytes": 4480,
+      "sha256": "ebd2c5d3aed97e36200cc38d8fe6307fdc76e2694c15e0ce657e40cbdeb67a0e"
     },
     {
       "path": "aes-dogfood/ISSUES.md",
@@ -130,118 +130,118 @@
     },
     {
       "path": "aes-dogfood/manifest.json",
-      "bytes": 19147,
-      "sha256": "9b366921cb459d8e3ad1ca9acbafe368f7e1b951f297e84b0bd129ad8845db6b"
+      "bytes": 18575,
+      "sha256": "6e2930fe3568736b9334a3371f4e2e79272b55e5cfd31e51171b442ed9f9258f"
     },
     {
       "path": "aes-dogfood/raw-key/00-aes-version.json",
-      "bytes": 718,
-      "sha256": "445f42fac8214cbf9e2e7e9c9ab081fbdf4ca49a2ce15f1a9111340296a245aa"
+      "bytes": 690,
+      "sha256": "2a39efa5acf54479eeea148019b924ccd75f5d1740205dbf8b7f8c2908884b94"
     },
     {
       "path": "aes-dogfood/raw-key/01-aes-doctor-ckrs.json",
-      "bytes": 2717,
-      "sha256": "6b8007f93015424270c69c18c85ab0b4d1fff3a6aba4914cb3c4ea65b38843c3"
+      "bytes": 2661,
+      "sha256": "517a631ebad48c2f80cfcfa6167f5c76e497b26ba7bbf782c9e0f6b90a0b43d0"
     },
     {
       "path": "aes-dogfood/raw-key/02-plan-import-native.json",
-      "bytes": 4944,
-      "sha256": "42fd6a06e540f68ba5ddf25315f01b8fa0a5ea3a9a1b2d3b67221c3332e1d37d"
+      "bytes": 4864,
+      "sha256": "f2b71e3e73d9e4d276d9395949ccfcc4fbf02534ddd2af589ab5ee9141e177a2"
     },
     {
       "path": "aes-dogfood/raw-key/02b-lanes-overlap-denied.json",
-      "bytes": 827,
-      "sha256": "eb571dde7acae0a618a8b4bea42021e85687e86eb0b72dad435134efef1803c3"
+      "bytes": 797,
+      "sha256": "b352a9963ac52a76ead5bac38bd2736cece2b3b33f921395561a1b65f0100aa4"
     },
     {
       "path": "aes-dogfood/raw-key/02c-m3-missing-host-denied.json",
-      "bytes": 1217,
-      "sha256": "16d1eb9131cd11e0f9bc974ada79585465ee2158d0a4d2d59c5ef55734dd9964"
+      "bytes": 1177,
+      "sha256": "74eb4a70881d0f99a8a0c1cb79a81420c00cf45e65b1e27787cbd6ca45ec3ee8"
     },
     {
       "path": "aes-dogfood/raw-key/03-round-init-main-conflict.json",
-      "bytes": 1150,
-      "sha256": "231385d67a01d4d3b4d4eeec4be11d62a028d03034cf6f1baf811d1e865e8874"
+      "bytes": 1110,
+      "sha256": "8020667883db0d93b60454ea6995a8519fa79e7658bb17d5a1916384f058ba5a"
     },
     {
       "path": "aes-dogfood/raw-key/04-bind-ckrs-v050.json",
-      "bytes": 5282,
-      "sha256": "427e82692616d6fabc614b4aa64d9807119bd4ae20785877c9ecab1520eef602"
+      "bytes": 5205,
+      "sha256": "0128205b09dfe7b06dee7a81fc573986ff07551fbafa1aafd32f1484fcddd908"
     },
     {
       "path": "aes-dogfood/raw-key/05-orchestrate-activate-m1.json",
-      "bytes": 4758,
-      "sha256": "41a2abd45ebe60e16199664795930837c8a1c8637f74ce229c175df6d1e4f7cd"
+      "bytes": 4677,
+      "sha256": "cadcf0542fa8d277e811f7bd49e37e9d379a9bf907934dcbb5a9fd7cf9b46865"
     },
     {
       "path": "aes-dogfood/raw-key/07-next-T01.json",
-      "bytes": 2971,
-      "sha256": "c29a2b65b9acdb4410d31c0a10e51c7d4c89647eb2134fcbffbd43aa8e532bdb"
+      "bytes": 2912,
+      "sha256": "d88ad6b8a1b9b607e2ff3452d90b2a948b855a4ff99a4e5b0fbdb92ff16e1911"
     },
     {
       "path": "aes-dogfood/raw-key/08-grant-T01.json",
-      "bytes": 5060,
-      "sha256": "2fb68fc3894da2a79971f9e74040f2e6b0fd937861219664362ee24065dbcb23"
+      "bytes": 4980,
+      "sha256": "bf5594a245683f789b8329be983eb343d4e98abb3493672e204852ef7916206c"
     },
     {
       "path": "aes-dogfood/raw-key/10-verify-grant-deny-T01.json",
-      "bytes": 2607,
-      "sha256": "de431b4d4f9b93cc14512a15bb4ffa67c7e470cd4e70ba480e9945c0cf4fbc65"
+      "bytes": 2548,
+      "sha256": "403cb9a395c5f7c46b220fe0be513deecfa3dfc0bcec48a456a6d70c048320df"
     },
     {
       "path": "aes-dogfood/raw-key/11-record-result-T01.json",
-      "bytes": 2310,
-      "sha256": "1c698e22a5e6ae1f6dc7b314751f7f51863e9907407f3af1989adcf85e92e477"
+      "bytes": 2264,
+      "sha256": "6d4259338aac8fc00604d3b9c2b83b98cf0912faa77161df7e6ed3b25e7748cb"
     },
     {
       "path": "aes-dogfood/raw-key/14-effect-retry-denied.json",
-      "bytes": 970,
-      "sha256": "56e178ca7163ae23b632c304eb3cf7525ce317db73d7f0925ee88b0c17ae5242"
+      "bytes": 934,
+      "sha256": "d395c9ab0f0fd93d0f53a3a85e3a920e941b15e18c594e619d50d9d201e0378e"
     },
     {
       "path": "aes-dogfood/raw-key/15-effect-reconcile.json",
-      "bytes": 1090,
-      "sha256": "cb5b857fdfa94a14b731293c5dace0eacb113ceafd5c6027f8327861f11cd95f"
+      "bytes": 1053,
+      "sha256": "0439ed223322c15b6f49a26eba9070de5a8cb3125672a475ea35c9f35fca3083"
     },
     {
       "path": "aes-dogfood/raw-key/16-effect-status.json",
-      "bytes": 1612,
-      "sha256": "1739e4001ba1e732e1cfc4068d8fcef89956b15893e7260902e432e9422f3a5c"
+      "bytes": 1574,
+      "sha256": "a47ca281fef2d2e8143449af17c89a3773c94e8a283d13359fac70a3e6ba9b76"
     },
     {
       "path": "aes-dogfood/raw-key/17-round-finish-main-accepted-local.json",
-      "bytes": 1694,
-      "sha256": "6cca8906c39555fbebd60f5c3d2bc012b83e12bf5b95f803e0b46206f64cfa4d"
+      "bytes": 1646,
+      "sha256": "63c91a5493446e44cdf01f4d0172c1f7d6dda9bfe1851362b374ba2c9fe0739e"
     },
     {
       "path": "aes-dogfood/raw-key/18-round-status-main.json",
-      "bytes": 4335,
-      "sha256": "7a507918c20a415d7fb262084d03cc6ff88fde4d1835db8783b49b6e51c2d360"
+      "bytes": 4259,
+      "sha256": "67553645997294c00587d70fe375706b7fd04ac06dd6ae40290a5587fd5eecad"
     },
     {
       "path": "aes-dogfood/raw-key/24-drill-fourth-round-denied.json",
-      "bytes": 920,
-      "sha256": "34b10ada399519bf6820e755cd194bac68871f878dcd1ee4b4a9d00f72dc30ca"
+      "bytes": 886,
+      "sha256": "5b2d7c365e0c0d27b60d02939e7b91f7f72ae94cbb1f97d7e4a5c4b8595d3b60"
     },
     {
       "path": "aes-dogfood/raw-key/27-drill-strategy-3-denied.json",
-      "bytes": 956,
-      "sha256": "d429ac657ee5dd57becd0091700d94c6d502c04d45e1886ce4abff30b68c5fc0"
+      "bytes": 920,
+      "sha256": "0828a4198e370f27244b8ceb3586521603244d32df595a258bcf782a30af9398"
     },
     {
       "path": "aes-dogfood/raw-key/28-drill-round-status.json",
-      "bytes": 4886,
-      "sha256": "b35f79556aaef8107a773dadfb5597ed140fbb687d6f48890130ebeb2606b26c"
+      "bytes": 4788,
+      "sha256": "3004385cd666d6a53b47c5d42c4701d9bd3aef902e8648b593e435bc00fe1377"
     },
     {
       "path": "aes-dogfood/raw-key/34-unknown-drill-status.json",
-      "bytes": 3020,
-      "sha256": "6bee40784f08136e4dc84ce8870da15a332171f5603d789733e643450487ec01"
+      "bytes": 2955,
+      "sha256": "8c469f4c9285d3160cbd9d5e434992959dc42f8e95bd657c1b0595d363e31f19"
     },
     {
       "path": "aes-dogfood/summary.json",
-      "bytes": 3138,
-      "sha256": "c72a084f6676bf95156689596d052dc7fc1e09e36fbb77a68a5768996bf69aff"
+      "bytes": 3072,
+      "sha256": "1ded2e27e81c0d62ae823b44f5a3deb60425b3bf030d1e8815b12c87c243eea5"
     },
     {
       "path": "contracts/cac/collaboration.json",
@@ -290,13 +290,13 @@
     },
     {
       "path": "dist/ARTIFACTS.json",
-      "bytes": 3255,
-      "sha256": "49c73322efc0d74e46a8ca52f61ebd04bd66c2835c70597de72f514b9797032b"
+      "bytes": 3152,
+      "sha256": "8109f48db63a215758f3f94cd57780b814112d8809f0c8781ef522854e06ebc3"
     },
     {
       "path": "dist/SHA256SUMS.txt",
-      "bytes": 317,
-      "sha256": "401dab7b45d5f5267bed45e492c913ea59855a6345d5af7a2d6ab5a2743a6bbb"
+      "bytes": 314,
+      "sha256": "b9989891fce17ff36a0d3ad94f98926f4ccc9dea9e84336c99a902525627a602"
     },
     {
       "path": "dist/cnpgp-0.1.0-engineering-candidate-full.zip",
@@ -310,8 +310,8 @@
     },
     {
       "path": "dist/wheel-build.log",
-      "bytes": 767,
-      "sha256": "2ff2b4622940776bf1d2e251429976b0284694748db885db3898b07c92dcde72"
+      "bytes": 757,
+      "sha256": "c3380873fc605ec2868527ae2dec911ab81c24268ed035a1f5c63f0deeae6936"
     },
     {
       "path": "dist/wheel/cnpgp-0.1.0-py3-none-any.whl",
@@ -335,18 +335,18 @@
     },
     {
       "path": "evidence/ambp-bundle-info.json",
-      "bytes": 183,
-      "sha256": "168302cf7c64e6fa0e92fc0d97588208e8062161dd1776b2fb483bd0b47504c1"
+      "bytes": 177,
+      "sha256": "32bf6a4c8185c3abb313ac9d8083c344f3edd054604fa147b733d69a9679f1f6"
     },
     {
       "path": "evidence/assets/r1-assets-verify.json",
-      "bytes": 250,
-      "sha256": "455842dbf55add6ab081cd98530a629f0bd9de209340bd3d52e0cc9da034f07e"
+      "bytes": 243,
+      "sha256": "2e6cf832f9ba406d357f0c70a7a35f154b3f0788c21b742f32e6631a1bf69dc0"
     },
     {
       "path": "evidence/assets/r2-assets-verify.json",
-      "bytes": 250,
-      "sha256": "c01dd4e35f69cbfd2db1438b0826b1c5046c5c5eb288d607f88b15797183bc7c"
+      "bytes": 243,
+      "sha256": "b32e2b7f88d7e1a1902a273fa16fb6c6c1700422cdd12fb427021bc0eb4faa1d"
     },
     {
       "path": "evidence/browser/browser-report.json",
@@ -435,38 +435,38 @@
     },
     {
       "path": "evidence/delivery/build-dist.log",
-      "bytes": 714,
-      "sha256": "85d4ef5a69c5d8bf2874ee5c90d725852018a1a51d39a79878d656cb1edb1bab"
+      "bytes": 691,
+      "sha256": "4f6c6cfad58a3be320b16491ad4772fc86e7d642890228f5cbfaeec205b8578b"
     },
     {
       "path": "evidence/delivery/install-1-receipt.json",
-      "bytes": 431,
-      "sha256": "46e6f5a03fb4573527e9a92a9dd83065225f70202f0fb4bc4b776aa80979293a"
+      "bytes": 419,
+      "sha256": "a368d68a3dd028b65ec23ed53279198809283b6bd77491fa8e2910455b9eb43f"
     },
     {
       "path": "evidence/delivery/install-1.log",
-      "bytes": 430,
-      "sha256": "631495e315cceead162519dec3e936b317e35cd99946e76c3bf61fb899ab7c0b"
+      "bytes": 418,
+      "sha256": "a48179825069f443979836c290c7a98d2518d84d55fe69588248c1765994a907"
     },
     {
       "path": "evidence/delivery/install-2.log",
-      "bytes": 430,
-      "sha256": "68a3c7efbfb878a38c179e86b96cce9adc806c68da1e7e8224f5cc4ef91e5f5d"
+      "bytes": 418,
+      "sha256": "dfb2665191071b071e743314d70e773994b5a2f3339038c72ffc8566a61a6a8f"
     },
     {
       "path": "evidence/delivery/plugin-preflight-readback.json",
-      "bytes": 574,
-      "sha256": "6179d633bfd9ed9630882ca2c4ce92a4e02c62e46530963142edfc9977bb906e"
+      "bytes": 552,
+      "sha256": "652832319c9c2a8c40b8da6bd8375b9ec1e1a8e94b759f0c5331b12646ae3ad0"
     },
     {
       "path": "evidence/delivery/plugin-version-readback.json",
-      "bytes": 152,
-      "sha256": "cc49a638c827dea594f08a344fd2a9256849d3d32e00d409816581c0cfb47cb6"
+      "bytes": 145,
+      "sha256": "1addd3d7a3811505b39c49ce9d60208dbcfd4f7ccad63ea28fddcd321806df72"
     },
     {
       "path": "evidence/delivery/reinstall-receipt.json",
-      "bytes": 430,
-      "sha256": "fe02f3d0a06912a67d335cc7524d2bf214828123c2bb2d95a8d18af31bd188fc"
+      "bytes": 418,
+      "sha256": "1c08ebdb7d8d8fa1f71f4c934f763fc750684fafc6e3bba84d85694b4b877981"
     },
     {
       "path": "evidence/delivery/restore-instructions.md",
@@ -475,18 +475,18 @@
     },
     {
       "path": "evidence/delivery/rollback-receipt.json",
-      "bytes": 327,
-      "sha256": "e8ff81c7f0eb4db281e23fd6e358f0d341ff4313a4b8ad8673386edbe87b02d3"
+      "bytes": 318,
+      "sha256": "b29ae07e9286b342af494ab683aaaa75e1129ac91b9cff183c0c5a6bdd0d09bc"
     },
     {
       "path": "evidence/delivery/secret-scan.json",
-      "bytes": 258,
-      "sha256": "349ebd4284d923acb72aad077a4931061b071f39069dbe9b6b432cd148f5558e"
+      "bytes": 247,
+      "sha256": "29779010330694209f99e2a9431be6937c82f4557dbf0dbfebb280b0962b8a57"
     },
     {
       "path": "evidence/delivery/secret-scan.stdout.json",
-      "bytes": 258,
-      "sha256": "349ebd4284d923acb72aad077a4931061b071f39069dbe9b6b432cd148f5558e"
+      "bytes": 247,
+      "sha256": "29779010330694209f99e2a9431be6937c82f4557dbf0dbfebb280b0962b8a57"
     },
     {
       "path": "evidence/delivery/venv-create.log",
@@ -495,33 +495,33 @@
     },
     {
       "path": "evidence/delivery/verify-1.json",
-      "bytes": 209,
-      "sha256": "cbbc88652b16bdb1be56c2dbd9541009b5a31286d5ddbf485c494d258a8e5e9d"
+      "bytes": 201,
+      "sha256": "d91c6da2dc2871bfb64c93506c481325ef0190e4bc88b03b80309d229abdbac5"
     },
     {
       "path": "evidence/delivery/verify-after-rollback.json",
-      "bytes": 209,
-      "sha256": "cbbc88652b16bdb1be56c2dbd9541009b5a31286d5ddbf485c494d258a8e5e9d"
+      "bytes": 201,
+      "sha256": "d91c6da2dc2871bfb64c93506c481325ef0190e4bc88b03b80309d229abdbac5"
     },
     {
       "path": "evidence/delivery/verify-final.json",
-      "bytes": 209,
-      "sha256": "cbbc88652b16bdb1be56c2dbd9541009b5a31286d5ddbf485c494d258a8e5e9d"
+      "bytes": 201,
+      "sha256": "d91c6da2dc2871bfb64c93506c481325ef0190e4bc88b03b80309d229abdbac5"
     },
     {
       "path": "evidence/delivery/wheel-install.log",
-      "bytes": 322,
-      "sha256": "2c22ca25c8de8ac1c7d26932e2af5f219b2d882e3425d30b99b2676f56b89789"
+      "bytes": 315,
+      "sha256": "1b79e543d75dffce7a75bc5aaa617dc6cc7eab031e64c7ef00319448bd0c8282"
     },
     {
       "path": "evidence/delivery/wheel-preflight-readback.json",
-      "bytes": 580,
-      "sha256": "12793ec19f52dae5d59727eede94ed18d27ef844c261c124dd814549c79f817a"
+      "bytes": 558,
+      "sha256": "4a536dc55a6579c115fd09f8de0d77d2b35c97bfaf87abb504583eb4a6c8aa0d"
     },
     {
       "path": "evidence/delivery/wheel-version-readback.json",
-      "bytes": 152,
-      "sha256": "cc49a638c827dea594f08a344fd2a9256849d3d32e00d409816581c0cfb47cb6"
+      "bytes": 145,
+      "sha256": "1addd3d7a3811505b39c49ce9d60208dbcfd4f7ccad63ea28fddcd321806df72"
     },
     {
       "path": "evidence/loops/LOOP-REPORT.md",
@@ -535,18 +535,18 @@
     },
     {
       "path": "evidence/loops/iter01-python-tests.log",
-      "bytes": 81,
-      "sha256": "274c5f96d23bb491757fef3a15033b56f272126823a4bde2519699708c5ec9f0"
+      "bytes": 80,
+      "sha256": "8876c9830608f9c64826246c16b2934e04138061819f176caaad11a1cf8ba140"
     },
     {
       "path": "evidence/loops/iter01-r1-node-tests.log",
-      "bytes": 508,
-      "sha256": "e78804c9b002a98069a53212aad28e6173bfd8f88937843ec0646ff2c468751a"
+      "bytes": 495,
+      "sha256": "578c60906dd6cd1bb7d06331ad37dfbefba26267d0fee9685644e806a93e66f7"
     },
     {
       "path": "evidence/loops/iter01-r2-node-tests.log",
-      "bytes": 668,
-      "sha256": "e0f30eb7886e6eef299220bff0e61cdaf8b454f5dfca79121bedd608cba2fc45"
+      "bytes": 653,
+      "sha256": "d930e3d0f798932e5e6f0538638a7739751ade6a53e5b3e622ad2ea20426e126"
     },
     {
       "path": "games/neon-tactics/AMBP.md",
@@ -775,8 +775,8 @@
     },
     {
       "path": "plugin-dist/cnpgp/PLUGIN-MANIFEST.json",
-      "bytes": 15138,
-      "sha256": "46cb6524edfa418b0b83323287ddceb0058126360e0c73dfb41be81daa05ce1b"
+      "bytes": 14689,
+      "sha256": "f6516c5c9de0e952879ec7058e62252315eb05b2e671ea3123759ed1ffabe724"
     },
     {
       "path": "plugin-dist/cnpgp/README.md",
@@ -1584,5 +1584,5 @@
       "sha256": "8c6321d7d5d938e3fe50e522e86c42c2d001ce7fd96d6e0380c1d622ba210991"
     }
   ],
-  "manifest_digest": "58f259e338efa2e155e9b84c0f8285fae32cb05f8fef489aebc9a07cd6965ea4"
+  "manifest_digest": "d526e0868db9e202fdeec8e1c2e51ccfce58f168fbd1372d368b9ed1c9767920"
 }
