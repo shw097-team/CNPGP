@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_ACTIVATION",
+  "effect_id": "c51fa2d373a9510cdf031d7c6cba4134046f356335002c3486166f4a38900da5",
+  "attempt_id": "9cc4cbaff7c44157a2a9ec68cfff859c",
+  "goal_key": "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e",
+  "old_bundle": "61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f",
+  "new_bundle": "0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951",
+  "checkpoint_ref": "CKP-ef10c14dde1c2266",
+  "admission_ref": "ADM-ed62329a52394bf2",
+  "pointer_writes": 1,
+  "canary_status": "PASS",
+  "status": "APPLIED",
+  "created_at": "2026-12-20T19:07:34Z",
+  "activation_id": "ACT-3f8b0931ff21a0e6",
+  "activation_digest": "f41eeae802b6dc0f67f515bbc14a8b6aa21520b3c639112eb5faaca6cfc86172"
+}

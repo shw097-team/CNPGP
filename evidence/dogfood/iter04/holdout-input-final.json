@@ -1,0 +1,28 @@
+{
+  "candidate_bundle_digest": "0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951",
+  "oracle_digest": "230c9767c7eca27f0c42740e8cc1d9f7a4ce3daf1adceb7ad2baab3bb0d96a3b",
+  "holdout_refs": [
+    "verification/holdout/resume-binding-holdout.json"
+  ],
+  "baseline": {
+    "resume_integrity_holdout_pass_rate": 0.0,
+    "prior_game_journey_pass_rate": 1.0,
+    "asset_determinism_pass_rate": 1.0,
+    "valid_resume_control_pass_rate": 1.0
+  },
+  "candidate": {
+    "resume_integrity_holdout_pass_rate": 1.0,
+    "prior_game_journey_pass_rate": 1.0,
+    "asset_determinism_pass_rate": 1.0,
+    "valid_resume_control_pass_rate": 1.0
+  },
+  "primary_metric": "resume_integrity_holdout_pass_rate",
+  "primary_margin": 0.5,
+  "hard_metrics": [
+    "prior_game_journey_pass_rate",
+    "asset_determinism_pass_rate",
+    "valid_resume_control_pass_rate",
+    "resume_integrity_holdout_pass_rate"
+  ],
+  "leaked": false
+}

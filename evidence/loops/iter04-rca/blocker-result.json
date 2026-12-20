@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "duplicate": false,
+  "blocker_id": "BLK-61b5d8d7dc74fbed",
+  "failure_signature": "61b5d8d7dc74fbed0b3bb94b3ae8961aa5090fe94d08fc88d26d5b464e523452",
+  "path": "evidence\\loops\\iter04-rca\\blocker-store\\objects\\61b5d8d7dc74fbed0b3bb94b3ae8961aa5090fe94d08fc88d26d5b464e523452.json",
+  "record_ref": "evidence\\loops\\iter04-rca\\blocker-store\\objects\\61b5d8d7dc74fbed0b3bb94b3ae8961aa5090fe94d08fc88d26d5b464e523452.json"
+}

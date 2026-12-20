@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "query": {
+    "game": "spectrum-harbor",
+    "capability": "resume.version_binding",
+    "version": "0.1.0"
+  },
+  "hits": [
+    {
+      "experience_id": "EXP-0dbeb7259b8d552b",
+      "failure_signature": "61b5d8d7dc74fbed0b3bb94b3ae8961aa5090fe94d08fc88d26d5b464e523452",
+      "title": "Resume and rollback bind exact checkpoint digest/id/bundle to the journal; fail closed before pointer mutation",
+      "summary": "Resume checks full checkpoint_digest, old_bundle and checkpoint_ref against the applied journal, validates canonical checkpoint_id, non-negative strategy counters and safe resume_id. Rollback validates the bound checkpoint before pointer CAS and fails closed on missing/legacy/wrong checkpoint.",
+      "version": "0.1.0",
+      "minimum_fix_ref": "evidence/dogfood/iter04/patch-v3.diff",
+      "contraindications": [
+        "Does not replace admission, pointer CAS, or protected host attestation.",
+        "Strategy1 and strategy2a were rejected by independent read-only verifiers; do not reuse them.",
+        "Local files are unsigned self-digested state: an attacker able to rewrite journal+pointer+checkpoint+bundle together needs an external host anchor, which remains G00 HOLD.",
+        "Legacy journals without checkpoint_digest fail closed for resume and rollback."
+      ],
+      "status": "AUTHORIZED"
+    }
+  ],
+  "excluded": 2,
+  "limitations": [
+    "Only AUTHORIZED/PINNED, non-revoked, scope/version-matching experiences are returned."
+  ]
+}

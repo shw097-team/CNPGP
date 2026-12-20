@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_NATURAL_B3_DOGFOOD_SUMMARY",
+  "at": "2026-12-20T19:20:00Z",
+  "status": "NATURAL_B3_DOGFOOD_LOCAL_VERIFIED",
+  "scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "baseline_commit": "aedb14cecd056fa46470e62f586f3d693567e091",
+  "goal_key": "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e",
+  "game_goal_id": "cnpgp/resume-binding-dogfood",
+  "blocker": {
+    "id": "BLK-61b5d8d7dc74fbed",
+    "failure_signature": "61b5d8d7dc74fbed0b3bb94b3ae8961aa5090fe94d08fc88d26d5b464e523452",
+    "classification": "B3",
+    "subsystem": "evolution.resume_from_checkpoint",
+    "root_cause": "H1_CHECKPOINT_JOURNAL_MEMBERSHIP",
+    "causal_status": "CONFIRMED",
+    "old_fail": "evidence/loops/iter04-rca/old-fail.log"
+  },
+  "controlled_experiments": "evidence/loops/iter04-rca/controlled-experiments.json",
+  "strategies": [
+    {
+      "strategy": 1,
+      "candidate_id": "CND-6d310452251279bf",
+      "fix_scope": "checkpoint_id+old_bundle membership only",
+      "verdict": "REJECTED_BY_INDEPENDENT_VERIFIER",
+      "reason": "accepted rehashed same-ID checkpoint, negative strategy counter, and resume_id path escape",
+      "evidence": [
+        "evidence/loops/iter04-rca/incomplete-fix-v2-fail.log",
+        "evidence/dogfood/iter04/rollback-verifier-reject.json"
+      ]
+    },
+    {
+      "strategy": 2,
+      "attempt": "a",
+      "candidate_id": "CND-7fc2c1f0aef8b275",
+      "fix_scope": "full checkpoint digest binding, counter/path hardening; rollback still validated after pointer CAS",
+      "verdict": "REJECTED_BY_INDEPENDENT_VERIFIER",
+      "reason": "rollback pointer mutated before checkpoint validation; missing checkpoint/journal digest fail-open",
+      "evidence": [
+        "evidence/loops/iter04-rca/v3-against-rejected-strategy2-fail.log",
+        "evidence/dogfood/iter04/strategy2/rollback-verifier-reject.json"
+      ]
+    },
+    {
+      "strategy": 2,
+      "attempt": "final",
+      "candidate_id": "CND-b2e608e24044ed77",
+      "bundle_digest": "0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951",
+      "fix_scope": "full member binding + canonical checkpoint ID + fail-closed rollback before pointer mutation + negative counter + safe resume_id",
+      "verdict": "VERIFIED_LOCAL_BY_FRESH_VERIFIER",
+      "evidence": [
+        "evidence/loops/iter04-rca/v3-pass.log",
+        "evidence/loops/iter04-python-tests-final.log"
+      ],
+      "verifier": "native-subagent:Carver",
+      "verifier_agent_id": "01a294da-5d82-7e71-9189-851ed7983f49"
+    }
+  ],
+  "rollout": {
+    "canary_fail_rollback": "evidence/dogfood/iter04/strategy2-final/rollback-canary-fail.json",
+    "activation_id": "ACT-3f8b0931ff21a0e6",
+    "activation_status": "APPLIED",
+    "stale_checkpoint_resume_denied": "evidence/dogfood/iter04/strategy2-final/resume-stale-denied.json",
+    "valid_resume_id": "RES-52680c332db824eb",
+    "valid_resume_result": "RESUMED",
+    "rounds_used": 2,
+    "strategies_used": {
+      "resume-binding-root": 2
+    },
+    "final_pointer": "0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951",
+    "final_generation": 12
+  },
+  "experience": {
+    "active_experience_id": "EXP-0dbeb7259b8d552b",
+    "active_hits": 1,
+    "lifecycle": "OBSERVED→REPRODUCED→VERIFIED→DOCUMENTED→SKILLIZED→COMPILED→ADAPTER→AUTHORIZED",
+    "revoked_prior_experiences": [
+      "EXP-5c6c850422a17dc1",
+      "EXP-dc40881e59b0773f"
+    ]
+  },
+  "holdout": {
+    "candidate_bundle_digest": "0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951",
+    "oracle_digest": "230c9767c7eca27f0c42740e8cc1d9f7a4ce3daf1adceb7ad2baab3bb0d96a3b",
+    "allowed_decision": "PROMOTE_ALLOWED",
+    "allowed_digest": "0697e83083ba5dbb5cfaac378d7cb862dfce39ce3abadb5169071800e3fe643a",
+    "primary_delta": 1.0,
+    "regression_reject_decision": "REJECT",
+    "regression_reject_reason": "HOLDOUT_REGRESSION",
+    "regressions": [
+      "prior_game_journey_pass_rate"
+    ]
+  },
+  "tests": {
+    "python": {
+      "count": 54,
+      "log": "evidence/loops/iter04-python-tests-final.log"
+    },
+    "r1_node": {
+      "count": 5,
+      "log": "evidence/loops/iter04-r1-node-tests.log"
+    },
+    "r2_node": {
+      "count": 7,
+      "log": "evidence/loops/iter04-r2-node-tests.log"
+    },
+    "browser": {
+      "report": "evidence/browser/browser-report.json",
+      "screenshots": 15,
+      "console_errors": 0
+    }
+  },
+  "limits": [
+    "Not host attestation, formal verifier, PA-ASES J5, or qualification.",
+    "Local files are unsigned self-digest state; arbitrary simultaneous rewrite of journal+pointer+checkpoint+bundle is outside local integrity guarantee and requires external host anchor (G00 HOLD).",
+    "Holdout fixture is local structural, not independent unseen-game holdout.",
+    "Goal is synthetic cnpgp/resume-binding-dogfood internal hardening task, not a player-facing game-production incident."
+  ],
+  "independent_verifiers": [
+    {
+      "agent_id": "01a294c0-f699-71a1-9c42-2d7cfdc13890",
+      "nickname": "Popper",
+      "scope": "strategy1",
+      "verdict": "REJECT",
+      "reason": "accepted rehashed same-ID checkpoint; negative strategy counter; resume_id path escape",
+      "raw": "evidence/loops/iter04-rca/incomplete-fix-v2-fail.log"
+    },
+    {
+      "agent_id": "01a294cc-e6b8-76b1-ab64-1361bbef28cb",
+      "nickname": "McClintock",
+      "scope": "strategy2a",
+      "verdict": "REJECT",
+      "reason": "rollback pointer mutated before checkpoint validation; missing checkpoint/journal digest fail-open; unsigned trust anchor boundary",
+      "raw": "evidence/loops/iter04-rca/v3-against-rejected-strategy2-fail.log"
+    },
+    {
+      "agent_id": "01a294da-5d82-7e71-9189-851ed7983f49",
+      "nickname": "Carver",
+      "scope": "strategy2-final",
+      "verdict": "VERIFIED_LOCAL",
+      "reason": "9/9 targeted tests and 54/54 full tests pass; all wrong/missing/legacy/rehashed/negative/path-escape counterexamples fail closed with unchanged pointer/journal/receipts; evidence consistent under declared trust model",
+      "raw": "evidence/dogfood/iter04/verifier-strategy2-final.md"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_LOCAL_HOLDOUT_FIXTURE",
+  "status": "LOCAL_STRUCTURAL_NOT_INDEPENDENT_QUALIFICATION",
+  "frozen_against_baseline_commit": "aedb14cecd056fa46470e62f586f3d693567e091",
+  "cases": [
+    {
+      "id": "HOLD-RESUME-01",
+      "description": "Older checkpoint from a different old_bundle must not resume the applied switch",
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "id": "HOLD-RESUME-02",
+      "description": "Different checkpoint_id with same old_bundle must not resume",
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "id": "HOLD-RESUME-03",
+      "description": "Rehashed checkpoint retaining old ID must fail canonical ID derivation",
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "id": "HOLD-RESUME-04",
+      "description": "Negative strategy counter must be rejected",
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "id": "HOLD-RESUME-05",
+      "description": "resume_id path escape must be rejected before writing outside resumes/",
+      "baseline_pass": false,
+      "candidate_pass": true
+    }
+  ],
+  "metric_derivation": {
+    "resume_integrity_holdout_pass_rate": "candidate pass count / 5; baseline old code fails all five withheld assertions",
+    "prior_game_journey_pass_rate": "R1 + R2 real Edge CDP journeys (1.0 baseline and candidate means both pass)",
+    "asset_determinism_pass_rate": "same-seed rebuild plus cache verify (1.0 baseline and candidate means both pass)",
+    "valid_resume_control_pass_rate": "correct checkpoint still resumes with fresh grant and monotonic counters"
+  }
+}

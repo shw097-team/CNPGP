@@ -1,0 +1,27 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+______ test_resume_rejects_other_checkpoint_id_even_with_same_old_bundle ______
+
+evolution_setup = {'root': WindowsPath('C:/Projects/Agent_Workspace/CNPGP_Workspace/.tmp/rca04/h2/.tmp/evo-ec6cd957d1'), 'goal_key': 'aa...cccccccccccccccccccccccccccccc', 'old_bundle': 'a807f2c8fa895ae4c324535f76cd1d2c299578f3ed601c020c507bfe1fe9ba63', ...}
+
+    def test_resume_rejects_other_checkpoint_id_even_with_same_old_bundle(evolution_setup):
+        """Journal checkpoint_ref is part of the resume binding, not just goal/counters."""
+        s = evolution_setup
+        _activate_clean_switch(s)
+        same_old_state = make_checkpoint_state(
+            goal_key=s["goal_key"],
+            old_bundle=s["old_bundle"],
+            oracle_digest=s["oracle"],
+        )
+        same_old_state["plan_revision"] = 4
+        same_old_state["game"]["save_state"]["score"] = 999
+        other = seal_checkpoint(same_old_state, s["root"])
+        other_path = s["root"] / "checkpoints" / other["checkpoint_id"] / "checkpoint.json"
+    
+>       with pytest.raises(CnpgpError) as exc:
+E       Failed: DID NOT RAISE CnpgpError
+
+tests\test_resume_integrity.py:64: Failed
+=========================== short test summary info ===========================
+FAILED tests/test_resume_integrity.py::test_resume_rejects_other_checkpoint_id_even_with_same_old_bundle
+

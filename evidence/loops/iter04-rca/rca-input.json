@@ -1,0 +1,26 @@
+{
+  "failure_ref": "evidence/loops/iter04-rca/old-fail.log",
+  "control": {
+    "raw_ref": "evidence/loops/iter04-rca/control.log",
+    "result_pass": false
+  },
+  "hypotheses": [
+    {
+      "id": "H1_CHECKPOINT_JOURNAL_MEMBERSHIP",
+      "intervention": "Enforce both checkpoint.old_bundle == journal.old_bundle and checkpoint.checkpoint_id == journal.checkpoint_ref in resume_from_checkpoint.",
+      "raw_ref": "evidence/loops/iter04-rca/h1.log",
+      "result_pass": true
+    },
+    {
+      "id": "H2_OLD_BUNDLE_CHECK_ONLY",
+      "intervention": "Enforce only checkpoint.old_bundle equality; leave checkpoint_id unbound.",
+      "raw_ref": "evidence/loops/iter04-rca/h2.log",
+      "result_pass": false
+    }
+  ],
+  "constraints": [
+    "Same baseline commit aedb14cecd056fa46470e62f586f3d693567e091 for control and both isolated interventions.",
+    "One variable changed per hypothesis; same frozen tests/test_resume_integrity.py oracle and pinned Python environment.",
+    "No AES upstream modification and no Oracle mutation in candidate."
+  ]
+}

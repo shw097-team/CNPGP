@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_RESUME",
+  "goal_key": "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e",
+  "game_goal_id": "cnpgp/resume-binding-dogfood",
+  "old_bundle": "61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f",
+  "new_bundle": "0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951",
+  "plan_revision": 3,
+  "checkpoint_ref": "CKP-ef10c14dde1c2266",
+  "admission_ref": "ADM-ed62329a52394bf2",
+  "effect_id": "c51fa2d373a9510cdf031d7c6cba4134046f356335002c3486166f4a38900da5",
+  "old_grant_ref": "grant-dogfood-iter04-pre",
+  "fresh_grant_ref": "grant-dogfood-iter04-resume-final",
+  "session_id": "fresh-session-iter04-final",
+  "engine_schema_version": "CNPGP-SCHEMA-v1",
+  "canary": "PASS",
+  "rounds_used": 2,
+  "strategies_used": {
+    "resume-binding-root": 2
+  },
+  "result": "RESUMED",
+  "created_at": "2026-12-20T19:07:34Z",
+  "resume_id": "RES-52680c332db824eb",
+  "resume_digest": "a266aa63a553f1cc74786b4cb069ddc3423d7ec873a86bf66ef4725a118463d0"
+}

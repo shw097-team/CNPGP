@@ -1,0 +1,56 @@
+{
+  "goal_key": "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e",
+  "game_goal_id": "cnpgp/stale-checkpoint-negative",
+  "plan_ref": "plans/plan-0004.json",
+  "plan_revision": 4,
+  "game": {
+    "head": "dddddddddddddddddddddddddddddddddddddddd",
+    "tree": "dddddddddddddddddddddddddddddddddddddddd",
+    "save_state": {
+      "stale": true
+    },
+    "dirty_manifest": [],
+    "save_digest": "e4d556dfadce6403943c753856bae3711b9ca8df4f066eba5d8d6ca43380066d",
+    "dirty_manifest_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "old_bundle": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "provider_lock_digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+  "generator": {
+    "seeds": [
+      1
+    ],
+    "cache_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+  },
+  "oracle_digest": "a7f795f89f57b2d7042fed6a2e40a0992e84dbc271074f7e6ecf00f66e2c5e8c",
+  "testset_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+  "tasks": {
+    "completed": [],
+    "pending": [
+      "STALE"
+    ]
+  },
+  "aes_refs": {
+    "goal_id": "goal-cnpgp-generic-dogfood",
+    "plan_revision": 3,
+    "grant_ref": "grant-stale-old",
+    "lease_ref": "lease-stale",
+    "effect_refs": []
+  },
+  "rounds_used": 0,
+  "strategies_used": {
+    "resume-binding-root": 1
+  },
+  "budget": {
+    "remaining_wall_seconds": 1000,
+    "remaining_cost": 1
+  },
+  "unknown_count": 0,
+  "evidence_manifest_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+  "migration_policy": "CNPGP-SCHEMA-v1",
+  "schema_version": 1,
+  "kind": "CNPGP_CHECKPOINT",
+  "created_at": "2026-12-20T18:42:55Z",
+  "producer_ref": "main",
+  "checkpoint_id": "CKP-793d5795c50d6df2",
+  "checkpoint_digest": "480cee6b3b7ea2782b3a6a94379a5876474d054cee2fc44d2e75170b7e451ed7"
+}

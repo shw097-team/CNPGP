@@ -1,0 +1,27 @@
+{
+  "game_goal_ref": "cnpgp/resume-binding-dogfood",
+  "game_goal_key": "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e",
+  "game_goal_id": "cnpgp/resume-binding-dogfood",
+  "task_ref": "T11-RESUME-BINDING-FIX",
+  "plan_revision": 3,
+  "game_sha": "aedb14cecd056fa46470e62f586f3d693567e091",
+  "game_tree": "1db327b7f92228eb65dadadb8edceda20e88134e",
+  "cnpgp_bundle_digest": "61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f",
+  "oracle_id": "CNPGP-RESUME-BINDING-ORACLE",
+  "subsystem": "evolution.resume_from_checkpoint",
+  "invariant": "resume checkpoint must be the exact checkpoint sealed by the applied switch journal",
+  "failure_class": "missing_version_membership_binding",
+  "minimized_input_digest": "a7f795f89f57b2d7042fed6a2e40a0992e84dbc271074f7e6ecf00f66e2c5e8c",
+  "expected": "resume rejects checkpoint from another old_bundle or checkpoint_id with RESUME_CHECKPOINT_MISMATCH",
+  "actual": "old engine returns RESUMED for stale checkpoint; two new oracle tests FAIL",
+  "repro_ref": "evidence/loops/iter04-rca/old-fail.log",
+  "evidence_refs": [
+    "evidence/loops/iter04-rca/old-fail.log",
+    "evidence/loops/iter04-rca/control.log",
+    "evidence/loops/iter04-rca/rca.json",
+    "evidence/loops/iter04-rca/prepare-result.json"
+  ],
+  "classification": "B3",
+  "label": "resume checkpoint membership",
+  "producer_ref": "main"
+}

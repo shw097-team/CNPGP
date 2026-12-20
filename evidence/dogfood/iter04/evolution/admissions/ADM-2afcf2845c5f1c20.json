@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_ADMISSION",
+  "candidate_digest": "a1337e94a52eaa1de6e3c42645abbce5b46ed403fb38017dc92d7a2cc4320dc9",
+  "candidate_bundle_digest": "37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d",
+  "checkpoint_digest": "509340f06d0bebb7330b55d8e3a8c85558190478bb19a6ee7e2f87a43a7e740e",
+  "goal_key": "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e",
+  "oracle_digest": "a7f795f89f57b2d7042fed6a2e40a0992e84dbc271074f7e6ecf00f66e2c5e8c",
+  "testset": [
+    {
+      "id": "BROWSER-E2E-15",
+      "status": "PASS",
+      "raw_ref": "evidence/browser/browser-report.json"
+    },
+    {
+      "id": "PYTEST-43",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-python-tests.log"
+    },
+    {
+      "id": "R1-NODE-5",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-r1-node-tests.log"
+    },
+    {
+      "id": "R2-NODE-7",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-r2-node-tests.log"
+    },
+    {
+      "id": "RESUME-INTEGRITY-2",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-rca/new-pass.log"
+    }
+  ],
+  "testset_digest": "d0a09ac32fc2aced26e1b98fdbab5dc2b4bbaf533f7cafec5247e017b19ceeff",
+  "verifier_ref": "native-subagent:Popper",
+  "signer_ref": "owner-scope-approver",
+  "mode": "MISSION_LOCAL",
+  "allowed_goals": [
+    "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e"
+  ],
+  "allowed_paths": [
+    "evidence/dogfood/iter04",
+    "src/cnpgp"
+  ],
+  "allowed_capabilities": [
+    "resume.validate",
+    "regression.run",
+    "browser.rerun"
+  ],
+  "expires_at": "2099-01-01T00:00:00Z",
+  "rollback_verified": true,
+  "holdout_refs": [],
+  "reasons": [
+    "iteration 04 B3 resume-binding mission-local admission (canary-fail rollback drill)"
+  ],
+  "decision": "APPROVE",
+  "status": "ACTIVE_SCOPE",
+  "created_at": "2026-12-20T18:42:20Z",
+  "admission_id": "ADM-2afcf2845c5f1c20",
+  "admission_digest": "5eff287f50689a7299a76ffb459e5823adf7b0311122d1debcc8986b5261ff54"
+}

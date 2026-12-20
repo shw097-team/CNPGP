@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "query": {
+    "game": "neon-tactics",
+    "capability": "resume.version_binding",
+    "version": "0.1.0"
+  },
+  "hits": [
+    {
+      "experience_id": "EXP-dc40881e59b0773f",
+      "failure_signature": "61b5d8d7dc74fbed0b3bb94b3ae8961aa5090fe94d08fc88d26d5b464e523452",
+      "title": "Resume binds exact checkpoint digest/id/bundle to the applied switch journal and validates counters/resume paths",
+      "summary": "Resume must compare full checkpoint_digest, old_bundle and checkpoint_ref against the applied switch journal; checkpoint IDs must derive from canonical record; counters non-negative; resume_id is a safe basename.",
+      "version": "0.1.0",
+      "minimum_fix_ref": "evidence/dogfood/iter04/patch-v2.diff",
+      "contraindications": [
+        "Does not replace admission, pointer CAS, or protected host attestation.",
+        "Strategy1 partial checkpoint_id/old_bundle-only fix was rejected after verifier bypass; do not reuse it.",
+        "Legacy journals without checkpoint_digest must fail closed for resume."
+      ],
+      "status": "AUTHORIZED"
+    }
+  ],
+  "excluded": 1,
+  "limitations": [
+    "Only AUTHORIZED/PINNED, non-revoked, scope/version-matching experiences are returned."
+  ]
+}

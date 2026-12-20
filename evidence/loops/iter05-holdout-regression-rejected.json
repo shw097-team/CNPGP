@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_HOLDOUT_EVALUATION",
+  "candidate_bundle_digest": "0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951",
+  "oracle_digest": "230c9767c7eca27f0c42740e8cc1d9f7a4ce3daf1adceb7ad2baab3bb0d96a3b",
+  "holdout_refs": [
+    "verification/holdout/resume-binding-holdout.json"
+  ],
+  "baseline": {
+    "asset_determinism_pass_rate": 1.0,
+    "prior_game_journey_pass_rate": 1.0,
+    "resume_integrity_holdout_pass_rate": 0.0,
+    "valid_resume_control_pass_rate": 1.0
+  },
+  "candidate": {
+    "asset_determinism_pass_rate": 1.0,
+    "prior_game_journey_pass_rate": 0.8,
+    "resume_integrity_holdout_pass_rate": 1.0,
+    "valid_resume_control_pass_rate": 1.0
+  },
+  "deltas": {
+    "asset_determinism_pass_rate": 0.0,
+    "prior_game_journey_pass_rate": -0.19999999999999996,
+    "resume_integrity_holdout_pass_rate": 1.0,
+    "valid_resume_control_pass_rate": 0.0
+  },
+  "primary_metric": "resume_integrity_holdout_pass_rate",
+  "primary_margin": 0.5,
+  "primary_delta": 1.0,
+  "hard_metrics": [
+    "prior_game_journey_pass_rate",
+    "asset_determinism_pass_rate",
+    "valid_resume_control_pass_rate",
+    "resume_integrity_holdout_pass_rate"
+  ],
+  "regressions": [
+    "prior_game_journey_pass_rate"
+  ],
+  "decision": "REJECT",
+  "reason": "HOLDOUT_REGRESSION",
+  "ok": false,
+  "scope": "LOCAL_STRUCTURAL_HOLDOUT_GATE_NOT_INDEPENDENT_QUALIFICATION",
+  "holdout_digest": "53d7fc6cdae8894e5b6a53fb0e446f1a01063ef73fbcfac167a3f99e5c882d99"
+}

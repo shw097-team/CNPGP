@@ -1,0 +1,7 @@
+{
+  "ok": false,
+  "error": {
+    "code": "ADMISSION_TEST_NOT_PASS",
+    "message": "RESUME-INTEGRITY-2: FAIL"
+  }
+}

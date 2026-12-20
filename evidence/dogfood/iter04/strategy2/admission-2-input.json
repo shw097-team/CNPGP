@@ -1,0 +1,58 @@
+{
+  "candidate_path": "evidence/dogfood/iter04/evolution/candidates/bd8a7d0d7770d245fa159cfa3b56b18c68b761e92ac2ce3bdde072e638c4d5c5.json",
+  "checkpoint_path": "evidence/dogfood/iter04/evolution/checkpoints/CKP-e35b3aee36edc593/checkpoint.json",
+  "testset": [
+    {
+      "id": "BROWSER-E2E-15",
+      "status": "PASS",
+      "raw_ref": "evidence/browser/browser-report.json"
+    },
+    {
+      "id": "PYTEST-46",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-python-tests-final.log"
+    },
+    {
+      "id": "R1-NODE-5",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-r1-node-tests.log"
+    },
+    {
+      "id": "R2-NODE-7",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-r2-node-tests.log"
+    },
+    {
+      "id": "RESUME-INTEGRITY-V1-2",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-rca/new-pass-strategy2.log"
+    },
+    {
+      "id": "RESUME-INTEGRITY-V2-3",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-rca/v2-pass.log"
+    }
+  ],
+  "oracle_digest": "fa856ed7b7d669dd48719ca12b3112d96ce6f12d26d53ae30a86fb20cb2b059f",
+  "verifier_ref": "native-subagent:Popper-reverify",
+  "signer_ref": "owner-scope-approver",
+  "mode": "MISSION_LOCAL",
+  "allowed_goals": [
+    "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e"
+  ],
+  "allowed_paths": [
+    "evidence/dogfood/iter04",
+    "src/cnpgp"
+  ],
+  "allowed_capabilities": [
+    "resume.validate",
+    "regression.run",
+    "browser.rerun"
+  ],
+  "expires_at": "2099-01-01T00:00:00Z",
+  "rollback_verified": true,
+  "holdout_refs": [],
+  "reasons": [
+    "iteration 04 strategy2 complete checkpoint binding; accepted rollout after rollback"
+  ]
+}

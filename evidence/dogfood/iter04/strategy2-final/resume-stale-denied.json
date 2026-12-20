@@ -1,0 +1,7 @@
+{
+  "ok": false,
+  "error": {
+    "code": "RESUME_CHECKPOINT_MISMATCH",
+    "message": "checkpoint digest differs from the applied switch journal"
+  }
+}

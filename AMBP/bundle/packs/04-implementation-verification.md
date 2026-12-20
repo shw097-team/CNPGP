@@ -37,3 +37,4 @@
 - `CNPGP-AC-16`：兩異質遊戲共用同一 core digest；profile/game code 隔離，core 無單一遊戲規則
 - `CNPGP-AC-17`：installable wheel/zip + clean install/readback + rollback
 - `CNPGP-AC-18`：secret scan 0、GitHub remote readback、不是 public release
+- `CNPGP-AC-19`：B3 resume 綁定 DOGFOOD：old fail/new pass、第一策略被 verifier 拒絕並回滾、第二策略 applied/resumed、holdout regression 拒 GLOBAL

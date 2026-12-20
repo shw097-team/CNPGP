@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_EXPERIENCE",
+  "failure_signature": "61b5d8d7dc74fbed0b3bb94b3ae8961aa5090fe94d08fc88d26d5b464e523452",
+  "title": "Resume binds exact checkpoint identity and old bundle to the applied switch journal",
+  "summary": "A validated-looking checkpoint from the same goal must still be rejected unless its old_bundle and checkpoint_id match the applied switch journal.",
+  "version": "0.1.0",
+  "scope_games": [
+    "*"
+  ],
+  "capabilities": [
+    "resume.version_binding"
+  ],
+  "producer_ref": "engine-maker",
+  "minimum_fix_ref": "evidence/dogfood/iter04/patch.diff",
+  "reproduce_ref": "evidence/loops/iter04-rca/old-fail.log",
+  "causal_ref": "evidence/loops/iter04-rca/rca.json",
+  "regression_refs": [
+    "evidence/loops/iter04-python-tests.log",
+    "evidence/browser/browser-report.json"
+  ],
+  "negative_refs": [
+    "evidence/loops/iter04-rca/control.log",
+    "evidence/loops/iter04-rca/h2.log",
+    "evidence/dogfood/iter04/resume-stale-denied.json"
+  ],
+  "contraindications": [
+    "Does not replace admission verification or pointer CAS checks.",
+    "Not a formal qualification or host attestation."
+  ],
+  "status": "AUTHORIZED",
+  "lifecycle": [
+    "OBSERVED",
+    "REPRODUCED",
+    "VERIFIED",
+    "DOCUMENTED",
+    "SKILLIZED",
+    "COMPILED",
+    "ADAPTER",
+    "AUTHORIZED"
+  ],
+  "transitions": [
+    {
+      "from": "OBSERVED",
+      "to": "REPRODUCED",
+      "actor_ref": "engine-maker",
+      "evidence_ref": "evidence/loops/iter04-rca/rca.json",
+      "at": "2026-12-20T18:45:29Z"
+    },
+    {
+      "from": "REPRODUCED",
+      "to": "VERIFIED",
+      "actor_ref": "engine-maker",
+      "evidence_ref": "evidence/loops/iter04-rca/rca.json",
+      "at": "2026-12-20T18:45:29Z"
+    },
+    {
+      "from": "VERIFIED",
+      "to": "DOCUMENTED",
+      "actor_ref": "engine-maker",
+      "evidence_ref": "evidence/loops/iter04-rca/rca.json",
+      "at": "2026-12-20T18:45:30Z"
+    },
+    {
+      "from": "DOCUMENTED",
+      "to": "SKILLIZED",
+      "actor_ref": "engine-maker",
+      "evidence_ref": "evidence/loops/iter04-rca/rca.json",
+      "at": "2026-12-20T18:45:30Z"
+    },
+    {
+      "from": "SKILLIZED",
+      "to": "COMPILED",
+      "actor_ref": "engine-maker",
+      "evidence_ref": "evidence/loops/iter04-rca/rca.json",
+      "at": "2026-12-20T18:45:30Z"
+    },
+    {
+      "from": "COMPILED",
+      "to": "ADAPTER",
+      "actor_ref": "engine-maker",
+      "evidence_ref": "evidence/loops/iter04-rca/rca.json",
+      "at": "2026-12-20T18:45:30Z"
+    },
+    {
+      "from": "ADAPTER",
+      "to": "AUTHORIZED",
+      "actor_ref": "owner-scope-approver",
+      "evidence_ref": "evidence/loops/iter04-python-tests.log",
+      "at": "2026-12-20T18:45:30Z"
+    }
+  ],
+  "revoked": false,
+  "created_at": "2026-12-20T18:45:29Z",
+  "experience_id": "EXP-5c6c850422a17dc1",
+  "experience_digest": "728c1e7b246d02088d12ab16cbe887daf4f7ebc47a7b0d77abdec4788d4ccef9",
+  "authorized_by": "owner-scope-approver",
+  "authorization_evidence_ref": "evidence/loops/iter04-python-tests.log"
+}

@@ -17,3 +17,4 @@ CNPGP-AC-15	PASS_LOCAL_M1	AES	real CLI receipts + UNKNOWN reconcile	aes-dogfood/
 CNPGP-AC-16	PASS_LOCAL_LIMITED	scope	generic two-game same-core check	verification/GENERICITY.md
 CNPGP-AC-17	PASS_LOCAL_PACKAGE	package	wheel/zip clean install/readback/rollback	evidence/delivery
 CNPGP-AC-18	PASS_LOCAL_REMOTE	delivery	secret scan 0 + GitHub readback	evidence/delivery/remote-readback.json
+CNPGP-AC-19	PASS_LOCAL_DOGFOOD	evolution	B3 resume binding + holdout regression gate	evidence/dogfood/iter04/summary.json

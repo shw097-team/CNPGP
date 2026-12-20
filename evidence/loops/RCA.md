@@ -44,5 +44,6 @@
 
 ## Natural DOGFOOD
 
-- 本輪沒有自然 B2/B3 blocker chain，正式輸出：`E2E_COMPLETED / NATURAL_DOGFOOD_NOT_OBSERVED`。
-- F04/AES UNKNOWN 是明確故障注入，只證控制契約，不計自然缺陷。
+- Iteration 04 在實際 CNPGP hardening 任務中以新 Oracle 發現真實 B3：resume 接受不屬於 journal 的 checkpoint；詳見 `verification/DOGFOOD-ITER04.md`、`evidence/loops/iter04-rca/`、`evidence/dogfood/iter04/summary.json`。
+- 兩個過早候選被 fresh verifier lanes（Popper、McClintock）拒絕；拒絕、rollback、重驗均保留；最終 strategy2-final 以 54 Python tests、5/7 Node tests、15 張 Edge E2E 重驗。
+- 此為實際 code-review/hardening 工作發現，不是人工植入故障；仍非 host-attested 或玩家端 incident，且 root attacker 信任邊界保持 HOLD。

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_ADMISSION",
+  "candidate_digest": "bd8a7d0d7770d245fa159cfa3b56b18c68b761e92ac2ce3bdde072e638c4d5c5",
+  "candidate_bundle_digest": "07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af",
+  "checkpoint_digest": "ada542450f4ddcfb4c69aa6d009e9317a17ee0a04add71af8a25845abd4c0822",
+  "goal_key": "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e",
+  "oracle_digest": "fa856ed7b7d669dd48719ca12b3112d96ce6f12d26d53ae30a86fb20cb2b059f",
+  "testset": [
+    {
+      "id": "BROWSER-E2E-15",
+      "status": "PASS",
+      "raw_ref": "evidence/browser/browser-report.json"
+    },
+    {
+      "id": "PYTEST-46",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-python-tests-final.log"
+    },
+    {
+      "id": "R1-NODE-5",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-r1-node-tests.log"
+    },
+    {
+      "id": "R2-NODE-7",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-r2-node-tests.log"
+    },
+    {
+      "id": "RESUME-INTEGRITY-V1-2",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-rca/new-pass-strategy2.log"
+    },
+    {
+      "id": "RESUME-INTEGRITY-V2-3",
+      "status": "PASS",
+      "raw_ref": "evidence/loops/iter04-rca/v2-pass.log"
+    }
+  ],
+  "testset_digest": "132d2b13ef3b1780f6b9bcc0a8b3daa6a4d80a601b82a5a44af36d4a3885cea2",
+  "verifier_ref": "native-subagent:Popper-reverify",
+  "signer_ref": "owner-scope-approver",
+  "mode": "MISSION_LOCAL",
+  "allowed_goals": [
+    "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e"
+  ],
+  "allowed_paths": [
+    "evidence/dogfood/iter04",
+    "src/cnpgp"
+  ],
+  "allowed_capabilities": [
+    "resume.validate",
+    "regression.run",
+    "browser.rerun"
+  ],
+  "expires_at": "2099-01-01T00:00:00Z",
+  "rollback_verified": true,
+  "holdout_refs": [],
+  "reasons": [
+    "iteration 04 strategy2 complete checkpoint binding; accepted rollout after rollback"
+  ],
+  "decision": "APPROVE",
+  "status": "ACTIVE_SCOPE",
+  "created_at": "2026-12-20T18:52:06Z",
+  "admission_id": "ADM-ac10563cf2253558",
+  "admission_digest": "7ca4882ba72bc6b4c1e298dce813b4929091b862b731ec84450c171d56b5a7d3"
+}

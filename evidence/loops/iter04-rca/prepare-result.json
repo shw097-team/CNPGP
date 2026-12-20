@@ -1,0 +1,13 @@
+{
+  "goal_key": "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e",
+  "old_bundle": "61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f",
+  "checkpoint_id": "CKP-051007a8c42d9508",
+  "checkpoint_digest": "509340f06d0bebb7330b55d8e3a8c85558190478bb19a6ee7e2f87a43a7e740e",
+  "checkpoint_path": "evidence/dogfood/iter04/evolution/checkpoints/CKP-051007a8c42d9508/checkpoint.json",
+  "oracle_digest": "a7f795f89f57b2d7042fed6a2e40a0992e84dbc271074f7e6ecf00f66e2c5e8c",
+  "baseline_commit": "aedb14cecd056fa46470e62f586f3d693567e091",
+  "baseline_tree": "1db327b7f92228eb65dadadb8edceda20e88134e",
+  "testset_digest": "19f265aebac3e110b7263b7e317602dfb2d6f7f4345d5f39b3867d2ca002b335",
+  "new_bundle": "37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d",
+  "new_bundle_id": "cnpgp-engine-fixed-resume-binding"
+}

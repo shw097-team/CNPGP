@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "status": "APPLIED",
+  "activation": {
+    "schema_version": 1,
+    "kind": "CNPGP_ACTIVATION",
+    "effect_id": "c51fa2d373a9510cdf031d7c6cba4134046f356335002c3486166f4a38900da5",
+    "attempt_id": "9cc4cbaff7c44157a2a9ec68cfff859c",
+    "goal_key": "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e",
+    "old_bundle": "61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f",
+    "new_bundle": "0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951",
+    "checkpoint_ref": "CKP-ef10c14dde1c2266",
+    "admission_ref": "ADM-ed62329a52394bf2",
+    "pointer_writes": 1,
+    "canary_status": "PASS",
+    "status": "APPLIED",
+    "created_at": "2026-12-20T19:07:34Z",
+    "activation_id": "ACT-3f8b0931ff21a0e6",
+    "activation_digest": "f41eeae802b6dc0f67f515bbc14a8b6aa21520b3c639112eb5faaca6cfc86172"
+  },
+  "journal": {
+    "schema_version": 1,
+    "kind": "CNPGP_SWITCH_JOURNAL",
+    "effect_id": "c51fa2d373a9510cdf031d7c6cba4134046f356335002c3486166f4a38900da5",
+    "attempt_id": "9cc4cbaff7c44157a2a9ec68cfff859c",
+    "state": "APPLIED",
+    "old_bundle": "61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f",
+    "new_bundle": "0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951",
+    "expected_generation": 11,
+    "expected_plan_revision": 3,
+    "checkpoint_ref": "CKP-ef10c14dde1c2266",
+    "checkpoint_digest": "87df3cb559be80131a237abdc1ef4812560db2cb28a57ad82b7534f2e4f110e3",
+    "checkpoint_path": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\evidence\\dogfood\\iter04\\evolution\\checkpoints\\CKP-ef10c14dde1c2266\\checkpoint.json",
+    "admission_ref": "ADM-ed62329a52394bf2",
+    "admission_path": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\evidence\\dogfood\\iter04\\strategy2-final\\admission-2.json",
+    "goal_key": "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e",
+    "attempts": 1,
+    "pointer_writes": 1,
+    "prepared_at": "2026-12-20T19:07:34Z",
+    "journal_digest": "e91923e75f9be9d56c72b0de4d189c0786fbed497d80570692e9af585af6d617",
+    "completed_at": "2026-12-20T19:07:34Z"
+  }
+}

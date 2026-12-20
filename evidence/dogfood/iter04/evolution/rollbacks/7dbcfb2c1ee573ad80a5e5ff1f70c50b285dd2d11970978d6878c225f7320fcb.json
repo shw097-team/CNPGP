@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_ROLLBACK",
+  "effect_id": "7dbcfb2c1ee573ad80a5e5ff1f70c50b285dd2d11970978d6878c225f7320fcb",
+  "reason": "CANARY_FAILED",
+  "old_pointer": "61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f",
+  "new_pointer_before": "0d2dadf40bae902f803346686b713afb256104ffebda6db42972072ebe24d951",
+  "current_pointer": "61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f",
+  "restored_checkpoint": "CKP-ef10c14dde1c2266",
+  "restored_save_digest": "e14acd25c3831c21697e34e3038e65f69ca6d2fc773b1664051596d6a0c23fc0",
+  "pointer_writes": 1,
+  "state": "HOLD",
+  "residual_effects": [],
+  "at": "2026-12-20T19:07:33Z",
+  "rollback_digest": "2e59b4ad97dc04924fee546885fc19876daa18258ba69b1253963c83fd349d0e"
+}

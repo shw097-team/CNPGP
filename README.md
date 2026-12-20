@@ -24,10 +24,10 @@ GitHub（private engineering candidate，非 public release）：<https://github
 | package release | `ENGINEERING_CANDIDATE_LOCAL_PACKAGED`（wheel / plugin ZIP / full ZIP；非公開發布） |
 | host authenticity | `NOT_VERIFIED`（`host_authenticity_verified=false`） |
 | AES native E2E | `LOCAL_M1_TEST_ENV_ONLY`（真 AES CLI 收據；M3 strict/J5 HOLD） |
-| cnpgp engine | `LOCAL_CANDIDATE_IMPLEMENTED_TESTED`（41 Python tests + 12 Node tests + Edge CDP E2E） |
+| cnpgp engine | `LOCAL_CANDIDATE_IMPLEMENTED_TESTED`（54 Python tests + 12 Node tests + Edge CDP E2E） |
 | game R1 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
 | game R2 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
-| nested DOGFOOD | `CONTRACT_FIXTURES_LOCAL_PASS` / `NATURAL_DOGFOOD_NOT_OBSERVED` |
+| nested DOGFOOD | `NATURAL_B3_RESUME_BINDING_OBSERVED_LOCAL / GLOBAL_HOLD` |
 | global promotion | `NOT_AUTHORIZED` |
 | qualification | `NOT_ACHIEVED`（PA-ASES J5 / formal provider lock pending） |
 | public release | `NOT_AUTHORIZED` |
@@ -115,15 +115,16 @@ $env:PYTHONPATH = "C:\Projects\Agent_Workspace\AES_Workspace\AES-PA-ASES\src"
 python -B -m pa_ases compile --sources AMBP\sources.json --out AMBP\bundle
 ```
 
-目前 bundle：`2026.12.21-r2`、`scope_state=OPEN`、digest `354addad453cd0ea73f140c98f1f4296116b39bd9d2baaa81f1c2c2ef185da06`。不得手改 `AMBP/bundle/`。
+目前 bundle：`2026.12.21-r3`、`scope_state=OPEN`、digest `0432c2dbf1f8e30d9cfcf75d1792d04257a5c2e3fcd40f61dfc861e8fa66cddd`。不得手改 `AMBP/bundle/`。
 
 ## AES DOGFOOD 與雙 LOOP
 
 - **LOOP A**：遊戲生產、真輸入、結果/重試/存檔、觀測證據。
 - **LOOP B**：B2/B3 blocker → checkpoint → RCA → candidate → exact regression → admission → whole-bundle switch → fresh-grant resume → rollback；B0 只修遊戲、B5 只提案不碰 AES。
+- **Iteration 04 的真正 B3 DOGFOOD**：新 Oracle 發現 resume 接受不屬於 switch journal 的 checkpoint；兩個過早修補被 fresh verifier lanes 拒絕並回滾；最終版鎖定 full `checkpoint_digest`/`old_bundle`/`checkpoint_ref`、canonical `checkpoint_id`、負 counter 與安全 `resume_id`，且 rollback 在 pointer mutation 前 fail closed。Fresh verifier `Carver` 判 `VERIFIED_LOCAL`；同 Goal fresh grant resume、canary-fail rollback、被拒候選、experience 與 holdout regression gate 見 [`verification/DOGFOOD-ITER04.md`](verification/DOGFOOD-ITER04.md) 與 `evidence/dogfood/iter04/`。
 - 真 AES v0.5.0/r6 CLI 收據（M1）與原始 logs 在 `C:\Projects\Agent_Workspace\AES_Workspace\cnpgp-dogfood\`；repo 匯出摘要見 [`aes-dogfood/README.md`](aes-dogfood/README.md)。
 - 實際觀察到 AES `plan import-native` 與 `RoundGuard.init` 在同一 state DB 的 goal_bindings seam 有 `GOAL_KEY_CONFLICT`；本輪不改 AES，分 DB workaround 並以 B5 / CR-16 保留 HOLD，詳見 `aes-dogfood/AES-SEAM-FINDING.md`。
-- **沒有觀察到自然的 CNPGP B2/B3 遊戲生產阻斷**，因此 full DOGFOOD 的 `NATURAL_DOGFOOD_NOT_OBSERVED` 保持。故障注入只證控制契約，不算自然 DOGFOOD。
+- 自然 B3 發生於實際 CNPGP hardening 任務（非人工植入）；它證明可重用引擎能力修補與 same-goal 續跑，但不是玩家端 incident。另保留 F04/AES UNKNOWN 作明確故障注入，兩者不混稱。
 
 ## 目錄
 
@@ -148,7 +149,8 @@ dist/                  wheel + plugin ZIP + full source ZIP + hashes
 
 - `host_authenticity_verified=false`；無 protected host attestation、PA-ASES J5、formal verifier、protected CI required check。
 - `LicenseRef-Proprietary-Pending`；不可視為 OSS；公開發布不在本輪授權。
-- 自然 B2/B3 DOGFOOD 未觀察到；holdout 自動排名/F12 未實作完整 runner，維持 NOT_RUN。
+- 自然 B3 DOGFOOD 已在本地結構範圍成立；仍無獨立 unseen-game holdout，G08/GLOBAL 正式 promotion 保持 HOLD。
+- 本地 journal/pointer/checkpoint/bundle 是未簽章 self-digest；可抵抗 stale/偽造 checkpoint、單邊改寫與 partial rollback，但不能抵抗同一 root attacker 同時任意重寫全部狀態；外部 host anchor 仍缺。
 - 視覺/音訊/「好玩」無獨立人評；headless frame sample 只作本地 advisory。
 - 第三方遊戲引擎（Three.js/Blender）與外部 provider 未安裝/未准入；本候選用零依賴 Python + Canvas + Edge CDP。
 - PA-ASES J5、formal provider admission、protected release 仍由原權面決定；本 repo 不放寬任何 HOLD。

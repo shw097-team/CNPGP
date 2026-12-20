@@ -1,0 +1,33 @@
+{
+  "parent_digest": "61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f",
+  "producer_ref": "engine-maker",
+  "patch_ref": "evidence/dogfood/iter04/patch-v2.diff",
+  "changed_paths": [
+    "src/cnpgp/evolution.py",
+    "src/cnpgp/checkpoint.py"
+  ],
+  "new_bundle_digest": "07f520b5794910bee810888b3080bb25bb0c4170c498bbdf9cf0d2fd71ccc9af",
+  "change_authority": "owner-scope:CNPGP-RESUME-BINDING-FIX-STRATEGY2",
+  "oracle_digest": "fa856ed7b7d669dd48719ca12b3112d96ce6f12d26d53ae30a86fb20cb2b059f",
+  "old_fail_ref": "evidence/loops/iter04-rca/old-fail.log",
+  "new_pass_ref": "evidence/loops/iter04-rca/v2-pass.log",
+  "regression_refs": [
+    "evidence/loops/iter04-python-tests-final.log",
+    "evidence/loops/iter04-r1-node-tests.log",
+    "evidence/loops/iter04-r2-node-tests.log",
+    "evidence/browser/browser-report.json"
+  ],
+  "compatibility_refs": [
+    "evidence/browser/browser-report.json"
+  ],
+  "holdout_refs": [],
+  "required_test_ids": [
+    "BROWSER-E2E-15",
+    "PYTEST-46",
+    "R1-NODE-5",
+    "R2-NODE-7",
+    "RESUME-INTEGRITY-V1-2",
+    "RESUME-INTEGRITY-V2-3"
+  ],
+  "rollback_ref": "evidence/dogfood/iter04/rollback-instructions.md"
+}

@@ -1,0 +1,26 @@
+diff --git a/src/cnpgp/evolution.py b/src/cnpgp/evolution.py
+index 830ad27..4e2ea4b 100644
+--- a/src/cnpgp/evolution.py
++++ b/src/cnpgp/evolution.py
+@@ -889,8 +889,19 @@ def resume_from_checkpoint(
+     verify_bundle(root_path, pointer["current"])
+     if pointer["current"] != journal["new_bundle"]:
+         raise CnpgpError("RESUME_POINTER_MISMATCH", "active pointer is not new bundle")
+-    if pointer["current"] != checkpoint["old_bundle"] and journal["state"] != "APPLIED":
+-        raise CnpgpError("RESUME_STATE_INVALID", "unexpected pointer state")
++    # Resume must bind to the exact sealed checkpoint referenced by the applied
++    # switch journal. Goal/counter checks alone would allow a different
++    # checkpoint from the same goal (or another old bundle) to be substituted.
++    if checkpoint["old_bundle"] != journal["old_bundle"]:
++        raise CnpgpError(
++            "RESUME_CHECKPOINT_MISMATCH",
++            "checkpoint old_bundle differs from the applied switch journal",
++        )
++    if checkpoint["checkpoint_id"] != journal["checkpoint_ref"]:
++        raise CnpgpError(
++            "RESUME_CHECKPOINT_MISMATCH",
++            "checkpoint id differs from the applied switch journal",
++        )
+     if canary_result != "pass":
+         raise CnpgpError("RESUME_CANARY_FAILED", "canary must pass before resume")
+     _nonempty_str(fresh_grant_ref, "fresh_grant_ref")

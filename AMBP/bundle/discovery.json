@@ -59,6 +59,16 @@
       "refs": [
         "AES v0.5.0/r6 profile claim_status"
       ]
+    },
+    {
+      "turn": "DOGFOOD-ITER04-B3",
+      "speaker": "Main",
+      "role": "inferred",
+      "text": "真實 B3 DOGFOOD 發現並修補 resume checkpoint/journal 綁定：舊版死碼守衛接受不屬於 journal 的 checkpoint；獨立 verifier 進一步用同 ID 重算 digest、負 strategy counter、resume_id 路徑逃逸否定第一版修補；最終版需綁完整 checkpoint_digest/old_bundle/checkpoint_ref、驗 checkpoint_id 推導與 counter/resume_id 安全，且 GLOBAL admission 需通過 holdout evaluation。",
+      "refs": [
+        "evidence/dogfood/iter04/summary.json",
+        "verification/DOGFOOD-ITER04.md"
+      ]
     }
   ],
   "missing": [],

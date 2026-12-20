@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_ROLLBACK",
+  "effect_id": "505c4a0a12b1216e387f2f319b0e81b7d20e2f4053a6634d4e95f3ff1aaa3f88",
+  "reason": "INDEPENDENT_VERIFIER_REJECTED_INCOMPLETE_CHECKPOINT_BINDING",
+  "old_pointer": "61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f",
+  "new_pointer_before": "37aa068a21aff17b507f2a54accf21620a212d40796582ae39b8b9fcd19d271d",
+  "current_pointer": "61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f",
+  "restored_checkpoint": "CKP-051007a8c42d9508",
+  "restored_save_digest": "cdd0d2e0188507b922de27581b9364e12de4c2bceb387b1f448a8ac749668430",
+  "pointer_writes": 1,
+  "state": "HOLD",
+  "residual_effects": [],
+  "at": "2026-12-20T18:48:41Z",
+  "rollback_digest": "9fe80d351cdb3575db4c6efb6f79496013b9f8b39472311a5e65a8db0f9fa133"
+}

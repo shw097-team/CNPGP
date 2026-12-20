@@ -174,6 +174,9 @@ def verify_checkpoint(path_or_record: str | Path | dict[str, Any], *, require_re
     supplied = record.get("checkpoint_digest")
     if not isinstance(supplied, str) or supplied != object_digest(record, exclude=("checkpoint_digest",)):
         raise CnpgpError("CHECKPOINT_TAMPER", "checkpoint_digest mismatch")
+    expected_id = "CKP-" + object_digest(record, exclude=("checkpoint_digest", "checkpoint_id"))[:16]
+    if record.get("checkpoint_id") != expected_id:
+        raise CnpgpError("CHECKPOINT_ID_MISMATCH", "checkpoint_id does not derive from canonical record")
     # Recompute derived hashes from the stored state.
     normalized = _normalize_state({k: record[k] for k in REQUIRED_CHECKPOINT_KEYS})
     if normalized["game"]["save_digest"] != record["game"].get("save_digest"):

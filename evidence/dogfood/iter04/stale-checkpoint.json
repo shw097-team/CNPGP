@@ -1,0 +1,6 @@
+{
+  "checkpoint_id": "CKP-793d5795c50d6df2",
+  "checkpoint_digest": "480cee6b3b7ea2782b3a6a94379a5876474d054cee2fc44d2e75170b7e451ed7",
+  "checkpoint_path": "evidence/dogfood/iter04/evolution/checkpoints/CKP-793d5795c50d6df2/checkpoint.json",
+  "purpose": "stale checkpoint from another old bundle; resume must reject with RESUME_CHECKPOINT_MISMATCH"
+}

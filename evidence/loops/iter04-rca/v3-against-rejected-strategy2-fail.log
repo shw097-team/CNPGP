@@ -1,0 +1,59 @@
+FF.F                                                                     [100%]
+================================== FAILURES ===================================
+_____ test_rollback_wrong_checkpoint_is_rejected_before_pointer_mutation ______
+
+evolution_setup = {'root': WindowsPath('C:/Projects/Agent_Workspace/CNPGP_Workspace/.tmp/rca-v3/rejected-strategy2/.tmp/evo-c915ef3e17')...cccccccccccccccccccccccccccccc', 'old_bundle': 'a807f2c8fa895ae4c324535f76cd1d2c299578f3ed601c020c507bfe1fe9ba63', ...}
+
+    def test_rollback_wrong_checkpoint_is_rejected_before_pointer_mutation(evolution_setup):
+        s = evolution_setup
+        _activate(s)
+        other_state = make_checkpoint_state(
+            goal_key=s["goal_key"],
+            old_bundle=s["old_bundle"],
+            oracle_digest=s["oracle"],
+        )
+        other_state["plan_revision"] = 4
+        other_state["game"]["save_state"]["score"] = 777
+        other = seal_checkpoint(other_state, s["root"])
+        other_path = s["root"] / "checkpoints" / other["checkpoint_id"] / "checkpoint.json"
+        shutil.copy2(other_path, s["checkpoint_path"])
+    
+        with pytest.raises(CnpgpError) as exc:
+            rollback_switch(s["root"], reason="WRONG_CHECKPOINT_TEST")
+        assert exc.value.code == "ROLLBACK_CHECKPOINT_MISMATCH"
+>       assert load_pointer(s["root"])["current"] == s["new_bundle"]
+E       AssertionError: assert 'a807f2c8fa89...07bfe1fe9ba63' == 'ac5b4a52eacd...2cf8ee7f53738'
+E         
+E         - ac5b4a52eacd948c50093736183610b6cf4d210721e7c69446f2cf8ee7f53738
+E         + a807f2c8fa895ae4c324535f76cd1d2c299578f3ed601c020c507bfe1fe9ba63
+
+tests\test_resume_integrity_v3.py:70: AssertionError
+____ test_rollback_missing_checkpoint_fails_closed_before_pointer_mutation ____
+
+evolution_setup = {'root': WindowsPath('C:/Projects/Agent_Workspace/CNPGP_Workspace/.tmp/rca-v3/rejected-strategy2/.tmp/evo-38b9257ef4')...cccccccccccccccccccccccccccccc', 'old_bundle': 'a807f2c8fa895ae4c324535f76cd1d2c299578f3ed601c020c507bfe1fe9ba63', ...}
+
+    def test_rollback_missing_checkpoint_fails_closed_before_pointer_mutation(evolution_setup):
+        s = evolution_setup
+        _activate(s)
+        s["checkpoint_path"].unlink()
+>       with pytest.raises(CnpgpError) as exc:
+E       Failed: DID NOT RAISE CnpgpError
+
+tests\test_resume_integrity_v3.py:81: Failed
+___________ test_rollback_rejects_journal_without_checkpoint_digest ___________
+
+evolution_setup = {'root': WindowsPath('C:/Projects/Agent_Workspace/CNPGP_Workspace/.tmp/rca-v3/rejected-strategy2/.tmp/evo-10e3673422')...cccccccccccccccccccccccccccccc', 'old_bundle': 'a807f2c8fa895ae4c324535f76cd1d2c299578f3ed601c020c507bfe1fe9ba63', ...}
+
+    def test_rollback_rejects_journal_without_checkpoint_digest(evolution_setup):
+        s = evolution_setup
+        _activate(s)
+        _strip_journal_checkpoint_digest(s["root"])
+>       with pytest.raises(CnpgpError) as exc:
+E       Failed: DID NOT RAISE CnpgpError
+
+tests\test_resume_integrity_v3.py:102: Failed
+=========================== short test summary info ===========================
+FAILED tests/test_resume_integrity_v3.py::test_rollback_wrong_checkpoint_is_rejected_before_pointer_mutation
+FAILED tests/test_resume_integrity_v3.py::test_rollback_missing_checkpoint_fails_closed_before_pointer_mutation
+FAILED tests/test_resume_integrity_v3.py::test_rollback_rejects_journal_without_checkpoint_digest
+

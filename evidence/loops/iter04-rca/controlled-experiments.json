@@ -1,0 +1,23 @@
+{
+  "control": {
+    "exit": 1,
+    "passed": false,
+    "tail": [
+      "FAILED tests/test_resume_integrity.py::test_resume_rejects_other_checkpoint_id_even_with_same_old_bundle"
+    ]
+  },
+  "h1": {
+    "exit": 0,
+    "passed": true,
+    "tail": [
+      "..                                                                       [100%]"
+    ]
+  },
+  "h2": {
+    "exit": 1,
+    "passed": false,
+    "tail": [
+      "FAILED tests/test_resume_integrity.py::test_resume_rejects_other_checkpoint_id_even_with_same_old_bundle"
+    ]
+  }
+}

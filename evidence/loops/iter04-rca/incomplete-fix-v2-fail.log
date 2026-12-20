@@ -1,0 +1,49 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+___________ test_resume_rejects_rehashed_checkpoint_with_reused_id ____________
+
+evolution_setup = {'root': WindowsPath('C:/Projects/Agent_Workspace/CNPGP_Workspace/.tmp/evo-0e39e67465'), 'goal_key': 'aaaaaaaaaaaaaaaa...cccccccccccccccccccccccccccccc', 'old_bundle': 'a807f2c8fa895ae4c324535f76cd1d2c299578f3ed601c020c507bfe1fe9ba63', ...}
+
+    def test_resume_rejects_rehashed_checkpoint_with_reused_id(evolution_setup):
+        """A self-consistent but edited checkpoint cannot retain the journal's ID."""
+        s = evolution_setup
+        _activate(s)
+        forged = json.loads(s["checkpoint_path"].read_text(encoding="utf-8"))
+        forged["game"]["save_state"]["score"] = 9999
+        forged["game"]["save_digest"] = sha256_bytes(canonical_bytes(forged["game"]["save_state"]))
+        forged["checkpoint_digest"] = object_digest(forged, exclude=("checkpoint_digest",))
+        forged_path = s["root"] / "forged-checkpoint.json"
+        forged_path.write_text(json.dumps(forged, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    
+>       with pytest.raises(CnpgpError) as exc:
+E       Failed: DID NOT RAISE CnpgpError
+
+tests\test_resume_integrity_v2.py:47: Failed
+________________ test_resume_rejects_negative_strategy_counter ________________
+
+evolution_setup = {'root': WindowsPath('C:/Projects/Agent_Workspace/CNPGP_Workspace/.tmp/evo-807c4bcd7f'), 'goal_key': 'aaaaaaaaaaaaaaaa...cccccccccccccccccccccccccccccc', 'old_bundle': 'a807f2c8fa895ae4c324535f76cd1d2c299578f3ed601c020c507bfe1fe9ba63', ...}
+
+    def test_resume_rejects_negative_strategy_counter(evolution_setup):
+        s = evolution_setup
+        _activate(s)
+>       with pytest.raises(CnpgpError) as exc:
+E       Failed: DID NOT RAISE CnpgpError
+
+tests\test_resume_integrity_v2.py:55: Failed
+________________ test_resume_id_cannot_escape_resume_directory ________________
+
+evolution_setup = {'root': WindowsPath('C:/Projects/Agent_Workspace/CNPGP_Workspace/.tmp/evo-e6ea6f1b6c'), 'goal_key': 'aaaaaaaaaaaaaaaa...cccccccccccccccccccccccccccccc', 'old_bundle': 'a807f2c8fa895ae4c324535f76cd1d2c299578f3ed601c020c507bfe1fe9ba63', ...}
+
+    def test_resume_id_cannot_escape_resume_directory(evolution_setup):
+        s = evolution_setup
+        _activate(s)
+        escaped = s["root"].parent / "escaped-receipt.json"
+        escaped.unlink(missing_ok=True)
+>       with pytest.raises(CnpgpError) as exc:
+E       Failed: DID NOT RAISE CnpgpError
+
+tests\test_resume_integrity_v2.py:65: Failed
+=========================== short test summary info ===========================
+FAILED tests/test_resume_integrity_v2.py::test_resume_rejects_rehashed_checkpoint_with_reused_id
+FAILED tests/test_resume_integrity_v2.py::test_resume_rejects_negative_strategy_counter
+FAILED tests/test_resume_integrity_v2.py::test_resume_id_cannot_escape_resume_directory

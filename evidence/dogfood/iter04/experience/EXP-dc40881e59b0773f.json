@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_EXPERIENCE",
+  "failure_signature": "61b5d8d7dc74fbed0b3bb94b3ae8961aa5090fe94d08fc88d26d5b464e523452",
+  "title": "Resume binds exact checkpoint digest/id/bundle to the applied switch journal and validates counters/resume paths",
+  "summary": "Resume must compare full checkpoint_digest, old_bundle and checkpoint_ref against the applied switch journal; checkpoint IDs must derive from canonical record; counters non-negative; resume_id is a safe basename.",
+  "version": "0.1.0",
+  "scope_games": [
+    "*"
+  ],
+  "capabilities": [
+    "resume.version_binding"
+  ],
+  "producer_ref": "engine-maker",
+  "minimum_fix_ref": "evidence/dogfood/iter04/patch-v2.diff",
+  "reproduce_ref": "evidence/loops/iter04-rca/old-fail.log",
+  "causal_ref": "evidence/loops/iter04-rca/rca.json",
+  "regression_refs": [
+    "evidence/loops/iter04-python-tests-final.log",
+    "evidence/browser/browser-report.json"
+  ],
+  "negative_refs": [
+    "evidence/loops/iter04-rca/control.log",
+    "evidence/loops/iter04-rca/h2.log",
+    "evidence/loops/iter04-rca/incomplete-fix-v2-fail.log",
+    "evidence/dogfood/iter04/strategy2/resume-stale-denied.json",
+    "evidence/dogfood/iter04/strategy2/rollback-canary-fail.json"
+  ],
+  "contraindications": [
+    "Does not replace admission, pointer CAS, or protected host attestation.",
+    "Strategy1 partial checkpoint_id/old_bundle-only fix was rejected after verifier bypass; do not reuse it.",
+    "Legacy journals without checkpoint_digest must fail closed for resume."
+  ],
+  "status": "REVOKED",
+  "lifecycle": [
+    "OBSERVED",
+    "REPRODUCED",
+    "VERIFIED",
+    "DOCUMENTED",
+    "SKILLIZED",
+    "COMPILED",
+    "ADAPTER",
+    "AUTHORIZED",
+    "REVOKED"
+  ],
+  "transitions": [
+    {
+      "from": "OBSERVED",
+      "to": "REPRODUCED",
+      "actor_ref": "engine-maker",
+      "evidence_ref": "evidence/loops/iter04-rca/rca.json",
+      "at": "2026-12-20T18:53:26Z"
+    },
+    {
+      "from": "REPRODUCED",
+      "to": "VERIFIED",
+      "actor_ref": "engine-maker",
+      "evidence_ref": "evidence/loops/iter04-rca/rca.json",
+      "at": "2026-12-20T18:53:27Z"
+    },
+    {
+      "from": "VERIFIED",
+      "to": "DOCUMENTED",
+      "actor_ref": "engine-maker",
+      "evidence_ref": "evidence/loops/iter04-rca/rca.json",
+      "at": "2026-12-20T18:53:27Z"
+    },
+    {
+      "from": "DOCUMENTED",
+      "to": "SKILLIZED",
+      "actor_ref": "engine-maker",
+      "evidence_ref": "evidence/loops/iter04-rca/rca.json",
+      "at": "2026-12-20T18:53:27Z"
+    },
+    {
+      "from": "SKILLIZED",
+      "to": "COMPILED",
+      "actor_ref": "engine-maker",
+      "evidence_ref": "evidence/loops/iter04-rca/rca.json",
+      "at": "2026-12-20T18:53:27Z"
+    },
+    {
+      "from": "COMPILED",
+      "to": "ADAPTER",
+      "actor_ref": "engine-maker",
+      "evidence_ref": "evidence/loops/iter04-rca/rca.json",
+      "at": "2026-12-20T18:53:27Z"
+    },
+    {
+      "from": "ADAPTER",
+      "to": "AUTHORIZED",
+      "actor_ref": "owner-scope-approver",
+      "evidence_ref": "evidence/loops/iter04-python-tests-final.log",
+      "at": "2026-12-20T18:53:28Z"
+    },
+    {
+      "from": "AUTHORIZED",
+      "to": "REVOKED",
+      "actor_ref": "native-subagent:McClintock",
+      "evidence_ref": "evidence/loops/iter04-rca/v3-against-rejected-strategy2-fail.log",
+      "at": "2026-12-20T19:08:16Z"
+    }
+  ],
+  "revoked": true,
+  "created_at": "2026-12-20T18:53:26Z",
+  "experience_id": "EXP-dc40881e59b0773f",
+  "experience_digest": "85354feb1746231c5efa3db25012feaf75eba6286935c4e69f96f561c0f90812",
+  "authorized_by": "owner-scope-approver",
+  "authorization_evidence_ref": "evidence/loops/iter04-python-tests-final.log"
+}

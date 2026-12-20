@@ -14,7 +14,7 @@
 | G05 sensory/perf | `PARTIAL_LOCAL` | 原創 SVG/Canvas/WebAudio、p95 advisory 18ms、無 overflow；無獨立人評/實聽/目標 GPU 冷啟動記憶體 |
 | G06 player journey | `PASS_LOCAL_BROWSER` | 真 pointer 完成 R1/R2 完整 journey、fail/retry、升級、重載；非人評盲玩 |
 | G07 assurance | `STRUCTURAL_LOCAL_ONLY` | pytest/Node/CDP/manifest/exact-set/tamper negative 全綠；非獨立 protected verifier，formal producer 拒 |
-| G08 evolution | `PARTIAL_LOCAL` / natural `NOT_OBSERVED` | RCA/checkpoint/candidate/admission/switch/rollback/expiry/dedup tests、真 AES effect reconcile、兩遊戲；自然 B2/B3 未觀察、holdout/F12 未完整 |
+| G08 evolution | `PARTIAL_LOCAL_STRONG` | 自然 B3 resume/rollback binding：old fail→RCA→兩個候選被 verifier 拒→fail-closed 修補→rollback→applied→same-goal resume；F12 holdout regression gate 本地結構測試；仍無獨立 unseen-game holdout/正式資格 |
 | G09 supply/release | `LOCAL_PACKAGE_CANDIDATE_ONLY` | wheel/plugin/full ZIP、hash、clean venv/plugin readback、private LKG rollback、secret scan 0；license pending、無 protected CI/公開發布 |
 
 ## 2. F01–F12 Fault Injection / Negative Controls
@@ -32,22 +32,22 @@
 | F09 | `PASS_LOCAL` | manifest raw hash mismatch + tamper tests；browser screenshot SHA bound |
 | F10 | `PASS_LOCAL` | candidate protected holdout/oracle/gate/workflow mutation rejects |
 | F11 | `PASS_LOCAL` | regression test FAIL blocks exact admission；not old natural game defect |
-| F12 | `NOT_RUN` | 無 holdout metric runner/退步注入完整流程；不得宣稱 global promotion |
+| F12 | `PASS_LOCAL_STRUCTURAL` | `evaluate_holdout`：primary 未達 margin、hard metric 退步、leak/contaminated 均拒；GLOBAL admission 強制綁 evaluation；本地 fixture 非獨立資格 |
 
 ## 3. NL01–NL15 Nested Loop
 
 | ID | 狀態 | 證據 / 說明 |
 |---|---|---|
 | NL01 | `PASS_LOCAL_STRUCTURAL` | B0 route cannot trigger engine even with confirmed cause |
-| NL02 | `NOT_OBSERVED` | 自然 B2/B3 未發生；fixture/triage contract 可測，不作完整 DOGFOOD |
+| NL02 | `PASS_LOCAL_NATURAL_B3` | 實際 hardening 任務發現 resume checkpoint/journal membership B3；`DOGFOOD-ITER04.md`、blocker/RCA/controlled experiments |
 | NL03 | `PASS_LOCAL` | checkpoint seal/verify/restore exact save + tamper |
 | NL04 | `PASS_LOCAL` | effect crash before ack → UNKNOWN → reconcile，duplicate pointer writes 0；AES receipt |
 | NL05 | `PASS_LOCAL` | insufficient/ambiguous RCA -> UNVERIFIED/patch_authorized false |
-| NL06 | `PARTIAL_LOCAL` | old-fail/new-pass exact admission required；無自然引擎缺陷前後實跑 |
-| NL07 | `PASS_LOCAL_STRUCTURAL` | regression failure blocks mission-local admission |
+| NL06 | `PASS_LOCAL_NATURAL_B3` | 同 Oracle：v1 old FF→new 2 passed；v2 FFF→3 passed；v3 3 failed→4 passed |
+| NL07 | `PASS_LOCAL` | regression failure blocks admission；H2 只修部分且被拒；v3 回歸包含 R1/R2/Edge |
 | NL08 | `PASS_LOCAL` | protected oracle/holdout mutation rejects + formal attestation denied |
-| NL09 | `PASS_LOCAL` | fresh bundle crash reconcile + fresh grant + same goal + counters monotonic |
-| NL10 | `PARTIAL_LOCAL` | schema mismatch/old grant rejected；rollback 可讀回；不是自動單一交易救援 |
+| NL09 | `PASS_LOCAL_NATURAL_B3` | canary-fail rollback 後第二 admission applied；fresh grant、same goal_key、rounds=2/strategies=2、pointer=`0d2dadf4…` |
+| NL10 | `PASS_LOCAL_STRUCTURAL` | schema/old grant 拒；legacy journal 缺 checkpoint_digest、missing/wrong checkpoint 均 fail closed；rollback 先驗後動 pointer |
 | NL11 | `PASS_LOCAL` | stable signature/dedup ignores new label/goal |
 | NL12 | `PARTIAL_LOCAL` | 兩異質遊戲共享 core digest；無 frozen unseen holdout |
 | NL13 | `PASS_LOCAL` | after_prepared / after_pointer crash boundaries never mix bundle；reconcile from readback |
@@ -67,7 +67,7 @@
 | T07 | `PARTIAL_LOCAL` rejected source preserved; no solver | T27 | `PARTIAL_LOCAL` structural parser denies formal claim |
 | T08 | `PASS_LOCAL_STRUCTURAL` source conflict recorded | T28 | `PASS_LOCAL_STRUCTURAL` raw hash/PASS test |
 | T09 | `PASS_LOCAL` real compiler bundle; duplicate scheduler contract | T29 | `PASS_LOCAL` logs/raw preserved |
-| T10 | `PASS_LOCAL` deterministic asset rebuild | T30 | `NOT_RUN` holdout runner |
+| T10 | `PASS_LOCAL` deterministic asset rebuild | T30 | `PASS_LOCAL_STRUCTURAL` holdout regression reject |
 | T11 | `PASS_LOCAL_LIMITED` seed/bounds; no rig/LOD | T31 | `PARTIAL_LOCAL` private LKG rollback; no provider swap |
 | T12 | `PASS_LOCAL_LIMITED` original license ref/no external | T32 | `PASS_LOCAL` AES EXHAUSTED/BLOCKED_UNKNOWN + cap tests |
 | T13 | `PASS_LOCAL` tamper + atomic repair | T33 | `NOT_RUN` remote branch/PR protections |
@@ -81,15 +81,16 @@
 
 ## 5. 測試實跑
 
-- Python：`41 passed`，log `evidence/loops/iter01-python-tests.log`。
+- Python：`54 passed`，log `evidence/loops/iter04-python-tests-final.log`（iteration 1 的 41-pass 歷史 log 仍保留）。
 - R1 Node：`5 passed`，log `evidence/loops/iter01-r1-node-tests.log`。
 - R2 Node：`7 passed`，log `evidence/loops/iter01-r2-node-tests.log`。
 - Edge CDP：`PASS`，R1 7 shots + R2 8 shots，console errors 0，`evidence/browser/browser-report.json`。
+- Iteration 04 自然 B3 DOGFOOD：`verification/DOGFOOD-ITER04.md`、`evidence/dogfood/iter04/summary.json`；兩個過早策略被 verifier 拒並回滾；strategy2-final 由 fresh verifier `Carver` 判 `VERIFIED_LOCAL`，其後 applied/resumed；local holdout primary 0→1，regression 被拒。
 - AES CLI：M1 activation、grant allow/scope deny、record-result、effect UNKNOWN→reconcile、round cap EXHAUSTED、unknown BLOCKED_UNKNOWN；M1 `ACCEPTED` 是 local structural close，不是獨立 acceptance。原始收據在 `C:/Projects/Agent_Workspace/AES_Workspace/cnpgp-dogfood/run/`。
 
 ## 6. 最終裁決
 
-`ENGINEERING_CANDIDATE_TEST_ENV_ONLY / FULL_NATURAL_DOGFOOD_NOT_OBSERVED / FORMAL_HOLD`
+`ENGINEERING_CANDIDATE_TEST_ENV_ONLY / NATURAL_B3_DOGFOOD_OBSERVED_LOCAL / FORMAL_HOLD`
 
-- 已交付：泛用 engine candidate、8 skills、真 AMBP、兩款可玩原創遊戲、原始測試/截圖/打包/安裝/rollback/AES receipts。
-- 未達成：S5 資格（host/J5/license）、S6 公開發布、自然 B2/B3 修補續跑、完整 F12/holdout、獨立人評/音訊/GPU。不得把本候選陳述成 formal qualification 或 public release。
+- 已交付：泛用 engine candidate、8 skills、真 AMBP r3、兩款可玩原創遊戲、自然 B3 缺陷修補＋被拒候選＋rollback＋同 Goal resume、F12 本地 holdout gate、原始測試/截圖/打包/安裝/rollback/AES receipts。
+- 未達成：S5 資格（host/J5/license）、S6 公開發布、獨立 unseen-game holdout / 正式 GLOBAL promotion、獨立人評/音訊/GPU、可抵抗任意同寫 journal+pointer+checkpoint+bundle 的外部 anchor。不得把本候選陳述成 formal qualification 或 public release。

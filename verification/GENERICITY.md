@@ -2,7 +2,7 @@
 
 ## 判準
 
-1. `src/cnpgp` shared core digest 相同：`5e507504618e3a863dda32a6c1803df06c927254e065d32d40c71328c422e78d`。
+1. `src/cnpgp` shared core digest 相同：`60d069a6c87a43a5c8ff4d59e23f8a04875fa242de608c526a5d023f5c71e1c7`。
 2. 兩遊戲使用不同 genre、不同 runtime 呈現、不同玩家輸入與不同存檔 schema：
 
 | 項目 | R1 光譜港 | R2 霓虹戰術：電路前哨 |

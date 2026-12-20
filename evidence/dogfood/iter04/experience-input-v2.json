@@ -1,0 +1,32 @@
+{
+  "failure_signature": "61b5d8d7dc74fbed0b3bb94b3ae8961aa5090fe94d08fc88d26d5b464e523452",
+  "title": "Resume binds exact checkpoint digest/id/bundle to the applied switch journal and validates counters/resume paths",
+  "summary": "Resume must compare full checkpoint_digest, old_bundle and checkpoint_ref against the applied switch journal; checkpoint IDs must derive from canonical record; counters non-negative; resume_id is a safe basename.",
+  "version": "0.1.0",
+  "scope_games": [
+    "*"
+  ],
+  "capabilities": [
+    "resume.version_binding"
+  ],
+  "producer_ref": "engine-maker",
+  "minimum_fix_ref": "evidence/dogfood/iter04/patch-v2.diff",
+  "reproduce_ref": "evidence/loops/iter04-rca/old-fail.log",
+  "causal_ref": "evidence/loops/iter04-rca/rca.json",
+  "regression_refs": [
+    "evidence/loops/iter04-python-tests-final.log",
+    "evidence/browser/browser-report.json"
+  ],
+  "negative_refs": [
+    "evidence/loops/iter04-rca/control.log",
+    "evidence/loops/iter04-rca/h2.log",
+    "evidence/loops/iter04-rca/incomplete-fix-v2-fail.log",
+    "evidence/dogfood/iter04/strategy2/resume-stale-denied.json",
+    "evidence/dogfood/iter04/strategy2/rollback-canary-fail.json"
+  ],
+  "contraindications": [
+    "Does not replace admission, pointer CAS, or protected host attestation.",
+    "Strategy1 partial checkpoint_id/old_bundle-only fix was rejected after verifier bypass; do not reuse it.",
+    "Legacy journals without checkpoint_digest must fail closed for resume."
+  ]
+}

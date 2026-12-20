@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_BROWSER_E2E_REPORT",
-  "started_at": "2026-12-20T18:00:51.519Z",
+  "started_at": "2026-12-20T19:06:08.390Z",
   "status": "PASS",
   "evidence_scope": "TEST_ENV_ONLY_LOCAL_EDGE_CDP",
   "viewport": {
@@ -35,44 +35,44 @@
         {
           "name": "r1-01-menu.png",
           "path": "screenshots/r1-01-menu.png",
-          "bytes": 952132,
-          "sha256": "05b8f081df00d62a1c177f2db8f86e6e7e4339ffd1e36d178a3585bea4027ed9"
+          "bytes": 952891,
+          "sha256": "c6ff619bfff33f39204a3c25bf19078fb042430e89ca765958067b389cca9a65"
         },
         {
           "name": "r1-02-level1.png",
           "path": "screenshots/r1-02-level1.png",
-          "bytes": 986808,
-          "sha256": "7cff0caedd788f7b4bc401955a2cfe304c3164735de1955b64c7b641ff1eacae"
+          "bytes": 986743,
+          "sha256": "305830b13f96152ac69f88a87816ebfdebcf94aa5aee35776868732b40fc6209"
         },
         {
           "name": "r1-04-win.png",
           "path": "screenshots/r1-04-win.png",
-          "bytes": 318986,
-          "sha256": "c67da6555155fd4de6afa36ccf2d1f55479a309d031457b6358caa19c4a29ee7"
+          "bytes": 318708,
+          "sha256": "d9fa82aebe56d3404f62a2ae59dc1ddff84bb70871c6a2607f2ba888aaf65964"
         },
         {
           "name": "r1-03-level3.png",
           "path": "screenshots/r1-03-level3.png",
-          "bytes": 979774,
-          "sha256": "5387a3ef71ec298bcd5ac86a96cdb0970cb7296ac63767a6dc011cba6102e942"
+          "bytes": 979866,
+          "sha256": "3a16cdb1a3372084afcc4ca17c511bff4003d3568d371333eed973df0277ad0a"
         },
         {
           "name": "r1-05-campaign-complete.png",
           "path": "screenshots/r1-05-campaign-complete.png",
-          "bytes": 940415,
-          "sha256": "dcd0c11be26685b5bc81affb810723e513dc09e1bb7fe2c63d8d2214a25f5d6c"
+          "bytes": 939886,
+          "sha256": "07834508eb9ee6c77d76fac35422e12a077e17f6cdcd75cf7ed383fb3da25ab4"
         },
         {
           "name": "r1-06-fail.png",
           "path": "screenshots/r1-06-fail.png",
-          "bytes": 301216,
-          "sha256": "7fce72230679bb8e745e8936c651d0f60fbeee2e9f6077383ab5a1305a4ef192"
+          "bytes": 301725,
+          "sha256": "adc9291923ede93a6df95e94c31231f51b9a999d5a1a7101d47815aa552bac8a"
         },
         {
           "name": "r1-07-mobile-menu.png",
           "path": "screenshots/r1-07-mobile-menu.png",
-          "bytes": 290568,
-          "sha256": "5df7fd9acc6cb6c7d7550f113b2015bdcd3828a3acd9f8c69ff73143da394cf7"
+          "bytes": 290777,
+          "sha256": "a506ae6111bf441f527f13f7701133615dde7190b4c5d48952f82a01384d2f66"
         }
       ],
       "metrics": {
@@ -93,7 +93,7 @@
           "frames": 75,
           "p50": 17.9,
           "p95": 18,
-          "max": 18.1
+          "max": 18.5
         },
         "mobile": {
           "viewport": {
@@ -123,50 +123,50 @@
         {
           "name": "r2-01-menu.png",
           "path": "screenshots/r2-01-menu.png",
-          "bytes": 676537,
-          "sha256": "78e5c7ad5e5108d173aa73a5cec25a733bdeca804303d2b9156a0ae92a0aa9ac"
+          "bytes": 676341,
+          "sha256": "f421aeb3203d73e3190a3198a766fe8927f14ecee50d5176e13c664f7e75b589"
         },
         {
           "name": "r2-02-sector1.png",
           "path": "screenshots/r2-02-sector1.png",
-          "bytes": 647145,
-          "sha256": "6bfca4806d6cb6f40ff230d4deaf03df499bc9a0a60f0a3193f37771bc17da9a"
+          "bytes": 647268,
+          "sha256": "ca24cdf6e5222ecceca1da3d1ed5cc7694e8157e9729ee829efabf53bf9a0582"
         },
         {
           "name": "r2-03-playback.png",
           "path": "screenshots/r2-03-playback.png",
-          "bytes": 660628,
-          "sha256": "2512444477dcb50a11ec04cab021da85f84be38eaa7df2abc438e1941ea2e7f6"
+          "bytes": 660760,
+          "sha256": "8125605f7b7a8a078fed49777299eb42869c0ef502b0f1fe677765695b681ad7"
         },
         {
           "name": "r2-04-debrief.png",
           "path": "screenshots/r2-04-debrief.png",
-          "bytes": 301135,
-          "sha256": "18aeace46fecf02c3f65feab0bfd9f226eb5195d80e0fbdf2246865783530fbb"
+          "bytes": 301260,
+          "sha256": "a7507b6908f8267b3031b57546a5731f19b2bd51656b592c2c39525afb836e95"
         },
         {
           "name": "r2-05-sector2-debrief.png",
           "path": "screenshots/r2-05-sector2-debrief.png",
-          "bytes": 303051,
-          "sha256": "af04c39751c4999ca9e13cb5a6a98867e595926a725855bacb4c7d21b85c3221"
+          "bytes": 303053,
+          "sha256": "13fff263629f053d84c32ed909bb49092c48395c51c6900df4c188e8b72946b9"
         },
         {
           "name": "r2-06-campaign-complete.png",
           "path": "screenshots/r2-06-campaign-complete.png",
-          "bytes": 291522,
-          "sha256": "2f0ef5ed01e7cbd4cd5435a8177442fd99f183729c3f17bf64aeec91306e0afd"
+          "bytes": 291447,
+          "sha256": "a806a608213ec0e9aa5224d52fce82f46ead951519d7462ac295069e29f72538"
         },
         {
           "name": "r2-07-menu-complete.png",
           "path": "screenshots/r2-07-menu-complete.png",
-          "bytes": 676787,
-          "sha256": "771bcebc547e113ee3b39e8aa2a86bed018b00bc9a87d6af958c8aa248fbe73a"
+          "bytes": 676895,
+          "sha256": "bca2a750e82997c81fa23c564b79fa851ebf722e22df9f2a42c180946cc5ab6d"
         },
         {
           "name": "r2-08-mobile-menu.png",
           "path": "screenshots/r2-08-mobile-menu.png",
-          "bytes": 215636,
-          "sha256": "d95454ca0517bf82d7b7944273478c3548a4b38f11318c4a83acab82fdfe17d3"
+          "bytes": 215609,
+          "sha256": "804772e542ee33733d86c171ada6b11232e3dcdf5eb2a0c4964fe03ef3a10541"
         }
       ],
       "metrics": {
@@ -186,8 +186,8 @@
         "frameSample": {
           "frames": 75,
           "p50": 17.9,
-          "p95": 18.1,
-          "max": 18.5
+          "p95": 18,
+          "max": 18.1
         },
         "mobile": {
           "viewport": {
@@ -237,7 +237,7 @@
         "frames": 75,
         "p50": 17.9,
         "p95": 18,
-        "max": 18.1
+        "max": 18.5
       }
     },
     "neon-tactics": {
@@ -270,12 +270,12 @@
       "frameSample": {
         "frames": 75,
         "p50": 17.9,
-        "p95": 18.1,
-        "max": 18.5
+        "p95": 18,
+        "max": 18.1
       }
     }
   },
   "browser": "Edg/159.0.4402.72",
   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
-  "ended_at": "2026-12-20T18:01:32.706Z"
+  "ended_at": "2026-12-20T19:06:49.866Z"
 }

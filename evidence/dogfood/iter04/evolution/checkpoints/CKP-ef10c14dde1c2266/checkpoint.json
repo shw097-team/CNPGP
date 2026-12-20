@@ -1,0 +1,77 @@
+{
+  "goal_key": "0f2f85b7bee9e00108c817165cc0e1eedef5ae9cd0540f852193f14775dcff7e",
+  "game_goal_id": "cnpgp/resume-binding-dogfood",
+  "plan_ref": "plans/plan-0003.json",
+  "plan_revision": 3,
+  "game": {
+    "head": "aedb14cecd056fa46470e62f586f3d693567e091",
+    "tree": "1db327b7f92228eb65dadadb8edceda20e88134e",
+    "save_state": {
+      "checkpoint_case": "resume-binding-v3-final",
+      "oracle_revision": 3,
+      "baseline_commit": "aedb14cecd056fa46470e62f586f3d693567e091",
+      "pending": [
+        "STRATEGY2-FINAL-ROLLOUT",
+        "RESUME-VALIDATION"
+      ]
+    },
+    "dirty_manifest": [],
+    "save_digest": "e14acd25c3831c21697e34e3038e65f69ca6d2fc773b1664051596d6a0c23fc0",
+    "dirty_manifest_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "old_bundle": "61df31f6d3c2546627ff6b739a518eb4689515a9a0e0e387e78de95d911a104f",
+  "provider_lock_digest": "094375e2b9b363d209fdbb58e99fdc076c339e9a12ae50e5e125bbd2f5cf96e3",
+  "generator": {
+    "seeds": [
+      9104,
+      9202,
+      9303
+    ],
+    "cache_digest": "38f9a15194162c2b4b180157e34152d2802c24c4d4976a3ee5e1bd968b3e37e2"
+  },
+  "oracle_digest": "230c9767c7eca27f0c42740e8cc1d9f7a4ce3daf1adceb7ad2baab3bb0d96a3b",
+  "testset_digest": "61b2596edb791cec5d15840d5cc534198f97b757332cf622df37026341861d4d",
+  "tasks": {
+    "completed": [
+      "T01-RESEARCH",
+      "T02-AMBP",
+      "T03-ENGINE",
+      "T07-R1",
+      "T08-R2",
+      "T10-BROWSER",
+      "T11-STRATEGY1-REJECTED",
+      "T11-STRATEGY2A-REJECTED"
+    ],
+    "pending": [
+      "T11-STRATEGY2-FINAL",
+      "T11-FULL-REGRESSION"
+    ]
+  },
+  "aes_refs": {
+    "goal_id": "goal-cnpgp-generic-dogfood",
+    "plan_revision": 1,
+    "grant_ref": "grant-dogfood-iter04-pre",
+    "lease_ref": "lease-main-iter04",
+    "effect_refs": [
+      "rollback-verifier-reject",
+      "rollback-verifier2-reject"
+    ]
+  },
+  "rounds_used": 2,
+  "strategies_used": {
+    "resume-binding-root": 2
+  },
+  "budget": {
+    "remaining_wall_seconds": 1500,
+    "remaining_cost": 1
+  },
+  "unknown_count": 0,
+  "evidence_manifest_digest": "870ae64bf2d069f170570c56b1ffb7b290eca7363d2a84c824a806639b3c6320",
+  "migration_policy": "CNPGP-SCHEMA-v1",
+  "schema_version": 1,
+  "kind": "CNPGP_CHECKPOINT",
+  "created_at": "2026-12-20T19:07:13Z",
+  "producer_ref": "main",
+  "checkpoint_id": "CKP-ef10c14dde1c2266",
+  "checkpoint_digest": "87df3cb559be80131a237abdc1ef4812560db2cb28a57ad82b7534f2e4f110e3"
+}

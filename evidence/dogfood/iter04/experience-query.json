@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "query": {
+    "game": "spectrum-harbor",
+    "capability": "resume.version_binding",
+    "version": "0.1.0"
+  },
+  "hits": [
+    {
+      "experience_id": "EXP-5c6c850422a17dc1",
+      "failure_signature": "61b5d8d7dc74fbed0b3bb94b3ae8961aa5090fe94d08fc88d26d5b464e523452",
+      "title": "Resume binds exact checkpoint identity and old bundle to the applied switch journal",
+      "summary": "A validated-looking checkpoint from the same goal must still be rejected unless its old_bundle and checkpoint_id match the applied switch journal.",
+      "version": "0.1.0",
+      "minimum_fix_ref": "evidence/dogfood/iter04/patch.diff",
+      "contraindications": [
+        "Does not replace admission verification or pointer CAS checks.",
+        "Not a formal qualification or host attestation."
+      ],
+      "status": "AUTHORIZED"
+    }
+  ],
+  "excluded": 0,
+  "limitations": [
+    "Only AUTHORIZED/PINNED, non-revoked, scope/version-matching experiences are returned."
+  ]
+}
