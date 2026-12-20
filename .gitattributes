@@ -1,0 +1,2 @@
+# Preserve byte-identical LF content so manifest SHA-256 values verify on every host.
+* -text
