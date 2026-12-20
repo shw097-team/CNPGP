@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_RAW",
+  "step": "28-drill-round-status",
+  "at": "2026-12-20T18:24:52Z",
+  "argv": [
+    "python",
+    "-B",
+    "-m",
+    "aes",
+    "round",
+    "status",
+    "--state",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\drill-state.db",
+    "--mission",
+    "CNPGP-AES-ROUND-DRILL"
+  ],
+  "cwd_rel": "AES_Workspace/AES",
+  "expected_exit": 0,
+  "exit": 0,
+  "elapsed_seconds": 0.221,
+  "stdout": "{\n  \"ok\": true,\n  \"mission\": {\n    \"mission_id\": \"CNPGP-AES-ROUND-DRILL\",\n    \"binding\": \"cnpgp-round-drill-binding\",\n    \"deadline\": 1797794689.211196,\n    \"max_rounds\": 3,\n    \"rounds_used\": 3,\n    \"state\": \"EXHAUSTED\",\n    \"candidate\": \"drill-candidate-r3\",\n    \"updated_at\": \"2026-12-20T18:24:51Z\",\n    \"goal_key\": \"757a63f8d79d322800b3301cd455b0a970c625501b76684bf55d8be8f4751b85\"\n  },\n  \"rounds\": [\n    {\n      \"round_no\": 1,\n      \"state\": \"FAILED\",\n      \"started_at\": \"2026-12-20T18:24:49Z\",\n      \"finished_at\": \"2026-12-20T18:24:50Z\",\n      \"candidate\": \"drill-candidate-r1\",\n      \"outcome\": \"FAILED\",\n      \"acceptance_digest\": null,\n      \"evidence_ref\": null\n    },\n    {\n      \"round_no\": 2,\n      \"state\": \"FAILED\",\n      \"started_at\": \"2026-12-20T18:24:50Z\",\n      \"finished_at\": \"2026-12-20T18:24:50Z\",\n      \"candidate\": \"drill-candidate-r2\",\n      \"outcome\": \"FAILED\",\n      \"acceptance_digest\": null,\n      \"evidence_ref\": null\n    },\n    {\n      \"round_no\": 3,\n      \"state\": \"FAILED\",\n      \"started_at\": \"2026-12-20T18:24:50Z\",\n      \"finished_at\": \"2026-12-20T18:24:51Z\",\n      \"candidate\": \"drill-candidate-r3\",\n      \"outcome\": \"FAILED\",\n      \"acceptance_digest\": null,\n      \"evidence_ref\": null\n    }\n  ],\n  \"strategies\": [\n    {\n      \"root_cause\": \"rca-drill-root\",\n      \"strategy\": \"s1\",\n      \"round_no\": null,\n      \"recorded_at\": \"2026-12-20T18:24:51Z\"\n    },\n    {\n      \"root_cause\": \"rca-drill-root\",\n      \"strategy\": \"s2\",\n      \"round_no\": null,\n      \"recorded_at\": \"2026-12-20T18:24:51Z\"\n    }\n  ],\n  \"effects\": [],\n  \"activations\": [\n    {\n      \"mission_id\": \"CNPGP-AES-ROUND-DRILL\",\n      \"activation_id\": \"act-8e44aa8e72bedd42\",\n      \"receipt_digest\": \"e0e47fa7fda4e27310bbc6728e6e1418a070805f91c13d317262cee465a828f4\",\n      \"mode\": \"M0\",\n      \"goal_digest\": null,\n      \"plan_digest\": null,\n      \"lane_matrix_digest\": null,\n      \"created_at\": \"2026-12-20T18:24:49Z\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "parsed": {
+    "ok": true,
+    "mission": {
+      "mission_id": "CNPGP-AES-ROUND-DRILL",
+      "binding": "cnpgp-round-drill-binding",
+      "deadline": 1797794689.211196,
+      "max_rounds": 3,
+      "rounds_used": 3,
+      "state": "EXHAUSTED",
+      "candidate": "drill-candidate-r3",
+      "updated_at": "2026-12-20T18:24:51Z",
+      "goal_key": "757a63f8d79d322800b3301cd455b0a970c625501b76684bf55d8be8f4751b85"
+    },
+    "rounds": [
+      {
+        "round_no": 1,
+        "state": "FAILED",
+        "started_at": "2026-12-20T18:24:49Z",
+        "finished_at": "2026-12-20T18:24:50Z",
+        "candidate": "drill-candidate-r1",
+        "outcome": "FAILED",
+        "acceptance_digest": null,
+        "evidence_ref": null
+      },
+      {
+        "round_no": 2,
+        "state": "FAILED",
+        "started_at": "2026-12-20T18:24:50Z",
+        "finished_at": "2026-12-20T18:24:50Z",
+        "candidate": "drill-candidate-r2",
+        "outcome": "FAILED",
+        "acceptance_digest": null,
+        "evidence_ref": null
+      },
+      {
+        "round_no": 3,
+        "state": "FAILED",
+        "started_at": "2026-12-20T18:24:50Z",
+        "finished_at": "2026-12-20T18:24:51Z",
+        "candidate": "drill-candidate-r3",
+        "outcome": "FAILED",
+        "acceptance_digest": null,
+        "evidence_ref": null
+      }
+    ],
+    "strategies": [
+      {
+        "root_cause": "rca-drill-root",
+        "strategy": "s1",
+        "round_no": null,
+        "recorded_at": "2026-12-20T18:24:51Z"
+      },
+      {
+        "root_cause": "rca-drill-root",
+        "strategy": "s2",
+        "round_no": null,
+        "recorded_at": "2026-12-20T18:24:51Z"
+      }
+    ],
+    "effects": [],
+    "activations": [
+      {
+        "mission_id": "CNPGP-AES-ROUND-DRILL",
+        "activation_id": "act-8e44aa8e72bedd42",
+        "receipt_digest": "e0e47fa7fda4e27310bbc6728e6e1418a070805f91c13d317262cee465a828f4",
+        "mode": "M0",
+        "goal_digest": null,
+        "plan_digest": null,
+        "lane_matrix_digest": null,
+        "created_at": "2026-12-20T18:24:49Z"
+      }
+    ]
+  },
+  "secrets_in_argv": false
+}

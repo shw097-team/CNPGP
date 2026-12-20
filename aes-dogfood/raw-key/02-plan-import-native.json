@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_RAW",
+  "step": "02-plan-import-native",
+  "at": "2026-12-20T18:24:44Z",
+  "argv": [
+    "python",
+    "-B",
+    "-m",
+    "aes",
+    "plan",
+    "import-native",
+    "--state",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\state.db",
+    "--mission",
+    "CNPGP-AES-DOGFOOD",
+    "--goal-card",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\inputs\\goal-card.json",
+    "--plan",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\inputs\\plan.json",
+    "--out",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\import.json"
+  ],
+  "cwd_rel": "AES_Workspace/AES",
+  "expected_exit": 0,
+  "exit": 0,
+  "elapsed_seconds": 0.424,
+  "stdout": "{\n  \"ok\": true,\n  \"goal_binding\": {\n    \"ok\": true,\n    \"schema_version\": 1,\n    \"kind\": \"GOAL_BINDING\",\n    \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n    \"goal_key\": \"7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc\",\n    \"goal_id\": \"goal-cnpgp-generic-dogfood\",\n    \"goal_digest\": \"7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc\",\n    \"objective_digest\": \"0b6efdbae8c94e5ade7b3eff2e398830d9f40536333fb776a6f1c1071d090ef8\",\n    \"native_goal_ref\": null,\n    \"source\": \"PORTABLE_GOAL\",\n    \"bound_at\": \"2026-12-20T18:24:44Z\",\n    \"host_receipt_id\": null,\n    \"host_authenticity_verified\": false,\n    \"digest\": \"336c7832dcbaaa98d78c58544d402c26d098b0ddbb0bab2098d3ebbe12ca5d96\",\n    \"reused\": false\n  },\n  \"plan_revision\": {\n    \"schema_version\": 1,\n    \"kind\": \"PLAN_REVISION\",\n    \"plan_id\": \"plan-cnpgp-generic-dogfood-r1\",\n    \"revision\": 1,\n    \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n    \"base_digest\": \"0000000000000000000000000000000000000000000000000000000000000000\",\n    \"goal_id\": \"goal-cnpgp-generic-dogfood\",\n    \"status\": \"ACTIVE\",\n    \"tasks\": [\n      {\n        \"task_id\": \"T01\",\n        \"depends_on\": [],\n        \"lane_id\": \"lane-main\",\n        \"write_scope\": [\n          \"evidence/cnpgp/engine\"\n        ],\n        \"expected\": \"Generic CNPGP candidate evidence package: AMBP, engine tests, two-game tests, real browser E2E\",\n        \"input_digest\": \"623ce29b52b535f481de9a984747cd1acb73b90ae9525d798682a8779aaffbb2\",\n        \"acceptance_ref\": \"CNPGP-AC-03\",\n        \"rollback_ref\": \"evidence/delivery/restore-instructions.md\"\n      }\n    ],\n    \"change_reason\": \"M1 thin local evidence plan for generic CNPGP candidate; no host-attested parallel delegation claimed\",\n    \"actor\": \"main\",\n    \"created_at\": \"2026-12-20T18:24:44Z\",\n    \"digest\": \"58d038e66a84461537e695edb650e95cad5ddfb9d013bc57ab9f5e68d03ea938\"\n  },\n  \"reused\": false\n}\n",
+  "stderr": "",
+  "parsed": {
+    "ok": true,
+    "goal_binding": {
+      "ok": true,
+      "schema_version": 1,
+      "kind": "GOAL_BINDING",
+      "mission_id": "CNPGP-AES-DOGFOOD",
+      "goal_key": "7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc",
+      "goal_id": "goal-cnpgp-generic-dogfood",
+      "goal_digest": "7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc",
+      "objective_digest": "0b6efdbae8c94e5ade7b3eff2e398830d9f40536333fb776a6f1c1071d090ef8",
+      "native_goal_ref": null,
+      "source": "PORTABLE_GOAL",
+      "bound_at": "2026-12-20T18:24:44Z",
+      "host_receipt_id": null,
+      "host_authenticity_verified": false,
+      "digest": "336c7832dcbaaa98d78c58544d402c26d098b0ddbb0bab2098d3ebbe12ca5d96",
+      "reused": false
+    },
+    "plan_revision": {
+      "schema_version": 1,
+      "kind": "PLAN_REVISION",
+      "plan_id": "plan-cnpgp-generic-dogfood-r1",
+      "revision": 1,
+      "mission_id": "CNPGP-AES-DOGFOOD",
+      "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "goal_id": "goal-cnpgp-generic-dogfood",
+      "status": "ACTIVE",
+      "tasks": [
+        {
+          "task_id": "T01",
+          "depends_on": [],
+          "lane_id": "lane-main",
+          "write_scope": [
+            "evidence/cnpgp/engine"
+          ],
+          "expected": "Generic CNPGP candidate evidence package: AMBP, engine tests, two-game tests, real browser E2E",
+          "input_digest": "623ce29b52b535f481de9a984747cd1acb73b90ae9525d798682a8779aaffbb2",
+          "acceptance_ref": "CNPGP-AC-03",
+          "rollback_ref": "evidence/delivery/restore-instructions.md"
+        }
+      ],
+      "change_reason": "M1 thin local evidence plan for generic CNPGP candidate; no host-attested parallel delegation claimed",
+      "actor": "main",
+      "created_at": "2026-12-20T18:24:44Z",
+      "digest": "58d038e66a84461537e695edb650e95cad5ddfb9d013bc57ab9f5e68d03ea938"
+    },
+    "reused": false
+  },
+  "secrets_in_argv": false
+}

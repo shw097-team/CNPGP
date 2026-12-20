@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_RAW",
+  "step": "01-aes-doctor-ckrs",
+  "at": "2026-12-20T18:24:43Z",
+  "argv": [
+    "python",
+    "-B",
+    "-m",
+    "aes",
+    "doctor",
+    "--ckrs-root",
+    "C:\\Users\\user\\.codex\\plugins\\cache\\ckrs-local\\ckrs\\0.5.0"
+  ],
+  "cwd_rel": "AES_Workspace/AES",
+  "expected_exit": 0,
+  "exit": 0,
+  "elapsed_seconds": 0.487,
+  "stdout": "{\n  \"ok\": true,\n  \"checks\": {\n    \"profile\": {\n      \"ok\": true,\n      \"profile\": \"aes-joint\",\n      \"version\": \"0.5.0\"\n    },\n    \"ambp_bundle\": {\n      \"ok\": true,\n      \"bundle_digest\": \"016fd307d4ebb302077d9fde4861b75dc77d8d7e137cc6341ac9f93e6dee179b\",\n      \"revision\": \"2026.12.20-r6\",\n      \"files_verified\": 6\n    },\n    \"ckrs_live_binding\": {\n      \"ok\": true,\n      \"status\": \"VERIFIED_READBACK\",\n      \"obs_version\": \"0.5.0\",\n      \"obs_plugin_tree_sha256\": \"6fbabda2abf9252a32d7660966f5b33d1d688dfbab92f238068c3cab8e7ce82f\",\n      \"expected_version\": \"0.5.0\",\n      \"expected_plugin_tree_sha256\": \"6fbabda2abf9252a32d7660966f5b33d1d688dfbab92f238068c3cab8e7ce82f\",\n      \"runtime_dependency_on_pa_ases\": false,\n      \"basis\": \"CLI_VERSION_AND_TREE_READBACK_NOT_ATTESTATION\"\n    },\n    \"version\": {\n      \"ok\": true,\n      \"version\": \"0.5.0\",\n      \"ambp_revision\": \"2026.12.20-r6\"\n    }\n  },\n  \"limitations\": [\n    \"doctor is read-only and structural; no host attestation or formal qualification\"\n  ]\n}\n",
+  "stderr": "",
+  "parsed": {
+    "ok": true,
+    "checks": {
+      "profile": {
+        "ok": true,
+        "profile": "aes-joint",
+        "version": "0.5.0"
+      },
+      "ambp_bundle": {
+        "ok": true,
+        "bundle_digest": "016fd307d4ebb302077d9fde4861b75dc77d8d7e137cc6341ac9f93e6dee179b",
+        "revision": "2026.12.20-r6",
+        "files_verified": 6
+      },
+      "ckrs_live_binding": {
+        "ok": true,
+        "status": "VERIFIED_READBACK",
+        "obs_version": "0.5.0",
+        "obs_plugin_tree_sha256": "6fbabda2abf9252a32d7660966f5b33d1d688dfbab92f238068c3cab8e7ce82f",
+        "expected_version": "0.5.0",
+        "expected_plugin_tree_sha256": "6fbabda2abf9252a32d7660966f5b33d1d688dfbab92f238068c3cab8e7ce82f",
+        "runtime_dependency_on_pa_ases": false,
+        "basis": "CLI_VERSION_AND_TREE_READBACK_NOT_ATTESTATION"
+      },
+      "version": {
+        "ok": true,
+        "version": "0.5.0",
+        "ambp_revision": "2026.12.20-r6"
+      }
+    },
+    "limitations": [
+      "doctor is read-only and structural; no host attestation or formal qualification"
+    ]
+  },
+  "secrets_in_argv": false
+}

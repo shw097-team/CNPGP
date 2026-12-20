@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_RAW",
+  "step": "14-effect-retry-denied",
+  "at": "2026-12-20T18:24:48Z",
+  "argv": [
+    "python",
+    "-B",
+    "-m",
+    "aes",
+    "effect",
+    "begin",
+    "--state",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\round-state.db",
+    "--mission",
+    "CNPGP-AES-DOGFOOD",
+    "--effect-id",
+    "effect-cnpgp-switch-fixture-001",
+    "--attempt-id",
+    "attempt-2"
+  ],
+  "cwd_rel": "AES_Workspace/AES",
+  "expected_exit": 2,
+  "exit": 2,
+  "elapsed_seconds": 0.223,
+  "stdout": "{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"UNKNOWN_BLOCKS_RECONCILE\",\n    \"message\": \"effect 為 UNKNOWN，先 reconcile 不得重送\"\n  }\n}\n",
+  "stderr": "",
+  "parsed": {
+    "ok": false,
+    "error": {
+      "code": "UNKNOWN_BLOCKS_RECONCILE",
+      "message": "effect 為 UNKNOWN，先 reconcile 不得重送"
+    }
+  },
+  "secrets_in_argv": false
+}

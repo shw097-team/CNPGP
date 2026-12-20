@@ -5,3 +5,4 @@
 3. AES local round ACCEPTED 只是 structural control close，不是獨立 protected acceptance。
 4. AES effect UNKNOWN drill 是 local fault fixture，不是自然遊戲生產 incident。
 5. 無 protected host attestation/J5/formal provider lock/public release。
+6. 本目錄 `EXPORT-MANIFEST.json` 鎖定 26 個匯出檔案的 SHA-256；AES 原始 manifest 另存 `manifest.json`。

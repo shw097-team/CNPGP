@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_RAW",
+  "step": "04-bind-ckrs-v050",
+  "at": "2026-12-20T18:24:45Z",
+  "argv": [
+    "python",
+    "-B",
+    "-m",
+    "aes",
+    "bind-ckrs-v050",
+    "--run-dir",
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\research\\cnpgp-e2e",
+    "--mission-id",
+    "CNPGP-AES-DOGFOOD",
+    "--goal-digest",
+    "7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc",
+    "--plan-digest",
+    "58d038e66a84461537e695edb650e95cad5ddfb9d013bc57ab9f5e68d03ea938",
+    "--out",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\ckrs-binding.json"
+  ],
+  "cwd_rel": "AES_Workspace/AES",
+  "expected_exit": 0,
+  "exit": 0,
+  "elapsed_seconds": 0.284,
+  "stdout": "{\n  \"schema_version\": 1,\n  \"kind\": \"AES_CKRS_V050_BINDING_RECEIPT\",\n  \"created_at\": \"2026-12-20T18:24:45Z\",\n  \"ok\": true,\n  \"contract_family\": \"ckrs-v0.5.0\",\n  \"plugin_binding\": {\n    \"id\": \"ckrs\",\n    \"version\": \"0.5.0\",\n    \"plugin_tree_sha256\": \"6fbabda2abf9252a32d7660966f5b33d1d688dfbab92f238068c3cab8e7ce82f\",\n    \"identity_basis\": \"AES_PROFILE_AND_V050_CONTRACT_SHAPE_NOT_RUN_ATTESTATION\"\n  },\n  \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n  \"parent\": {\n    \"goal_digest\": \"7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc\",\n    \"plan_digest\": \"58d038e66a84461537e695edb650e95cad5ddfb9d013bc57ab9f5e68d03ea938\"\n  },\n  \"child_ckrs_run\": {\n    \"run_ref\": \"cnpgp-e2e\",\n    \"brief_sha256\": \"3d2d83e0b8a3e6acf1de9c81aba4948770668e014f8f870a42335629f8bfed65\",\n    \"jit_state_sha256\": \"63b74a90f74f4f666e6362e2ac734e6aa4693b9697323756f7a7c7d21d2f1f1b\",\n    \"report_audit_sha256\": \"6d3b85afcd5139eaea4ef7bde8ea6a6be19bee5d7c48cd230da9151103be5f76\",\n    \"query_summary_sha256\": \"e1b0ff7b782857b1b9c455e0d008fece7471b26752f6ce1e053cbdcf65946113\",\n    \"delivery_manifest_sha256\": \"ff54e6de8a6105fcb85dc3703315c6246ba59539321b99d7e43454287cae5c76\",\n    \"canonical_report\": \"research-report.md\",\n    \"canonical_report_sha256\": \"f74dbd36629b3f4b68b1a76ad87cedd925f8de17187676fb2fb60af1a18747a9\",\n    \"files_manifest_verified\": 41,\n    \"jit_status\": \"COMPLETE\"\n  },\n  \"checks\": {\n    \"brief_jit_bound\": true,\n    \"jit_complete\": true,\n    \"triggered_challenge_complete\": true,\n    \"query_summary_computed\": true,\n    \"report_audit_ok\": true,\n    \"report_hash_bound\": true,\n    \"manifest_verified\": true,\n    \"run_binding_verified\": true\n  },\n  \"host_authenticity_verified\": false,\n  \"acceptance_scope\": \"LOCAL_TEST_ENV_ONLY_STRUCTURAL\",\n  \"limitations\": [\n    \"File/hash consistency only; does not prove semantic truth or research quality.\",\n    \"Plugin identity is bound by AES profile and v0.5 contract shape, not a cryptographic run attestation.\",\n    \"Parent digests are caller-declared mission identifiers; AES activation rechecks them against GoalCard/ExecPlan.\"\n  ]\n}\n",
+  "stderr": "",
+  "parsed": {
+    "schema_version": 1,
+    "kind": "AES_CKRS_V050_BINDING_RECEIPT",
+    "created_at": "2026-12-20T18:24:45Z",
+    "ok": true,
+    "contract_family": "ckrs-v0.5.0",
+    "plugin_binding": {
+      "id": "ckrs",
+      "version": "0.5.0",
+      "plugin_tree_sha256": "6fbabda2abf9252a32d7660966f5b33d1d688dfbab92f238068c3cab8e7ce82f",
+      "identity_basis": "AES_PROFILE_AND_V050_CONTRACT_SHAPE_NOT_RUN_ATTESTATION"
+    },
+    "mission_id": "CNPGP-AES-DOGFOOD",
+    "parent": {
+      "goal_digest": "7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc",
+      "plan_digest": "58d038e66a84461537e695edb650e95cad5ddfb9d013bc57ab9f5e68d03ea938"
+    },
+    "child_ckrs_run": {
+      "run_ref": "cnpgp-e2e",
+      "brief_sha256": "3d2d83e0b8a3e6acf1de9c81aba4948770668e014f8f870a42335629f8bfed65",
+      "jit_state_sha256": "63b74a90f74f4f666e6362e2ac734e6aa4693b9697323756f7a7c7d21d2f1f1b",
+      "report_audit_sha256": "6d3b85afcd5139eaea4ef7bde8ea6a6be19bee5d7c48cd230da9151103be5f76",
+      "query_summary_sha256": "e1b0ff7b782857b1b9c455e0d008fece7471b26752f6ce1e053cbdcf65946113",
+      "delivery_manifest_sha256": "ff54e6de8a6105fcb85dc3703315c6246ba59539321b99d7e43454287cae5c76",
+      "canonical_report": "research-report.md",
+      "canonical_report_sha256": "f74dbd36629b3f4b68b1a76ad87cedd925f8de17187676fb2fb60af1a18747a9",
+      "files_manifest_verified": 41,
+      "jit_status": "COMPLETE"
+    },
+    "checks": {
+      "brief_jit_bound": true,
+      "jit_complete": true,
+      "triggered_challenge_complete": true,
+      "query_summary_computed": true,
+      "report_audit_ok": true,
+      "report_hash_bound": true,
+      "manifest_verified": true,
+      "run_binding_verified": true
+    },
+    "host_authenticity_verified": false,
+    "acceptance_scope": "LOCAL_TEST_ENV_ONLY_STRUCTURAL",
+    "limitations": [
+      "File/hash consistency only; does not prove semantic truth or research quality.",
+      "Plugin identity is bound by AES profile and v0.5 contract shape, not a cryptographic run attestation.",
+      "Parent digests are caller-declared mission identifiers; AES activation rechecks them against GoalCard/ExecPlan."
+    ]
+  },
+  "secrets_in_argv": false
+}

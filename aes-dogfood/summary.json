@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "AES_CNPGP_DOGFOOD_SUMMARY",
+  "at": "2026-12-20T18:24:53Z",
+  "status": "LOCAL_TEST_ENV_ONLY_COMPLETE",
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "formal_qualification": false,
+  "aes": {
+    "version": "0.5.0",
+    "ambp_revision": "2026.12.20-r6",
+    "doctor_ok": true
+  },
+  "cnpgp_commit_at_test": "5b8fde0997491ca4b60c758bf6b644b0314cabaa",
+  "mission_id": "CNPGP-AES-DOGFOOD",
+  "mode": "M1",
+  "why_m1": "No protected host attestation was available; M1 single-lane local evidence is the honest admitted mode. M3 strict/J5 is not claimed.",
+  "goal_digest": "7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc",
+  "goal_key": "7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc",
+  "plan_id": "plan-cnpgp-generic-dogfood-r1",
+  "plan_revision": 1,
+  "plan_digest": "58d038e66a84461537e695edb650e95cad5ddfb9d013bc57ab9f5e68d03ea938",
+  "activation_id": "act2-d9a26d287cc57695",
+  "tasks": {
+    "T01": {
+      "result_receipt": "run\\result-receipt-T01.json",
+      "result_digest": "b5d58fc5159521b852843af271e3537a3468b27f27a22ba592bf4d77a9a6832f"
+    }
+  },
+  "effect": {
+    "effect_id": "effect-cnpgp-switch-fixture-001",
+    "unknown_retry_denied": true,
+    "status": "APPLIED"
+  },
+  "integration_finding": {
+    "classification": "B5_AES_CONTROL_SEAM",
+    "code": "GOAL_KEY_CONFLICT",
+    "observed": "plan import-native bound the shared goal_bindings row, then round init on the same state DB rejected it as already belonging to the same mission.",
+    "action": "AES upstream was not modified. Plan/orchestrator and RoundGuard evidence use separate state DBs under the same mission_id/goal_key; no strict single-DB claim is made.",
+    "cr": "CR-16 local AES nested/round integration mapping remains HOLD for strict claim."
+  },
+  "round": {
+    "round": 1,
+    "finish_state": "ACCEPTED",
+    "mission_state": "ACCEPTED",
+    "acceptance_digest": "6c5ff2b473a745a3e52c0f070cff7306c3718d2a4f05a2bb0b65c91ba9cb9a4a"
+  },
+  "negative_drills": {
+    "round_drill": {
+      "mission_state": "EXHAUSTED",
+      "rounds_used": 3,
+      "fourth_round_denied": true,
+      "third_strategy_denied": true
+    },
+    "unknown_drill": {
+      "mission_state": "BLOCKED_UNKNOWN"
+    }
+  },
+  "limitations": [
+    "AES CLI and CNPGP evidence are local structural records, not independent host attestation, PA-ASES J5, or formal qualification.",
+    "Round ACCEPTED here is an internal local test-env control close; no independent protected verifier signed it.",
+    "No host Native Plan or true worktree delegation receipt was available; M1 thin lane was used and no M3 claim is made.",
+    "Plan/orchestrator and RoundGuard share goal_bindings table but RoundGuard.init rejects an already plan-imported goal_key on the same DB (observed GOAL_KEY_CONFLICT); separate DB workaround is used and explicit AES upgrade proposal is left for upstream authority.",
+    "The AES effect UNKNOWN drill is an explicit local fault fixture, not a natural production incident."
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_RAW",
+  "step": "05-orchestrate-activate-m1",
+  "at": "2026-12-20T18:24:45Z",
+  "argv": [
+    "python",
+    "-B",
+    "-m",
+    "aes",
+    "orchestrate",
+    "activate",
+    "--state",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\state.db",
+    "--mission",
+    "CNPGP-AES-DOGFOOD",
+    "--mode",
+    "M1",
+    "--goal-binding",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\goal-binding.json",
+    "--plan",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\plan-revision-1.json",
+    "--lanes",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\inputs\\lanes.json",
+    "--ckrs-binding",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\ckrs-binding.json",
+    "--out",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\activation.json"
+  ],
+  "cwd_rel": "AES_Workspace/AES",
+  "expected_exit": 0,
+  "exit": 0,
+  "elapsed_seconds": 0.255,
+  "stdout": "{\n  \"ok\": true,\n  \"activation\": {\n    \"schema_version\": 1,\n    \"kind\": \"AES_ACTIVATION_RECEIPT_V2\",\n    \"ok\": true,\n    \"status\": \"LOCAL_TEST_ENV_ONLY\",\n    \"activation_id\": \"act2-d9a26d287cc57695\",\n    \"profile\": \"aes-joint\",\n    \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n    \"mode\": \"M1\",\n    \"goal_binding_digest\": \"336c7832dcbaaa98d78c58544d402c26d098b0ddbb0bab2098d3ebbe12ca5d96\",\n    \"goal_digest\": \"7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc\",\n    \"plan_id\": \"plan-cnpgp-generic-dogfood-r1\",\n    \"plan_revision\": 1,\n    \"plan_digest\": \"58d038e66a84461537e695edb650e95cad5ddfb9d013bc57ab9f5e68d03ea938\",\n    \"lane_matrix_digest\": \"6378d4e51503b2039eeef45cfbe14348d9bbb9ee5188cf9937d31b9ae614ab89\",\n    \"host_capability_digest\": null,\n    \"ckrs_binding_digest\": \"83de55125ba95e1547db0bb1e509aa9ca5a05a56e32469615ca8f1e388bbc0bf\",\n    \"lanes\": [\n      {\n        \"lane_id\": \"lane-main\",\n        \"role\": \"implementer\",\n        \"write_scope\": [\n          \"evidence/cnpgp\"\n        ],\n        \"read_only\": false,\n        \"canonical_writer\": false,\n        \"worktree\": \"C:\\\\Projects\\\\Agent_Workspace\\\\CNPGP_Workspace\",\n        \"base_commit\": \"5b8fde0997491ca4b60c758bf6b644b0314cabaa\",\n        \"single_lane_reason\": \"M1 single canonical writer; AES records local evidence only and makes no host-attested parallel worktree claim.\"\n      }\n    ],\n    \"lane_waves\": [\n      1\n    ],\n    \"authorized_by\": \"main\",\n    \"host_authenticity_verified\": false,\n    \"claim_ceiling\": \"TEST_ENV_ONLY_NOT_ATTESTATION\",\n    \"created_at\": \"2026-12-20T18:24:45Z\",\n    \"digest\": \"270ef1694ea6776aa9adc51f80928b45e27073d59a013e3d09e4bdae9d880499\"\n  },\n  \"reused\": false\n}\n",
+  "stderr": "",
+  "parsed": {
+    "ok": true,
+    "activation": {
+      "schema_version": 1,
+      "kind": "AES_ACTIVATION_RECEIPT_V2",
+      "ok": true,
+      "status": "LOCAL_TEST_ENV_ONLY",
+      "activation_id": "act2-d9a26d287cc57695",
+      "profile": "aes-joint",
+      "mission_id": "CNPGP-AES-DOGFOOD",
+      "mode": "M1",
+      "goal_binding_digest": "336c7832dcbaaa98d78c58544d402c26d098b0ddbb0bab2098d3ebbe12ca5d96",
+      "goal_digest": "7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc",
+      "plan_id": "plan-cnpgp-generic-dogfood-r1",
+      "plan_revision": 1,
+      "plan_digest": "58d038e66a84461537e695edb650e95cad5ddfb9d013bc57ab9f5e68d03ea938",
+      "lane_matrix_digest": "6378d4e51503b2039eeef45cfbe14348d9bbb9ee5188cf9937d31b9ae614ab89",
+      "host_capability_digest": null,
+      "ckrs_binding_digest": "83de55125ba95e1547db0bb1e509aa9ca5a05a56e32469615ca8f1e388bbc0bf",
+      "lanes": [
+        {
+          "lane_id": "lane-main",
+          "role": "implementer",
+          "write_scope": [
+            "evidence/cnpgp"
+          ],
+          "read_only": false,
+          "canonical_writer": false,
+          "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+          "base_commit": "5b8fde0997491ca4b60c758bf6b644b0314cabaa",
+          "single_lane_reason": "M1 single canonical writer; AES records local evidence only and makes no host-attested parallel worktree claim."
+        }
+      ],
+      "lane_waves": [
+        1
+      ],
+      "authorized_by": "main",
+      "host_authenticity_verified": false,
+      "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+      "created_at": "2026-12-20T18:24:45Z",
+      "digest": "270ef1694ea6776aa9adc51f80928b45e27073d59a013e3d09e4bdae9d880499"
+    },
+    "reused": false
+  },
+  "secrets_in_argv": false
+}

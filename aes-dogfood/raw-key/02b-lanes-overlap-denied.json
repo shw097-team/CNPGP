@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_RAW",
+  "step": "02b-lanes-overlap-denied",
+  "at": "2026-12-20T18:24:44Z",
+  "argv": [
+    "python",
+    "-B",
+    "-m",
+    "aes",
+    "lanes",
+    "validate",
+    "--lanes",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\inputs\\lanes-overlap.json"
+  ],
+  "cwd_rel": "AES_Workspace/AES",
+  "expected_exit": 2,
+  "exit": 2,
+  "elapsed_seconds": 0.221,
+  "stdout": "{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"LANE_SCOPE_OVERLAP\",\n    \"message\": \"lane lane-a 與 lane-b 的 write_scope 重疊\"\n  }\n}\n",
+  "stderr": "",
+  "parsed": {
+    "ok": false,
+    "error": {
+      "code": "LANE_SCOPE_OVERLAP",
+      "message": "lane lane-a 與 lane-b 的 write_scope 重疊"
+    }
+  },
+  "secrets_in_argv": false
+}

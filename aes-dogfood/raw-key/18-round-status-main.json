@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_RAW",
+  "step": "18-round-status-main",
+  "at": "2026-12-20T18:24:49Z",
+  "argv": [
+    "python",
+    "-B",
+    "-m",
+    "aes",
+    "round",
+    "status",
+    "--state",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\round-state.db",
+    "--mission",
+    "CNPGP-AES-DOGFOOD"
+  ],
+  "cwd_rel": "AES_Workspace/AES",
+  "expected_exit": 0,
+  "exit": 0,
+  "elapsed_seconds": 0.222,
+  "stdout": "{\n  \"ok\": true,\n  \"mission\": {\n    \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n    \"binding\": \"cnpgp-aes-dogfood-binding-v1\",\n    \"deadline\": 1797794685.5589643,\n    \"max_rounds\": 3,\n    \"rounds_used\": 1,\n    \"state\": \"ACCEPTED\",\n    \"candidate\": \"5b8fde0997491ca4b60c758bf6b644b0314cabaa\",\n    \"updated_at\": \"2026-12-20T18:24:48Z\",\n    \"goal_key\": \"7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc\"\n  },\n  \"rounds\": [\n    {\n      \"round_no\": 1,\n      \"state\": \"ACCEPTED\",\n      \"started_at\": \"2026-12-20T18:24:46Z\",\n      \"finished_at\": \"2026-12-20T18:24:48Z\",\n      \"candidate\": \"5b8fde0997491ca4b60c758bf6b644b0314cabaa\",\n      \"outcome\": \"ACCEPTED\",\n      \"acceptance_digest\": \"6c5ff2b473a745a3e52c0f070cff7306c3718d2a4f05a2bb0b65c91ba9cb9a4a\",\n      \"evidence_ref\": \"evidence/browser/browser-report.json\"\n    }\n  ],\n  \"strategies\": [],\n  \"effects\": [\n    {\n      \"effect_id\": \"effect-cnpgp-switch-fixture-001\",\n      \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n      \"attempt_id\": \"attempt-1\",\n      \"state\": \"APPLIED\",\n      \"retry_count\": 0,\n      \"evidence\": \"CNPGP pytest test_crash_after_pointer_reconciles_applied_without_duplicate_write_and_resumes_same_goal; raw evidence/loops/iter01-python-tests.log\",\n      \"reason\": \"LOCAL_FAULT_FIXTURE: crash after pointer replace before acknowledgement\",\n      \"updated_at\": \"2026-12-20T18:24:48Z\"\n    }\n  ],\n  \"activations\": [\n    {\n      \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n      \"activation_id\": \"act-aec716d13d5b3935\",\n      \"receipt_digest\": \"3ec27153ff75b582167f887af70181559727ac77b8db06783b26fa7ae7cabb15\",\n      \"mode\": \"M0\",\n      \"goal_digest\": null,\n      \"plan_digest\": null,\n      \"lane_matrix_digest\": null,\n      \"created_at\": \"2026-12-20T18:24:46Z\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "parsed": {
+    "ok": true,
+    "mission": {
+      "mission_id": "CNPGP-AES-DOGFOOD",
+      "binding": "cnpgp-aes-dogfood-binding-v1",
+      "deadline": 1797794685.5589643,
+      "max_rounds": 3,
+      "rounds_used": 1,
+      "state": "ACCEPTED",
+      "candidate": "5b8fde0997491ca4b60c758bf6b644b0314cabaa",
+      "updated_at": "2026-12-20T18:24:48Z",
+      "goal_key": "7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc"
+    },
+    "rounds": [
+      {
+        "round_no": 1,
+        "state": "ACCEPTED",
+        "started_at": "2026-12-20T18:24:46Z",
+        "finished_at": "2026-12-20T18:24:48Z",
+        "candidate": "5b8fde0997491ca4b60c758bf6b644b0314cabaa",
+        "outcome": "ACCEPTED",
+        "acceptance_digest": "6c5ff2b473a745a3e52c0f070cff7306c3718d2a4f05a2bb0b65c91ba9cb9a4a",
+        "evidence_ref": "evidence/browser/browser-report.json"
+      }
+    ],
+    "strategies": [],
+    "effects": [
+      {
+        "effect_id": "effect-cnpgp-switch-fixture-001",
+        "mission_id": "CNPGP-AES-DOGFOOD",
+        "attempt_id": "attempt-1",
+        "state": "APPLIED",
+        "retry_count": 0,
+        "evidence": "CNPGP pytest test_crash_after_pointer_reconciles_applied_without_duplicate_write_and_resumes_same_goal; raw evidence/loops/iter01-python-tests.log",
+        "reason": "LOCAL_FAULT_FIXTURE: crash after pointer replace before acknowledgement",
+        "updated_at": "2026-12-20T18:24:48Z"
+      }
+    ],
+    "activations": [
+      {
+        "mission_id": "CNPGP-AES-DOGFOOD",
+        "activation_id": "act-aec716d13d5b3935",
+        "receipt_digest": "3ec27153ff75b582167f887af70181559727ac77b8db06783b26fa7ae7cabb15",
+        "mode": "M0",
+        "goal_digest": null,
+        "plan_digest": null,
+        "lane_matrix_digest": null,
+        "created_at": "2026-12-20T18:24:46Z"
+      }
+    ]
+  },
+  "secrets_in_argv": false
+}

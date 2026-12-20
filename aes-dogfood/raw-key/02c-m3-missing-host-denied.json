@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_RAW",
+  "step": "02c-m3-missing-host-denied",
+  "at": "2026-12-20T18:24:44Z",
+  "argv": [
+    "python",
+    "-B",
+    "-m",
+    "aes",
+    "activation",
+    "validate",
+    "--mode",
+    "M3",
+    "--goal-card",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\inputs\\goal-card.json",
+    "--plan",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\inputs\\execplan-for-activation.json",
+    "--lanes",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\inputs\\lanes.json",
+    "--mission-id",
+    "CNPGP-AES-DOGFOOD",
+    "--state",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\m3-deny.db"
+  ],
+  "cwd_rel": "AES_Workspace/AES",
+  "expected_exit": 2,
+  "exit": 2,
+  "elapsed_seconds": 0.228,
+  "stdout": "{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"ACTIVATION_REQUIRED\",\n    \"message\": \"M3 需要 HostCapabilityReceipt\"\n  }\n}\n",
+  "stderr": "",
+  "parsed": {
+    "ok": false,
+    "error": {
+      "code": "ACTIVATION_REQUIRED",
+      "message": "M3 需要 HostCapabilityReceipt"
+    }
+  },
+  "secrets_in_argv": false
+}

@@ -1,0 +1,138 @@
+﻿{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_EXPORT_MANIFEST",
+  "source": "C:/Projects/Agent_Workspace/AES_Workspace/cnpgp-dogfood",
+  "status": "LOCAL_TEST_ENV_ONLY",
+  "files": [
+    {
+      "path": "AES-SEAM-FINDING.md",
+      "bytes": 1728,
+      "sha256": "e9f9eac379277c7b7ffd2abb729e26bf45b9b5c86a022826397a98ece4756a00"
+    },
+    {
+      "path": "ISSUES.md",
+      "bytes": 605,
+      "sha256": "81aee7b972883a06616e967b5ee1971303860177b2f066bf0e59e9f289e0b9a7"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 19147,
+      "sha256": "9b366921cb459d8e3ad1ca9acbafe368f7e1b951f297e84b0bd129ad8845db6b"
+    },
+    {
+      "path": "raw-key/00-aes-version.json",
+      "bytes": 718,
+      "sha256": "445f42fac8214cbf9e2e7e9c9ab081fbdf4ca49a2ce15f1a9111340296a245aa"
+    },
+    {
+      "path": "raw-key/01-aes-doctor-ckrs.json",
+      "bytes": 2717,
+      "sha256": "6b8007f93015424270c69c18c85ab0b4d1fff3a6aba4914cb3c4ea65b38843c3"
+    },
+    {
+      "path": "raw-key/02-plan-import-native.json",
+      "bytes": 4944,
+      "sha256": "42fd6a06e540f68ba5ddf25315f01b8fa0a5ea3a9a1b2d3b67221c3332e1d37d"
+    },
+    {
+      "path": "raw-key/02b-lanes-overlap-denied.json",
+      "bytes": 827,
+      "sha256": "eb571dde7acae0a618a8b4bea42021e85687e86eb0b72dad435134efef1803c3"
+    },
+    {
+      "path": "raw-key/02c-m3-missing-host-denied.json",
+      "bytes": 1217,
+      "sha256": "16d1eb9131cd11e0f9bc974ada79585465ee2158d0a4d2d59c5ef55734dd9964"
+    },
+    {
+      "path": "raw-key/03-round-init-main-conflict.json",
+      "bytes": 1150,
+      "sha256": "231385d67a01d4d3b4d4eeec4be11d62a028d03034cf6f1baf811d1e865e8874"
+    },
+    {
+      "path": "raw-key/04-bind-ckrs-v050.json",
+      "bytes": 5282,
+      "sha256": "427e82692616d6fabc614b4aa64d9807119bd4ae20785877c9ecab1520eef602"
+    },
+    {
+      "path": "raw-key/05-orchestrate-activate-m1.json",
+      "bytes": 4758,
+      "sha256": "41a2abd45ebe60e16199664795930837c8a1c8637f74ce229c175df6d1e4f7cd"
+    },
+    {
+      "path": "raw-key/07-next-T01.json",
+      "bytes": 2971,
+      "sha256": "c29a2b65b9acdb4410d31c0a10e51c7d4c89647eb2134fcbffbd43aa8e532bdb"
+    },
+    {
+      "path": "raw-key/08-grant-T01.json",
+      "bytes": 5060,
+      "sha256": "2fb68fc3894da2a79971f9e74040f2e6b0fd937861219664362ee24065dbcb23"
+    },
+    {
+      "path": "raw-key/10-verify-grant-deny-T01.json",
+      "bytes": 2607,
+      "sha256": "de431b4d4f9b93cc14512a15bb4ffa67c7e470cd4e70ba480e9945c0cf4fbc65"
+    },
+    {
+      "path": "raw-key/11-record-result-T01.json",
+      "bytes": 2310,
+      "sha256": "1c698e22a5e6ae1f6dc7b314751f7f51863e9907407f3af1989adcf85e92e477"
+    },
+    {
+      "path": "raw-key/14-effect-retry-denied.json",
+      "bytes": 970,
+      "sha256": "56e178ca7163ae23b632c304eb3cf7525ce317db73d7f0925ee88b0c17ae5242"
+    },
+    {
+      "path": "raw-key/15-effect-reconcile.json",
+      "bytes": 1090,
+      "sha256": "cb5b857fdfa94a14b731293c5dace0eacb113ceafd5c6027f8327861f11cd95f"
+    },
+    {
+      "path": "raw-key/16-effect-status.json",
+      "bytes": 1612,
+      "sha256": "1739e4001ba1e732e1cfc4068d8fcef89956b15893e7260902e432e9422f3a5c"
+    },
+    {
+      "path": "raw-key/17-round-finish-main-accepted-local.json",
+      "bytes": 1694,
+      "sha256": "6cca8906c39555fbebd60f5c3d2bc012b83e12bf5b95f803e0b46206f64cfa4d"
+    },
+    {
+      "path": "raw-key/18-round-status-main.json",
+      "bytes": 4335,
+      "sha256": "7a507918c20a415d7fb262084d03cc6ff88fde4d1835db8783b49b6e51c2d360"
+    },
+    {
+      "path": "raw-key/24-drill-fourth-round-denied.json",
+      "bytes": 920,
+      "sha256": "34b10ada399519bf6820e755cd194bac68871f878dcd1ee4b4a9d00f72dc30ca"
+    },
+    {
+      "path": "raw-key/27-drill-strategy-3-denied.json",
+      "bytes": 956,
+      "sha256": "d429ac657ee5dd57becd0091700d94c6d502c04d45e1886ce4abff30b68c5fc0"
+    },
+    {
+      "path": "raw-key/28-drill-round-status.json",
+      "bytes": 4886,
+      "sha256": "b35f79556aaef8107a773dadfb5597ed140fbb687d6f48890130ebeb2606b26c"
+    },
+    {
+      "path": "raw-key/34-unknown-drill-status.json",
+      "bytes": 3020,
+      "sha256": "6bee40784f08136e4dc84ce8870da15a332171f5603d789733e643450487ec01"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1644,
+      "sha256": "321ffb38b28cd8bae351fdef02f7261c0b57a1a9844c121388b1aaa83d85aa94"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 3138,
+      "sha256": "c72a084f6676bf95156689596d052dc7fc1e09e36fbb77a68a5768996bf69aff"
+    }
+  ]
+}

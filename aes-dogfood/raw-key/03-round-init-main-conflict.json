@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_RAW",
+  "step": "03-round-init-main-conflict",
+  "at": "2026-12-20T18:24:45Z",
+  "argv": [
+    "python",
+    "-B",
+    "-m",
+    "aes",
+    "round",
+    "init",
+    "--state",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\state.db",
+    "--mission",
+    "CNPGP-AES-DOGFOOD",
+    "--binding",
+    "cnpgp-aes-dogfood-binding-v1",
+    "--deadline",
+    "1797794684.7601006",
+    "--max-rounds",
+    "3",
+    "--goal-key",
+    "7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc"
+  ],
+  "cwd_rel": "AES_Workspace/AES",
+  "expected_exit": 2,
+  "exit": 2,
+  "elapsed_seconds": 0.254,
+  "stdout": "{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"GOAL_KEY_CONFLICT\",\n    \"message\": \"goal_key 已屬於 mission CNPGP-AES-DOGFOOD；改名／新 mission_id 不得重置\"\n  }\n}\n",
+  "stderr": "",
+  "parsed": {
+    "ok": false,
+    "error": {
+      "code": "GOAL_KEY_CONFLICT",
+      "message": "goal_key 已屬於 mission CNPGP-AES-DOGFOOD；改名／新 mission_id 不得重置"
+    }
+  },
+  "secrets_in_argv": false
+}

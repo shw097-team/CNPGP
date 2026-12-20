@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_RAW",
+  "step": "10-verify-grant-deny-T01",
+  "at": "2026-12-20T18:24:47Z",
+  "argv": [
+    "python",
+    "-B",
+    "-m",
+    "aes",
+    "orchestrate",
+    "verify-grant",
+    "--state",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\state.db",
+    "--grant",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\grant-T01.json",
+    "--task-id",
+    "T01",
+    "--lane-id",
+    "lane-main",
+    "--write-scope",
+    "[\"src/aes\"]",
+    "--json"
+  ],
+  "cwd_rel": "AES_Workspace/AES",
+  "expected_exit": 2,
+  "exit": 2,
+  "elapsed_seconds": 0.242,
+  "stdout": "{\n  \"schema_version\": 1,\n  \"kind\": \"GRANT_VERIFICATION_RECEIPT\",\n  \"verification_id\": \"gv-a96f079bd4c295d0\",\n  \"grant_id\": \"grant-d35ebdcd2e41f777\",\n  \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n  \"lease_id\": \"lease-ec131b4468d2e2b9\",\n  \"attempt_id\": \"eafa4c5b134e9acd7c76b233704843801b4055d7c77a8875a3109fc676b39f96\",\n  \"role\": \"implementer\",\n  \"verified_at\": \"2026-12-20T18:24:47Z\",\n  \"state_revision\": 5,\n  \"inputs_digest\": \"ddfd4a736d68f72169088e0a0be65a3a36c73079765bdd5fd759a8ae653146f3\",\n  \"decision\": \"DENY\",\n  \"reasons\": [\n    \"WRONG_WRITE_SCOPE\"\n  ],\n  \"task_id\": \"T01\",\n  \"lane_id\": \"lane-main\",\n  \"write_scope\": [\n    \"src/aes\"\n  ],\n  \"claim_ceiling\": \"TEST_ENV_ONLY_NOT_ATTESTATION\",\n  \"host_authenticity_verified\": false,\n  \"digest\": \"dc641b788974d9dec7daa1f1c4dc8ef8b6ae9e9798223a22212fab8644ad82b6\",\n  \"ok\": false,\n  \"exit_code\": 2\n}\n",
+  "stderr": "",
+  "parsed": {
+    "schema_version": 1,
+    "kind": "GRANT_VERIFICATION_RECEIPT",
+    "verification_id": "gv-a96f079bd4c295d0",
+    "grant_id": "grant-d35ebdcd2e41f777",
+    "mission_id": "CNPGP-AES-DOGFOOD",
+    "lease_id": "lease-ec131b4468d2e2b9",
+    "attempt_id": "eafa4c5b134e9acd7c76b233704843801b4055d7c77a8875a3109fc676b39f96",
+    "role": "implementer",
+    "verified_at": "2026-12-20T18:24:47Z",
+    "state_revision": 5,
+    "inputs_digest": "ddfd4a736d68f72169088e0a0be65a3a36c73079765bdd5fd759a8ae653146f3",
+    "decision": "DENY",
+    "reasons": [
+      "WRONG_WRITE_SCOPE"
+    ],
+    "task_id": "T01",
+    "lane_id": "lane-main",
+    "write_scope": [
+      "src/aes"
+    ],
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "host_authenticity_verified": false,
+    "digest": "dc641b788974d9dec7daa1f1c4dc8ef8b6ae9e9798223a22212fab8644ad82b6",
+    "ok": false,
+    "exit_code": 2
+  },
+  "secrets_in_argv": false
+}

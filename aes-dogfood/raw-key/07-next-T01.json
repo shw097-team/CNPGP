@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_RAW",
+  "step": "07-next-T01",
+  "at": "2026-12-20T18:24:46Z",
+  "argv": [
+    "python",
+    "-B",
+    "-m",
+    "aes",
+    "orchestrate",
+    "next",
+    "--state",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\state.db",
+    "--mission",
+    "CNPGP-AES-DOGFOOD",
+    "--activation",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\activation.json",
+    "--out",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\ticket-T01.json"
+  ],
+  "cwd_rel": "AES_Workspace/AES",
+  "expected_exit": 0,
+  "exit": 0,
+  "elapsed_seconds": 0.238,
+  "stdout": "{\n  \"ok\": true,\n  \"done\": false,\n  \"ticket\": {\n    \"schema_version\": 1,\n    \"kind\": \"DISPATCH_TICKET\",\n    \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n    \"plan_id\": \"plan-cnpgp-generic-dogfood-r1\",\n    \"plan_revision\": 1,\n    \"plan_digest\": \"58d038e66a84461537e695edb650e95cad5ddfb9d013bc57ab9f5e68d03ea938\",\n    \"activation_id\": \"act2-d9a26d287cc57695\",\n    \"task_id\": \"T01\",\n    \"lane_id\": \"lane-main\",\n    \"role\": \"implementer\",\n    \"write_scope\": [\n      \"evidence/cnpgp/engine\"\n    ],\n    \"base_commit\": \"5b8fde0997491ca4b60c758bf6b644b0314cabaa\",\n    \"expected_output_schema\": \"AES_TASK_RESULT_V1\",\n    \"single_use_nonce\": \"46a965e9129273e19adb11cd66d3ea49\",\n    \"issued_by\": \"main\",\n    \"issued_at\": \"2026-12-20T18:24:46Z\",\n    \"expires_at\": 1797791386.5941951,\n    \"state\": \"ISSUED\",\n    \"host_authenticity_verified\": false,\n    \"claim_ceiling\": \"TEST_ENV_ONLY_NOT_ATTESTATION\",\n    \"ticket_id\": \"tkt-62f187b2636f1b76\",\n    \"digest\": \"d848d90aa1b876a5f235b3c3032b4bf9833c81ecf06956a0f66c5cfb9f1225f1\"\n  }\n}\n",
+  "stderr": "",
+  "parsed": {
+    "ok": true,
+    "done": false,
+    "ticket": {
+      "schema_version": 1,
+      "kind": "DISPATCH_TICKET",
+      "mission_id": "CNPGP-AES-DOGFOOD",
+      "plan_id": "plan-cnpgp-generic-dogfood-r1",
+      "plan_revision": 1,
+      "plan_digest": "58d038e66a84461537e695edb650e95cad5ddfb9d013bc57ab9f5e68d03ea938",
+      "activation_id": "act2-d9a26d287cc57695",
+      "task_id": "T01",
+      "lane_id": "lane-main",
+      "role": "implementer",
+      "write_scope": [
+        "evidence/cnpgp/engine"
+      ],
+      "base_commit": "5b8fde0997491ca4b60c758bf6b644b0314cabaa",
+      "expected_output_schema": "AES_TASK_RESULT_V1",
+      "single_use_nonce": "46a965e9129273e19adb11cd66d3ea49",
+      "issued_by": "main",
+      "issued_at": "2026-12-20T18:24:46Z",
+      "expires_at": 1797791386.5941951,
+      "state": "ISSUED",
+      "host_authenticity_verified": false,
+      "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+      "ticket_id": "tkt-62f187b2636f1b76",
+      "digest": "d848d90aa1b876a5f235b3c3032b4bf9833c81ecf06956a0f66c5cfb9f1225f1"
+    }
+  },
+  "secrets_in_argv": false
+}

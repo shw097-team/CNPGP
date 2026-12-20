@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "AES_DOGFOOD_RAW",
+  "step": "27-drill-strategy-3-denied",
+  "at": "2026-12-20T18:24:52Z",
+  "argv": [
+    "python",
+    "-B",
+    "-m",
+    "aes",
+    "strategy",
+    "record",
+    "--state",
+    "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\drill-state.db",
+    "--mission",
+    "CNPGP-AES-ROUND-DRILL",
+    "--root-cause",
+    "rca-drill-root",
+    "--strategy",
+    "s3"
+  ],
+  "cwd_rel": "AES_Workspace/AES",
+  "expected_exit": 2,
+  "exit": 2,
+  "elapsed_seconds": 0.224,
+  "stdout": "{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"STRATEGY_CAP\",\n    \"message\": \"root_cause rca-drill-root 已有兩個策略，第三個拒\"\n  }\n}\n",
+  "stderr": "",
+  "parsed": {
+    "ok": false,
+    "error": {
+      "code": "STRATEGY_CAP",
+      "message": "root_cause rca-drill-root 已有兩個策略，第三個拒"
+    }
+  },
+  "secrets_in_argv": false
+}
