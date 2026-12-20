@@ -1,12 +1,17 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-20T18:26:29Z",
+  "created_at": "2026-12-20T18:28:42Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
       "bytes": 860,
       "sha256": "dec78483d37fd52b9700746ff731ad78a71ed76ac605cbccf0cb9a223cb72766"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 94,
+      "sha256": "e69c0826f995ccd8a98a5b90ffbffd1b61c281668e368244865f7a6dcb770551"
     },
     {
       "path": ".gitignore",
@@ -1579,5 +1584,5 @@
       "sha256": "8c6321d7d5d938e3fe50e522e86c42c2d001ce7fd96d6e0380c1d622ba210991"
     }
   ],
-  "manifest_digest": "ccc0354181fc77ed1976af57e45fcd8c884ff3917d35e025ea4a19d19dfb58f0"
+  "manifest_digest": "58f259e338efa2e155e9b84c0f8285fae32cb05f8fef489aebc9a07cd6965ea4"
 }
