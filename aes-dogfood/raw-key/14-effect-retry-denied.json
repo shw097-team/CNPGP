@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "AES_DOGFOOD_RAW",
   "step": "14-effect-retry-denied",
-  "at": "2026-12-20T18:24:48Z",
+  "at": "2026-12-20T19:23:03Z",
   "argv": [
     "python",
     "-B",
@@ -22,7 +22,7 @@
   "cwd_rel": "AES_Workspace/AES",
   "expected_exit": 2,
   "exit": 2,
-  "elapsed_seconds": 0.223,
+  "elapsed_seconds": 0.221,
   "stdout": "{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"UNKNOWN_BLOCKS_RECONCILE\",\n    \"message\": \"effect 為 UNKNOWN，先 reconcile 不得重送\"\n  }\n}\n",
   "stderr": "",
   "parsed": {

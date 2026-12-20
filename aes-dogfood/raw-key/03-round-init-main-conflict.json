@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "AES_DOGFOOD_RAW",
   "step": "03-round-init-main-conflict",
-  "at": "2026-12-20T18:24:45Z",
+  "at": "2026-12-20T19:23:00Z",
   "argv": [
     "python",
     "-B",
@@ -17,7 +17,7 @@
     "--binding",
     "cnpgp-aes-dogfood-binding-v1",
     "--deadline",
-    "1797794684.7601006",
+    "1797798179.8347208",
     "--max-rounds",
     "3",
     "--goal-key",
@@ -26,7 +26,7 @@
   "cwd_rel": "AES_Workspace/AES",
   "expected_exit": 2,
   "exit": 2,
-  "elapsed_seconds": 0.254,
+  "elapsed_seconds": 0.252,
   "stdout": "{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"GOAL_KEY_CONFLICT\",\n    \"message\": \"goal_key 已屬於 mission CNPGP-AES-DOGFOOD；改名／新 mission_id 不得重置\"\n  }\n}\n",
   "stderr": "",
   "parsed": {

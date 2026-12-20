@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "AES_CNPGP_DOGFOOD_SUMMARY",
-  "at": "2026-12-20T18:24:53Z",
+  "at": "2026-12-20T19:23:08Z",
   "status": "LOCAL_TEST_ENV_ONLY_COMPLETE",
   "claim_ceiling": "TEST_ENV_ONLY",
   "host_authenticity_verified": false,
@@ -11,7 +11,7 @@
     "ambp_revision": "2026.12.20-r6",
     "doctor_ok": true
   },
-  "cnpgp_commit_at_test": "5b8fde0997491ca4b60c758bf6b644b0314cabaa",
+  "cnpgp_commit_at_test": "e18994475d4a717ac26afb3a33b50316724fd602",
   "mission_id": "CNPGP-AES-DOGFOOD",
   "mode": "M1",
   "why_m1": "No protected host attestation was available; M1 single-lane local evidence is the honest admitted mode. M3 strict/J5 is not claimed.",
@@ -19,12 +19,12 @@
   "goal_key": "7ee716e713b0ee4ba184cb75c605c690e056736f1b8f6c9db5d4f45e5e3ec4bc",
   "plan_id": "plan-cnpgp-generic-dogfood-r1",
   "plan_revision": 1,
-  "plan_digest": "58d038e66a84461537e695edb650e95cad5ddfb9d013bc57ab9f5e68d03ea938",
-  "activation_id": "act2-d9a26d287cc57695",
+  "plan_digest": "50db23915240fbcd1b52a159c5c6140bffee191f8bb38ff23099340ef7028434",
+  "activation_id": "act2-0a04133b320c923c",
   "tasks": {
     "T01": {
       "result_receipt": "run\\result-receipt-T01.json",
-      "result_digest": "b5d58fc5159521b852843af271e3537a3468b27f27a22ba592bf4d77a9a6832f"
+      "result_digest": "872fa4e049bfb4b24c05be52124876c3be8b88757e9e0b8525bd9d3855caa75a"
     }
   },
   "effect": {
@@ -43,7 +43,7 @@
     "round": 1,
     "finish_state": "ACCEPTED",
     "mission_state": "ACCEPTED",
-    "acceptance_digest": "6c5ff2b473a745a3e52c0f070cff7306c3718d2a4f05a2bb0b65c91ba9cb9a4a"
+    "acceptance_digest": "2062877087eac40a028ca181bbb5a1a845ba51b3405484f4760043d1856a36ad"
   },
   "negative_drills": {
     "round_drill": {

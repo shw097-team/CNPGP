@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "AES_DOGFOOD_RAW",
   "step": "11-record-result-T01",
-  "at": "2026-12-20T18:24:47Z",
+  "at": "2026-12-20T19:23:02Z",
   "argv": [
     "python",
     "-B",
@@ -22,8 +22,8 @@
   "cwd_rel": "AES_Workspace/AES",
   "expected_exit": 0,
   "exit": 0,
-  "elapsed_seconds": 0.242,
-  "stdout": "{\n  \"schema_version\": 1,\n  \"kind\": \"AES_RESULT_RECEIPT\",\n  \"ok\": true,\n  \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n  \"task_id\": \"T01\",\n  \"ticket_id\": \"tkt-62f187b2636f1b76\",\n  \"grant_id\": \"grant-d35ebdcd2e41f777\",\n  \"result_digest\": \"b5d58fc5159521b852843af271e3537a3468b27f27a22ba592bf4d77a9a6832f\",\n  \"raw_result_ref\": \"C:\\\\Projects\\\\Agent_Workspace\\\\AES_Workspace\\\\cnpgp-dogfood\\\\run\\\\inputs\\\\result-T01.json\",\n  \"reused\": false,\n  \"recorded_by\": \"main\",\n  \"recorded_at\": \"2026-12-20T18:24:47Z\",\n  \"host_authenticity_verified\": false,\n  \"claim_ceiling\": \"TEST_ENV_ONLY_NOT_ATTESTATION\",\n  \"digest\": \"2bfe9cf7bb10e3940c6cca70276e2f9baa96759eacb368bc00b2732d64383631\"\n}\n",
+  "elapsed_seconds": 0.241,
+  "stdout": "{\n  \"schema_version\": 1,\n  \"kind\": \"AES_RESULT_RECEIPT\",\n  \"ok\": true,\n  \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n  \"task_id\": \"T01\",\n  \"ticket_id\": \"tkt-c1d64414d7f26639\",\n  \"grant_id\": \"grant-4ac2205802488179\",\n  \"result_digest\": \"872fa4e049bfb4b24c05be52124876c3be8b88757e9e0b8525bd9d3855caa75a\",\n  \"raw_result_ref\": \"C:\\\\Projects\\\\Agent_Workspace\\\\AES_Workspace\\\\cnpgp-dogfood\\\\run\\\\inputs\\\\result-T01.json\",\n  \"reused\": false,\n  \"recorded_by\": \"main\",\n  \"recorded_at\": \"2026-12-20T19:23:02Z\",\n  \"host_authenticity_verified\": false,\n  \"claim_ceiling\": \"TEST_ENV_ONLY_NOT_ATTESTATION\",\n  \"digest\": \"699b1a58a5bdde0f2b6950e47f5e846a99910bcba79cc350c0d3559910aa3dcf\"\n}\n",
   "stderr": "",
   "parsed": {
     "schema_version": 1,
@@ -31,16 +31,16 @@
     "ok": true,
     "mission_id": "CNPGP-AES-DOGFOOD",
     "task_id": "T01",
-    "ticket_id": "tkt-62f187b2636f1b76",
-    "grant_id": "grant-d35ebdcd2e41f777",
-    "result_digest": "b5d58fc5159521b852843af271e3537a3468b27f27a22ba592bf4d77a9a6832f",
+    "ticket_id": "tkt-c1d64414d7f26639",
+    "grant_id": "grant-4ac2205802488179",
+    "result_digest": "872fa4e049bfb4b24c05be52124876c3be8b88757e9e0b8525bd9d3855caa75a",
     "raw_result_ref": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\cnpgp-dogfood\\run\\inputs\\result-T01.json",
     "reused": false,
     "recorded_by": "main",
-    "recorded_at": "2026-12-20T18:24:47Z",
+    "recorded_at": "2026-12-20T19:23:02Z",
     "host_authenticity_verified": false,
     "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
-    "digest": "2bfe9cf7bb10e3940c6cca70276e2f9baa96759eacb368bc00b2732d64383631"
+    "digest": "699b1a58a5bdde0f2b6950e47f5e846a99910bcba79cc350c0d3559910aa3dcf"
   },
   "secrets_in_argv": false
 }

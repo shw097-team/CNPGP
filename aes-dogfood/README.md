@@ -11,7 +11,7 @@
 - AES v0.5.0 / AMBP 2026.12.20-r6；`doctor --ckrs-root` 實際 tree 與 profile 相符。
 - M1 single-lane plan `plan-cnpgp-generic-dogfood-r1`、mission `CNPGP-AES-DOGFOOD`。
 - CKRS v0.5.0 binding：JIT COMPLETE + manifest verified。
-- Activation `act2-d9a26d287cc57695`；ticket/grant allow 與 out-of-scope deny；record-result T01。
+- Activation `act2-0a04133b320c923c`；ticket/grant allow 與 out-of-scope deny；record-result T01（54 Python tests、12 Node tests、Edge 15 screenshots）。
 - Effect fixture：begin → UNKNOWN → retry denied (`UNKNOWN_BLOCKS_RECONCILE`) → reconcile APPLIED。
 - RoundGuard：main local structural ACCEPTED；round drill 3×FAILED→EXHAUSTED；unknown drill→BLOCKED_UNKNOWN。
 - Raw manifest：112 files verified，`C:/Projects/Agent_Workspace/AES_Workspace/cnpgp-dogfood-manifest.json`；repo 副本 `aes-dogfood/manifest.json`。

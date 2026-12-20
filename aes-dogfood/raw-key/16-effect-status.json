@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "AES_DOGFOOD_RAW",
   "step": "16-effect-status",
-  "at": "2026-12-20T18:24:48Z",
+  "at": "2026-12-20T19:23:03Z",
   "argv": [
     "python",
     "-B",
@@ -21,7 +21,7 @@
   "expected_exit": 0,
   "exit": 0,
   "elapsed_seconds": 0.221,
-  "stdout": "{\n  \"ok\": true,\n  \"effect_id\": \"effect-cnpgp-switch-fixture-001\",\n  \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n  \"attempt_id\": \"attempt-1\",\n  \"state\": \"APPLIED\",\n  \"retry_count\": 0,\n  \"evidence\": \"CNPGP pytest test_crash_after_pointer_reconciles_applied_without_duplicate_write_and_resumes_same_goal; raw evidence/loops/iter01-python-tests.log\",\n  \"reason\": \"LOCAL_FAULT_FIXTURE: crash after pointer replace before acknowledgement\",\n  \"updated_at\": \"2026-12-20T18:24:48Z\"\n}\n",
+  "stdout": "{\n  \"ok\": true,\n  \"effect_id\": \"effect-cnpgp-switch-fixture-001\",\n  \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n  \"attempt_id\": \"attempt-1\",\n  \"state\": \"APPLIED\",\n  \"retry_count\": 0,\n  \"evidence\": \"CNPGP pytest 54 passed includes crash/rollback/checkpoint-binding tests; raw evidence/loops/iter04-python-tests-final.log\",\n  \"reason\": \"LOCAL_FAULT_FIXTURE: crash after pointer replace before acknowledgement\",\n  \"updated_at\": \"2026-12-20T19:23:03Z\"\n}\n",
   "stderr": "",
   "parsed": {
     "ok": true,
@@ -30,9 +30,9 @@
     "attempt_id": "attempt-1",
     "state": "APPLIED",
     "retry_count": 0,
-    "evidence": "CNPGP pytest test_crash_after_pointer_reconciles_applied_without_duplicate_write_and_resumes_same_goal; raw evidence/loops/iter01-python-tests.log",
+    "evidence": "CNPGP pytest 54 passed includes crash/rollback/checkpoint-binding tests; raw evidence/loops/iter04-python-tests-final.log",
     "reason": "LOCAL_FAULT_FIXTURE: crash after pointer replace before acknowledgement",
-    "updated_at": "2026-12-20T18:24:48Z"
+    "updated_at": "2026-12-20T19:23:03Z"
   },
   "secrets_in_argv": false
 }

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "AES_DOGFOOD_RAW",
   "step": "07-next-T01",
-  "at": "2026-12-20T18:24:46Z",
+  "at": "2026-12-20T19:23:01Z",
   "argv": [
     "python",
     "-B",
@@ -22,8 +22,8 @@
   "cwd_rel": "AES_Workspace/AES",
   "expected_exit": 0,
   "exit": 0,
-  "elapsed_seconds": 0.238,
-  "stdout": "{\n  \"ok\": true,\n  \"done\": false,\n  \"ticket\": {\n    \"schema_version\": 1,\n    \"kind\": \"DISPATCH_TICKET\",\n    \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n    \"plan_id\": \"plan-cnpgp-generic-dogfood-r1\",\n    \"plan_revision\": 1,\n    \"plan_digest\": \"58d038e66a84461537e695edb650e95cad5ddfb9d013bc57ab9f5e68d03ea938\",\n    \"activation_id\": \"act2-d9a26d287cc57695\",\n    \"task_id\": \"T01\",\n    \"lane_id\": \"lane-main\",\n    \"role\": \"implementer\",\n    \"write_scope\": [\n      \"evidence/cnpgp/engine\"\n    ],\n    \"base_commit\": \"5b8fde0997491ca4b60c758bf6b644b0314cabaa\",\n    \"expected_output_schema\": \"AES_TASK_RESULT_V1\",\n    \"single_use_nonce\": \"46a965e9129273e19adb11cd66d3ea49\",\n    \"issued_by\": \"main\",\n    \"issued_at\": \"2026-12-20T18:24:46Z\",\n    \"expires_at\": 1797791386.5941951,\n    \"state\": \"ISSUED\",\n    \"host_authenticity_verified\": false,\n    \"claim_ceiling\": \"TEST_ENV_ONLY_NOT_ATTESTATION\",\n    \"ticket_id\": \"tkt-62f187b2636f1b76\",\n    \"digest\": \"d848d90aa1b876a5f235b3c3032b4bf9833c81ecf06956a0f66c5cfb9f1225f1\"\n  }\n}\n",
+  "elapsed_seconds": 0.239,
+  "stdout": "{\n  \"ok\": true,\n  \"done\": false,\n  \"ticket\": {\n    \"schema_version\": 1,\n    \"kind\": \"DISPATCH_TICKET\",\n    \"mission_id\": \"CNPGP-AES-DOGFOOD\",\n    \"plan_id\": \"plan-cnpgp-generic-dogfood-r1\",\n    \"plan_revision\": 1,\n    \"plan_digest\": \"50db23915240fbcd1b52a159c5c6140bffee191f8bb38ff23099340ef7028434\",\n    \"activation_id\": \"act2-0a04133b320c923c\",\n    \"task_id\": \"T01\",\n    \"lane_id\": \"lane-main\",\n    \"role\": \"implementer\",\n    \"write_scope\": [\n      \"evidence/cnpgp/engine\"\n    ],\n    \"base_commit\": \"e18994475d4a717ac26afb3a33b50316724fd602\",\n    \"expected_output_schema\": \"AES_TASK_RESULT_V1\",\n    \"single_use_nonce\": \"5aa5fe1aa5a56a29b2c068467d8a5b4d\",\n    \"issued_by\": \"main\",\n    \"issued_at\": \"2026-12-20T19:23:01Z\",\n    \"expires_at\": 1797794881.613962,\n    \"state\": \"ISSUED\",\n    \"host_authenticity_verified\": false,\n    \"claim_ceiling\": \"TEST_ENV_ONLY_NOT_ATTESTATION\",\n    \"ticket_id\": \"tkt-c1d64414d7f26639\",\n    \"digest\": \"fb5d4a344e131863748e908ec365b6a7fd5667f9f47935fab9e3971317d0b803\"\n  }\n}\n",
   "stderr": "",
   "parsed": {
     "ok": true,
@@ -34,25 +34,25 @@
       "mission_id": "CNPGP-AES-DOGFOOD",
       "plan_id": "plan-cnpgp-generic-dogfood-r1",
       "plan_revision": 1,
-      "plan_digest": "58d038e66a84461537e695edb650e95cad5ddfb9d013bc57ab9f5e68d03ea938",
-      "activation_id": "act2-d9a26d287cc57695",
+      "plan_digest": "50db23915240fbcd1b52a159c5c6140bffee191f8bb38ff23099340ef7028434",
+      "activation_id": "act2-0a04133b320c923c",
       "task_id": "T01",
       "lane_id": "lane-main",
       "role": "implementer",
       "write_scope": [
         "evidence/cnpgp/engine"
       ],
-      "base_commit": "5b8fde0997491ca4b60c758bf6b644b0314cabaa",
+      "base_commit": "e18994475d4a717ac26afb3a33b50316724fd602",
       "expected_output_schema": "AES_TASK_RESULT_V1",
-      "single_use_nonce": "46a965e9129273e19adb11cd66d3ea49",
+      "single_use_nonce": "5aa5fe1aa5a56a29b2c068467d8a5b4d",
       "issued_by": "main",
-      "issued_at": "2026-12-20T18:24:46Z",
-      "expires_at": 1797791386.5941951,
+      "issued_at": "2026-12-20T19:23:01Z",
+      "expires_at": 1797794881.613962,
       "state": "ISSUED",
       "host_authenticity_verified": false,
       "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
-      "ticket_id": "tkt-62f187b2636f1b76",
-      "digest": "d848d90aa1b876a5f235b3c3032b4bf9833c81ecf06956a0f66c5cfb9f1225f1"
+      "ticket_id": "tkt-c1d64414d7f26639",
+      "digest": "fb5d4a344e131863748e908ec365b6a7fd5667f9f47935fab9e3971317d0b803"
     }
   },
   "secrets_in_argv": false

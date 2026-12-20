@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "AES_DOGFOOD_RAW",
   "step": "27-drill-strategy-3-denied",
-  "at": "2026-12-20T18:24:52Z",
+  "at": "2026-12-20T19:23:06Z",
   "argv": [
     "python",
     "-B",
@@ -22,7 +22,7 @@
   "cwd_rel": "AES_Workspace/AES",
   "expected_exit": 2,
   "exit": 2,
-  "elapsed_seconds": 0.224,
+  "elapsed_seconds": 0.221,
   "stdout": "{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"STRATEGY_CAP\",\n    \"message\": \"root_cause rca-drill-root 已有兩個策略，第三個拒\"\n  }\n}\n",
   "stderr": "",
   "parsed": {
