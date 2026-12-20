@@ -1,0 +1,1583 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_EVIDENCE_MANIFEST",
+  "created_at": "2026-12-20T18:26:29Z",
+  "files": [
+    {
+      "path": ".codex-plugin/plugin.json",
+      "bytes": 860,
+      "sha256": "dec78483d37fd52b9700746ff731ad78a71ed76ac605cbccf0cb9a223cb72766"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 113,
+      "sha256": "73d1708f1d98f31355e0baaae341a5582809bdc3999905da5baa2dd38307ff98"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1056,
+      "sha256": "9e0e82473184b0f26410454971e5913e34a66e7df2ea4e773c56a62e783dd51e"
+    },
+    {
+      "path": "AMBP/MASTER-BLUEPRINT.md",
+      "bytes": 3854,
+      "sha256": "accacee82969444bda3ec8f81fcb3bf96a420bea399dc7a4d456c5d5bcd606c8"
+    },
+    {
+      "path": "AMBP/README.md",
+      "bytes": 960,
+      "sha256": "e5f86534b0de99bd73dc52c9e846c067a306aafc352f7d308981cb1767ba8230"
+    },
+    {
+      "path": "AMBP/acceptance/cases.tsv",
+      "bytes": 1710,
+      "sha256": "e5d562e2aa25358f3b9ad3f09eb07b214b90b80f35213060277d6d59406ce4f5"
+    },
+    {
+      "path": "AMBP/bundle/bundle.json",
+      "bytes": 1985,
+      "sha256": "f9a00abb3ce4f71f5622e1ca0be93c93b503dcee0fb0bd0166b93dea24f5f1b4"
+    },
+    {
+      "path": "AMBP/bundle/dag.tsv",
+      "bytes": 811,
+      "sha256": "e523e87ec5f339c49730f31c1c3faaf264e0437fa702058b6121d454a9022c2f"
+    },
+    {
+      "path": "AMBP/bundle/discovery.json",
+      "bytes": 3801,
+      "sha256": "21f87878b80fa9118d7409d7b580babdc6efc9e1b99cdff7c45a9c847fa2366e"
+    },
+    {
+      "path": "AMBP/bundle/packs/01-intent-outcomes.md",
+      "bytes": 2365,
+      "sha256": "d4343118bb2de78dc6f724ceb4d90adb17402c5dd3cc82430c38c36ad143e395"
+    },
+    {
+      "path": "AMBP/bundle/packs/02-domain-requirements.md",
+      "bytes": 3434,
+      "sha256": "f2e3ed3c158442d366f04c4aaff6f3d112590db9613c1a0e3d4ee8d65a3325aa"
+    },
+    {
+      "path": "AMBP/bundle/packs/03-architecture-contracts.md",
+      "bytes": 2315,
+      "sha256": "19d7312c919379e0008be714a655695ef2671d3354022eb8da7f63429c402b22"
+    },
+    {
+      "path": "AMBP/bundle/packs/04-implementation-verification.md",
+      "bytes": 2226,
+      "sha256": "c6028194ea2b9a7bb28dc0b08386631e947704736aebaded26658c598eed2878"
+    },
+    {
+      "path": "AMBP/intent-ledger.tsv",
+      "bytes": 2489,
+      "sha256": "ad24b770c97ade5b1c5cfc14467eeea7d8ab102e8c8140cbb69d0de6f7a43df9"
+    },
+    {
+      "path": "AMBP/sources.json",
+      "bytes": 14213,
+      "sha256": "623ce29b52b535f481de9a984747cd1acb73b90ae9525d798682a8779aaffbb2"
+    },
+    {
+      "path": "GOAL.md",
+      "bytes": 2844,
+      "sha256": "efa4070e3f58249ba08bc202a24d89d05c629e0372c9cbae869d064fb8a88a40"
+    },
+    {
+      "path": "LICENSE-PENDING.md",
+      "bytes": 504,
+      "sha256": "ed0966672197801af293158412bc843cdb65a24d3619f48842756f3e5c9fe0b5"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 2502,
+      "sha256": "77875f5901d4ce7599270a33fd504e8b893fede2fc3484f8d6a24dfbbbe84c12"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9610,
+      "sha256": "0dc95388cb5bf771d3d36019372de288e1b3c6f9b07a9c1b22516f8abb25ad89"
+    },
+    {
+      "path": "TASKS.md",
+      "bytes": 1440,
+      "sha256": "aed3f1fc6adf5c7566f151057ed8961b2549b8878d3c99675240f9ce2087b66d"
+    },
+    {
+      "path": "aes-dogfood/AES-SEAM-FINDING.md",
+      "bytes": 1728,
+      "sha256": "e9f9eac379277c7b7ffd2abb729e26bf45b9b5c86a022826397a98ece4756a00"
+    },
+    {
+      "path": "aes-dogfood/EXPORT-MANIFEST.json",
+      "bytes": 4620,
+      "sha256": "7bfa3000911c6ea94cd3a6340ae5c714f2bf6bf16819a0901b389dbb891b7d0f"
+    },
+    {
+      "path": "aes-dogfood/ISSUES.md",
+      "bytes": 726,
+      "sha256": "8a8351f52cea3cf0172c2126ca7612831dbc9165c279521bf5d4ba00683d6ec8"
+    },
+    {
+      "path": "aes-dogfood/README.md",
+      "bytes": 1826,
+      "sha256": "d74156aa020af1d491d3e2ce3da62753f20e0859a07906a612591830fd71b3c4"
+    },
+    {
+      "path": "aes-dogfood/manifest.json",
+      "bytes": 19147,
+      "sha256": "9b366921cb459d8e3ad1ca9acbafe368f7e1b951f297e84b0bd129ad8845db6b"
+    },
+    {
+      "path": "aes-dogfood/raw-key/00-aes-version.json",
+      "bytes": 718,
+      "sha256": "445f42fac8214cbf9e2e7e9c9ab081fbdf4ca49a2ce15f1a9111340296a245aa"
+    },
+    {
+      "path": "aes-dogfood/raw-key/01-aes-doctor-ckrs.json",
+      "bytes": 2717,
+      "sha256": "6b8007f93015424270c69c18c85ab0b4d1fff3a6aba4914cb3c4ea65b38843c3"
+    },
+    {
+      "path": "aes-dogfood/raw-key/02-plan-import-native.json",
+      "bytes": 4944,
+      "sha256": "42fd6a06e540f68ba5ddf25315f01b8fa0a5ea3a9a1b2d3b67221c3332e1d37d"
+    },
+    {
+      "path": "aes-dogfood/raw-key/02b-lanes-overlap-denied.json",
+      "bytes": 827,
+      "sha256": "eb571dde7acae0a618a8b4bea42021e85687e86eb0b72dad435134efef1803c3"
+    },
+    {
+      "path": "aes-dogfood/raw-key/02c-m3-missing-host-denied.json",
+      "bytes": 1217,
+      "sha256": "16d1eb9131cd11e0f9bc974ada79585465ee2158d0a4d2d59c5ef55734dd9964"
+    },
+    {
+      "path": "aes-dogfood/raw-key/03-round-init-main-conflict.json",
+      "bytes": 1150,
+      "sha256": "231385d67a01d4d3b4d4eeec4be11d62a028d03034cf6f1baf811d1e865e8874"
+    },
+    {
+      "path": "aes-dogfood/raw-key/04-bind-ckrs-v050.json",
+      "bytes": 5282,
+      "sha256": "427e82692616d6fabc614b4aa64d9807119bd4ae20785877c9ecab1520eef602"
+    },
+    {
+      "path": "aes-dogfood/raw-key/05-orchestrate-activate-m1.json",
+      "bytes": 4758,
+      "sha256": "41a2abd45ebe60e16199664795930837c8a1c8637f74ce229c175df6d1e4f7cd"
+    },
+    {
+      "path": "aes-dogfood/raw-key/07-next-T01.json",
+      "bytes": 2971,
+      "sha256": "c29a2b65b9acdb4410d31c0a10e51c7d4c89647eb2134fcbffbd43aa8e532bdb"
+    },
+    {
+      "path": "aes-dogfood/raw-key/08-grant-T01.json",
+      "bytes": 5060,
+      "sha256": "2fb68fc3894da2a79971f9e74040f2e6b0fd937861219664362ee24065dbcb23"
+    },
+    {
+      "path": "aes-dogfood/raw-key/10-verify-grant-deny-T01.json",
+      "bytes": 2607,
+      "sha256": "de431b4d4f9b93cc14512a15bb4ffa67c7e470cd4e70ba480e9945c0cf4fbc65"
+    },
+    {
+      "path": "aes-dogfood/raw-key/11-record-result-T01.json",
+      "bytes": 2310,
+      "sha256": "1c698e22a5e6ae1f6dc7b314751f7f51863e9907407f3af1989adcf85e92e477"
+    },
+    {
+      "path": "aes-dogfood/raw-key/14-effect-retry-denied.json",
+      "bytes": 970,
+      "sha256": "56e178ca7163ae23b632c304eb3cf7525ce317db73d7f0925ee88b0c17ae5242"
+    },
+    {
+      "path": "aes-dogfood/raw-key/15-effect-reconcile.json",
+      "bytes": 1090,
+      "sha256": "cb5b857fdfa94a14b731293c5dace0eacb113ceafd5c6027f8327861f11cd95f"
+    },
+    {
+      "path": "aes-dogfood/raw-key/16-effect-status.json",
+      "bytes": 1612,
+      "sha256": "1739e4001ba1e732e1cfc4068d8fcef89956b15893e7260902e432e9422f3a5c"
+    },
+    {
+      "path": "aes-dogfood/raw-key/17-round-finish-main-accepted-local.json",
+      "bytes": 1694,
+      "sha256": "6cca8906c39555fbebd60f5c3d2bc012b83e12bf5b95f803e0b46206f64cfa4d"
+    },
+    {
+      "path": "aes-dogfood/raw-key/18-round-status-main.json",
+      "bytes": 4335,
+      "sha256": "7a507918c20a415d7fb262084d03cc6ff88fde4d1835db8783b49b6e51c2d360"
+    },
+    {
+      "path": "aes-dogfood/raw-key/24-drill-fourth-round-denied.json",
+      "bytes": 920,
+      "sha256": "34b10ada399519bf6820e755cd194bac68871f878dcd1ee4b4a9d00f72dc30ca"
+    },
+    {
+      "path": "aes-dogfood/raw-key/27-drill-strategy-3-denied.json",
+      "bytes": 956,
+      "sha256": "d429ac657ee5dd57becd0091700d94c6d502c04d45e1886ce4abff30b68c5fc0"
+    },
+    {
+      "path": "aes-dogfood/raw-key/28-drill-round-status.json",
+      "bytes": 4886,
+      "sha256": "b35f79556aaef8107a773dadfb5597ed140fbb687d6f48890130ebeb2606b26c"
+    },
+    {
+      "path": "aes-dogfood/raw-key/34-unknown-drill-status.json",
+      "bytes": 3020,
+      "sha256": "6bee40784f08136e4dc84ce8870da15a332171f5603d789733e643450487ec01"
+    },
+    {
+      "path": "aes-dogfood/summary.json",
+      "bytes": 3138,
+      "sha256": "c72a084f6676bf95156689596d052dc7fc1e09e36fbb77a68a5768996bf69aff"
+    },
+    {
+      "path": "contracts/cac/collaboration.json",
+      "bytes": 1643,
+      "sha256": "abeba574b98cac4c221bf1fd795c836347ea360afe515ea102b4ae8783d89b65"
+    },
+    {
+      "path": "contracts/cac/nested-evolution.json",
+      "bytes": 870,
+      "sha256": "f6e433f8896cb7da6255a3a506433ce7ad3c3530fd83b438e5e3d42e5ea69dae"
+    },
+    {
+      "path": "contracts/domain/admission.schema.json",
+      "bytes": 1278,
+      "sha256": "bcbdebbae9f9dbb18053ca0d5c6c77f6c330f896a094a25cf336cee895bea52a"
+    },
+    {
+      "path": "contracts/domain/asset.schema.json",
+      "bytes": 1320,
+      "sha256": "9c271386f2a2e24add9b347a33ad81bbf1090edb1062edf3e792a88d506d65e6"
+    },
+    {
+      "path": "contracts/domain/blocker.schema.json",
+      "bytes": 1703,
+      "sha256": "8abd7b7c990dde849f1829fbf46fd01227d8d8ec8ec2f180d569c57b7d9ce836"
+    },
+    {
+      "path": "contracts/domain/candidate.schema.json",
+      "bytes": 1207,
+      "sha256": "2a04eae4d61c01519c57baf7e0b1a766389feac364484aaa61ae9a7c3a693edd"
+    },
+    {
+      "path": "contracts/domain/checkpoint.schema.json",
+      "bytes": 1742,
+      "sha256": "f35fc267a5604f9cca0d26da8d422a135083a69be2896a5d2a519ccc4842e28c"
+    },
+    {
+      "path": "contracts/domain/evolution-records.schema.json",
+      "bytes": 1408,
+      "sha256": "2436180723df4a8e399b805a39df716db65838b4b8512af94a2e1864c0ce77fe"
+    },
+    {
+      "path": "contracts/domain/rca.schema.json",
+      "bytes": 583,
+      "sha256": "23d1ec23f096b67769ba9a8ab0392cc549988ac09908576952873a8f0472e31f"
+    },
+    {
+      "path": "dist/ARTIFACTS.json",
+      "bytes": 3255,
+      "sha256": "49c73322efc0d74e46a8ca52f61ebd04bd66c2835c70597de72f514b9797032b"
+    },
+    {
+      "path": "dist/SHA256SUMS.txt",
+      "bytes": 317,
+      "sha256": "401dab7b45d5f5267bed45e492c913ea59855a6345d5af7a2d6ab5a2743a6bbb"
+    },
+    {
+      "path": "dist/cnpgp-0.1.0-engineering-candidate-full.zip",
+      "bytes": 9338115,
+      "sha256": "1ba02bb756353f5e5fc40e4667a2b17ae555dd7061da40448adf742201e36da8"
+    },
+    {
+      "path": "dist/cnpgp-0.1.0-plugin.zip",
+      "bytes": 155662,
+      "sha256": "cbadda044621542cf9faa39a93f89f31b5be1f30edffe65aba16a65595313dfa"
+    },
+    {
+      "path": "dist/wheel-build.log",
+      "bytes": 767,
+      "sha256": "2ff2b4622940776bf1d2e251429976b0284694748db885db3898b07c92dcde72"
+    },
+    {
+      "path": "dist/wheel/cnpgp-0.1.0-py3-none-any.whl",
+      "bytes": 40729,
+      "sha256": "dc29ce2e06e09a478b4df07282fe7d6782611727a1a02c6147b25d4182f575af"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 2586,
+      "sha256": "ac5af1a52ca5517fb6b66e3753e83989b9e1d7f43b9a9ab03936b953c99e9f9a"
+    },
+    {
+      "path": "docs/PLUGIN-INSTALL.md",
+      "bytes": 1539,
+      "sha256": "6bc9b8911b276a0d476a6e54bc12ad9695bec1ac4f49a99ef4d745853021d346"
+    },
+    {
+      "path": "docs/SCOPE-GENERIC.md",
+      "bytes": 941,
+      "sha256": "375947b0e7c092af9b6a82fd9f5523004ca2f4f47adb64868eba636d990263a5"
+    },
+    {
+      "path": "evidence/ambp-bundle-info.json",
+      "bytes": 183,
+      "sha256": "168302cf7c64e6fa0e92fc0d97588208e8062161dd1776b2fb483bd0b47504c1"
+    },
+    {
+      "path": "evidence/assets/r1-assets-verify.json",
+      "bytes": 250,
+      "sha256": "455842dbf55add6ab081cd98530a629f0bd9de209340bd3d52e0cc9da034f07e"
+    },
+    {
+      "path": "evidence/assets/r2-assets-verify.json",
+      "bytes": 250,
+      "sha256": "c01dd4e35f69cbfd2db1438b0826b1c5046c5c5eb288d607f88b15797183bc7c"
+    },
+    {
+      "path": "evidence/browser/browser-report.json",
+      "bytes": 8330,
+      "sha256": "6c5ff2b473a745a3e52c0f070cff7306c3718d2a4f05a2bb0b65c91ba9cb9a4a"
+    },
+    {
+      "path": "evidence/browser/screenshots/failure.png",
+      "bytes": 301094,
+      "sha256": "25918360466a37f5937014e4aa8d99d4b16b687a40c4502eb008a7b2df2df025"
+    },
+    {
+      "path": "evidence/browser/screenshots/r1-01-menu.png",
+      "bytes": 952132,
+      "sha256": "05b8f081df00d62a1c177f2db8f86e6e7e4339ffd1e36d178a3585bea4027ed9"
+    },
+    {
+      "path": "evidence/browser/screenshots/r1-02-level1.png",
+      "bytes": 986808,
+      "sha256": "7cff0caedd788f7b4bc401955a2cfe304c3164735de1955b64c7b641ff1eacae"
+    },
+    {
+      "path": "evidence/browser/screenshots/r1-03-level3.png",
+      "bytes": 979774,
+      "sha256": "5387a3ef71ec298bcd5ac86a96cdb0970cb7296ac63767a6dc011cba6102e942"
+    },
+    {
+      "path": "evidence/browser/screenshots/r1-04-win.png",
+      "bytes": 318986,
+      "sha256": "c67da6555155fd4de6afa36ccf2d1f55479a309d031457b6358caa19c4a29ee7"
+    },
+    {
+      "path": "evidence/browser/screenshots/r1-05-campaign-complete.png",
+      "bytes": 940415,
+      "sha256": "dcd0c11be26685b5bc81affb810723e513dc09e1bb7fe2c63d8d2214a25f5d6c"
+    },
+    {
+      "path": "evidence/browser/screenshots/r1-06-fail.png",
+      "bytes": 301216,
+      "sha256": "7fce72230679bb8e745e8936c651d0f60fbeee2e9f6077383ab5a1305a4ef192"
+    },
+    {
+      "path": "evidence/browser/screenshots/r1-07-mobile-menu.png",
+      "bytes": 290568,
+      "sha256": "5df7fd9acc6cb6c7d7550f113b2015bdcd3828a3acd9f8c69ff73143da394cf7"
+    },
+    {
+      "path": "evidence/browser/screenshots/r2-01-menu.png",
+      "bytes": 676537,
+      "sha256": "78e5c7ad5e5108d173aa73a5cec25a733bdeca804303d2b9156a0ae92a0aa9ac"
+    },
+    {
+      "path": "evidence/browser/screenshots/r2-02-sector1.png",
+      "bytes": 647145,
+      "sha256": "6bfca4806d6cb6f40ff230d4deaf03df499bc9a0a60f0a3193f37771bc17da9a"
+    },
+    {
+      "path": "evidence/browser/screenshots/r2-03-playback.png",
+      "bytes": 660628,
+      "sha256": "2512444477dcb50a11ec04cab021da85f84be38eaa7df2abc438e1941ea2e7f6"
+    },
+    {
+      "path": "evidence/browser/screenshots/r2-04-debrief.png",
+      "bytes": 301135,
+      "sha256": "18aeace46fecf02c3f65feab0bfd9f226eb5195d80e0fbdf2246865783530fbb"
+    },
+    {
+      "path": "evidence/browser/screenshots/r2-05-sector2-debrief.png",
+      "bytes": 303051,
+      "sha256": "af04c39751c4999ca9e13cb5a6a98867e595926a725855bacb4c7d21b85c3221"
+    },
+    {
+      "path": "evidence/browser/screenshots/r2-06-campaign-complete.png",
+      "bytes": 291522,
+      "sha256": "2f0ef5ed01e7cbd4cd5435a8177442fd99f183729c3f17bf64aeec91306e0afd"
+    },
+    {
+      "path": "evidence/browser/screenshots/r2-07-menu-complete.png",
+      "bytes": 676787,
+      "sha256": "771bcebc547e113ee3b39e8aa2a86bed018b00bc9a87d6af958c8aa248fbe73a"
+    },
+    {
+      "path": "evidence/browser/screenshots/r2-08-mobile-menu.png",
+      "bytes": 215636,
+      "sha256": "d95454ca0517bf82d7b7944273478c3548a4b38f11318c4a83acab82fdfe17d3"
+    },
+    {
+      "path": "evidence/delivery/build-dist.log",
+      "bytes": 714,
+      "sha256": "85d4ef5a69c5d8bf2874ee5c90d725852018a1a51d39a79878d656cb1edb1bab"
+    },
+    {
+      "path": "evidence/delivery/install-1-receipt.json",
+      "bytes": 431,
+      "sha256": "46e6f5a03fb4573527e9a92a9dd83065225f70202f0fb4bc4b776aa80979293a"
+    },
+    {
+      "path": "evidence/delivery/install-1.log",
+      "bytes": 430,
+      "sha256": "631495e315cceead162519dec3e936b317e35cd99946e76c3bf61fb899ab7c0b"
+    },
+    {
+      "path": "evidence/delivery/install-2.log",
+      "bytes": 430,
+      "sha256": "68a3c7efbfb878a38c179e86b96cce9adc806c68da1e7e8224f5cc4ef91e5f5d"
+    },
+    {
+      "path": "evidence/delivery/plugin-preflight-readback.json",
+      "bytes": 574,
+      "sha256": "6179d633bfd9ed9630882ca2c4ce92a4e02c62e46530963142edfc9977bb906e"
+    },
+    {
+      "path": "evidence/delivery/plugin-version-readback.json",
+      "bytes": 152,
+      "sha256": "cc49a638c827dea594f08a344fd2a9256849d3d32e00d409816581c0cfb47cb6"
+    },
+    {
+      "path": "evidence/delivery/reinstall-receipt.json",
+      "bytes": 430,
+      "sha256": "fe02f3d0a06912a67d335cc7524d2bf214828123c2bb2d95a8d18af31bd188fc"
+    },
+    {
+      "path": "evidence/delivery/restore-instructions.md",
+      "bytes": 1894,
+      "sha256": "3a32156c65bb6130fcb31fa85b646f1efe226f58acf8db8c22bffeb1cd1ca265"
+    },
+    {
+      "path": "evidence/delivery/rollback-receipt.json",
+      "bytes": 327,
+      "sha256": "e8ff81c7f0eb4db281e23fd6e358f0d341ff4313a4b8ad8673386edbe87b02d3"
+    },
+    {
+      "path": "evidence/delivery/secret-scan.json",
+      "bytes": 258,
+      "sha256": "349ebd4284d923acb72aad077a4931061b071f39069dbe9b6b432cd148f5558e"
+    },
+    {
+      "path": "evidence/delivery/secret-scan.stdout.json",
+      "bytes": 258,
+      "sha256": "349ebd4284d923acb72aad077a4931061b071f39069dbe9b6b432cd148f5558e"
+    },
+    {
+      "path": "evidence/delivery/venv-create.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/delivery/verify-1.json",
+      "bytes": 209,
+      "sha256": "cbbc88652b16bdb1be56c2dbd9541009b5a31286d5ddbf485c494d258a8e5e9d"
+    },
+    {
+      "path": "evidence/delivery/verify-after-rollback.json",
+      "bytes": 209,
+      "sha256": "cbbc88652b16bdb1be56c2dbd9541009b5a31286d5ddbf485c494d258a8e5e9d"
+    },
+    {
+      "path": "evidence/delivery/verify-final.json",
+      "bytes": 209,
+      "sha256": "cbbc88652b16bdb1be56c2dbd9541009b5a31286d5ddbf485c494d258a8e5e9d"
+    },
+    {
+      "path": "evidence/delivery/wheel-install.log",
+      "bytes": 322,
+      "sha256": "2c22ca25c8de8ac1c7d26932e2af5f219b2d882e3425d30b99b2676f56b89789"
+    },
+    {
+      "path": "evidence/delivery/wheel-preflight-readback.json",
+      "bytes": 580,
+      "sha256": "12793ec19f52dae5d59727eede94ed18d27ef844c261c124dd814549c79f817a"
+    },
+    {
+      "path": "evidence/delivery/wheel-version-readback.json",
+      "bytes": 152,
+      "sha256": "cc49a638c827dea594f08a344fd2a9256849d3d32e00d409816581c0cfb47cb6"
+    },
+    {
+      "path": "evidence/loops/LOOP-REPORT.md",
+      "bytes": 1809,
+      "sha256": "d0a388decfeeccee8b007f2122272042a21ba12373cf86a676f03cadd6836557"
+    },
+    {
+      "path": "evidence/loops/RCA.md",
+      "bytes": 4253,
+      "sha256": "e887122f673d75b741d6c7dfd964606ea0dea35e84ba31432357e0d4195421e8"
+    },
+    {
+      "path": "evidence/loops/iter01-python-tests.log",
+      "bytes": 81,
+      "sha256": "274c5f96d23bb491757fef3a15033b56f272126823a4bde2519699708c5ec9f0"
+    },
+    {
+      "path": "evidence/loops/iter01-r1-node-tests.log",
+      "bytes": 508,
+      "sha256": "e78804c9b002a98069a53212aad28e6173bfd8f88937843ec0646ff2c468751a"
+    },
+    {
+      "path": "evidence/loops/iter01-r2-node-tests.log",
+      "bytes": 668,
+      "sha256": "e0f30eb7886e6eef299220bff0e61cdaf8b454f5dfca79121bedd608cba2fc45"
+    },
+    {
+      "path": "games/neon-tactics/AMBP.md",
+      "bytes": 1680,
+      "sha256": "b2a05f000bddc2de5eb41b899c9f288f116ca3cbbf35686b545ae40d7c978069"
+    },
+    {
+      "path": "games/neon-tactics/generated/manifest.json",
+      "bytes": 2896,
+      "sha256": "a1b17440dc92afee657fa8c095a9e3f8e5e4b7c37cec79004ab19c84118bdf2b"
+    },
+    {
+      "path": "games/neon-tactics/generated/r2_aegis.svg",
+      "bytes": 1282,
+      "sha256": "f10a1ada905fee08b2c368fabc337b4404176e4becad1615b0d949f9a7310216"
+    },
+    {
+      "path": "games/neon-tactics/generated/r2_cipher.svg",
+      "bytes": 1225,
+      "sha256": "071e817e09263034d6b901665c992bec876c9e76a1ccb001dbbc5ed457a06e2f"
+    },
+    {
+      "path": "games/neon-tactics/generated/r2_crest.svg",
+      "bytes": 1287,
+      "sha256": "33d5ecbe03a6b60877ec1088a03056abf97e02edb6cbf8f057d13b5c7a320ba3"
+    },
+    {
+      "path": "games/neon-tactics/generated/r2_signal.svg",
+      "bytes": 1893,
+      "sha256": "4449db7452054166069874b03ee3de8d105d791f2b0b250046171796ae21da05"
+    },
+    {
+      "path": "games/neon-tactics/generated/r2_vector.svg",
+      "bytes": 1180,
+      "sha256": "0d4043aa4328ed6ea7b322ef4683278a4ca225f5cb484d376331bc3c7ca90e09"
+    },
+    {
+      "path": "games/neon-tactics/index.html",
+      "bytes": 9292,
+      "sha256": "138954234f21dc9c82c1c00b42aebbad5ee8b1a329e51795886a817bdd5303b4"
+    },
+    {
+      "path": "games/neon-tactics/package.json",
+      "bytes": 159,
+      "sha256": "b67d2015c0e681c6514151a2062f944165906fb02e5abb58aba18185bcde4354"
+    },
+    {
+      "path": "games/neon-tactics/recipes/assets.json",
+      "bytes": 1138,
+      "sha256": "4115c9de98ed22dd232f0d5eb019b804c2184289815a932bcd77077968d04b45"
+    },
+    {
+      "path": "games/neon-tactics/src/app.js",
+      "bytes": 32502,
+      "sha256": "b926114c6de4dbd1be0ec18888bc9b5cc9dc0b7b84bd2eff79ae6642c5ecd368"
+    },
+    {
+      "path": "games/neon-tactics/src/audio.js",
+      "bytes": 2916,
+      "sha256": "0f6e43fe744bbeba39546270051fc37a47ba5b6e75aa4d0f7d427e00a01eec7c"
+    },
+    {
+      "path": "games/neon-tactics/src/sim.js",
+      "bytes": 16110,
+      "sha256": "bb25550b6a8c6686fe6caebdef50045d9659dc559b87b5613bbc1b0e378b5c9e"
+    },
+    {
+      "path": "games/neon-tactics/styles.css",
+      "bytes": 22742,
+      "sha256": "b82152aeb990ddd94408f1ce6d9e441b093edd44e733c6948c1601dd5ff9aa98"
+    },
+    {
+      "path": "games/neon-tactics/tests/sim.test.mjs",
+      "bytes": 4802,
+      "sha256": "66f42473b47f74b1ea7f28870d20b7691980ff27036edcf70b7af5f7c585aa18"
+    },
+    {
+      "path": "games/spectrum-harbor/generated/manifest.json",
+      "bytes": 3373,
+      "sha256": "38f9a15194162c2b4b180157e34152d2802c24c4d4976a3ee5e1bd968b3e37e2"
+    },
+    {
+      "path": "games/spectrum-harbor/generated/r1_beacon.svg",
+      "bytes": 1893,
+      "sha256": "770e70c101b25b574c59bf3992a7224aedb5493acd1a46a70508f3255bd265fb"
+    },
+    {
+      "path": "games/spectrum-harbor/generated/r1_compass.svg",
+      "bytes": 1197,
+      "sha256": "59129432dad4aa9a99c9333de7b4d700dbf0259708a2c7854fc9b3d21eff97ca"
+    },
+    {
+      "path": "games/spectrum-harbor/generated/r1_crest.svg",
+      "bytes": 1281,
+      "sha256": "aa4146817f100c845544d58be144bd7793d8ab5f7b76d4df842e488fe90ebd9e"
+    },
+    {
+      "path": "games/spectrum-harbor/generated/r1_lantern.svg",
+      "bytes": 1227,
+      "sha256": "ed9fccd569027df90e7de69b5d91d8f0a65e752e7cc5a08fc6531a0ef536f685"
+    },
+    {
+      "path": "games/spectrum-harbor/generated/r1_star.svg",
+      "bytes": 1172,
+      "sha256": "3b599b00f66834d33b0a6a1698feec51cf6a41ba75498a9c21b798a0fee29ff7"
+    },
+    {
+      "path": "games/spectrum-harbor/generated/r1_tide.svg",
+      "bytes": 1172,
+      "sha256": "58158a7443c8d406a5693b51f09025c69dd5949e5ce8bfa133e3503ff5993453"
+    },
+    {
+      "path": "games/spectrum-harbor/index.html",
+      "bytes": 7777,
+      "sha256": "2f479588cf3bfeebfc4d7273e8f9ccebb550e81aef335d6931623e53805676ed"
+    },
+    {
+      "path": "games/spectrum-harbor/package.json",
+      "bytes": 162,
+      "sha256": "315943b953c4c983bfde1170acf6906df0d5c2cbb878ef18ff11423046f9e716"
+    },
+    {
+      "path": "games/spectrum-harbor/recipes/assets.json",
+      "bytes": 1306,
+      "sha256": "ff178800eab03265691dd92e4c76eb2763465681c79961f8279dd16d717c0ea2"
+    },
+    {
+      "path": "games/spectrum-harbor/src/app.js",
+      "bytes": 16954,
+      "sha256": "5b0d8840319982abd798a07a6d70b750d411be629bb4399fc70298a974fd2cd7"
+    },
+    {
+      "path": "games/spectrum-harbor/src/audio.js",
+      "bytes": 2917,
+      "sha256": "a2b5cbfce4b56289ade01272e2ecf3d61ef5ff18d9407c4f90dd111f0d0abb76"
+    },
+    {
+      "path": "games/spectrum-harbor/src/logic.js",
+      "bytes": 5455,
+      "sha256": "7fb56775daa37481b9a5482e11b87ed0512abd51c9ffd673ed1b00365251d1bc"
+    },
+    {
+      "path": "games/spectrum-harbor/styles.css",
+      "bytes": 20754,
+      "sha256": "2011bfaeef2b3f1a433f3ee1222f64694d948e89d11241fa17a55950f99b36d2"
+    },
+    {
+      "path": "games/spectrum-harbor/tests/logic.test.mjs",
+      "bytes": 3340,
+      "sha256": "c1e42c5ac1939b41ccf455c973a729e90bf9b5fbf630c0019bc72c7199cdbcab"
+    },
+    {
+      "path": "generators/svg-glyph-v1.md",
+      "bytes": 777,
+      "sha256": "5a04fc7ac5f6d644e7bff89a534a82b16ebed0aa07ea344f89ec23445feb3ef6"
+    },
+    {
+      "path": "plugin-dist/cnpgp/.codex-plugin/plugin.json",
+      "bytes": 860,
+      "sha256": "dec78483d37fd52b9700746ff731ad78a71ed76ac605cbccf0cb9a223cb72766"
+    },
+    {
+      "path": "plugin-dist/cnpgp/AMBP/MASTER-BLUEPRINT.md",
+      "bytes": 3854,
+      "sha256": "accacee82969444bda3ec8f81fcb3bf96a420bea399dc7a4d456c5d5bcd606c8"
+    },
+    {
+      "path": "plugin-dist/cnpgp/AMBP/README.md",
+      "bytes": 960,
+      "sha256": "e5f86534b0de99bd73dc52c9e846c067a306aafc352f7d308981cb1767ba8230"
+    },
+    {
+      "path": "plugin-dist/cnpgp/AMBP/acceptance/cases.tsv",
+      "bytes": 1733,
+      "sha256": "9774a6022e5c86c9cd7a506fe8d23e936e3f674945576c78dd2afce54a3573b7"
+    },
+    {
+      "path": "plugin-dist/cnpgp/AMBP/bundle/bundle.json",
+      "bytes": 1985,
+      "sha256": "f9a00abb3ce4f71f5622e1ca0be93c93b503dcee0fb0bd0166b93dea24f5f1b4"
+    },
+    {
+      "path": "plugin-dist/cnpgp/AMBP/bundle/dag.tsv",
+      "bytes": 811,
+      "sha256": "e523e87ec5f339c49730f31c1c3faaf264e0437fa702058b6121d454a9022c2f"
+    },
+    {
+      "path": "plugin-dist/cnpgp/AMBP/bundle/discovery.json",
+      "bytes": 3801,
+      "sha256": "21f87878b80fa9118d7409d7b580babdc6efc9e1b99cdff7c45a9c847fa2366e"
+    },
+    {
+      "path": "plugin-dist/cnpgp/AMBP/bundle/packs/01-intent-outcomes.md",
+      "bytes": 2365,
+      "sha256": "d4343118bb2de78dc6f724ceb4d90adb17402c5dd3cc82430c38c36ad143e395"
+    },
+    {
+      "path": "plugin-dist/cnpgp/AMBP/bundle/packs/02-domain-requirements.md",
+      "bytes": 3434,
+      "sha256": "f2e3ed3c158442d366f04c4aaff6f3d112590db9613c1a0e3d4ee8d65a3325aa"
+    },
+    {
+      "path": "plugin-dist/cnpgp/AMBP/bundle/packs/03-architecture-contracts.md",
+      "bytes": 2315,
+      "sha256": "19d7312c919379e0008be714a655695ef2671d3354022eb8da7f63429c402b22"
+    },
+    {
+      "path": "plugin-dist/cnpgp/AMBP/bundle/packs/04-implementation-verification.md",
+      "bytes": 2226,
+      "sha256": "c6028194ea2b9a7bb28dc0b08386631e947704736aebaded26658c598eed2878"
+    },
+    {
+      "path": "plugin-dist/cnpgp/AMBP/intent-ledger.tsv",
+      "bytes": 2489,
+      "sha256": "ad24b770c97ade5b1c5cfc14467eeea7d8ab102e8c8140cbb69d0de6f7a43df9"
+    },
+    {
+      "path": "plugin-dist/cnpgp/AMBP/sources.json",
+      "bytes": 14213,
+      "sha256": "623ce29b52b535f481de9a984747cd1acb73b90ae9525d798682a8779aaffbb2"
+    },
+    {
+      "path": "plugin-dist/cnpgp/LICENSE-PENDING.md",
+      "bytes": 504,
+      "sha256": "ed0966672197801af293158412bc843cdb65a24d3619f48842756f3e5c9fe0b5"
+    },
+    {
+      "path": "plugin-dist/cnpgp/PLUGIN-MANIFEST.json",
+      "bytes": 15138,
+      "sha256": "46cb6524edfa418b0b83323287ddceb0058126360e0c73dfb41be81daa05ce1b"
+    },
+    {
+      "path": "plugin-dist/cnpgp/README.md",
+      "bytes": 9610,
+      "sha256": "0dc95388cb5bf771d3d36019372de288e1b3c6f9b07a9c1b22516f8abb25ad89"
+    },
+    {
+      "path": "plugin-dist/cnpgp/contracts/cac/collaboration.json",
+      "bytes": 1643,
+      "sha256": "abeba574b98cac4c221bf1fd795c836347ea360afe515ea102b4ae8783d89b65"
+    },
+    {
+      "path": "plugin-dist/cnpgp/contracts/cac/nested-evolution.json",
+      "bytes": 870,
+      "sha256": "f6e433f8896cb7da6255a3a506433ce7ad3c3530fd83b438e5e3d42e5ea69dae"
+    },
+    {
+      "path": "plugin-dist/cnpgp/contracts/domain/admission.schema.json",
+      "bytes": 1278,
+      "sha256": "bcbdebbae9f9dbb18053ca0d5c6c77f6c330f896a094a25cf336cee895bea52a"
+    },
+    {
+      "path": "plugin-dist/cnpgp/contracts/domain/asset.schema.json",
+      "bytes": 1320,
+      "sha256": "9c271386f2a2e24add9b347a33ad81bbf1090edb1062edf3e792a88d506d65e6"
+    },
+    {
+      "path": "plugin-dist/cnpgp/contracts/domain/blocker.schema.json",
+      "bytes": 1703,
+      "sha256": "8abd7b7c990dde849f1829fbf46fd01227d8d8ec8ec2f180d569c57b7d9ce836"
+    },
+    {
+      "path": "plugin-dist/cnpgp/contracts/domain/candidate.schema.json",
+      "bytes": 1207,
+      "sha256": "2a04eae4d61c01519c57baf7e0b1a766389feac364484aaa61ae9a7c3a693edd"
+    },
+    {
+      "path": "plugin-dist/cnpgp/contracts/domain/checkpoint.schema.json",
+      "bytes": 1742,
+      "sha256": "f35fc267a5604f9cca0d26da8d422a135083a69be2896a5d2a519ccc4842e28c"
+    },
+    {
+      "path": "plugin-dist/cnpgp/contracts/domain/evolution-records.schema.json",
+      "bytes": 1408,
+      "sha256": "2436180723df4a8e399b805a39df716db65838b4b8512af94a2e1864c0ce77fe"
+    },
+    {
+      "path": "plugin-dist/cnpgp/contracts/domain/rca.schema.json",
+      "bytes": 583,
+      "sha256": "23d1ec23f096b67769ba9a8ab0392cc549988ac09908576952873a8f0472e31f"
+    },
+    {
+      "path": "plugin-dist/cnpgp/docs/ARCHITECTURE.md",
+      "bytes": 2586,
+      "sha256": "ac5af1a52ca5517fb6b66e3753e83989b9e1d7f43b9a9ab03936b953c99e9f9a"
+    },
+    {
+      "path": "plugin-dist/cnpgp/docs/PLUGIN-INSTALL.md",
+      "bytes": 1539,
+      "sha256": "6bc9b8911b276a0d476a6e54bc12ad9695bec1ac4f49a99ef4d745853021d346"
+    },
+    {
+      "path": "plugin-dist/cnpgp/docs/SCOPE-GENERIC.md",
+      "bytes": 941,
+      "sha256": "375947b0e7c092af9b6a82fd9f5523004ca2f4f47adb64868eba636d990263a5"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/AMBP.md",
+      "bytes": 1680,
+      "sha256": "b2a05f000bddc2de5eb41b899c9f288f116ca3cbbf35686b545ae40d7c978069"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/generated/manifest.json",
+      "bytes": 2896,
+      "sha256": "a1b17440dc92afee657fa8c095a9e3f8e5e4b7c37cec79004ab19c84118bdf2b"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/generated/r2_aegis.svg",
+      "bytes": 1282,
+      "sha256": "f10a1ada905fee08b2c368fabc337b4404176e4becad1615b0d949f9a7310216"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/generated/r2_cipher.svg",
+      "bytes": 1225,
+      "sha256": "071e817e09263034d6b901665c992bec876c9e76a1ccb001dbbc5ed457a06e2f"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/generated/r2_crest.svg",
+      "bytes": 1287,
+      "sha256": "33d5ecbe03a6b60877ec1088a03056abf97e02edb6cbf8f057d13b5c7a320ba3"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/generated/r2_signal.svg",
+      "bytes": 1893,
+      "sha256": "4449db7452054166069874b03ee3de8d105d791f2b0b250046171796ae21da05"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/generated/r2_vector.svg",
+      "bytes": 1180,
+      "sha256": "0d4043aa4328ed6ea7b322ef4683278a4ca225f5cb484d376331bc3c7ca90e09"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/index.html",
+      "bytes": 9292,
+      "sha256": "138954234f21dc9c82c1c00b42aebbad5ee8b1a329e51795886a817bdd5303b4"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/package.json",
+      "bytes": 159,
+      "sha256": "b67d2015c0e681c6514151a2062f944165906fb02e5abb58aba18185bcde4354"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/recipes/assets.json",
+      "bytes": 1138,
+      "sha256": "4115c9de98ed22dd232f0d5eb019b804c2184289815a932bcd77077968d04b45"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/src/app.js",
+      "bytes": 32502,
+      "sha256": "b926114c6de4dbd1be0ec18888bc9b5cc9dc0b7b84bd2eff79ae6642c5ecd368"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/src/audio.js",
+      "bytes": 2916,
+      "sha256": "0f6e43fe744bbeba39546270051fc37a47ba5b6e75aa4d0f7d427e00a01eec7c"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/src/sim.js",
+      "bytes": 16110,
+      "sha256": "bb25550b6a8c6686fe6caebdef50045d9659dc559b87b5613bbc1b0e378b5c9e"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/styles.css",
+      "bytes": 22742,
+      "sha256": "b82152aeb990ddd94408f1ce6d9e441b093edd44e733c6948c1601dd5ff9aa98"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/neon-tactics/tests/sim.test.mjs",
+      "bytes": 4802,
+      "sha256": "66f42473b47f74b1ea7f28870d20b7691980ff27036edcf70b7af5f7c585aa18"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/generated/manifest.json",
+      "bytes": 3373,
+      "sha256": "38f9a15194162c2b4b180157e34152d2802c24c4d4976a3ee5e1bd968b3e37e2"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/generated/r1_beacon.svg",
+      "bytes": 1893,
+      "sha256": "770e70c101b25b574c59bf3992a7224aedb5493acd1a46a70508f3255bd265fb"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/generated/r1_compass.svg",
+      "bytes": 1197,
+      "sha256": "59129432dad4aa9a99c9333de7b4d700dbf0259708a2c7854fc9b3d21eff97ca"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/generated/r1_crest.svg",
+      "bytes": 1281,
+      "sha256": "aa4146817f100c845544d58be144bd7793d8ab5f7b76d4df842e488fe90ebd9e"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/generated/r1_lantern.svg",
+      "bytes": 1227,
+      "sha256": "ed9fccd569027df90e7de69b5d91d8f0a65e752e7cc5a08fc6531a0ef536f685"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/generated/r1_star.svg",
+      "bytes": 1172,
+      "sha256": "3b599b00f66834d33b0a6a1698feec51cf6a41ba75498a9c21b798a0fee29ff7"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/generated/r1_tide.svg",
+      "bytes": 1172,
+      "sha256": "58158a7443c8d406a5693b51f09025c69dd5949e5ce8bfa133e3503ff5993453"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/index.html",
+      "bytes": 7777,
+      "sha256": "2f479588cf3bfeebfc4d7273e8f9ccebb550e81aef335d6931623e53805676ed"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/package.json",
+      "bytes": 162,
+      "sha256": "315943b953c4c983bfde1170acf6906df0d5c2cbb878ef18ff11423046f9e716"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/recipes/assets.json",
+      "bytes": 1306,
+      "sha256": "ff178800eab03265691dd92e4c76eb2763465681c79961f8279dd16d717c0ea2"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/src/app.js",
+      "bytes": 16954,
+      "sha256": "5b0d8840319982abd798a07a6d70b750d411be629bb4399fc70298a974fd2cd7"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/src/audio.js",
+      "bytes": 2917,
+      "sha256": "a2b5cbfce4b56289ade01272e2ecf3d61ef5ff18d9407c4f90dd111f0d0abb76"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/src/logic.js",
+      "bytes": 5455,
+      "sha256": "7fb56775daa37481b9a5482e11b87ed0512abd51c9ffd673ed1b00365251d1bc"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/styles.css",
+      "bytes": 20754,
+      "sha256": "2011bfaeef2b3f1a433f3ee1222f64694d948e89d11241fa17a55950f99b36d2"
+    },
+    {
+      "path": "plugin-dist/cnpgp/games/spectrum-harbor/tests/logic.test.mjs",
+      "bytes": 3340,
+      "sha256": "c1e42c5ac1939b41ccf455c973a729e90bf9b5fbf630c0019bc72c7199cdbcab"
+    },
+    {
+      "path": "plugin-dist/cnpgp/generators/svg-glyph-v1.md",
+      "bytes": 777,
+      "sha256": "5a04fc7ac5f6d644e7bff89a534a82b16ebed0aa07ea344f89ec23445feb3ef6"
+    },
+    {
+      "path": "plugin-dist/cnpgp/plugin.json",
+      "bytes": 1107,
+      "sha256": "556bfa1d73334dec73bfe72a4cf973fca8583acd01411927bc37311aad2483c9"
+    },
+    {
+      "path": "plugin-dist/cnpgp/profiles/games/neon-tactics.json",
+      "bytes": 1041,
+      "sha256": "7db6f91092b5a8c663978198cf84b65a4cdb960ec1209628ba27daeb08bc3f99"
+    },
+    {
+      "path": "plugin-dist/cnpgp/profiles/games/spectrum-harbor.json",
+      "bytes": 911,
+      "sha256": "cdae6e42d18a734f8a19a0fb3a134c1151d89097980881da746bf0d9bb0349a2"
+    },
+    {
+      "path": "plugin-dist/cnpgp/profiles/production.json",
+      "bytes": 915,
+      "sha256": "966a4d3b538c47d36db3603e1171b7d45eced7ca58e79d504b346ef41e5dd16c"
+    },
+    {
+      "path": "plugin-dist/cnpgp/requirements.txt",
+      "bytes": 60,
+      "sha256": "f4051ef5ffd2f068874a1ff7f2cf47d3f4e866a4883fa144d097af05c21cd88f"
+    },
+    {
+      "path": "plugin-dist/cnpgp/scripts/browser-e2e.mjs",
+      "bytes": 29556,
+      "sha256": "f87a59436dff8821136242d5a33cad105fa9c73bf7f705c335f828298b086958"
+    },
+    {
+      "path": "plugin-dist/cnpgp/scripts/cnpgp_cli.py",
+      "bytes": 346,
+      "sha256": "b388e6d2c501e91f1612dd27f0c5c671ed49bf4543d9fe3906811a41a7ee4f19"
+    },
+    {
+      "path": "plugin-dist/cnpgp/skills/cnpgp-ambp-domain/SKILL.md",
+      "bytes": 1560,
+      "sha256": "ff043082d8dd0ea8b9c03306cc2d72fa91a8e1e533a287934dc9e91639bad41f"
+    },
+    {
+      "path": "plugin-dist/cnpgp/skills/cnpgp-evolution/SKILL.md",
+      "bytes": 2051,
+      "sha256": "501ce6c2533762f22d979279a8ed6bf194fda8aceea14225c77de70e8ea4ed54"
+    },
+    {
+      "path": "plugin-dist/cnpgp/skills/cnpgp-experience/SKILL.md",
+      "bytes": 1471,
+      "sha256": "bef67aea96f692536201f88b5d0e5297d14e9d65a4913066988d0f6c6dc3b65d"
+    },
+    {
+      "path": "plugin-dist/cnpgp/skills/cnpgp-game-design/SKILL.md",
+      "bytes": 2136,
+      "sha256": "713560694a0467a372159a1aaf8098357df8e7e7e1c5e532c7d3c46870566306"
+    },
+    {
+      "path": "plugin-dist/cnpgp/skills/cnpgp-game-runtime/SKILL.md",
+      "bytes": 1569,
+      "sha256": "97919adde33b31cee1048e41cd26bbd09d8e18bd32389fe49f073b43fd193298"
+    },
+    {
+      "path": "plugin-dist/cnpgp/skills/cnpgp-observatory-qa/SKILL.md",
+      "bytes": 1504,
+      "sha256": "f9e15937908559fed6573577dd01b140d108c8f3ccafbc5bcf7817096c4761ea"
+    },
+    {
+      "path": "plugin-dist/cnpgp/skills/cnpgp-procedural-assets/SKILL.md",
+      "bytes": 1661,
+      "sha256": "871aa05392a8fb151e5ed306f2ddd1c8067f767514537b2f21b89e0a2421a20d"
+    },
+    {
+      "path": "plugin-dist/cnpgp/skills/cnpgp/SKILL.md",
+      "bytes": 2319,
+      "sha256": "5197d3ca438056b1350b5a0b7a061113a0470c84cb413a695ae325f126178b48"
+    },
+    {
+      "path": "plugin-dist/cnpgp/src/cnpgp/__init__.py",
+      "bytes": 154,
+      "sha256": "6562d9fd18f46f05887e8777a7cd0987569e7d3187c43da0ea5a76ba9eabe64f"
+    },
+    {
+      "path": "plugin-dist/cnpgp/src/cnpgp/__main__.py",
+      "bytes": 49,
+      "sha256": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7"
+    },
+    {
+      "path": "plugin-dist/cnpgp/src/cnpgp/assets.py",
+      "bytes": 15934,
+      "sha256": "fef4596f46f22a51590899cd78acfc4d99e87e7959fe3af2bf8215fd9cc4c1b1"
+    },
+    {
+      "path": "plugin-dist/cnpgp/src/cnpgp/canon.py",
+      "bytes": 8213,
+      "sha256": "6a8344dae461d389e41319414f275a4f5ba4bbb067f1235304bef6c33015bf21"
+    },
+    {
+      "path": "plugin-dist/cnpgp/src/cnpgp/checkpoint.py",
+      "bytes": 9413,
+      "sha256": "e7facaaf31f2692a900ec4b19b93a38e2ab27a13b33b3ab8a629ddb11e4d5626"
+    },
+    {
+      "path": "plugin-dist/cnpgp/src/cnpgp/cli.py",
+      "bytes": 13676,
+      "sha256": "88c6a7ccd5c433596500f0e93a38f29255537b51f5dff0816e61059d1527391b"
+    },
+    {
+      "path": "plugin-dist/cnpgp/src/cnpgp/evidence.py",
+      "bytes": 7253,
+      "sha256": "880eb8753e896a4cae695f89e3d4e6715e3da6d6a86edca30ea6d92a1a79d8bd"
+    },
+    {
+      "path": "plugin-dist/cnpgp/src/cnpgp/evolution.py",
+      "bytes": 41401,
+      "sha256": "827ff07643a3bc11a22b62a52acfd26f94e249ec642e8611ec6f84aae01d1948"
+    },
+    {
+      "path": "plugin-dist/cnpgp/src/cnpgp/experience.py",
+      "bytes": 7671,
+      "sha256": "aad79c89f9db3eb55a0d83504065f06908c94f460977b876edea1bc1795c92b5"
+    },
+    {
+      "path": "plugin-dist/cnpgp/src/cnpgp/identity.py",
+      "bytes": 2203,
+      "sha256": "871ebd3d96ebcb52edce46ba233281eaa77acae834ffc1fc930d06611ef70648"
+    },
+    {
+      "path": "plugin-dist/cnpgp/src/cnpgp/preflight.py",
+      "bytes": 6086,
+      "sha256": "6c24d21f03241e159d8e17fbbd3a25687e04b29ed23572bbdae5e1fa5fd003b8"
+    },
+    {
+      "path": "plugin-dist/cnpgp/src/cnpgp/triage.py",
+      "bytes": 7096,
+      "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
+    },
+    {
+      "path": "plugin-dist/cnpgp/stack/toolchain.lock.json",
+      "bytes": 1478,
+      "sha256": "094375e2b9b363d209fdbb58e99fdc076c339e9a12ae50e5e125bbd2f5cf96e3"
+    },
+    {
+      "path": "plugin.json",
+      "bytes": 1107,
+      "sha256": "556bfa1d73334dec73bfe72a4cf973fca8583acd01411927bc37311aad2483c9"
+    },
+    {
+      "path": "profiles/games/neon-tactics.json",
+      "bytes": 1041,
+      "sha256": "7db6f91092b5a8c663978198cf84b65a4cdb960ec1209628ba27daeb08bc3f99"
+    },
+    {
+      "path": "profiles/games/spectrum-harbor.json",
+      "bytes": 911,
+      "sha256": "cdae6e42d18a734f8a19a0fb3a134c1151d89097980881da746bf0d9bb0349a2"
+    },
+    {
+      "path": "profiles/production.json",
+      "bytes": 915,
+      "sha256": "966a4d3b538c47d36db3603e1171b7d45eced7ca58e79d504b346ef41e5dd16c"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 612,
+      "sha256": "614fab8b1ab2e70536d83b23261c4715cec8e830f1790ae1604cdfbb6d85c73d"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 60,
+      "sha256": "f4051ef5ffd2f068874a1ff7f2cf47d3f4e866a4883fa144d097af05c21cd88f"
+    },
+    {
+      "path": "research/cnpgp-e2e/authorized-registry.json",
+      "bytes": 468,
+      "sha256": "4610772462b3b7ce361b10fd2f5d7dc04a95338775d2292d69d6b4f331be1e7d"
+    },
+    {
+      "path": "research/cnpgp-e2e/brief.json",
+      "bytes": 11510,
+      "sha256": "3d2d83e0b8a3e6acf1de9c81aba4948770668e014f8f870a42335629f8bfed65"
+    },
+    {
+      "path": "research/cnpgp-e2e/delivery-manifest.json",
+      "bytes": 8070,
+      "sha256": "ff54e6de8a6105fcb85dc3703315c6246ba59539321b99d7e43454287cae5c76"
+    },
+    {
+      "path": "research/cnpgp-e2e/jit-state.json",
+      "bytes": 10931,
+      "sha256": "63b74a90f74f4f666e6362e2ac734e6aa4693b9697323756f7a7c7d21d2f1f1b"
+    },
+    {
+      "path": "research/cnpgp-e2e/query-summary.json",
+      "bytes": 6720,
+      "sha256": "e1b0ff7b782857b1b9c455e0d008fece7471b26752f6ce1e053cbdcf65946113"
+    },
+    {
+      "path": "research/cnpgp-e2e/report-audit.json",
+      "bytes": 4418,
+      "sha256": "6d3b85afcd5139eaea4ef7bde8ea6a6be19bee5d7c48cd230da9151103be5f76"
+    },
+    {
+      "path": "research/cnpgp-e2e/research-report.md",
+      "bytes": 8567,
+      "sha256": "f74dbd36629b3f4b68b1a76ad87cedd925f8de17187676fb2fb60af1a18747a9"
+    },
+    {
+      "path": "research/cnpgp-e2e/scope.json",
+      "bytes": 299,
+      "sha256": "c329e8d8b6ff3c6d57f17103610794ef580b687bb618ba1c17cba93a4ce4e0f5"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/kw01/query-ledger.json",
+      "bytes": 3005,
+      "sha256": "2e0bb32d1be52a4fb37ca2e9290b0c79f538e2bf8234ecfdf5a48f84a2da9286"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/kw01/roots-snapshot.json",
+      "bytes": 778,
+      "sha256": "811cce527c58dfa17a5af5f3c60e56e344fef0408196b4d32c407b56fdb1c921"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/kw02/query-ledger.json",
+      "bytes": 3026,
+      "sha256": "58a4c6d464fb61e55280f5759cd5166e200b7fe029e6acd954269ce0091c369b"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/kw02/roots-snapshot.json",
+      "bytes": 792,
+      "sha256": "4f2b3e24365026e5d0837fba758b7a8b545d5bfaf98eabd0959801396d4155ad"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/kw03/query-ledger.json",
+      "bytes": 3005,
+      "sha256": "54ba19ad930f74d21effc9c4568dbf00b17d186870be0053e1797ab1db0c9b84"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/kw03/roots-snapshot.json",
+      "bytes": 778,
+      "sha256": "1611398ff5c6fd26915a1fe87c76717ca64b0a90c639f5df246256993ade24cb"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/kw04/query-ledger.json",
+      "bytes": 3032,
+      "sha256": "d195631f13d4b40619e4d003aa7b5ab1524bedd89010ba4c8d1e36e9fa298fcb"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/kw04/roots-snapshot.json",
+      "bytes": 796,
+      "sha256": "70cf052434eede8da5034a426b412c8ebcb6a9794039036dfaaeb07fbd31829b"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/kw05/query-ledger.json",
+      "bytes": 3014,
+      "sha256": "dee361a80cec94b12bfbf75660948d16a7755f501978b4ecbcc5444a34d48755"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/kw05/roots-snapshot.json",
+      "bytes": 784,
+      "sha256": "b1e51f3cfd344c1b31806941f0c4eba7ba9ac7d2ff8075baf8a86e1572115e05"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/kw06/query-ledger.json",
+      "bytes": 3026,
+      "sha256": "cf7e695f3c03ceaff58b6caddc1338ebbc3036cb5e5733a3ac49923c3d6f5035"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/kw06/roots-snapshot.json",
+      "bytes": 792,
+      "sha256": "ef728c8a8a4dc316849a4173854aa821a64086bd54141605893715c9197334ef"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/q1/query-ledger.json",
+      "bytes": 3068,
+      "sha256": "05d6401707b7a572f745cf15f314d0202015362a214bb05160a655f11a8c64cf"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/q1/roots-snapshot.json",
+      "bytes": 820,
+      "sha256": "5f1e388a80eea321f23c8c4e268a39115caf0a4dd150a466413ca682f0354295"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/q2/query-ledger.json",
+      "bytes": 3095,
+      "sha256": "f8260e7636e28efaa32dcca6c63f3b06c30d09388d80da4b5af9b19a1e4a81ef"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/q2/roots-snapshot.json",
+      "bytes": 838,
+      "sha256": "d9d0d1f7fe7026b7cdd227c2a14ef50f7603a3e3e94598e40a5eef40211a03e0"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/q3/query-ledger.json",
+      "bytes": 3065,
+      "sha256": "f5c41ed9fd182dbb4c1111e59fcee9069deb4952114d26e23182bccb839b1860"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/q3/roots-snapshot.json",
+      "bytes": 818,
+      "sha256": "6bd6c0bc077770e34b53f98e04c210c04f77c13bd8d362119f78a6a728321341"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/q4/query-ledger.json",
+      "bytes": 3107,
+      "sha256": "bc31295027a052e6fff77bfcde642fce3fb191a9d6b60c9aa630ba380db85ef0"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/q4/roots-snapshot.json",
+      "bytes": 846,
+      "sha256": "a41c0502c06b3516ef70f7555f386ff2f20948e888316bd7266bd6481269b824"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/q5/query-ledger.json",
+      "bytes": 3074,
+      "sha256": "b2971205a6981efad0757b0b41fa92fbfb1e42b0f0799b1410831f373d3b572e"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/q5/roots-snapshot.json",
+      "bytes": 824,
+      "sha256": "a0615370342f637740f9bcd948bc85be79df6a351a0aacfb74bb2a3f68d78e03"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/v2kw01/query-ledger.json",
+      "bytes": 16131,
+      "sha256": "c5d096ef758cf58ec5c4020c65c747aa0f741911535bb1f4fb664d0d57087605"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/v2kw01/roots-snapshot.json",
+      "bytes": 4902,
+      "sha256": "55bd15e573d3253facb6be212d8d79e5ad532909e92a2ccbc74926da17929457"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/v2kw02/query-ledger.json",
+      "bytes": 17970,
+      "sha256": "ecd1eed649012c159af092b48898f98a24b37c7a8817306bd4b72c77a99a6e38"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/v2kw02/roots-snapshot.json",
+      "bytes": 5523,
+      "sha256": "2188f1a4e8e974a2476ada2ddad3328cf852eb287e3009b54dcec0d4749283b2"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/v2kw03/query-ledger.json",
+      "bytes": 18864,
+      "sha256": "12fc0ab031c93cd95cc31388ab5ca8d6666d152ec6c2985023542b69e3026aba"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/v2kw03/roots-snapshot.json",
+      "bytes": 5814,
+      "sha256": "9f139864e68c11c57c02cabe16b472a221d06269a2455dfdab907dd3772c5873"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/v2kw04/query-ledger.json",
+      "bytes": 18390,
+      "sha256": "875b3e45c306be0167bc3a183f312d13b2bf7946355ec9d37facc8e9ae3ff6a6"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/v2kw04/roots-snapshot.json",
+      "bytes": 5664,
+      "sha256": "4a64c0918d595a18f87db3a627f2b14868b90e02418a8c8b221ce330bd6a03ab"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/v2kw05/query-ledger.json",
+      "bytes": 17055,
+      "sha256": "076acdc3fa5596c4e7343148953f6d40f7355142abb4954537a4a195293d92e0"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/v2kw05/roots-snapshot.json",
+      "bytes": 5214,
+      "sha256": "d9b63af08fa9f2210c9344a7d18e12937f853fdd89676b73e250ebe673f20161"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/v2kw06/query-ledger.json",
+      "bytes": 17388,
+      "sha256": "b26e9c5997cdf4ac77b9a5140aa901179affa18cce88065502aa116e8da125b9"
+    },
+    {
+      "path": "research/cnpgp-e2e/searches/v2kw06/roots-snapshot.json",
+      "bytes": 5329,
+      "sha256": "b715d6a1f500ea7c944ef5ad69642ea6c1ae8064d71d991c7fb5f86f834f3b26"
+    },
+    {
+      "path": "scripts/browser-e2e.mjs",
+      "bytes": 29556,
+      "sha256": "f87a59436dff8821136242d5a33cad105fa9c73bf7f705c335f828298b086958"
+    },
+    {
+      "path": "scripts/build_dist.py",
+      "bytes": 7284,
+      "sha256": "6559dda870f9752b2c27f9e5377c9733ce88c0ecbf542d70910b49caf3189203"
+    },
+    {
+      "path": "scripts/cnpgp_cli.py",
+      "bytes": 346,
+      "sha256": "b388e6d2c501e91f1612dd27f0c5c671ed49bf4543d9fe3906811a41a7ee4f19"
+    },
+    {
+      "path": "scripts/install_private.py",
+      "bytes": 4889,
+      "sha256": "266e49f38e66985f249f4b514af9051c54c9d0747e10a404620fbeb8ea99b61c"
+    },
+    {
+      "path": "scripts/secret_scan.py",
+      "bytes": 2657,
+      "sha256": "e0687211f4c89a5c4889da443b78c5e10320d04017311fc904fd4d012f346619"
+    },
+    {
+      "path": "skills/cnpgp-ambp-domain/SKILL.md",
+      "bytes": 1560,
+      "sha256": "ff043082d8dd0ea8b9c03306cc2d72fa91a8e1e533a287934dc9e91639bad41f"
+    },
+    {
+      "path": "skills/cnpgp-evolution/SKILL.md",
+      "bytes": 2051,
+      "sha256": "501ce6c2533762f22d979279a8ed6bf194fda8aceea14225c77de70e8ea4ed54"
+    },
+    {
+      "path": "skills/cnpgp-experience/SKILL.md",
+      "bytes": 1471,
+      "sha256": "bef67aea96f692536201f88b5d0e5297d14e9d65a4913066988d0f6c6dc3b65d"
+    },
+    {
+      "path": "skills/cnpgp-game-design/SKILL.md",
+      "bytes": 2136,
+      "sha256": "713560694a0467a372159a1aaf8098357df8e7e7e1c5e532c7d3c46870566306"
+    },
+    {
+      "path": "skills/cnpgp-game-runtime/SKILL.md",
+      "bytes": 1569,
+      "sha256": "97919adde33b31cee1048e41cd26bbd09d8e18bd32389fe49f073b43fd193298"
+    },
+    {
+      "path": "skills/cnpgp-observatory-qa/SKILL.md",
+      "bytes": 1504,
+      "sha256": "f9e15937908559fed6573577dd01b140d108c8f3ccafbc5bcf7817096c4761ea"
+    },
+    {
+      "path": "skills/cnpgp-procedural-assets/SKILL.md",
+      "bytes": 1661,
+      "sha256": "871aa05392a8fb151e5ed306f2ddd1c8067f767514537b2f21b89e0a2421a20d"
+    },
+    {
+      "path": "skills/cnpgp/SKILL.md",
+      "bytes": 2319,
+      "sha256": "5197d3ca438056b1350b5a0b7a061113a0470c84cb413a695ae325f126178b48"
+    },
+    {
+      "path": "source/AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+      "bytes": 84959,
+      "sha256": "315efff62bdaf2e81d0ae0ab9334ba7ea2a7857f2326c87fdcd0935e78913fb9"
+    },
+    {
+      "path": "source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+      "bytes": 77013,
+      "sha256": "c7d18dc027989b517c1ca4de90771d677e139b79712f28f2742e148c2654c23d"
+    },
+    {
+      "path": "source/CNPGP_藍圖.md",
+      "bytes": 106148,
+      "sha256": "2aca7e7e0d0d8afeb7d23bc61e4f217f0883905c64c0cd7561f190c247729ca0"
+    },
+    {
+      "path": "source/CNPGP_討論.md",
+      "bytes": 322046,
+      "sha256": "42394dd946917f61d8bc3610444f743c9b5b8c7899a0a8f2a6f733ed5a5389c4"
+    },
+    {
+      "path": "src/cnpgp/__init__.py",
+      "bytes": 154,
+      "sha256": "6562d9fd18f46f05887e8777a7cd0987569e7d3187c43da0ea5a76ba9eabe64f"
+    },
+    {
+      "path": "src/cnpgp/__main__.py",
+      "bytes": 49,
+      "sha256": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7"
+    },
+    {
+      "path": "src/cnpgp/assets.py",
+      "bytes": 15934,
+      "sha256": "fef4596f46f22a51590899cd78acfc4d99e87e7959fe3af2bf8215fd9cc4c1b1"
+    },
+    {
+      "path": "src/cnpgp/canon.py",
+      "bytes": 8213,
+      "sha256": "6a8344dae461d389e41319414f275a4f5ba4bbb067f1235304bef6c33015bf21"
+    },
+    {
+      "path": "src/cnpgp/checkpoint.py",
+      "bytes": 9413,
+      "sha256": "e7facaaf31f2692a900ec4b19b93a38e2ab27a13b33b3ab8a629ddb11e4d5626"
+    },
+    {
+      "path": "src/cnpgp/cli.py",
+      "bytes": 13676,
+      "sha256": "88c6a7ccd5c433596500f0e93a38f29255537b51f5dff0816e61059d1527391b"
+    },
+    {
+      "path": "src/cnpgp/evidence.py",
+      "bytes": 7253,
+      "sha256": "880eb8753e896a4cae695f89e3d4e6715e3da6d6a86edca30ea6d92a1a79d8bd"
+    },
+    {
+      "path": "src/cnpgp/evolution.py",
+      "bytes": 41401,
+      "sha256": "827ff07643a3bc11a22b62a52acfd26f94e249ec642e8611ec6f84aae01d1948"
+    },
+    {
+      "path": "src/cnpgp/experience.py",
+      "bytes": 7671,
+      "sha256": "aad79c89f9db3eb55a0d83504065f06908c94f460977b876edea1bc1795c92b5"
+    },
+    {
+      "path": "src/cnpgp/identity.py",
+      "bytes": 2203,
+      "sha256": "871ebd3d96ebcb52edce46ba233281eaa77acae834ffc1fc930d06611ef70648"
+    },
+    {
+      "path": "src/cnpgp/preflight.py",
+      "bytes": 6086,
+      "sha256": "6c24d21f03241e159d8e17fbbd3a25687e04b29ed23572bbdae5e1fa5fd003b8"
+    },
+    {
+      "path": "src/cnpgp/triage.py",
+      "bytes": 7096,
+      "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
+    },
+    {
+      "path": "stack/toolchain.lock.json",
+      "bytes": 1478,
+      "sha256": "094375e2b9b363d209fdbb58e99fdc076c339e9a12ae50e5e125bbd2f5cf96e3"
+    },
+    {
+      "path": "tests/conftest.py",
+      "bytes": 5711,
+      "sha256": "9b2ee0f0ba15826ac457ae66f070550d0aef596103bf3e18e2fe07466b4c6f2a"
+    },
+    {
+      "path": "tests/test_assets.py",
+      "bytes": 3869,
+      "sha256": "eb459b131b650c769f5fe5956d3dfe0ee115f15b673971989084bb0101ad3d1a"
+    },
+    {
+      "path": "tests/test_evolution.py",
+      "bytes": 12339,
+      "sha256": "e8a234e09d54712ee76a0b28b604addd79a4fd23593a22090fda120369268ace"
+    },
+    {
+      "path": "tests/test_experience_evidence.py",
+      "bytes": 6202,
+      "sha256": "bfbaaca15dd36c0301e9929cbade708a555380c64fdd47553eb5e0bfa7a256a2"
+    },
+    {
+      "path": "tests/test_negative_controls.py",
+      "bytes": 3110,
+      "sha256": "3d2ec13ab941a4d08eec7edaeaa50d28cb1183e24d57e5dfd32502c397c37668"
+    },
+    {
+      "path": "tests/test_preflight.py",
+      "bytes": 2393,
+      "sha256": "0521590baf905492138a00bbb2176113dde7922fb75b71220e7b5c6765d13b72"
+    },
+    {
+      "path": "tests/test_triage_checkpoint.py",
+      "bytes": 4455,
+      "sha256": "9e9d83f44842aaa01aa2f36a544e294f37437129ee75c50320fd85c6d0edc241"
+    },
+    {
+      "path": "verification/ACCEPTANCE.md",
+      "bytes": 8807,
+      "sha256": "af85433e57dce53ae9e3822ec86390d7f59092ba881e04f0299b7844f6b8e56c"
+    },
+    {
+      "path": "verification/GENERICITY.md",
+      "bytes": 1575,
+      "sha256": "a48584776c7a97ed382ea24fe45e9d9544caeecd25cce5cdb0e49a636d2c916f"
+    },
+    {
+      "path": "verification/QUALITY.md",
+      "bytes": 2524,
+      "sha256": "48915d4ae7284020e2af45bb0b9cbf1442f6a29d9cc3f99a1cef3360709d3a30"
+    },
+    {
+      "path": "verification/hardware.local.json",
+      "bytes": 662,
+      "sha256": "8c6321d7d5d938e3fe50e522e86c42c2d001ce7fd96d6e0380c1d622ba210991"
+    }
+  ],
+  "manifest_digest": "ccc0354181fc77ed1976af57e45fcd8c884ff3917d35e025ea4a19d19dfb58f0"
+}
