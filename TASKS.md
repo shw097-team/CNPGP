@@ -23,11 +23,14 @@
 
 | ID | 狀態 | 證據／邊界 |
 |---|---|---|
-| T-U00 | VERIFIED_LOCAL_STRUCTURAL_R4 | `AMBP/archive/` LKG、source hashes、77 Python tests、12 Node tests、fresh Edge 15 screenshots；`evidence/ambp-upgrade-r4/` |
+| T-U00 | VERIFIED_LOCAL_STRUCTURAL_R4 | `AMBP/archive/` LKG、source hashes、r4 baseline 77→addendum 87 Python tests、12 Node tests、fresh Edge 15 screenshots；`evidence/ambp-upgrade-r4/`、`evidence/toolchain-installation-adjudication/` |
 | T-U01 | VERIFIED_LOCAL_STRUCTURAL_R4 | CAC r4 0.6.0/r7、toolchain lock 實際 sha256、provider registry（0 Qualified/Active） |
 | T-U02 | VERIFIED_LOCAL_STRUCTURAL_R4 | R22–R32 + OIRP、真 PA Compiler 0.3.5、CKRS strict report-audit（23 locators, coverage 1.0） |
 | T-U03 | VERIFIED_LOCAL_STRUCTURAL_R4 | SBB/acquisition/provider/PDQS/AD-VQA schemas、deny-unqualified tests |
-| T-U04 | VERIFIED_LOCAL_STRUCTURAL_R4 | Godot Hybrid `SELECTED_NOT_QUALIFIED`（lock/receipt=null）、domain guard 60/HG15/destructive tests |
+| T-U04A | VERIFIED_LOCAL_STRUCTURAL_R4 | Godot Hybrid `SELECTED_NOT_QUALIFIED`（lock/receipt=null）、domain guard 60/HG15/destructive tests、`TOOLCHAIN-INSTALLATION-ADJUDICATION` 初步裁定（46 tools） |
+| T-U04B / TG-INSTALL-01 | NOT_RUN / HOLD | 實際安裝/嘗試 7 個 Godot Hybrid 必需工具、checksum/license/smoke/rollback、更新 lock/profile；未過 **HOLD T-U05**；不得以 Selected/profile 冒充安裝 |
+| TG-INSTALL-02 | NOT_RUN / HOLD | T-U06 前 Pillow/Trimesh/Godogen 安裝/嘗試與 godogen_assets CR-25 裁定 |
+| TG-INSTALL-03 | NOT_RUN / HOLD | T-U09 前 OSV/REUSE/SPDX/CycloneDX/SLSA 共用供應鏈可用性收據或具名 BLOCKED |
 | T-U05–T-U11 | NOT_RUN / HOLD | 後續 Godot adapter/3D AAF/Windforge/native PDQS/delivery/holdout/protected CI；缺 provider qualification、AES/PA grant 或外部授權即 HOLD |
 | AES-M1-T-U00 | LOCAL_TEST_ENV_ONLY | 真 AES 0.6.0 goal/plan/activation/ticket/grant/verify-grant/result receipts；wrong-scope DENY；record-result 後 next waiting 為 B5 seam，T-U01..T-U04 無第二張 AES ticket |
 

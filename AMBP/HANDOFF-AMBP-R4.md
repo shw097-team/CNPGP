@@ -20,7 +20,7 @@
 
 ## 3. 已實跑與未跑邊界
 
-- 已跑：77 Python tests、R1 5 Node、R2 7 Node、fresh Edge CDP 15 screenshots、strict preflight deny/local allow、verifier `STRUCTURAL_OK_NOT_FORMAL`、CKRS strict report-audit（23 locators、source coverage 1.0）、AES 0.6.0 M1 goal/plan/activation/ticket/grant/verify-grant/result receipts、secret scan 限定 scope 0 findings。
+- 已跑：87 Python tests（r4 baseline 77＋install-adjudication 10）、R1 5 Node、R2 7 Node、fresh Edge CDP 15 screenshots、strict preflight deny/local allow、verifier `STRUCTURAL_OK_NOT_FORMAL`、adjudication verifier `ADJUDICATION_VERIFIED_LOCAL_NOT_INSTALL`、CKRS strict report-audit（23 locators、source coverage 1.0）、AES 0.6.0 M1 goal/plan/activation/ticket/grant/verify-grant/result receipts、secret scan 限定 scope 0 findings。
 - 未跑／HOLD：Godot/Blender/GUT/FFmpeg/glTF provider 安裝與 smoke、Godot adapter/graybox、3D GLB/rig/LOD、Windforge、native GPU/frame/audio/input journey、PDQS 60/HG 15 目標遊戲案例、AD-VQA 原創 golden/獨立 review、unseen-game holdout、Steam/store、protected CI、formal host/J5、secret scan 全 repo 保證。
 - AES seam：T-U00 後 `orchestrate next` 回 `waiting=true/ticket=null`（`RESULT_RECORDED` 非 terminal），T-U01..T-U04 只有 workspace 驗證，無第二張 AES ticket；見 `aes-dogfood/ambp-r4/summary.json` 的 B5 finding，未修改 AES。
 
@@ -39,7 +39,7 @@ python -B scripts\secret_scan.py --root .
 
 ## 5. 後續施工順序
 
-1. **T-U04 provider qualification：** 在隔離路徑取得官方 pinned Godot editor + matching export templates、Blender、glTF Validator、GUT、Godot Agent Kit、FFmpeg；填 actual version/commit/digest/origin/license/schemaDigest/smoke+negative/rollback/expiry，更新 lock/profile；任何缺件保持 `SELECTED_NOT_QUALIFIED`。
+1. **T-U04B / TG-INSTALL-01 provider qualification（先做）：** 依 `AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md` 在隔離路徑實際安裝/嘗試官方 pinned Godot editor + matching export templates、Blender、glTF Validator、GUT、Godot Agent Kit、FFmpeg；填 actual version/commit/digest/origin/license/schemaDigest/smoke+negative/rollback/expiry，更新 lock/profile。任何缺件或無法安裝必須留 `BLOCKED_INSTALL`／具名例外並 HOLD T-U05，不得只停在 T-U04A profile 後直接進 T-U05。`TG-INSTALL-02` 阻擋 T-U06，`TG-INSTALL-03` 阻擋 T-U09。
 2. **T-U05/T-U06：** 只在合格 provider + AES/PA grant 下實作 Godot adapter、真輸入/state/replay/export、灰盒；3D AAF GLB/UV/rig/animation/collision/LOD + provenance；不修改舊兩款 Web 遊戲。
 3. **T-U07：** 原創 Windforge Expedition vertical slice（1 玩家/2 敵人/1 boss 或終章/2–3 升級/start-tutorial-death-retry-save-end），真 3D 遊玩後才批量內容。
 4. **T-U08：** 目標 same-build PDQS 60/HG15、AD-VQA L0–L6、原創 golden/anti-reference、fresh independent reviewer 保守取低；GPU/audio/frame/input 真機 raw；缺任一即 HOLD。

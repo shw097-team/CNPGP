@@ -11,7 +11,7 @@
 | 1 | 真 PA-ASES Blueprint Compiler 0.3.5 從 r4 sources 編譯 | PASS_LOCAL：4 PACK＋DAG＋discovery，`scope_state=OPEN`，bundle digest 見上 | `AMBP/bundle/bundle.json`、`AMBP/bundle/discovery.json` |
 | 2 | r3 LKG 保留與 archive validator | PASS_LOCAL：`AMBP/archive/bundle-2026.12.21-r3/` digest `0432c2db…cddd`，可回滾 | `AMBP/archive/` |
 | 3 | 結構驗證器 `scripts/verify_ambp_upgrade.py` | PASS：`STRUCTURAL_OK_NOT_FORMAL`、errors=[]；R01–R32、52 compiler cases、24 acyclic DAG、100 lifecycle、60 PDQS、15 HG、33 U-T、346 provider rows | `evidence/ambp-upgrade-r4/verification.json`、`verifier.txt` |
-| 4 | Python 全套回歸 | PASS：**77 passed, 0 failed, 0 skipped**；含新增 10 domain-guard + 10 AMBP/verifier destructive tests + preflight hardening | `evidence/ambp-upgrade-r4/pytest.txt` |
+| 4 | Python 全套回歸 | PASS：**87 passed, 0 failed, 0 skipped**（r4 baseline 77＋install-adjudication 10）；含 domain-guard、AMBP/verifier、toolchain adjudication destructive tests + preflight hardening | `evidence/toolchain-installation-adjudication/pytest.txt`（r4 baseline 記錄於 `evidence/ambp-upgrade-r4/pytest.txt`） |
 | 5 | R1/R2 Node baseline | PASS：Spectrum Harbor 5/5、Neon Tactics 7/7 | `evidence/ambp-upgrade-r4/node-r1.txt`、`node-r2.txt` |
 | 6 | Edge CDP baseline（新輸出目錄，不覆寫舊證據） | PASS：R1 7 screenshots + R2 8 screenshots = 15；report status=PASS | `evidence/browser-r4/browser-report.json`、`evidence/ambp-upgrade-r4/browser-e2e.txt` |
 | 7 | preflight strict/local | PASS：strict exit **2** `FORMAL_LOCK_NOT_ADMITTED`；local exit **0** `LOCAL_CANDIDATE_ONLY / TEST_ENV_ONLY` | `evidence/ambp-upgrade-r4/version-preflight.txt` |
@@ -70,3 +70,7 @@
 ## 7. 回滾
 
 `AMBP/archive/sources-2026.12.21-r3.json` + `AMBP/archive/bundle-2026.12.21-r3/` 為 AMBP LKG；產品 `v0.1.0` tag/Release 不在本次變更範圍。任何重建/回滾以不可變 digest 驗證，保留失敗 raw，不覆寫歷史 release。
+
+## 8. Toolchain Installation Adjudication addendum
+
+前輪 r4 有選型分類與 Selected/Installed 分離，但缺少「逐工具何時前必須實際安裝或嘗試」的明示閘門；已補 `AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md` 與 `AMBP/upgrade/toolchain-installation-adjudication.json/.tsv`（46 tools、12/12 Selected providers 覆蓋）：`TG-INSTALL-01` 於 T-U04B 後、T-U05 前必須實際安裝/嘗試 Godot Editor/Export Templates/Blender/glTF Validator/GUT/Godot Agent Kit/FFmpeg；`TG-INSTALL-02` 於 T-U06 前處置 Pillow/Trimesh/Godogen/godogen_assets CR-25；`TG-INSTALL-03` 於 T-U09 前確認共用供應鏈工具。三個 gate 目前皆 **NOT_RUN**、不宣稱任何新安裝；`scripts/verify_toolchain_install_adjudication.py` 與 `tests/test_toolchain_install_adjudication.py` 專責防漏裝/防降級驗證。

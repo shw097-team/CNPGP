@@ -31,11 +31,13 @@ python -B -m pa_ases compile --sources AMBP\sources.json --out AMBP\bundle
 ## r4 新增索引
 
 - `MASTER-BLUEPRINT.md`：r4 主施工藍圖（R22–R32、OIRP、SBB/provider、AD-VQA/PDQS、100 lifecycle、DAG、CR/降級/回滾）。
+- `TOOLCHAIN-INSTALLATION-ADJUDICATION.md`：外部工具鏈選用/安裝初步裁定；`TG-INSTALL-01` 阻擋 T-U05、`TG-INSTALL-02` 阻擋 T-U06、`TG-INSTALL-03` 阻擋 T-U09；Selected 不等於 Installed。
 - `OIRP-ATOMS.jsonl`、`OIRP-COVERAGE.json`、`OIRP-CR-OPEN.md`：原意原子、來源反向追蹤與 CR-01..CR-25。
 - `upgrade/lifecycle.tsv`：附錄 A 100 個 lifecycle 項目（001–100，全部 `PENDING_IMPLEMENTATION`）。
 - `upgrade/pdqs.tsv`、`upgrade/hard-gates.tsv`：PDQS 60 criteria（Q01.1–Q12.5）＋15 HG（全部 `NOT_RUN`）。
 - `upgrade/upgrade-cases.tsv`：U-T01..U-T33 新 regression 清單（除已標 local structural 的 AMBP/guard 檢查外，其餘 NOT_RUN/HOLD）。
 - `upgrade/provider-matrix.tsv`：225 個 B.1 + 72 個 B.2 + 49 個 B.3 具名工具/技術/工作流/開源項目列；`stack/provider-registry.json` 為 267 個正規化 provider 名稱之狀態投影（0 新增 Qualified/Active）。
+- `upgrade/toolchain-installation-adjudication.json/.tsv`：46 個工具的初步安裝裁定（7 個必須在 T-U04B/TG-INSTALL-01 前實際安裝/嘗試、4 個 T-U06 前、5 個 T-U09 前確認共用可用、7 個按需、14 個預設不裝、8 個既有重用）。
 - `upgrade/requirement-coverage.tsv`：R22–R32 → atom / lifecycle / PDQS / U-T / 實作面 / Owner / 狀態。
 - `machine/machine_summary.json`、`machine/change_plan.tsv`、`machine/checkrun_contract.tsv`：機器契約投影；正式 gate 仍 HOLD。
 - `OWNER-AUTHORIZATION-2026-12-21-AMBP-R4.md`：本次升格授權與邊界。
@@ -54,5 +56,6 @@ python -B scripts\secret_scan.py --root .
 
 - 保留既有兩款原創 Web 參考遊戲與 0.1.0 engine；Godot Hybrid 3D profile 只是 `SELECTED_NOT_QUALIFIED`，`lock_digest=null`、`qualification_receipt=null` 必須 HOLD。
 - 所有外部工具版本/digest/license/smoke/rollback/指派 grant 未取得前，不進 Qualified/Active；不自動下載 latest、不 bulk install、不安裝全域 skills。
+- 工具「已選定」不等於「已安裝」；`TG-INSTALL-01/02/03` 與 `AMBP/upgrade/toolchain-installation-adjudication.*` 逐項具名追蹤，未安裝/未嘗試/未留證不得進入 T-U05/T-U06/T-U09。
 - PDQS 是 CNPGP 內部候選品質協議，不是 Valve 官方規格，不用訪談/問卷，也不證明人類喜歡或購買意願。
 - `scripts/cnpgp_domain_guard.py` 只是 local structural aux；不得當 protected verifier、J5、formal qualification 或 trust root。

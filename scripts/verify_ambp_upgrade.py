@@ -657,8 +657,19 @@ def validate_machine(root: Path, errors: list[str]) -> None:
         errors,
         "checkrun_contract.tsv",
     )
-    if len(check_rows) != 12:
-        errors.append("checkrun_contract.tsv: must contain 12 projected checks")
+    if len(check_rows) < 12:
+        errors.append("checkrun_contract.tsv: must contain at least the 12 base projected checks")
+    check_map = {row.get("required_check"): row for row in check_rows}
+    for required_install_check in (
+        "cnpgp-tg-install-01-toolchain-install",
+        "cnpgp-tg-install-02-asset-toolchain",
+        "cnpgp-tg-install-03-shared-supply",
+    ):
+        row = check_map.get(required_install_check)
+        if row is None:
+            errors.append(f"checkrun_contract.tsv: missing {required_install_check}")
+        elif row.get("current_status") != "NOT_RUN":
+            errors.append(f"checkrun_contract.tsv: {required_install_check} must remain NOT_RUN")
     if not any(row.get("current_status") == "BLOCKED_FORMAL" for row in check_rows):
         errors.append("checkrun_contract.tsv: formal checks must remain blocked")
     if any("PASS" in row.get("current_status", "") for row in check_rows):

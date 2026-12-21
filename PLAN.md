@@ -29,11 +29,14 @@
 
 | Task | Depends | 狀態 | 範圍／退出 |
 |---|---|---|---|
-| T-U00 | — | VERIFIED_LOCAL_STRUCTURAL_R4 | r3 archive 驗證、baseline 77 Python/12 Node/Edge 15 screenshots |
+| T-U00 | — | VERIFIED_LOCAL_STRUCTURAL_R4 | r3 archive 驗證、r4 baseline 77→addendum 87 Python/12 Node/Edge 15 screenshots |
 | T-U01 | T-U00 | VERIFIED_LOCAL_STRUCTURAL_R4 | CAC r4 0.6.0/r7 migration、lock 非零實際 digest、provider registry |
 | T-U02 | T-U01 | VERIFIED_LOCAL_STRUCTURAL_R4 | R22–R32、OIRP、真 compiler bundle、CKRS strict audit |
 | T-U03 | T-U01,T-U02 | VERIFIED_LOCAL_STRUCTURAL_R4 | SBB/acquisition/provider/PDQS/AD-VQA schema 與反例 |
-| T-U04 | T-U03 | VERIFIED_LOCAL_STRUCTURAL_R4 | Godot Hybrid `SELECTED_NOT_QUALIFIED` profile（null lock）＋domain guard |
+| T-U04A | T-U03 | VERIFIED_LOCAL_STRUCTURAL_R4 | Godot Hybrid `SELECTED_NOT_QUALIFIED` profile（null lock）＋domain guard＋安裝裁定 `TOOLCHAIN-INSTALLATION-ADJUDICATION` |
+| T-U04B / TG-INSTALL-01 | T-U04A | NOT_RUN | 實際安裝/嘗試 Godot Editor、匹配 Export Templates、Blender、glTF Validator、GUT、Godot Agent Kit、FFmpeg；smoke/授權/lock/rollback 通過前 **HOLD T-U05** |
+| TG-INSTALL-02 | T-U04B | NOT_RUN | T-U06 前安裝 Pillow/Trimesh、嘗試 Godogen、裁決 godogen_assets CR-25；未過 HOLD T-U06 |
+| TG-INSTALL-03 | T-U04B | NOT_RUN | T-U09 前確認 AES-shared OSV/REUSE/SPDX/CycloneDX/SLSA 可用性或具名 BLOCKED |
 | T-U05–T-U11 | 依 DAG | NOT_RUN / HOLD | Godot adapter/graybox、3D AAF、Windforge、PDQS/GPU/音頻、delivery/store、natural/holdout、protected CI；任何 provider/install/grant 需另案授權 |
 
 每個節點退出前必須跑 `scripts/verify_ambp_upgrade.py`、原生 tests、secret scan（有限範圍）並保存 raw；不得以文件或工具表冒稱實作 PASS。AES M1 控制鏈 observation：T-U00 result 後 next 等待（B5 local seam），T-U01–T-U04 只記 workspace 驗證，不偽造第二張 AES ticket。

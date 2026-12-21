@@ -72,7 +72,7 @@
       "digestBasis": "sha256(canonical_json(sorted src/cnpgp/*.py path/sha256/bytes))",
       "origin": "code-generated in this repository",
       "license": "LicenseRef-CNPGP-Proprietary-Pending",
-      "schemaDigest": "9407953c9e84880b1affde53a332808f4f08741e4fba03de669297f92fc99001",
+      "schemaDigest": "ea5ffa779a2ccca8c0367a1ac2cbe89ec0cf4ad1433dcbf36adbf32071df3de5",
       "schemaDigestBasis": "sha256(canonical_json(sorted contracts/domain/*.json path/sha256/bytes))",
       "smokeReceiptRef": "evidence/dogfood/iter04/summary.json",
       "smokeReceiptDigest": "6abd9d276244c76c2cd5f1577be4fa423601cff042afca4a4c1059347b388548",

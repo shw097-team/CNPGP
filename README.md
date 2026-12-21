@@ -29,7 +29,7 @@ Session closeout：[`CLOSEOUT.md`](CLOSEOUT.md)｜[`HANDOFF.md`](HANDOFF.md)｜[
 | package release | `MAIN_PRIMARY_RELEASED_V0_1_0`（owner-authorized main integration / tag `v0.1.0` / GitHub Release；wheel / plugin ZIP / full ZIP） |
 | host authenticity | `NOT_VERIFIED`（`host_authenticity_verified=false`） |
 | AES native E2E | `LOCAL_M1_TEST_ENV_ONLY`（真 AES CLI 收據；M3 strict/J5 HOLD） |
-| cnpgp engine | `LOCAL_CANDIDATE_IMPLEMENTED_TESTED`（77 Python tests + 12 Node tests + Edge CDP E2E） |
+| cnpgp engine | `LOCAL_CANDIDATE_IMPLEMENTED_TESTED`（87 Python tests〔r4 77＋install-adjudication 10〕+ 12 Node tests + Edge CDP E2E） |
 | AMBP construction baseline | `2026.12.21-r4 / MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`（scope OPEN；r3 legacy archive；不是新 product release） |
 | game R1 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
 | game R2 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |

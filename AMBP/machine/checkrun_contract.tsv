@@ -11,3 +11,6 @@ cnpgp-g08-evolution	CNPGP RCA + independent holdout + AES	LOCAL_SELF_HARDENING_O
 cnpgp-g09-delivery	PA Deliver + protected signer + Owner	BLOCKED_FORMAL	private/local package only
 cnpgp-candidate-local	GitHub read-only candidate workflow	NOT_RUN	candidate only not required
 cnpgp-formal-readiness	protected checks aggregate + Owner	BLOCKED_FORMAL	deliberately fail closed
+cnpgp-tg-install-01-toolchain-install	Main + PA Assure + provider receipts	NOT_RUN	HOLD T-U05 until mandatory Godot Hybrid tools install/attempt and smoke receipts pass; no silent skip
+cnpgp-tg-install-02-asset-toolchain	Main + PA Assure + asset receipts	NOT_RUN	HOLD T-U06 until Pillow/Trimesh/Godogen/godogen_assets CR-25 adjudication passes
+cnpgp-tg-install-03-shared-supply	Main + AES shared supply-chain receipts	NOT_RUN	HOLD T-U09 supply claims until OSV/REUSE/SPDX/CycloneDX/SLSA availability receipts or explicit blocked records

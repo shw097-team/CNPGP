@@ -43,7 +43,13 @@
 
 ## 5. 驗收與未關閉風險
 
-- **本地驗收：** 77 Python tests、12 Node tests、fresh Edge 15 screenshots、strict/local preflight、verifier、CKRS strict report-audit；詳見 `verification/AMBP-R4-ACCEPTANCE.md`。
+- **本地驗收：** 87 Python tests（r4 baseline 77＋install-adjudication 10）、12 Node tests、fresh Edge 15 screenshots、strict/local preflight、verifier、CKRS strict report-audit；詳見 `verification/AMBP-R4-ACCEPTANCE.md`。
 - **AES M1 seam：** record-result 後 waiting，T-U00 有 receipt，T-U01..T-U04 僅 workspace 驗證；不偽造 host events。
 - **無法在本輪宣稱：** 新產品 release、host attestation、PA-ASES J5、formal qualification、Godot/Blender install/Qualified/Active、Windforge 實作、native 3D/GPU/audio、自然 game DOGFOOD、unseen holdout、Steam 上架、人類喜好/購買意願、secret scan 全 repo 保證。
 - **後續最短路線：** 先做 T-U04 provider qualification（鎖 exact release/license/digest/smoke/rollback）→ T-U05/T-U06 可玩 graybox+GLB/rig/LOD→ T-U07 Windforge vertical slice → T-U08 PDQS/HG/AD-VQA/GPU/audio/fresh review → T-U09–T-U11 delivery/holdout/protected CI CR。任何一項缺證都 HOLD，不用分數或文件覆蓋。
+
+## 6. Toolchain installation adjudication addendum（2026-12-21）
+
+- 確認：r4 有選型/狀態但缺乏逐工具安裝截止與阻擋閘門；已新增 `TOOLCHAIN-INSTALLATION-ADJUDICATION.md`、46-tool JSON/TSV、checkrun 三列 `TG-INSTALL-01/02/03`、Godot profile 的 install gate/receipts 欄位與獨立 verifier/tests。
+- 初步裁定：T-U04A（profile/裁定）已完成但不等於安裝；T-U04B/TG-INSTALL-01 必須實際安裝/嘗試 7 個 Godot Hybrid 核心工具並留 checksum/license/smoke/rollback，否則 **HOLD T-U05**；T-U06/T-U09 各自有 gate；Agent Kit/Godogen attempt failure 必須留 blocked/fallback CR，不能默默略過。
+- 本輪仍**沒有**執行任何外部工具下載/安裝；gate 全部 NOT_RUN，不影響 `AMBP/bundle` digest 或 `v0.1.0`。

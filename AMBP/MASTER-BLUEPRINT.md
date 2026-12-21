@@ -59,6 +59,8 @@ CNPGP 是 game-neutral、code-native 的外部遊戲領域生產層，由 AES �
 - **Profile C `web-code-native`：** 保留既有 Canvas/Edge、R1/R2 兩款原創遊戲與 local browser evidence；不強迫遷移到 Godot。
 - **Profile D `extended-on-demand`：** LimboAI/GLoot/Dialogic/Ink/GameFactory-3A/GeoMeshy/生成式服務等只在特定 capability need 經 SBB、rights、lock、smoke、grant 後啟用。
 
+**Toolchain installation adjudication（2026-12-21 addendum）：** r4 已有選型/狀態分類，但安裝義務先前只隱含在 T-U04 描述。現以 [`TOOLCHAIN-INSTALLATION-ADJUDICATION.md`](TOOLCHAIN-INSTALLATION-ADJUDICATION.md) 與 `AMBP/upgrade/toolchain-installation-adjudication.json/.tsv` 明文裁定：`TG-INSTALL-01` 阻擋 T-U05，必須在 T-U04B 前實際安裝/嘗試 Godot Editor、匹配 Export Templates、Blender、glTF Validator、GUT、Godot Agent Kit、FFmpeg；`TG-INSTALL-02` 阻擋 T-U06（Pillow、Trimesh、Godogen、godogen_assets CR-25 裁定）；`TG-INSTALL-03` 阻擋 T-U09（AES-shared 供應鏈工具可用性）。任何 `INSTALL_REQUIRED`/`INSTALL_ATTEMPT_REQUIRED` 未完成且無具名 blocked 例外，下游 HOLD；不得以 Selected、工具表或 profile 文件冒充已安裝。本裁定不執行實際安裝，也不改寫 source/bundle digest。
+
 八個既有 Skills 的延伸只是領域投影，不建立第九控制器：`cnpgp`（CAC-11/profile gate）、`cnpgp-game-design`（Grill Me×OIRP/delegated design）、`cnpgp-ambp-domain`（R22–R32/lifecycle/PDQS trace）、`cnpgp-procedural-assets`（3D AAF/rights/GLB）、`cnpgp-game-runtime`（Godot adapter/replay/export）、`cnpgp-experience`（Art Bible/AD-VQA）、`cnpgp-observatory-qa`（PDQS/same-build evidence）、`cnpgp-evolution`（natural game/holdout/experience）。
 
 ## 6. 全資產 CKRS×SBB 與 Provider 治理
@@ -80,11 +82,11 @@ CNPGP 是 game-neutral、code-native 的外部遊戲領域生產層，由 AES �
 
 `AMBP/upgrade/lifecycle.tsv` 從主藍圖附錄 A 逐項抽取 D01–D20 / 001–100 的 item、artifact、Gate、source locator；所有 `execution_status=PENDING_IMPLEMENTATION`，不把設計覆蓋率寫成實測 PASS。缺失的審美/趣味與發布外權面維持 HOLD，見 CR-10/14。
 
-施工 DAG（`AMBP/sources.json` / `AMBP/bundle/dag.tsv` 新增；保留 T01–T12 歷史）：`T-U00 → T-U01 → T-U02/T-U03 → T-U04 → T-U05/T-U06 → T-U07 → T-U08 → T-U09/T-U10 → T-U11`。其中 T-U00–T-U04 的 AMBP/契約/profile/registry/guard/驗證工作在本輪交付；T-U05–T-U11 的 Godot adapter、3D 資產、Windforge、native GPU/音訊/PDQS、delivery、holdout 與 protected CI 是**已排定但尚未實作/NOT_RUN**的後續施工。
+施工 DAG（`AMBP/sources.json` / `AMBP/bundle/dag.tsv` 新增；保留 T01–T12 歷史）：`T-U00 → T-U01 → T-U02/T-U03 → T-U04 → T-U05/T-U06 → T-U07 → T-U08 → T-U09/T-U10 → T-U11`。其中 T-U04 明分 **T-U04A**（profile/registry/installation adjudication，已完成）與 **T-U04B**（`TG-INSTALL-01` 實際安裝/嘗試與 smoke，尚未執行並阻擋 T-U05）；`TG-INSTALL-02` 阻擋 T-U06、`TG-INSTALL-03` 阻擋 T-U09。T-U00–T-U04A 的 AMBP/契約/profile/registry/guard/驗證工作在本輪交付；T-U05–T-U11 的 Godot adapter、3D 資產、Windforge、native GPU/音訊/PDQS、delivery、holdout 與 protected CI 是**已排定但尚未實作/NOT_RUN**的後續施工。
 
 後續施工入口：
 
-1. `T-U04`：在獨立 tool dir/venv 下載 staged provider，核 official release/bytes/license；Godot 與 export templates 版本匹配；填入 `lock_digest`/`qualification_receipt` 並跑 positive/negative smoke，失敗回舊 profile。
+1. `T-U04B / TG-INSTALL-01`：依 [`TOOLCHAIN-INSTALLATION-ADJUDICATION.md`](TOOLCHAIN-INSTALLATION-ADJUDICATION.md) 在獨立 tool dir/venv 下載 staged provider，核 official release/bytes/license/checksum；Godot 與 export templates 版本匹配；實際安裝/嘗試 7 個必需工具，填入 `lock_digest`/`qualification_receipt` 並跑 positive/negative smoke；失敗必須留 `BLOCKED_INSTALL` 例外或回舊 profile，不得默默略過而直接進入 T-U05。
 2. `T-U05/T-U06`：Godot adapter + Blender GLB/UV/rig/LOD/collision + AAF provenance；不修改舊兩款 Web 遊戲，先 graybox 核心 loop。
 3. `T-U07`：原創 `Windforge Expedition` vertical slice（1 玩家角色、2 敵人、1 boss/終章、2–3 升級、完整 start/tutorial/death/retry/save/end），先 slice 合格再批量內容。
 4. `T-U08`：PDQS 60/HG 15、AD-VQA、real GPU/audio/perf/input journey 與 fresh independent reviewer；缺任何一項 HOLD。

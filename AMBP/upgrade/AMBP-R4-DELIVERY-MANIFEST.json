@@ -1,20 +1,21 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_AMBP_R4_DELIVERY_MANIFEST",
-  "revision": "2026.12.21-r4",
+  "revision": "2026.12.21-r4+install-adjudication-1",
   "claim_scope": "TEST_ENV_ONLY",
   "bundle_digest": "e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e",
-  "file_count": 119,
+  "actual_install_performed": false,
+  "file_count": 131,
   "files": [
     {
       "path": "AMBP/HANDOFF-AMBP-R4.md",
-      "bytes": 5641,
-      "sha256": "db9a8956e770fd5a3b38cafecdd92df02072ba7b99917cd903b2fe2a07fe2aa3"
+      "bytes": 5999,
+      "sha256": "07e880cecfa3d5cb96bbc5c79231a62d92b76d3baf9f29a81930009fe25365b8"
     },
     {
       "path": "AMBP/MASTER-BLUEPRINT.md",
-      "bytes": 17563,
-      "sha256": "d2cb15e2c00fe98fe3874218cc9ac7863e0c5cf405a23520af99c8778b185bac"
+      "bytes": 18936,
+      "sha256": "eb2a67b506e95d0c2a712afbb3ec0c8fb5ce34c9010fd4867b77f6421eb7cc88"
     },
     {
       "path": "AMBP/OIRP-ATOMS.jsonl",
@@ -38,8 +39,13 @@
     },
     {
       "path": "AMBP/README.md",
-      "bytes": 4028,
-      "sha256": "3b35cdc0db9ee8836923a95d86a1b72fa874ac52f3673bdebc1f5a41d09cc8f0"
+      "bytes": 4724,
+      "sha256": "3f75b7641646d3cedea895147289d2c62714523b9f53037655c9892ea75e52cd"
+    },
+    {
+      "path": "AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md",
+      "bytes": 8955,
+      "sha256": "1b1e8a2c48c21886454b92e1f1da77ef4042298dc6463233568b75836149b5d1"
     },
     {
       "path": "AMBP/acceptance/cases.tsv",
@@ -88,8 +94,8 @@
     },
     {
       "path": "AMBP/machine/checkrun_contract.tsv",
-      "bytes": 1199,
-      "sha256": "0ec50273062a6c4ae8b5395821da48dfa100a88b070304aa99119caacdc67498"
+      "bytes": 1736,
+      "sha256": "a3fb70a95418a56130b047a35ee9abbe7d98b2b942c084505afcb9ee1c840ec8"
     },
     {
       "path": "AMBP/machine/machine_summary.json",
@@ -135,6 +141,16 @@
       "path": "AMBP/upgrade/source-manifest.json",
       "bytes": 2512,
       "sha256": "14905e88acfbe4758ab2a0fe8023f2c582d844b889f9eb7a3ed8208ba50a90ff"
+    },
+    {
+      "path": "AMBP/upgrade/toolchain-installation-adjudication.json",
+      "bytes": 52057,
+      "sha256": "e4698aa4ccea9590aa9e01182cae340e3e9895eb9498474740e1d820ae28c293"
+    },
+    {
+      "path": "AMBP/upgrade/toolchain-installation-adjudication.tsv",
+      "bytes": 12348,
+      "sha256": "dec8ab5e92c9462f8a502b9b0a2c61ce2b8177e2112ea793d3ba02b02b79f5d0"
     },
     {
       "path": "AMBP/upgrade/upgrade-cases.tsv",
@@ -342,14 +358,19 @@
       "sha256": "23d1ec23f096b67769ba9a8ab0392cc549988ac09908576952873a8f0472e31f"
     },
     {
+      "path": "contracts/domain/toolchain-installation-adjudication.schema.json",
+      "bytes": 4315,
+      "sha256": "9911586d0c7e65dd21ae600168d750139919ef2948a6c95c63410eb2de97d6ed"
+    },
+    {
       "path": "contracts/domain/work-package.schema.json",
       "bytes": 2762,
       "sha256": "cadaecaf3a283867bc23a66fb09b943d814f1e032f004b1a7ecaf63068cbcbd6"
     },
     {
       "path": "docs/AMBP-R4-UPGRADE-NOTES.md",
-      "bytes": 6504,
-      "sha256": "033a8638fb9c2e58ae4324820c469ef7b5811740e84050c500e6d16fa061680c"
+      "bytes": 7346,
+      "sha256": "cc121abe16804586dc90b38c390dfc5bb51c150ac69b5e6bb84aa3b66db5b81f"
     },
     {
       "path": "evidence/ambp-upgrade-r4/baseline-summary.json",
@@ -402,9 +423,34 @@
       "sha256": "1d222077d9180bc19c3709122da47e73c349ad69c69c022215d212248ed3276a"
     },
     {
+      "path": "evidence/toolchain-installation-adjudication/ambp-verification.json",
+      "bytes": 986,
+      "sha256": "4d85d9e42eb0eb5aed954e4367f4d48d18587935b49b86929701b4f5e2335fb9"
+    },
+    {
+      "path": "evidence/toolchain-installation-adjudication/ambp-verifier.txt",
+      "bytes": 901,
+      "sha256": "bfb3a240aaa7290a7538944123961039dabc07739d617232efeba3bf3cbde2d2"
+    },
+    {
+      "path": "evidence/toolchain-installation-adjudication/pytest.txt",
+      "bytes": 162,
+      "sha256": "395138a05b769b809ac2f8e28b8de9b514f5f4e9be3e4f64a63232a984d1b0f4"
+    },
+    {
+      "path": "evidence/toolchain-installation-adjudication/verification.json",
+      "bytes": 924,
+      "sha256": "1aaf3f2175998822b691c36eb55f780ba5fc33b6b8c08f9dfeb18f22aa5e1d8c"
+    },
+    {
+      "path": "evidence/toolchain-installation-adjudication/verifier.txt",
+      "bytes": 849,
+      "sha256": "2da0bc0bdc2e46e1da76a000a0b2160991a70fe9cb91beca570f1ef9fe4b1d6b"
+    },
+    {
       "path": "profiles/production/godot-hybrid-3d.json",
-      "bytes": 1223,
-      "sha256": "7e2346ca7b74984bcbfb46d2f037dce03204becf7654907feff57dc42087983f"
+      "bytes": 1658,
+      "sha256": "6a803acd074e0c0e95528270afbd62dcb2987556f61e5d460440a8af962cfc2f"
     },
     {
       "path": "profiles/toolchain-profiles.json",
@@ -552,6 +598,11 @@
       "sha256": "5f8a06e9ae67cbb3ec08880912e655a859569d8d1f8d758489d2e2bdf4ce2ef0"
     },
     {
+      "path": "scripts/build_toolchain_adjudication.py",
+      "bytes": 32185,
+      "sha256": "a78a3b6bf479d6c0eea1268196afd4c71e8247d4e78e8b42db29da0827a1928b"
+    },
+    {
       "path": "scripts/cnpgp_domain_guard.py",
       "bytes": 12191,
       "sha256": "2ff060680d6b7deb91a83530e096b355b9885b0ec6d252f7856d6dee6808b532"
@@ -568,8 +619,13 @@
     },
     {
       "path": "scripts/verify_ambp_upgrade.py",
-      "bytes": 44587,
-      "sha256": "d44cda02f2678bc10587a4a51fd2fd66913fabd546a465e7fe246b92a192ab5f"
+      "bytes": 45172,
+      "sha256": "1947490452220309eafd029f0c3dec115e66bd062f50d75a6a96cdb0975d4c35"
+    },
+    {
+      "path": "scripts/verify_toolchain_install_adjudication.py",
+      "bytes": 17969,
+      "sha256": "cb261fe1d3f8bec5b6f8a8fae8c9cbc4dcff514679602a2663e28fb8837b3bd1"
     },
     {
       "path": "stack/provider-registry.json",
@@ -579,7 +635,7 @@
     {
       "path": "stack/toolchain.lock.json",
       "bytes": 4138,
-      "sha256": "45248112f48bd1ca811b275d3a8a916211e1ba4c16d3bab6630917f41e1327b4"
+      "sha256": "9c1a48beefd26d66b1418ca3fd3bd483c70c859c8dd09dda16ff4dec7de890df"
     },
     {
       "path": "tests/test_ambp_upgrade.py",
@@ -597,14 +653,20 @@
       "sha256": "19505d7cc76fb77a631a6b15cd0d034c824153076e98607a32e45779a2f88495"
     },
     {
+      "path": "tests/test_toolchain_install_adjudication.py",
+      "bytes": 7370,
+      "sha256": "5f08dd9bf9229ca8053529a2bfc9828b4a7fe252b0ca8f052c1bcfa51c081ce4"
+    },
+    {
       "path": "verification/AMBP-R4-ACCEPTANCE.md",
-      "bytes": 10202,
-      "sha256": "a9a1b6eedc9eb581818cea713e1c4d2468507b17960ff63599c74753348834d3"
+      "bytes": 11193,
+      "sha256": "58f564f450053985e3aab170a1f7364d33c6a4552c14bee595168d1355b00719"
     }
   ],
   "limitations": [
-    "Manifest covers AMBP r4 upgrade artifacts and local evidence; not a new product release manifest.",
+    "Manifest covers AMBP r4 upgrade + toolchain installation adjudication artifacts and local evidence; not a new product release manifest.",
     "Top-level DELIVERY-MANIFEST.json remains the historical v0.1.0 release manifest.",
+    "Selected/Named is not installed/Qualified/Active; TG-INSTALL-01/02/03 remain NOT_RUN.",
     "No target Godot/Windforge/native/GPU/audio/PDQS/Steam/formal claim."
   ]
 }
