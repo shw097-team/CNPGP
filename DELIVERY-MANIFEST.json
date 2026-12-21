@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-21T15:52:09Z",
+  "created_at": "2026-12-21T16:08:03Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -7329,6 +7329,11 @@
       "sha256": "2da0bc0bdc2e46e1da76a000a0b2160991a70fe9cb91beca570f1ef9fe4b1d6b"
     },
     {
+      "path": "evidence/full-landing-2026-12-21/remote-readback.json",
+      "bytes": 1440,
+      "sha256": "c8e124b52a37fe4b343cade3da94cf0948ebe1ab972e4a82234ceb3703d7187c"
+    },
+    {
       "path": "evidence/full-landing-2026-12-21/render-capture/performance-budget.json",
       "bytes": 2134,
       "sha256": "79d2c4581e0d207f067742a66cb347c5dbefc8db926e33337dbfd4512d275097"
@@ -11965,13 +11970,13 @@
     },
     {
       "path": "research/full-landing-2026-12-21-r1/PLAN.md",
-      "bytes": 6698,
-      "sha256": "16d3d2e92f88309d4244e6f43b5b20098e34ee0d4d65a1118687060f2660d858"
+      "bytes": 7241,
+      "sha256": "5bc0ea874df1ad15e845eebf328c073e71c34a885cc93cd906b633dd80173b6e"
     },
     {
       "path": "research/full-landing-2026-12-21-r1/TASKS.md",
-      "bytes": 3044,
-      "sha256": "2c6073c75b7704880c8cefebbe493a6eb68f235263022cafba404f10ef13522b"
+      "bytes": 4165,
+      "sha256": "5e4713263cb12ed7a32b7de1035e83856eaafd83620c6f62180af0187ef77586"
     },
     {
       "path": "research/fullstack-2026-12-21/brief.json",
@@ -12430,8 +12435,8 @@
     },
     {
       "path": "verification/AMBP-R6-ACCEPTANCE.md",
-      "bytes": 3480,
-      "sha256": "c581e3d76de8903c157368d9a6a5dc643da36b085d3199019cc1f62d9935be90"
+      "bytes": 3732,
+      "sha256": "a01dfe85c85818380bb5dd96b93b93ea7c55bd8cedb1a4f60c073bd6b97448d1"
     },
     {
       "path": "verification/DOGFOOD-ITER04.md",
@@ -12484,5 +12489,5 @@
       "sha256": "48915d4ae7284020e2af45bb0b9cbf1442f6a29d9cc3f99a1cef3360709d3a30"
     }
   ],
-  "manifest_digest": "373496f5665661754c4dcac2253d37d6de30ac7d2160d18756355032caf440a7"
+  "manifest_digest": "43a0b04c5cac2dec9b4216121b1b94b1883e939b6b79495dbe397cb5e4dff31c"
 }

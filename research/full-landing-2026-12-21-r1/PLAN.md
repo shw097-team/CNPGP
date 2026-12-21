@@ -1,6 +1,6 @@
 # CNPGP × AES 全域設計原意全量落地 — LOOP Plan
 
-> **狀態：** ACTIVE（JIT / HARNESS / LOOP / 動態 DAG）  
+> **狀態：** `CNPGP_FULL_LANDING_VERIFIED_LOCAL`（JIT / HARNESS / LOOP / 動態 DAG 已完成；F00–F11 全部 PASS_LOCAL，remote readback 見 `evidence/full-landing-2026-12-21/remote-readback.json`）  
 > **Goal：** 以 AES 全棧 `0.9.0 / AMBP r10`、CKRS `0.6.0`、PA Blueprint Compiler `0.4.0`、FDE Stack `0.2.0` 與原生多子代理，把 `CNPGP AMBP`、`CNPGP × AES_全域升級藍圖` 及全部相關設計原意完整落成可執行 CNPGP。  
 > **Baseline：** `a67c564d484ade49830ead10b7f8fe1f711d43b2`（main）；r5 bundle `5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018`。  
 > **授權：** 本輪 Owner 明示全量施工、升級、擴充，使用指定本機 GitHub 憑證安全推送 `shw097-team/CNPGP`。  
@@ -47,3 +47,5 @@
 ## 5. 完成狀態字串（最後才更新）
 
 `CNPGP_FULL_LANDING_LOOP_ACTIVE` → 全部 F00–F11 PASS 且 current truth 無本輪未完成 HOLD 後，升級為 `CNPGP_FULL_LANDING_VERIFIED_LOCAL`。
+
+**已達成：** `CNPGP_FULL_LANDING_VERIFIED_LOCAL`；`evidence/full-landing-2026-12-21/verification.json` 中 `ok=true`、`errors=[]`，`AMBP/current/current-status.json` 中 `remaining_holds=[]`。本地驗證範圍維持 `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`；外部平台、host/J5/formal、人類偏好、OSS 授權與 protected CI 屬於 Owner 明示外部邊界，未冒充完成。

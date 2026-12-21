@@ -20,6 +20,7 @@
 | SBB runtime | PASS_LOCAL: 9 local AcquisitionDecisions + registry coverage check | `evidence/sbb-runtime/coverage.json`, `AMBP/r6/tool-coverage.json` |
 | Store kit readiness | PASS_LOCAL: 9 real rendered screenshots + metadata + FFmpeg keyframe trailer; no Steam claim | `evidence/store-kit/` |
 | Python/Node/GUT/verifiers | PASS_LOCAL: Python 82 passed; R1 Node 5/5; R2 Node 7/7; GUT 10/10 (313 asserts); domain guard/full landing guard/render audit/SBB/toolchain adjudication/secret scan exit 0 | `evidence/full-landing-2026-12-21/final-regression/` |
+| Remote push/readback | PASS_REMOTE_READBACK: r6 content commit `e708d223…` pushed to `shw097-team/CNPGP` main and read back via `git ls-remote`; immutable `v0.1.0`/`v0.2.0` tags unchanged | `evidence/full-landing-2026-12-21/remote-readback.json` |
 
 ## Preserved boundaries
 

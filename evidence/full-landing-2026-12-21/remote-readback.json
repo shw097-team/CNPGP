@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_AMBP_R6_REMOTE_READBACK",
+  "status": "REMOTE_READBACK_VERIFIED",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "repo": "https://github.com/shw097-team/CNPGP",
+  "remote": "origin",
+  "branch": "main",
+  "pushed_from": "a67c564d484ade49830ead10b7f8fe1f711d43b2",
+  "pushed_to": "e708d223666b8da4086b3314debcaede22d7a698",
+  "remote_main": "e708d223666b8da4086b3314debcaede22d7a698",
+  "checks": {
+    "main_matches_pushed_commit": true,
+    "tags_not_moved": true,
+    "v010_tag_commit_unchanged": true,
+    "v020_tag_commit_unchanged": true
+  },
+  "immutable_releases": {
+    "v0.1.0": {
+      "tag_object": "8905ccc6fa647c8ae6bdb734a821bc99b037fe51",
+      "commit": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+      "unchanged": true
+    },
+    "v0.2.0": {
+      "tag_object": "0dd911cd1e5db19f7c0d9c80e148831db9980089",
+      "commit": "c1011d9db434d4f435d05bf7bdd2951c48d6bf39",
+      "unchanged": true
+    }
+  },
+  "verified_at": "2026-12-22T00:07:06+08:00",
+  "readback_command_scope": "git ls-remote origin refs/heads/main refs/tags/v0.1.0 refs/tags/v0.1.0^{} refs/tags/v0.2.0 refs/tags/v0.2.0^{}",
+  "follow_up_note": "This file records the remote main readback for the pushed r6 content commit e708d223666b8da4086b3314debcaede22d7a698; the follow-up documentation commit containing this evidence will advance main while v0.1.0/v0.2.0 tags, Releases and assets remain unchanged."
+}

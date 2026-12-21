@@ -1,22 +1,22 @@
 # CNPGP × AES 全域設計原意全量落地 — 任務清單
 
-> 狀態：ACTIVE；以 receipt 為準，任何失敗保留並修正，不得改成假 PASS。  
+> 狀態：`CNPGP_FULL_LANDING_VERIFIED_LOCAL`（F00–F11 全部 PASS_LOCAL；以 receipt 為準，失敗 attempts 與修正歷史均保留，不改成假 PASS）。  
 > 正式 DAG 依賴與 write scope 見 `PLAN.md`；子代理唯讀研究不得寫 canonical files。
 
 | ID | 狀態 | 任務 | 對應 acceptance／退出收據 |
 |---|---|---|---|
-| F00 | IN_PROGRESS | Goal/Plan/TASKS、AES 0.9.0/r10 stack binding、baseline 與保護範圍確認 | `research/full-landing-2026-12-21-r1/PLAN.md`、`TASKS.md`、AES version/doctor、git baseline |
-| F01 | PENDING | 全量來源抽取：`CNPGP x AES_全域升級藍圖`、`CNPGP_升級_討論`、v0.2.0 鑑定報告、r5 AMBP、前輪 RCA/研究 | `analysis/requirement-matrix.tsv`、`analysis/source-coverage.json`、每項 gap/acceptance/task 對應 |
-| F02 | PENDING | AMBP 完整升級與真 Compiler 0.4.0 重編 | `AMBP/sources.json`、`AMBP/bundle/*`、OIRP/coverage/acceptance、`verify_ambp_upgrade.py` |
-| F03 | PENDING | Core runtime：SBB／provider 准入、per-WP AES grant、自主 loop、QA evidence semantics、RCA gate | runtime code、contracts、tamper／stale／replay／deny 負測與真 CLI receipt |
-| F04 | PENDING | Windforge 完整核心循環實作與 journey | full core loop code/assets、30+ prereg cases、save-load/retry raw、same-build evidence |
-| F05 | PENDING | 背景-only 真實 rendered capture harness | offscreen GPU frame/audio/timing/process audit、draw_calls>0、負測與 raw |
-| F06 | PENDING | Painted Frontier × Inked Myth 雙美術、Golden Library、逐層逐 frame AD-VQA | 兩 profile＋可切換 journey、L0–L6 real-frame receipts、Golden/rights/anti-ref |
-| F07 | PENDING | 工具鏈／SBB runtime／AES 0.9 per-WP E2E | stack/profile/registry、goal/plan/lane/ticket/grant/verify-grant/result、無效 grant 零 mutation |
-| F08 | PENDING | PDQS 60／HG15／AD-VQA／reviewer arms 全量 QA 重建 | `evidence/windforge/` 真實 execution、review receipts、`AMBP/current` 去除本輪 HOLD |
-| F09 | PENDING | 破壞性缺漏／來源反向／整合一體回歸／覆蓋／防降級／漂移／治理審查 | pytest、Node、Godot/GUT、verifiers、negative mutation matrix |
-| F10 | PENDING | 交付建置、manifest、release verifier、secret scan、docs/handoff | `dist/`、`plugin-dist/`、`DELIVERY-MANIFEST.json`、verification docs |
-| F11 | PENDING | commit、安全 push、remote readback、goal complete | commit SHA、remote main == HEAD、tags unchanged、clean worktree |
+| F00 | PASS_LOCAL | Goal/Plan/TASKS、AES 0.9.0/r10 stack binding、baseline 與保護範圍確認 | `research/full-landing-2026-12-21-r1/PLAN.md`、`TASKS.md`、`evidence/full-landing-2026-12-21/verification.json`、git baseline |
+| F01 | PASS_LOCAL | 全量來源抽取：`CNPGP x AES_全域升級藍圖`、`CNPGP_升級_討論`、v0.2.0 鑑定報告、r5 AMBP、前輪 RCA/研究 | `AMBP/sources.json` R01–R57、`AMBP/OIRP-ATOMS.jsonl` 21 atoms、`AMBP/OIRP-COVERAGE.json`、`AMBP/r6/requirement-coverage.tsv`、`evidence/full-landing-2026-12-21/` |
+| F02 | PASS_LOCAL | AMBP 完整升級與真 Compiler 0.4.0 重編 | `AMBP/sources.json`（57 req／77 acceptance／46 DAG）、`AMBP/bundle/`（6 members，digest `e14fa245…f29a`）、`AMBP/r6/acceptance-cases.tsv`、`verify_ambp_upgrade.py` |
+| F03 | PASS_LOCAL | Core runtime：SBB／provider 准入、per-WP AES grant、自主 loop、QA evidence semantics、RCA gate | `src/cnpgp/full_landing.py`、`src/cnpgp/cli.py`、`tests/test_full_landing_runtime.py`、tamper/stale/replay/deny 負測 |
+| F04 | PASS_LOCAL | Windforge 完整核心循環實作與 journey | `games/windforge-expedition/`、`evidence/windforge/gameplay-cases-results.json` 40/40、`evidence/windforge/gut.log` GUT 10/10（313 asserts）、`evidence/render-capture/*/report.json` journey_complete |
+| F05 | PASS_LOCAL | 背景-only 真實 rendered capture harness | `evidence/render-capture/painted-frontier/`＋`inked-myth/` 各 24 keyframes、背景 ANGLE GPU、draw_calls 199/208、window audit background-only、`evidence/full-landing-2026-12-21/render-capture/performance-budget.json` |
+| F06 | PASS_LOCAL | Painted Frontier × Inked Myth 雙美術、Golden Library、逐層逐 frame AD-VQA | `evidence/art-direction/report.json`、`evidence/golden-art/`、`evidence/windforge/ad-vqa/`、`generators/reference-pack/` |
+| F07 | PASS_LOCAL | 工具鏈／SBB runtime／AES 0.9 per-WP E2E | `evidence/full-landing-2026-12-21/aes/` 9/9（含 attempts 保留）、`evidence/sbb-runtime/coverage.json` 9 decisions、`AMBP/r6/per-wp-aes-e2e.json`、`AMBP/r6/stack-binding.json` |
+| F08 | PASS_LOCAL | PDQS 60／HG15／AD-VQA／reviewer arms 全量 QA 重建 | `evidence/windforge/qa/execution-records.json`、`evidence/windforge/ad-vqa/summary.json` 6/6、fresh reviewer A/B、weighted 80.49、`AMBP/current` 60／15 無本輪 HOLD |
+| F09 | PASS_LOCAL | 破壞性缺漏／來源反向／整合一體回歸／覆蓋／防降級／漂移／治理審查 | `evidence/full-landing-2026-12-21/final-regression/`：pytest 82 passed、Node R1 5/5＋R2 7/7、GUT 10/10、full-landing guard、domain guard、SBB、render audit、toolchain adjudication、secret scan 0 findings |
+| F10 | PASS_LOCAL | 交付建置、manifest、release verifier、secret scan、docs/handoff | `dist/` wheel/plugin/full、`DELIVERY-MANIFEST.json`、`evidence/full-landing-2026-12-21/final-regression/release-verification.json`、docs/handoff r6 |
+| F11 | PASS_LOCAL | commit、安全 push、remote readback、goal complete | commit `e708d223…`、`evidence/full-landing-2026-12-21/remote-readback.json`（main 指向 r6 commit；v0.1.0/v0.2.0 tags unchanged）；後續文件 commit 見 final report |
 
 ## 本輪不做假 PASS 的紅線
 
