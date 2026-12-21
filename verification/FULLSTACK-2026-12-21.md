@@ -37,6 +37,7 @@ criteria Q11.1–Q11.5 are preregistered N/A.
 | AES M1 | REAL receipts for L01 (goal/plan/activation/ticket/grant/verify-grant ALLOW + wrong-scope DENY + result); B5 waiting seam recorded without fake tickets | `aes-dogfood/fullstack-2026-12-21/summary.json`, `raw/` |
 | CKRS research | `report-audit` strict: ok, missing_dimensions=[], 16 locators, source coverage 0.7143; JIT O0–O8 COMPLETE | `research/fullstack-2026-12-21/` |
 | Independent review | First cut rejected/limited by fresh subagent; verifier/status/rollback/numbering fixes applied; second pair of fresh review arms scored updated build (85.27 conservative) and found no blocking defect | `research/fullstack-2026-12-21/subagent-review-summary.md`, `evidence/windforge/pdqs/reviewer-A.json`, `reviewer-B.json` |
+| Remote readback | content commit `5886c9914716189b56277e630bed6bd597e32f99` pushed to `shw097-team/CNPGP` main and read back | `evidence/loops/2026-12-21-fullstack/remote-readback.json` |
 
 ## Case Dispositions (current additive ledger)
 

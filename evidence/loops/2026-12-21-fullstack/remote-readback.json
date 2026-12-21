@@ -3,9 +3,10 @@
   "kind": "CNPGP_REMOTE_READBACK",
   "repo": "https://github.com/shw097-team/CNPGP",
   "ref": "refs/heads/main",
-  "content_push_commit": "46427a2ec742d8aa59af9dc4ad6b223907a128e4",
-  "readback_at_utc": "2026-12-21T10:47:53Z",
+  "content_push_commit": "5886c9914716189b56277e630bed6bd597e32f99",
+  "readback_at_utc": "2026-12-21T11:44:07Z",
   "command": "git ls-remote origin refs/heads/main",
   "claim_scope": "TEST_ENV_ONLY",
-  "background_only": true
+  "background_only": true,
+  "completion": true
 }

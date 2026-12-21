@@ -19,6 +19,7 @@
 - 自動檢查：Python 95 passed、GUT 8/8、Node R1/R2 pass、r4 AMBP/adjudication verifiers pass、secret scan 0 findings（bounded text scan）、local preflight exit0 / formal preflight exit2。
 - AES M1：`L01` 真 goal/plan/activation/ticket/grant/verify-grant ALLOW + wrong-scope DENY + result receipt；B5 seam record preserved（`aes-dogfood/fullstack-2026-12-21/`）。
 - CKRS：`research/fullstack-2026-12-21/` brief/JIT O0–O8 `COMPLETE`、strict report-audit ok（16 locators、source coverage 0.7143）。
+- Remote readback：content commit `5886c9914716189b56277e630bed6bd597e32f99` 已推送 `shw097-team/CNPGP` main 並以 `git ls-remote` 讀回；見 `evidence/loops/2026-12-21-fullstack/remote-readback.json`。
 
 ## 2. 快速驗證（背景）
 
