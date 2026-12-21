@@ -10,6 +10,7 @@ CNPGP 把授權的原創遊戲構想接成可施工、可驗證、可回滾的�
 - 本版 GitHub Release：<https://github.com/shw097-team/CNPGP/releases/tag/v0.2.0>
 - 歷史 immutable Release：`v0.1.0`（tag、Release、assets 不改寫）
 - 全棧驗收入口：[`verification/FULLSTACK-2026-12-21.md`](verification/FULLSTACK-2026-12-21.md)、[`evidence/release-v0.2.0/`](evidence/release-v0.2.0/)、[`HANDOFF.md`](HANDOFF.md)
+- Session 結案／移交：[`CLOSEOUT-v0.2.0-2026-12-21.md`](CLOSEOUT-v0.2.0-2026-12-21.md)、[`HANDOFF.md`](HANDOFF.md)
 
 > **版本／證據邊界**
 > - Product status：`MAIN_PRIMARY_RELEASED_V0_2_0`；`0.2.0` 是把已本地驗證的全棧能力升格為主用產品版本，並保留歷史 `v0.1.0` 發布不變。

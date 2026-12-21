@@ -27,6 +27,8 @@
 
 真 compiler DAG 投影見 `AMBP/bundle/dag.tsv`；本次只完成 T-U00–T-U04 的 AMBP/契約/profile/guard/驗證工作，T-U05–T-U11 為後續可施工但 NOT_RUN 的遊戲生產節點。
 
+> 歷史註記：上句保留 r4 施工當下狀態；T-U05–T-U11 已由後續 Full-Stack LOOP 完成本地驗證，見下方 `v0.2.0 Release Promotion DAG` 與 `verification/FULLSTACK-2026-12-21.md`，不要把本節 NOT_RUN 誤讀為現行未完成阻斷。
+
 | Task | Depends | 狀態 | 範圍／退出 |
 |---|---|---|---|
 | T-U00 | — | VERIFIED_LOCAL_STRUCTURAL_R4 | r3 archive 驗證、r4 baseline 77→addendum 87 Python/12 Node/Edge 15 screenshots |

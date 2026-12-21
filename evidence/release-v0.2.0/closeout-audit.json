@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_SESSION_CLOSEOUT_AUDIT",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "product_version": "0.2.0",
+  "product_release_status": "MAIN_PRIMARY_RELEASED_V0_2_0",
+  "release_commit": "c1011d9db434d4f435d05bf7bdd2951c48d6bf39",
+  "tag_object": "0dd911cd1e5db19f7c0d9c80e148831db9980089",
+  "main_commit_before_closeout_commit": "41f69ecee93cf51bc5740f51ad1d0843fe8e44c2",
+  "github_release_id": 491169012,
+  "historical_v0_1_0": {
+    "tag_object": "8905ccc6fa647c8ae6bdb734a821bc99b037fe51",
+    "commit": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+    "unchanged": true
+  },
+  "amBp_r4": {
+    "revision": "2026.12.21-r4",
+    "bundle_digest": "e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e",
+    "unchanged": true
+  },
+  "local_hygiene": {
+    "workspace": "C:/Projects/Agent_Workspace/CNPGP_Workspace",
+    "removed": [
+      {"path": ".tmp_closeout", "reason": "audit-only temporary output"},
+      {"path": ".toolchain/downloads", "files": 64, "bytes_approx": 1898720000, "reason": "completed installation archive cache; pinned origins and hashes recorded; strict local verifiers do not require archives"}
+    ],
+    "retained": [
+      {"path": ".toolchain/installed", "files": 13891, "bytes_approx": 1983170000, "reason": "isolated pinned local tools required for headless runs and rollback"},
+      {"path": ".toolchain/delivery", "files": 80, "bytes_approx": 700000000, "reason": "sealed-cache private delivery artifacts and LKG evidence required by strict full-stack verifier"},
+      {"path": "dist/cnpgp-0.1.0-* and dist/wheel/cnpgp-0.1.0-*", "reason": "historical v0.1.0 artifacts preserved alongside v0.2.0 artifacts"}
+    ],
+    "ignored_binaries_in_git": false,
+    "temporary_credentials_in_repo_or_logs": false
+  },
+  "candidate_or_disposable_layer_audit": {
+    "current_product_in_candidate_layer": false,
+    "install_receipts_LOCAL_PRIVATE_CANDIDATE_are_product_status": false,
+    "toolchain_lock_LOCAL_TESTED_CANDIDATE_is_provider_state": true,
+    "historical_r4_machine_false_flags_are_current_product_status": false,
+    "no_unclassified_blocking_holds_for_local_release": true
+  },
+  "final_checks": {
+    "release_verifier_ok": true,
+    "fullstack_verifier_ok": true,
+    "ambp_verifier_ok": true,
+    "toolchain_adjudication_verifier_ok": true,
+    "pytest_passed": 95,
+    "node_r1_passed": 5,
+    "node_r2_passed": 7,
+    "isolated_holdout_passed": 5,
+    "secret_scan_findings": 0,
+    "cleanup_post_verifiers_ok": true
+  },
+  "remaining_blocking_work": [],
+  "optional_nonblocking_followups": [
+    "workspace rights/license selection (unchanged all-rights-reserved pending)",
+    "external independent evaluation (not required for personal/community use)",
+    "external J5/host-attestation signature (optional pending)",
+    "Steam/store submission (out of local scope)"
+  ]
+}

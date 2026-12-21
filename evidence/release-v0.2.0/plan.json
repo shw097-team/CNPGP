@@ -14,6 +14,7 @@
     {"id": "R05", "task": "readme-agents-release-docs-restructure", "depends_on": ["R01"], "status": "VERIFIED_LOCAL"},
     {"id": "R06", "task": "delivery-manifest-and-release-verification", "depends_on": ["R03", "R04", "R05"], "status": "VERIFIED_LOCAL"},
     {"id": "R07", "task": "secret-scan-commit-main-tag-release", "depends_on": ["R06"], "status": "VERIFIED_REMOTE"},
-    {"id": "R08", "task": "remote-readback-and-evidence-push", "depends_on": ["R07"], "status": "VERIFIED_REMOTE"}
+    {"id": "R08", "task": "remote-readback-and-evidence-push", "depends_on": ["R07"], "status": "VERIFIED_REMOTE"},
+    {"id": "R09", "task": "closeout-audit-local-hygiene-handoff", "depends_on": ["R08"], "status": "VERIFIED_LOCAL"}
   ]
 }

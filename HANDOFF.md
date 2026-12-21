@@ -1,11 +1,71 @@
-# CNPGP — HANDOFF FOR NEW SESSION（v0.2.0 Main Primary Release 2026-12-21）
+# CNPGP — HANDOFF FOR NEW SESSION（v0.2.0 Main Primary Release / Closeout 2026-12-21）
 
-> **最新版本：** `CNPGP 0.2.0` / `MAIN_PRIMARY_RELEASED_V0_2_0`；tag / GitHub Release `v0.2.0`；Release notes `RELEASE-v0.2.0.md`。  
-> **歷史 immutable：** `v0.1.0` tag／Release／assets 不改寫；`AMBP/bundle/` r4 digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e` 不改寫。  
-> **Release 證據：** `evidence/release-v0.2.0/`（plan、build、tests、verifiers、install/rollback、secret scan、remote readback）。  
-> **遠端發布讀回：** release/tag commit `c1011d9db434d4f435d05bf7bdd2951c48d6bf39`；annotated tag `v0.2.0` object `0dd911cd1e5db19f7c0d9c80e148831db9980089`；GitHub Release id `491169012`；6 個 assets 的 size／digest 全部讀回一致；`evidence/release-v0.2.0/remote-readback.json`。  
-> **當前工具鏈權威：** 本次升格使用 AES 0.7.0（AMBP r8）、CKRS 0.6.0、Compiler 0.4.0、FDE 0.2.0；歷史 r4 施工 compatibility pin 保留。  
-> **首頁：** `README.md` 與 `AGENTS.md` 已按 v0.2.0 全棧狀態重構。
+> **狀態：** `MAIN_PRIMARY_RELEASED_V0_2_0`；已發布 GitHub Release `v0.2.0`；本 session 已結案（`CLOSEOUT-v0.2.0-2026-12-21.md`），本地無阻斷未完成節點。  
+> **建議閱讀順序：** `CLOSEOUT-v0.2.0-2026-12-21.md` → `RELEASE-v0.2.0.md` → `evidence/release-v0.2.0/remote-readback.json` → `verification/FULLSTACK-2026-12-21.md` → `TASKS.md` → 本檔。  
+> **歷史 immutable：** `v0.1.0` tag／Release／assets（tag object `8905ccc6fa647c8ae6bdb734a821bc99b037fe51`，commit `6b82f2c0a42a95af2a143a286971e9954dca887c`）不改寫；`AMBP` r4 bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e` 不改寫。  
+> **證據上限：** 全部本地結果 `TEST_ENV_ONLY_LOCAL_STRUCTURAL`；`host_authenticity_verified=false`、`formal_qualification=false`。
+
+## 1. 已完成、已升格、已上推
+
+- Product identity：`CNPGP 0.2.0`、`MAIN_PRIMARY_RELEASED_V0_2_0`、`MAIN_PRIMARY_RELEASED_V0_2_0_TEST_ENV_ONLY`。
+- Release commit／tag commit：`c1011d9db434d4f435d05bf7bdd2951c48d6bf39`；annotated tag `v0.2.0` object：`0dd911cd1e5db19f7c0d9c80e148831db9980089`。
+- GitHub Release：id `491169012`，<https://github.com/shw097-team/CNPGP/releases/tag/v0.2.0>；已上傳 wheel、plugin ZIP、full ZIP、`SHA256SUMS.txt`、`ARTIFACTS.json`、`DELIVERY-MANIFEST.json` 共 6 assets，remote size／digest 全部讀回一致。
+- 結案前 `main` 基線：`41f69ecee93cf51bc5740f51ad1d0843fe8e44c2`；本次結案文件提交後以實際 push 讀回的 `main` 為準（`git log -1 -- CLOSEOUT-v0.2.0-2026-12-21.md`）。
+- 核心發布物：`dist/wheel/cnpgp-0.2.0-py3-none-any.whl`、`dist/cnpgp-0.2.0-plugin.zip`、`dist/cnpgp-0.2.0-full.zip`；plugin tree digest `13ffee80a650a89f932f450aa5ea2f74afb39da92784f900471c44423ce81608`。
+- `README.md`、`AGENTS.md`、`docs/PLUGIN-INSTALL.md`、`LICENSE-PENDING.md`、`RELEASE-v0.2.0.md` 已按 v0.2.0 全棧、權威順序、Owner ruling 與版本 provenance 重構／更新。
+- `contracts/cac/collaboration.json` 已記錄 `currentProductRelease=v0.2.0`、`newProductReleaseAuthorized=true`、`publicReleaseAuthorized=true`；歷史 r4 compatibility pins 仍保留。
+- `stack/toolchain.lock.json` 的 `cnpgp-local-engine` 為 `0.2.0` 實際 source-tree digest；歷史 `evidence/toolchain-install/result.json` 保留，`lock-profile-update.json` 以 `version_rebind` 綁定新舊 source-tree digest，沒有偽造重新安裝收據。
+
+## 2. 驗證與證據索引
+
+- 最新 release 證據：`evidence/release-v0.2.0/`（`release-verification.json`、`fullstack-verification.json`、`ambp-verification.json`、`toolchain-adjudication-verification.json`、`remote-readback.json`、`closeout-audit.json`、安裝／rollback、secret scan、readback logs）。
+- 本輪結果：Python **95 passed**；R1 Node **5/5**；R2 Node **7/7**；Frost Lantern 隔離重跑 **5/5 + manifest verify**；`verify_fullstack.py` → `FULLSTACK_LOCAL_VERIFIED_COMPLETE`、`completion=true`、`pending_or_hold_nodes=[]`；`verify_release.py` → `RELEASE_VERIFIED_LOCAL_STRUCTURAL`；secret scan 0 findings。
+- 既有 full-stack 證據（由 verifier 交叉驗證，未改寫）：GUT 8/8（115 asserts）、PDQS 60／HG15／AD-VQA 6 資產、private Windows delivery + distinct LKG rollback、natural tutorial-input RCA、舊 games regression、Frost Lantern holdout；入口 `verification/FULLSTACK-2026-12-21.md`、`evidence/loops/2026-12-21-fullstack/verification.json`。
+- Wheel／plugin ZIP／plugin tree CLI 均已讀回 `0.2.0` 與 `MAIN_PRIMARY_RELEASED_V0_2_0`；私人安裝以真實歷史 v0.1.0 plugin tree 作 baseline，完成 `v0.1.0 → v0.2.0 → rollback v0.1.0`。
+- 所有新驗證均背景／headless；無前景 Godot 視窗、無實體鍵鼠、無規則／branch protection／required checks 改動。
+
+## 3. 本地資料夾、ignored 邊界與衛生
+
+- 本地指定根：`C:\Projects\Agent_Workspace\CNPGP_Workspace`；所有源碼、AMBP、契約、profiles、games、generators、scripts、research、evidence、`dist/`、`plugin-dist/` 均在此 workspace。
+- **已清理：** `.tmp_closeout`（審計暫存）；`.toolchain/downloads/`（已完成安裝的下載 archive cache，64 files／約 1.90 GB；pinned origin/hash 仍記錄於證據，strict verifiers 不依賴 archive）。
+- **保留（ignored，不提交）：** `.toolchain/installed/`（15 個 isolated tools、約 1.98 GB）供本地 headless／GUT／Blender／供應鏈 smoke 重跑；`.toolchain/delivery/`（private install／sealed import cache／LKG，約 700 MB）供 `verify_fullstack.py` 嚴格模式驗證。
+- 無 `.tmp`、`.venv`、`__pycache__`、`.pytest_cache`、`build/`、`*.egg-info`、暫存 credential helper 或未追蹤垃圾；secret 不得入 repo／log／argv。
+- `dist/cnpgp-0.1.0-*`、`dist/wheel/cnpgp-0.1.0-*` 為刻意保留的歷史產物，不是候選殘留；v0.1.0 真正發布來源是 tag／GitHub Release。
+- `DELIVERY-MANIFEST.json` 是 main 當前 tracked 樹 manifest（排除 `.git`、`.toolchain`、`.tmp`、`.venv`、caches、build、`DELIVERY-MANIFEST.json` 自身，含 `dist`／`plugin-dist`）；Release 上傳的 manifest 是 tag commit `c1011d9…` 時的發布快照，其後 closeout 文件更新只更新 main 的 manifest／evidence，不回寫 tag／Release assets。
+
+## 4. 權威、Owner ruling 與回滾
+
+- 當輪 Owner 明示授權 > 實際掛載 AES 0.7.0（AMBP `2026.12.21-r8`）／CKRS 0.6.0／Blueprint Compiler 0.4.0／FDE Stack 0.2.0 release lock 與 repo contract > CNPGP AMBP r4 construction baseline > 一般 docs。
+- CNPGP 自身主藍圖仍是 **AMBP r4**（`2026.12.21-r4`、`scope_state=OPEN`、bundle digest `e7494047…814e`）；它由真 Compiler 0.3.5 編譯，歷史 construction compatibility 仍保留（AES 0.6.0/r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1）。不要把 v0.2.0 直稱 r8 AMBP，也不要手改 `AMBP/bundle/`。
+- 作品授權維持現狀（全部權利保留、`LicenseRef-CNPGP-Proprietary-Pending`）；外部獨立評測不使用；J5／宿主簽章維持可選待簽；store／Steam 不在 local scope；以上皆非阻斷、無須重複提醒。`godogen_assets=DO_NOT_INSTALL_GATED_OFF`。
+- 回滾入口：產品歷史 tag／Release `v0.1.0`；AMBP r3 `AMBP/archive/sources-2026.12.21-r3.json` + `AMBP/archive/bundle-2026.12.21-r3/`；工具鏈 `evidence/toolchain-install/ROLLBACK.md`；private delivery `evidence/release-v0.2.0/lkg-rollback.json`；release artifacts 用 `dist/ARTIFACTS.json` + `dist/SHA256SUMS.txt` 驗證。
+
+## 5. 新 SESSION 起手檢查（背景）
+
+```powershell
+$env:PYTHONDONTWRITEBYTECODE = "1"
+$env:PYTHONPATH = "$PWD\src"
+
+git status --short --branch
+git log --oneline -4
+python -B -m cnpgp version
+python -B -m pytest -o addopts= -q -rs -p no:cacheprovider
+node --test games\spectrum-harbor\tests\logic.test.mjs
+node --test games\neon-tactics\tests\sim.test.mjs
+python -B scripts\verify_ambp_upgrade.py
+python -B scripts\verify_toolchain_install_adjudication.py
+python -B scripts\verify_fullstack.py
+python -B scripts\verify_release.py
+python -B scripts\secret_scan.py --root .
+```
+
+> `verify_fullstack.py` 預設嚴格模式需要 `.toolchain/delivery/` 與 `.toolchain/installed/`；本機已保留。若要重跑 `scripts\toolchain_smoke.py`，`.toolchain/downloads/` archive cache 已刪除，腳本需要重新下載 pinned archives；不要在未告知 Owner 下執行前景 GUI。
+
+## 6. 未完成／可選後續（不阻斷）
+
+- 沒有阻斷本地使用的未完成節點；R00–R08 release promotion 全部完成，`pending_or_hold_nodes=[]`。
+- 可選且需 Owner 日後主動提出：作品授權／OSS 授權選擇、外部獨立評測、J5／host 簽章、Steam／store 上架。
+- 已知非阻斷限制：空 Godot import cache 非 byte-identical（交付以 sealed cache digest 綁定）；3D canonical rebuild 10/12 以 frozen hash 補足；background-only 政策下無新前景 GPU／native screenshot；AES 0.7.0 掛載證據是 authority readback，歷史 full-stack receipts 仍標 AES 0.6.0/r7，不冒充 recompile/reinstall。
 
 ---
 

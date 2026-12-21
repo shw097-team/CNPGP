@@ -35,7 +35,7 @@
 
 ## 關鍵入口
 
-- 發布／交接：`RELEASE-v0.2.0.md`、`README.md`、`HANDOFF.md`、`GOAL.md`、`PLAN.md`、`TASKS.md`、`CLOSEOUT-FULLSTACK-2026-12-21.md`
+- 發布／交接：`RELEASE-v0.2.0.md`、`README.md`、`HANDOFF.md`、`CLOSEOUT-v0.2.0-2026-12-21.md`、`GOAL.md`、`PLAN.md`、`TASKS.md`、`CLOSEOUT-FULLSTACK-2026-12-21.md`
 - Release 證據：`evidence/release-v0.2.0/`（plan、owner authorization、build/tests/verifiers/install/rollback/readback）
 - 全棧驗證：`verification/FULLSTACK-2026-12-21.md`、`docs/FULLSTACK-2026-12-21.md`、`research/fullstack-2026-12-21/`、`evidence/loops/2026-12-21-fullstack/`
 - 藍圖：`AMBP/MASTER-BLUEPRINT.md`、`AMBP/README.md`、`AMBP/HANDOFF-AMBP-R4.md`、`AMBP/bundle/bundle.json`、`verification/AMBP-R4-ACCEPTANCE.md`

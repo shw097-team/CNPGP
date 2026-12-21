@@ -13,7 +13,9 @@
 - Release 證據：`evidence/release-v0.2.0/`、`RELEASE-v0.2.0.md`、`AMBP/OWNER-AUTHORIZATION-2026-12-21-RELEASE-v0.2.0.md`。
 - 邊界：`TEST_ENV_ONLY_LOCAL_STRUCTURAL`；Owner ruling 的授權／外部評測／J5／store 項目維持非阻斷。
 
-## Latest Additive LOOP — AMBP r4（Main-Primary Construction Baseline）
+## Historical AMBP r4 Construction Baseline（後續 full-stack 已本地完成）
+
+> 歷史快照：本節 T-U05–T-U11 的 NOT_RUN／HOLD 描述屬 r4 當時邊界；其後 Full-Stack LOOP 已完成本地驗證，現行狀態以頂部 v0.2.0 段落與 `verification/FULLSTACK-2026-12-21.md` 為準。r4 bundle／digest 保持不變。
 
 > 本次用戶明示授權：以《CNPGP x AES_全域升級藍圖》為主參考、整合《CNPGP_升級_討論》，對 AMBP 做研究/比對/升級/施工/自檢/破壞性測試/回歸/驗收，將新版 AMBP 升格為主用＋可執行施工。
 

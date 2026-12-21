@@ -63,4 +63,5 @@
 | R06 Delivery manifest／release verifier／secret scan | VERIFIED_LOCAL | `DELIVERY-MANIFEST.json`、`evidence/release-v0.2.0/release-verification.json`、`secret-scan.json` |
 | R07 main commit／tag `v0.2.0`／GitHub Release | VERIFIED_REMOTE | release commit `c1011d9`；tag object `0dd911c`；GitHub Release id `491169012`；6 assets 上傳成功 |
 | R08 Remote readback／evidence push | VERIFIED_REMOTE | `evidence/release-v0.2.0/remote-readback.json`：main/tag/release/assets digest 全讀回；`v0.1.0` tag 未變 |
+| R09 Session audit／local hygiene／closeout／handoff | VERIFIED_LOCAL | `CLOSEOUT-v0.2.0-2026-12-21.md`、`HANDOFF.md`、`evidence/release-v0.2.0/closeout-audit.json`；刪除 `.tmp_closeout` 與 `.toolchain/downloads/`，保留 installed/delivery |
 
