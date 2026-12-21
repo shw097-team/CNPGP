@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CNPGP Reuse-First Acquisition Decision",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "decision_id",
+    "state",
+    "depth",
+    "scope_ref",
+    "capability",
+    "profile",
+    "input_digest",
+    "technology_state",
+    "sbb_maturity",
+    "rights_license",
+    "decision_reason",
+    "selected_candidate",
+    "rejected_candidates",
+    "evidence_refs",
+    "expires_at",
+    "rollback_ref"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "decision_id": {"type": "string", "minLength": 1},
+    "state": {
+      "enum": ["Reuse", "Adapt", "Build Delta", "Defer", "Reject"]
+    },
+    "depth": {"enum": ["R0", "R1", "R2", "R3"]},
+    "scope_ref": {"type": "string", "minLength": 1},
+    "capability": {"type": "string", "minLength": 1},
+    "profile": {"enum": ["core", "godot-hybrid-3d", "web-code-native", "extended-on-demand"]},
+    "asset_family": {"type": ["string", "null"]},
+    "input_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "research_handoff_digest": {
+      "type": ["string", "null"],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "technology_state": {
+      "enum": ["Named", "Selected", "Qualified", "Active"]
+    },
+    "sbb_maturity": {
+      "enum": ["Stage0_CONTRACT_ONLY", "Stage1_ISOLATED_PILOT", "Stage2_ADVISORY", "Stage3_PROTECTED_ENFORCEMENT"]
+    },
+    "rights_license": {"type": ["string", "null"]},
+    "decision_reason": {"type": "string", "minLength": 1},
+    "selected_candidate": {"type": ["string", "null"]},
+    "rejected_candidates": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "expires_at": {"type": ["string", "null"]},
+    "rollback_ref": {"type": ["string", "null"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"state": {"enum": ["Reuse", "Adapt"]}}},
+      "then": {
+        "properties": {
+          "selected_candidate": {"type": "string", "minLength": 1},
+          "rights_license": {"type": "string", "minLength": 1},
+          "evidence_refs": {"minItems": 1}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"state": {"const": "Build Delta"}}},
+      "then": {
+        "properties": {
+          "decision_reason": {"minLength": 12}
+        }
+      }
+    }
+  ],
+  "additionalProperties": false
+}

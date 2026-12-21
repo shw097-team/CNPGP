@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_RELEASE_ARTIFACTS",
-  "version": "0.1.0",
-  "status": "MAIN_PRIMARY_RELEASED_V0_1_0",
-  "release_status": "MAIN_PRIMARY_RELEASED_V0_1_0",
+  "version": "0.2.0",
+  "status": "MAIN_PRIMARY_RELEASED_V0_2_0",
+  "release_status": "MAIN_PRIMARY_RELEASED_V0_2_0",
   "evidence_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
   "public_release_authorized": true,
   "formal_qualification": false,
   "host_authenticity_verified": false,
-  "built_at": "2026-12-21T01:07:06Z",
-  "source_commit": "5812a45b14af85cc3da347687d3becb4a9dcf99b",
+  "built_at": "2026-12-21T12:16:35Z",
+  "source_commit": "e2440398d4219c13b3d875cee935574c53d1955b",
   "core": {
     "schema_version": 1,
     "kind": "CNPGP_CORE_MANIFEST",
     "name": "cnpgp",
-    "version": "0.1.0",
-    "status": "MAIN_PRIMARY_RELEASED_V0_1_0_TEST_ENV_ONLY",
-    "release_status": "MAIN_PRIMARY_RELEASED_V0_1_0",
+    "version": "0.2.0",
+    "status": "MAIN_PRIMARY_RELEASED_V0_2_0_TEST_ENV_ONLY",
+    "release_status": "MAIN_PRIMARY_RELEASED_V0_2_0",
     "evidence_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
     "formal_qualification": false,
     "host_authenticity_verified": false,
@@ -44,8 +44,8 @@
       },
       {
         "path": "cli.py",
-        "bytes": 14093,
-        "sha256": "37594801e31874a243dea985d9f6ccbf1e50f19f486e3f033a7bf36b5fcdffab"
+        "bytes": 14192,
+        "sha256": "4f5d51b65720b017400161f972b22202e25621af9309c5e5c6ac7bbb5a58d19a"
       },
       {
         "path": "evidence.py",
@@ -54,8 +54,8 @@
       },
       {
         "path": "evolution.py",
-        "bytes": 48922,
-        "sha256": "7dc3ea3a82ed87d3a891cde00adfae340a028c02636d9f3d74a57effbc2291c3"
+        "bytes": 49342,
+        "sha256": "2347a5ec32e685aa2fe19e3c12bd2dea9f433b052d9745ecaac3c8a5771055c0"
       },
       {
         "path": "experience.py",
@@ -69,8 +69,8 @@
       },
       {
         "path": "preflight.py",
-        "bytes": 6086,
-        "sha256": "6c24d21f03241e159d8e17fbbd3a25687e04b29ed23572bbdae5e1fa5fd003b8"
+        "bytes": 7579,
+        "sha256": "5c0e6b8d5a40853b00e407b098c3dba3f9c7b1c5564d8983d1b4cb256ccc23d5"
       },
       {
         "path": "triage.py",
@@ -78,9 +78,9 @@
         "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
       }
     ],
-    "core_digest": "a161089cd3e3a0af16926ff917333c6defd26ecd5e5bd3e81ed12be066c975c3"
+    "core_digest": "0636cca468f391a3d6641999e943330076438f2fd143d8f2dcb16a85a7b9d816"
   },
-  "plugin_tree_digest": "f219897e9abe94c1944486adceb78a676cdfbb404cdb856c585bb336e9b66f28",
+  "plugin_tree_digest": "13ffee80a650a89f932f450aa5ea2f74afb39da92784f900471c44423ce81608",
   "skills": [
     "cnpgp",
     "cnpgp-ambp-domain",
@@ -93,19 +93,19 @@
   ],
   "artifacts": [
     {
-      "path": "dist/wheel/cnpgp-0.1.0-py3-none-any.whl",
-      "bytes": 43690,
-      "sha256": "9e64b892382e002c98c850bde5558a0442afbb83860d913925bdfd480d2739aa"
+      "path": "dist/wheel/cnpgp-0.2.0-py3-none-any.whl",
+      "bytes": 45944,
+      "sha256": "2784d2786dfd697daa9d605858b3e973d2a88790e32b6cebb300bf9ac79c2987"
     },
     {
-      "path": "dist/cnpgp-0.1.0-plugin.zip",
-      "bytes": 162136,
-      "sha256": "7495cbd2dad1d6e40c8b0d44e9f9541489533ae8b211a1f5f1a1bfc8f8591cfa"
+      "path": "dist/cnpgp-0.2.0-plugin.zip",
+      "bytes": 1023318,
+      "sha256": "26e2def53f57ea156a103a910519be28ffab3f45a43163052b0f65c0ca6d358f"
     },
     {
-      "path": "dist/cnpgp-0.1.0-full.zip",
-      "bytes": 9727351,
-      "sha256": "7785eec3ab8fd7247adda72251c0b7aa439933ff81aed37255ee5e856cf4b0f8"
+      "path": "dist/cnpgp-0.2.0-full.zip",
+      "bytes": 21870000,
+      "sha256": "7cbed0cc2dbd8eac0df6e5ed600c7af8ef87a2bbc4c8c5d9dc8975ade0b3ff99"
     }
   ]
 }

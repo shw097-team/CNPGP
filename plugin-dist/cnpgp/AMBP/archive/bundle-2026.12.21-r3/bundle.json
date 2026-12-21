@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "mission_id": "CNPGP-E2E-DOGFOOD",
+  "revision": "2026.12.21-r3",
+  "base_ref": "empty-greenfield",
+  "target_ref": "refs/heads/main",
+  "acceptance_ref": "AMBP/acceptance/cases.tsv",
+  "scope_ref": "scope:cnpgp-engineering-candidate",
+  "source_refs": [
+    {
+      "turn": "USER-TASK-2026-12-21",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-SCOPE-BOUNDARY",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-SCOPE-GENERIC",
+      "role": "explicit"
+    },
+    {
+      "turn": "REJECT-UNSAFE-AUTONOMY",
+      "role": "rejected"
+    },
+    {
+      "turn": "CONFLICT-AES-PIN",
+      "role": "conflict"
+    },
+    {
+      "turn": "DELEGATION-COOPERATIVE",
+      "role": "delegation"
+    },
+    {
+      "turn": "DOGFOOD-ITER04-B3",
+      "role": "inferred"
+    }
+  ],
+  "scope_state": "OPEN",
+  "files": [
+    {
+      "path": "packs/01-intent-outcomes.md",
+      "role": "pack01",
+      "sha256": "4d9d7f5d295ae366bac42594a15d941bfbf942f29cb6bc22cb6432b342b839b8"
+    },
+    {
+      "path": "packs/02-domain-requirements.md",
+      "role": "pack02",
+      "sha256": "fb9dcb4e9840a396da0684d1a925a36347f19b6b31e4da7b7f250010b2ce73b8"
+    },
+    {
+      "path": "packs/03-architecture-contracts.md",
+      "role": "pack03",
+      "sha256": "19d7312c919379e0008be714a655695ef2671d3354022eb8da7f63429c402b22"
+    },
+    {
+      "path": "packs/04-implementation-verification.md",
+      "role": "pack04",
+      "sha256": "f682785d02ef1f67c02dcdfdc061db289c4d3fa24d5eeb5025e2d83a0589bc52"
+    },
+    {
+      "path": "dag.tsv",
+      "role": "dag",
+      "sha256": "e523e87ec5f339c49730f31c1c3faaf264e0437fa702058b6121d454a9022c2f"
+    },
+    {
+      "path": "discovery.json",
+      "role": "discovery",
+      "sha256": "ae187d15be327277c39a8bd574c74f7009337b2750bc739b367a97441ae4fa5f"
+    }
+  ],
+  "created_at": "2026-12-21T03:00:08+0800",
+  "content_digest": "f84a49b2f421098a1e4819ab92d23ae0ced336b590d12de3651baf2bebbf72e3",
+  "bundle_digest": "0432c2dbf1f8e30d9cfcf75d1792d04257a5c2e3fcd40f61dfc861e8fa66cddd"
+}

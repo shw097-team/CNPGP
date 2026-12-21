@@ -1,0 +1,80 @@
+{
+  "cases_passed": 5,
+  "cases_total": 5,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_PROTECTED_PATH",
+  "errors": [],
+  "evidence_manifest": "evidence/holdout/frost-lantern-manifest.json",
+  "evidence_manifest_digest": "193aadc42ff38ebf1c0c70141a34faaf685121f06d5e56f3847cd65b8fdf3d4c",
+  "kind": "CNPGP_THIRD_GAME_HOLDOUT_RESULT",
+  "manifest_verify": {
+    "file_count": 2,
+    "manifest_digest": "193aadc42ff38ebf1c0c70141a34faaf685121f06d5e56f3847cd65b8fdf3d4c",
+    "ok": true,
+    "status": "MANIFEST_VERIFIED_STRUCTURAL"
+  },
+  "ok": true,
+  "protected_path": "verification/holdout/frost-lantern",
+  "results": [
+    {
+      "checks": {
+        "has_lantern": true,
+        "player": true,
+        "snapshot_digest": true,
+        "status": true,
+        "steps_left": true
+      },
+      "id": "H-FL-01",
+      "snapshot_sha256": "85d857fe1f1ef5b7c9abe65621b73e4f3ab0da7ce596b5cbdecb1eb994e64cef",
+      "status": "WON"
+    },
+    {
+      "checks": {
+        "has_lantern": true,
+        "player": true,
+        "snapshot_digest": true,
+        "status": true,
+        "steps_left": true
+      },
+      "id": "H-FL-02",
+      "snapshot_sha256": "566422f670f819724555fceddcb2c7ae817c32d2c9bff021635c6c192d552d4d",
+      "status": "WON"
+    },
+    {
+      "checks": {
+        "has_lantern": true,
+        "player": true,
+        "snapshot_digest": true,
+        "status": true,
+        "steps_left": true
+      },
+      "id": "H-FL-03",
+      "snapshot_sha256": "8fd023bc37a6843263356899d356bf543725c022cd9abc301c74cd6f0e1811f0",
+      "status": "WON"
+    },
+    {
+      "checks": {
+        "has_lantern": true,
+        "player": true,
+        "status": true,
+        "steps_left": true
+      },
+      "id": "H-FL-04",
+      "snapshot_sha256": "983ee729731c59c5fbf3085f2bb67883dbf22136550c11c5704aeb2769547ab8",
+      "status": "PLAYING"
+    },
+    {
+      "checks": {
+        "has_lantern": true,
+        "player": true,
+        "status": true,
+        "steps_left": true
+      },
+      "id": "H-FL-05",
+      "snapshot_sha256": "34823f09f78b1fd7c3be6a73a791823dd84c937e6f4ad73dbe9fb18133183fdf",
+      "status": "LOST"
+    }
+  ],
+  "schema_version": 1,
+  "status": "FROST_LANTERN_HOLDOUT_PASS_LOCAL",
+  "third_game": "frost-lantern"
+}

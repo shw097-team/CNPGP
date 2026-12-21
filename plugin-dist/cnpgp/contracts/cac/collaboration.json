@@ -1,24 +1,60 @@
 {
   "kind": "CNPGP_AES_COLLABORATION",
   "schemaVersion": 1,
-  "version": "0.1.0-candidate",
+  "version": "0.2.0-candidate",
   "status": "LOCAL_CANDIDATE_ONLY",
   "controller": {
     "required": true,
     "provider": "AES",
-    "candidateAdmittedVersion": "0.5.0",
+    "candidateAdmittedVersion": "0.6.0",
     "candidateActiveProfile": "aes-joint",
-    "ambpRevision": "2026.12.20-r6",
+    "ambpRevision": "2026.12.21-r7",
     "requireHostAttestation": true,
     "requireLicenseAuthorization": true,
-    "hostAttestationVerified": false
+    "hostAttestationVerified": false,
+    "compatibility": {
+      "lockedActualPin": {
+        "aes": "0.6.0",
+        "aesAmbP": "2026.12.21-r7",
+        "paCompiler": "0.3.5",
+        "fdeStack": "0.1.1",
+        "ckrs": "0.5.1"
+      },
+      "legacyLocalCohort": {
+        "aes": "0.5.0",
+        "ambp": "2026.12.20-r6",
+        "compiler": "0.3.4",
+        "allow": "local_compat_probe_only",
+        "formalClaim": false
+      },
+      "strictSameDb": {
+        "status": "HOLD_CR-03",
+        "requiredProbe": "same missions row import-native -> round init -> effect; wrong mission same key DENY; restart readback"
+      },
+      "semverIsNotIdentity": true,
+      "requireTreeHash": true
+    }
   },
   "authority": {
     "product": "canonical-gdd",
     "blueprint": "actual-pa-ases-compiler",
     "tasks": "actual-aes-openspec",
     "canonicalWriter": "main",
+    "singleAccountableOwner": "main",
+    "singleActivePlan": true,
     "duplicateScheduler": false
+  },
+  "amBp": {
+    "revision": "2026.12.21-r4",
+    "status": "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION",
+    "scopeState": "OPEN",
+    "releaseSeparate": true,
+    "historicalProductRelease": "v0.1.0",
+    "currentProductRelease": "v0.2.0",
+    "currentProductReleaseStatus": "MAIN_PRIMARY_RELEASED_V0_2_0",
+    "newProductReleaseAuthorized": true,
+    "constructionApprovalAuthority": "current user directive 2026-12-21",
+    "releasePromotionAuthority": "AMBP/OWNER-AUTHORIZATION-2026-12-21-RELEASE-v0.2.0.md"
   },
   "activation": {
     "autoDiscover": true,
@@ -44,16 +80,46 @@
     ],
     "optional": ["SBB", "AIKD", "OIRP", "RCA-extension", "CEE", "CI-extension"],
     "optionalStatus": {
-      "SBB": "NOT_CONFIGURED",
-      "AIKD": "NOT_CONFIGURED",
-      "OIRP": "NOT_CONFIGURED",
+      "SBB": "NOT_CONFIGURED__P8_PLANNED",
+      "AIKD": "NOT_CONFIGURED__P8_PLANNED",
+      "OIRP": "LOCAL_PROJECTION_ONLY__P8_PLANNED",
       "RCA-extension": "LOCAL_CANDIDATE_ONLY",
       "CEE": "DESCRIPTIVE_ONLY",
       "CI-extension": "LOCAL_TEMPLATE_NOT_PROTECTED"
     }
   },
+  "providerQualification": {
+    "states": ["Named", "Selected", "Qualified", "Active"],
+    "selectedIsNotInstalled": true,
+    "selectedIsNotQualified": true,
+    "qualifiedIsNotActive": true,
+    "requireNonZeroDigest": true,
+    "requireContentPinnedVersion": true,
+    "requireLicenseRights": true,
+    "requireActualSmokeAndRollback": true,
+    "requireExpiryAndGrant": true,
+    "zeroHashAllowedForNewQualification": false,
+    "registryRef": "stack/provider-registry.json",
+    "lockRef": "stack/toolchain.lock.json",
+    "stateDefinition": {
+      "Named": "mentioned only; no acquisition",
+      "Selected": "candidate for profile; no install/qualification claim",
+      "Qualified": "hard gates passed with exact receipts",
+      "Active": "qualified plus scoped AES/PA grant"
+    }
+  },
+  "claimCeiling": {
+    "localOnly": "TEST_ENV_ONLY",
+    "hostAttestation": false,
+    "paJ5": false,
+    "formalQualification": false,
+    "humanPreference": false,
+    "pdqsIsInternalProposal": true,
+    "pdqsIsNotValveOfficial": true,
+    "runtimePassRequiresSameBuildEvidence": true
+  },
   "localConservativeCaps": {"parallel": 3, "deliveryRounds": 3, "strategiesPerRoot": 2},
-  "state": "LOCAL_CANDIDATE_ONLY_FORMAL_ADMISSION_HOLD",
+  "state": "AMBP_APPROVED_FOR_CONSTRUCTION__RUNTIME_LOCAL_CANDIDATE_ONLY_FORMAL_HOLD",
   "release": "separate-owner-approval",
-  "publicReleaseAuthorized": false
+  "publicReleaseAuthorized": true
 }

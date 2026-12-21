@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from . import RELEASE_STATUS, __version__
+from . import AMBP_REVISION, AMBP_STATUS, RELEASE_STATUS, __version__
 from .assets import build_assets, verify_assets
 from .canon import CnpgpError, atomic_write_json, load_json
 from .checkpoint import restore_checkpoint, seal_checkpoint, verify_checkpoint
@@ -194,8 +194,10 @@ def run(args: argparse.Namespace) -> Any:
             "ok": True,
             "name": "cnpgp",
             "version": __version__,
-            "status": "MAIN_PRIMARY_RELEASED_V0_1_0_TEST_ENV_ONLY",
+            "status": f"{RELEASE_STATUS}_TEST_ENV_ONLY",
             "releaseStatus": RELEASE_STATUS,
+            "ambpRevision": AMBP_REVISION,
+            "ambpStatus": AMBP_STATUS,
             "evidenceScope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
             "publicReleaseAuthorized": True,
             "formalQualification": False,

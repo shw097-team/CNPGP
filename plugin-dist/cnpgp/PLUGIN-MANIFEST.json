@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_PLUGIN_TREE_MANIFEST",
-  "version": "0.1.0",
-  "status": "MAIN_PRIMARY_RELEASED_V0_1_0",
+  "version": "0.2.0",
+  "status": "MAIN_PRIMARY_RELEASED_V0_2_0",
   "evidence_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
   "formal_qualification": false,
   "host_authenticity_verified": false,
@@ -20,47 +20,92 @@
     {
       "path": ".codex-plugin/plugin.json",
       "bytes": 860,
-      "sha256": "dec78483d37fd52b9700746ff731ad78a71ed76ac605cbccf0cb9a223cb72766"
+      "sha256": "6a0970fd37f4fff4405862d3e95b1804bb4e780ce1cf5e7b694d9b848056afdc"
     },
     {
       "path": "AMBP/acceptance/cases.tsv",
-      "bytes": 1835,
-      "sha256": "6ff2983728b0ce9f1c4c0acd15f837615762388220ce97d2592a2f60e514c879"
+      "bytes": 7157,
+      "sha256": "1e5cb73aab6f6c73234c23f5257d4e787c8715d484e8001379a18f39b7885412"
     },
     {
-      "path": "AMBP/bundle/bundle.json",
+      "path": "AMBP/archive/bundle-2026.12.21-r3/bundle.json",
       "bytes": 2058,
       "sha256": "705eab7a2230cb8d22ec6fe6f4e6ef7214444042652982d1771383b4c4b8c1a6"
     },
     {
-      "path": "AMBP/bundle/dag.tsv",
+      "path": "AMBP/archive/bundle-2026.12.21-r3/dag.tsv",
       "bytes": 811,
       "sha256": "e523e87ec5f339c49730f31c1c3faaf264e0437fa702058b6121d454a9022c2f"
     },
     {
-      "path": "AMBP/bundle/discovery.json",
+      "path": "AMBP/archive/bundle-2026.12.21-r3/discovery.json",
       "bytes": 4454,
       "sha256": "ae187d15be327277c39a8bd574c74f7009337b2750bc739b367a97441ae4fa5f"
     },
     {
-      "path": "AMBP/bundle/packs/01-intent-outcomes.md",
+      "path": "AMBP/archive/bundle-2026.12.21-r3/packs/01-intent-outcomes.md",
       "bytes": 2822,
       "sha256": "4d9d7f5d295ae366bac42594a15d941bfbf942f29cb6bc22cb6432b342b839b8"
     },
     {
-      "path": "AMBP/bundle/packs/02-domain-requirements.md",
+      "path": "AMBP/archive/bundle-2026.12.21-r3/packs/02-domain-requirements.md",
       "bytes": 3699,
       "sha256": "fb9dcb4e9840a396da0684d1a925a36347f19b6b31e4da7b7f250010b2ce73b8"
     },
     {
-      "path": "AMBP/bundle/packs/03-architecture-contracts.md",
+      "path": "AMBP/archive/bundle-2026.12.21-r3/packs/03-architecture-contracts.md",
       "bytes": 2315,
       "sha256": "19d7312c919379e0008be714a655695ef2671d3354022eb8da7f63429c402b22"
     },
     {
-      "path": "AMBP/bundle/packs/04-implementation-verification.md",
+      "path": "AMBP/archive/bundle-2026.12.21-r3/packs/04-implementation-verification.md",
       "bytes": 2395,
       "sha256": "f682785d02ef1f67c02dcdfdc061db289c4d3fa24d5eeb5025e2d83a0589bc52"
+    },
+    {
+      "path": "AMBP/archive/sources-2026.12.21-r3.json",
+      "bytes": 15318,
+      "sha256": "f2525570c983be2e8871e9ad5fac44275932324b7212136342e2685ccb2d7623"
+    },
+    {
+      "path": "AMBP/bundle/bundle.json",
+      "bytes": 3208,
+      "sha256": "57209d3b29833810f63fd580c87e270579e7a9a9b09b4b6b7ab08ebd49d6c98c"
+    },
+    {
+      "path": "AMBP/bundle/dag.tsv",
+      "bytes": 2121,
+      "sha256": "4a758438e31c6ed38ba68fe29e47671042f93e538eb77b1af02391be68ddda74"
+    },
+    {
+      "path": "AMBP/bundle/discovery.json",
+      "bytes": 14431,
+      "sha256": "36d3e114b4a64aeae04e1c46ed612e32c1a3934ea81c2c19129814d59955d7e6"
+    },
+    {
+      "path": "AMBP/bundle/packs/01-intent-outcomes.md",
+      "bytes": 8989,
+      "sha256": "d157329fc1c78f9a45c0a68d93022d3d237134dacc1f0affcd8af202f1ff4038"
+    },
+    {
+      "path": "AMBP/bundle/packs/02-domain-requirements.md",
+      "bytes": 7979,
+      "sha256": "ef27245a34221bbc8c93f7fe6c9b710d9ebbf8e34e65e0c1354cb287990c616a"
+    },
+    {
+      "path": "AMBP/bundle/packs/03-architecture-contracts.md",
+      "bytes": 5071,
+      "sha256": "dc17fb0f94e6ddb56f4999013a951feda276f8e012e398d7d3c391465a1befce"
+    },
+    {
+      "path": "AMBP/bundle/packs/04-implementation-verification.md",
+      "bytes": 8236,
+      "sha256": "165d4c90f5053e02358677615a3e8536fd8cb2ef59dc50a58752c108cfaf77f9"
+    },
+    {
+      "path": "AMBP/HANDOFF-AMBP-R4.md",
+      "bytes": 6681,
+      "sha256": "3441604119f7794489129af499c6f32a56d6513d350b8389a54b80c939352cfc"
     },
     {
       "path": "AMBP/intent-ledger.tsv",
@@ -68,9 +113,44 @@
       "sha256": "ad24b770c97ade5b1c5cfc14467eeea7d8ab102e8c8140cbb69d0de6f7a43df9"
     },
     {
+      "path": "AMBP/machine/change_plan.tsv",
+      "bytes": 2216,
+      "sha256": "af1f173ab4dba84329153d63cdec2c0460c60a6fda77d2f64d4d0105d1b31ce6"
+    },
+    {
+      "path": "AMBP/machine/checkrun_contract.tsv",
+      "bytes": 1736,
+      "sha256": "a3fb70a95418a56130b047a35ee9abbe7d98b2b942c084505afcb9ee1c840ec8"
+    },
+    {
+      "path": "AMBP/machine/machine_summary.json",
+      "bytes": 4656,
+      "sha256": "fe6fc941f25e66d53469e8d0c609aab08742815455b4a01d4741d4e4a5155e98"
+    },
+    {
       "path": "AMBP/MASTER-BLUEPRINT.md",
-      "bytes": 4015,
-      "sha256": "58e4ac45a3a060d956362d948cd2b5c2fd9edec2417b4f60744129df401f60b2"
+      "bytes": 18936,
+      "sha256": "eb2a67b506e95d0c2a712afbb3ec0c8fb5ce34c9010fd4867b77f6421eb7cc88"
+    },
+    {
+      "path": "AMBP/OIRP-ATOMS.jsonl",
+      "bytes": 6474,
+      "sha256": "8e5ae1eb24196dceccec561a5546b848557d0149350873733538c7995f566e08"
+    },
+    {
+      "path": "AMBP/OIRP-COVERAGE.json",
+      "bytes": 3160,
+      "sha256": "c4cc158606eee6345efba607ec0c5cd4346ad7b379acad1c17ff03fa8692931c"
+    },
+    {
+      "path": "AMBP/OIRP-CR-OPEN.md",
+      "bytes": 3573,
+      "sha256": "0623569655e0eb79dc2df6f593d2f6d234dc8f759419a14c258452a48c277711"
+    },
+    {
+      "path": "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R4.md",
+      "bytes": 1834,
+      "sha256": "7928fec5599350cf5ef3dcfa6b762d59c3da7cd7a99dc61708a270128424c788"
     },
     {
       "path": "AMBP/OWNER-AUTHORIZATION-2026-12-21-RELEASE-v0.1.0.md",
@@ -78,24 +158,104 @@
       "sha256": "8d2a222916c8f4f1d44362616aec8681bcadc8dce3bc23519745acb69e83a789"
     },
     {
+      "path": "AMBP/OWNER-AUTHORIZATION-2026-12-21-RELEASE-v0.2.0.md",
+      "bytes": 1446,
+      "sha256": "b0491c68fcc27cffa4ca1a48ddb483cda3c81105612b73347f32bfd6d13a125a"
+    },
+    {
       "path": "AMBP/README.md",
-      "bytes": 1132,
-      "sha256": "2fd1d41e9b840c319a77dfe6c63490a6691906d9dcfb8161884754717a2b62f2"
+      "bytes": 4724,
+      "sha256": "3f75b7641646d3cedea895147289d2c62714523b9f53037655c9892ea75e52cd"
     },
     {
       "path": "AMBP/sources.json",
-      "bytes": 15318,
-      "sha256": "f2525570c983be2e8871e9ad5fac44275932324b7212136342e2685ccb2d7623"
+      "bytes": 43265,
+      "sha256": "e1156ddd9a19a7ae467ebad0e52e6d753f981d3e5f57712d2f83f58b4b9580a1"
+    },
+    {
+      "path": "AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md",
+      "bytes": 8955,
+      "sha256": "1b1e8a2c48c21886454b92e1f1da77ef4042298dc6463233568b75836149b5d1"
+    },
+    {
+      "path": "AMBP/upgrade/AMBP-R4-DELIVERY-MANIFEST.json",
+      "bytes": 24403,
+      "sha256": "6bb58923262fe5ce3ab36046d8c06777d497d11c491dd038630782db17cdaae5"
+    },
+    {
+      "path": "AMBP/upgrade/extraction-summary.json",
+      "bytes": 657,
+      "sha256": "6b32c00c9a35cd0e94dc59245e9c7a49bf82913defbfebe3ceb494b165d95817"
+    },
+    {
+      "path": "AMBP/upgrade/hard-gates.tsv",
+      "bytes": 1159,
+      "sha256": "961b8ef84fdaa1e73508001f0f787dc5b9b8d1354eafbf5e9c16fbe776986f58"
+    },
+    {
+      "path": "AMBP/upgrade/lifecycle.tsv",
+      "bytes": 12476,
+      "sha256": "16f34b864126f12bf07fe1342160ef37c95bca9a5772eb39455a41e6bff4d667"
+    },
+    {
+      "path": "AMBP/upgrade/pdqs.tsv",
+      "bytes": 5092,
+      "sha256": "5ba14198ccae2e2e52fd70065b4118042861d58848a039125b0fb53123827e43"
+    },
+    {
+      "path": "AMBP/upgrade/provider-matrix.tsv",
+      "bytes": 55009,
+      "sha256": "0fd576a9650ac8a3b852f749281611a769d327f6a5cff7174ee48a5f7ae4f87a"
+    },
+    {
+      "path": "AMBP/upgrade/requirement-coverage.tsv",
+      "bytes": 2867,
+      "sha256": "cff439d6d592dc01669d8ea9562bf1e3ebaf418afd6f9620f5d8e895fd1ae4bb"
+    },
+    {
+      "path": "AMBP/upgrade/source-manifest.json",
+      "bytes": 2512,
+      "sha256": "14905e88acfbe4758ab2a0fe8023f2c582d844b889f9eb7a3ed8208ba50a90ff"
+    },
+    {
+      "path": "AMBP/upgrade/toolchain-installation-adjudication.json",
+      "bytes": 52057,
+      "sha256": "e4698aa4ccea9590aa9e01182cae340e3e9895eb9498474740e1d820ae28c293"
+    },
+    {
+      "path": "AMBP/upgrade/toolchain-installation-adjudication.tsv",
+      "bytes": 12348,
+      "sha256": "dec8ab5e92c9462f8a502b9b0a2c61ce2b8177e2112ea793d3ba02b02b79f5d0"
+    },
+    {
+      "path": "AMBP/upgrade/upgrade-cases.tsv",
+      "bytes": 5000,
+      "sha256": "e5ea5956021a42b36f51468f827483421d099362c61602b2fd5e0ae3ce2f1d41"
     },
     {
       "path": "contracts/cac/collaboration.json",
-      "bytes": 1643,
-      "sha256": "abeba574b98cac4c221bf1fd795c836347ea360afe515ea102b4ae8783d89b65"
+      "bytes": 4055,
+      "sha256": "5ee2a42309a15c216aeffcaaa538f2eabee1eeaf2531e52a4c8c34c23efa92ae"
+    },
+    {
+      "path": "contracts/cac/collaboration.schema.json",
+      "bytes": 2512,
+      "sha256": "a3756064bbb30db1f30391f5d1d4fdd7a3b9e1e1cc8698d7e28d0162442c613a"
     },
     {
       "path": "contracts/cac/nested-evolution.json",
       "bytes": 870,
       "sha256": "f6e433f8896cb7da6255a3a506433ce7ad3c3530fd83b438e5e3d42e5ea69dae"
+    },
+    {
+      "path": "contracts/domain/acquisition-decision.schema.json",
+      "bytes": 2404,
+      "sha256": "bd157127c15b7f10e1938776bf5f72e5f0a4cbe9db39d636353ab545bbdb95a4"
+    },
+    {
+      "path": "contracts/domain/ad-vqa-review.schema.json",
+      "bytes": 2405,
+      "sha256": "f3e97ab500f9da269561e36940ea73539db032334082649c030377dfed49f4d7"
     },
     {
       "path": "contracts/domain/admission.schema.json",
@@ -128,9 +288,34 @@
       "sha256": "2436180723df4a8e399b805a39df716db65838b4b8512af94a2e1864c0ce77fe"
     },
     {
+      "path": "contracts/domain/pdqs-receipt.schema.json",
+      "bytes": 4349,
+      "sha256": "cb61356a7be9224ec0c390e8f31f497915ce8fec3d9a165a8cb2671c6efea19e"
+    },
+    {
+      "path": "contracts/domain/provider.schema.json",
+      "bytes": 2528,
+      "sha256": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd"
+    },
+    {
       "path": "contracts/domain/rca.schema.json",
       "bytes": 583,
       "sha256": "23d1ec23f096b67769ba9a8ab0392cc549988ac09908576952873a8f0472e31f"
+    },
+    {
+      "path": "contracts/domain/toolchain-installation-adjudication.schema.json",
+      "bytes": 4315,
+      "sha256": "9911586d0c7e65dd21ae600168d750139919ef2948a6c95c63410eb2de97d6ed"
+    },
+    {
+      "path": "contracts/domain/work-package.schema.json",
+      "bytes": 2762,
+      "sha256": "cadaecaf3a283867bc23a66fb09b943d814f1e032f004b1a7ecaf63068cbcbd6"
+    },
+    {
+      "path": "docs/AMBP-R4-UPGRADE-NOTES.md",
+      "bytes": 7346,
+      "sha256": "cc121abe16804586dc90b38c390dfc5bb51c150ac69b5e6bb84aa3b66db5b81f"
     },
     {
       "path": "docs/ARCHITECTURE.md",
@@ -138,19 +323,39 @@
       "sha256": "ac5af1a52ca5517fb6b66e3753e83989b9e1d7f43b9a9ab03936b953c99e9f9a"
     },
     {
+      "path": "docs/FULLSTACK-2026-12-21.md",
+      "bytes": 4780,
+      "sha256": "96f7a01341dff37dd8de9bacd5b0b7161818ec18b909c76b8486291da17b2f70"
+    },
+    {
       "path": "docs/PLUGIN-INSTALL.md",
-      "bytes": 1689,
-      "sha256": "ccafe28fa4bb131280727ecc6597e08a04f3dc35a858dd41dec9e419d3dea974"
+      "bytes": 1747,
+      "sha256": "a738322c5425471e4a99598a886e7dba57ba72fcbfcdc58420576a67879ded2e"
     },
     {
       "path": "docs/REPOSITORY-VISIBILITY.md",
-      "bytes": 1538,
-      "sha256": "eb23fd419fc53e46f748d24043235723b9934cb71ebcaf38d49dbfe0bfa66491"
+      "bytes": 1648,
+      "sha256": "770c14d8b05152892f6e62cc5de3fafdb210f2eab6cb530a284a1b43bcfd7a9a"
     },
     {
       "path": "docs/SCOPE-GENERIC.md",
       "bytes": 941,
       "sha256": "375947b0e7c092af9b6a82fd9f5523004ca2f4f47adb64868eba636d990263a5"
+    },
+    {
+      "path": "docs/SESSION-AUDIT-2026-12-21.md",
+      "bytes": 2092,
+      "sha256": "781668f69c578377aba5bf51c1f599d876034fa4cfb7ff7b980706bde33c35ae"
+    },
+    {
+      "path": "games/frost-lantern/README.md",
+      "bytes": 560,
+      "sha256": "deaba1bcb015ccf85c1e619335855e6851d9070480deb710aa667890a2b67259"
+    },
+    {
+      "path": "games/frost-lantern/state.py",
+      "bytes": 2849,
+      "sha256": "77802971d99f97a3e6bd5ddd5410804b7416784ef83e71452d41ffacb313dc35"
     },
     {
       "path": "games/neon-tactics/AMBP.md",
@@ -303,19 +508,284 @@
       "sha256": "c1e42c5ac1939b41ccf455c973a729e90bf9b5fbf630c0019bc72c7199cdbcab"
     },
     {
+      "path": "games/windforge-expedition/assets/audio/attack.wav",
+      "bytes": 19244,
+      "sha256": "2d957ec540b9a69abc65d6b4dc80d3fdbfd6292f59fa70148464deafb3716ecf"
+    },
+    {
+      "path": "games/windforge-expedition/assets/audio/attack.wav.import",
+      "bytes": 489,
+      "sha256": "538aa27060dc5bd7029f9163b38e4493f2f50255ecfe537ab8252e283692330a"
+    },
+    {
+      "path": "games/windforge-expedition/assets/audio/forge_wind.wav",
+      "bytes": 384044,
+      "sha256": "e4dfbf96e08d51e945ec25a4d277e6d092589aa9e4439711bc4f6783664651ab"
+    },
+    {
+      "path": "games/windforge-expedition/assets/audio/forge_wind.wav.import",
+      "bytes": 501,
+      "sha256": "63a4997296d77bc960f42d4b68b786a06ac96f427bfd602e32014eb01a70b307"
+    },
+    {
+      "path": "games/windforge-expedition/assets/audio/hit.wav",
+      "bytes": 16364,
+      "sha256": "30e38172a8faca407da11353ba5dd0637ae7edb6a7531e98614021908498c121"
+    },
+    {
+      "path": "games/windforge-expedition/assets/audio/hit.wav.import",
+      "bytes": 480,
+      "sha256": "1694a63a9b4deac9d787c0218034cfa965749f18102ac855240c3083ef356202"
+    },
+    {
+      "path": "games/windforge-expedition/assets/audio/hurt.wav",
+      "bytes": 26924,
+      "sha256": "569d3032eb2ef00af64209aae7f1f52d080ae1dd571c49454502c810fcaf56ba"
+    },
+    {
+      "path": "games/windforge-expedition/assets/audio/hurt.wav.import",
+      "bytes": 483,
+      "sha256": "233183c89addc1eafca3c6e1cf64111b44beeda5205083c8dcceab636a12e356"
+    },
+    {
+      "path": "games/windforge-expedition/assets/audio/upgrade.wav",
+      "bytes": 74924,
+      "sha256": "c64415943a43598848874795fe4b1c0162b9758eb6ce6263ac2636ebae945412"
+    },
+    {
+      "path": "games/windforge-expedition/assets/audio/upgrade.wav.import",
+      "bytes": 492,
+      "sha256": "d43e18dc36c5ac75c30a437675d11224319572d4d767a167429bd00c3dcb5b83"
+    },
+    {
+      "path": "games/windforge-expedition/assets/audio/victory.wav",
+      "bytes": 129644,
+      "sha256": "b948a9540ebc60902d5f55a2bc047c5c678e7b5b5a0a35c11fcad07754673f70"
+    },
+    {
+      "path": "games/windforge-expedition/assets/audio/victory.wav.import",
+      "bytes": 492,
+      "sha256": "62c29c862a781675cfcf73272d3a6ace2896dd2c8e4483a0f64ad454fc4a5eb1"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/aether_crystal.lod0.glb",
+      "bytes": 5992,
+      "sha256": "7f0298bb9d057f05a6ab6fe23dd7c44a430a6dd96b4d6f97dc98347b1b6da4ce"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/aether_crystal.lod0.glb.import",
+      "bytes": 1238,
+      "sha256": "2abb17cf37822076fdd08344f846d2dd5216f8fbbe13d317faa8c2d30572dbaf"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/aether_crystal.lod1.glb",
+      "bytes": 5268,
+      "sha256": "b8fe6cfb6d7580da58bbc24f92e53dbee5527183b8e551450598dab0fb906de7"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/aether_crystal.lod1.glb.import",
+      "bytes": 1238,
+      "sha256": "55bf9675cff1871f04f9c169e2393e8a080097f91ac8b7fcaee15be3e1207e66"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/cinder_hound.lod0.glb",
+      "bytes": 37412,
+      "sha256": "e01902261f66427b7cf5e3e08e84561b3101406a30bc38be4e40043a3f83da78"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/cinder_hound.lod0.glb.import",
+      "bytes": 1232,
+      "sha256": "658baf5ee2ed294ffbf51e97d142c78fe6539bc95848f785403186b1ddbc1bfe"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/cinder_hound.lod1.glb",
+      "bytes": 29832,
+      "sha256": "b54caa9eed0568d1e157334946351b077a971162212a74fcd0d27dafde3ca26d"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/cinder_hound.lod1.glb.import",
+      "bytes": 1231,
+      "sha256": "6fbbb01bdf6b3d560bd990707cb57ce5c79d2b2004e71c608e5fd00d5595ed1f"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/forge_gate.lod0.glb",
+      "bytes": 8480,
+      "sha256": "0f3dab6fbf274760052f50fb084eb4a5bb9c062bc29eb2ad462b9bb3bbaaa48c"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/forge_gate.lod0.glb.import",
+      "bytes": 1225,
+      "sha256": "098138d2df6f89c49e084cea8e27907039c76a091429cb08f1f38a3544eb77c6"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/forge_gate.lod1.glb",
+      "bytes": 6904,
+      "sha256": "6ae7de0bb89871e3a0ac6e945aecade238ab2300ec8cf9ccae25511ee6451572"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/forge_gate.lod1.glb.import",
+      "bytes": 1226,
+      "sha256": "b9036bc9011bd6dee0a5984499a630983c6bd71da9ea7d56dcd3e173ef3f5ca5"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/manifest.json",
+      "bytes": 13239,
+      "sha256": "71246b4883ae01335336e529115515d45aeef493e7336654941386525ba515f3"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/mire_colossus.lod0.glb",
+      "bytes": 44820,
+      "sha256": "7e543cf7f82fca86ebed7b5e6d7a13576cb24b90dbeb6bcba1d2f60d3c10d97d"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/mire_colossus.lod0.glb.import",
+      "bytes": 1234,
+      "sha256": "dd823ac84587793bc1f2e7b474a85a6bc26f2bfd30193bbae7b5eff4bf0c40a1"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/mire_colossus.lod1.glb",
+      "bytes": 35960,
+      "sha256": "654e781b09ea2e0eaf60be8e2da12097e887738d3ec64b8e021389540cd00b8f"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/mire_colossus.lod1.glb.import",
+      "bytes": 1235,
+      "sha256": "464010fb2a9ce905064f66740391e4d2095d7925e9dc06b4c238f6b0663b7010"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/slag_sentry.lod0.glb",
+      "bytes": 29264,
+      "sha256": "1625a043b9b85c99f41eb76f8b9b3a8b1ad6d95265df6f87946987fc7e5c4cf5"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/slag_sentry.lod0.glb.import",
+      "bytes": 1229,
+      "sha256": "6204dca56f02439715e22109180b59b54adf9ba1cc80f9d5cbf211aaa24eb282"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/slag_sentry.lod1.glb",
+      "bytes": 22436,
+      "sha256": "8ed72dfccb0550ee6a63b711a1e99a5286b2a36efe9bd1cae7e370d144dd60b9"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/slag_sentry.lod1.glb.import",
+      "bytes": 1229,
+      "sha256": "9aa6afd925957f06a79acbb56a8c961070ff5eaa8c304c23a3b106401b6cc12b"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/windforge_scout.lod0.glb",
+      "bytes": 28224,
+      "sha256": "7a1c949e4612e170f21a99ceb543790dc177efde610f17d9da1c9c42f0cb6f8d"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/windforge_scout.lod0.glb.import",
+      "bytes": 1241,
+      "sha256": "afaeb97dbb44902140a238c312ae0114a677be47b966856e0408f38fd6f84003"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/windforge_scout.lod1.glb",
+      "bytes": 22568,
+      "sha256": "b4c618d2b3c0429c1a6a1094a34099fc74faa86172d62e04f1169bd82cf2cc3c"
+    },
+    {
+      "path": "games/windforge-expedition/assets/models/windforge_scout.lod1.glb.import",
+      "bytes": 1241,
+      "sha256": "d24c82664a37a41df125b3d0dffdcb3aaea9e34788c8ba10c9c6edc0f82f3d77"
+    },
+    {
+      "path": "games/windforge-expedition/contracts/slice.json",
+      "bytes": 668,
+      "sha256": "f2a9251eeef88fe7012d295135ee7622398bb4a0febb7a18c8f347d5ad07e8a6"
+    },
+    {
+      "path": "games/windforge-expedition/export_presets.cfg",
+      "bytes": 1204,
+      "sha256": "2143ca4da2098826ce05892ef86348c69ec071f32ea507e979ba24c1066b2d3f"
+    },
+    {
+      "path": "games/windforge-expedition/icon.svg",
+      "bytes": 321,
+      "sha256": "881c4e73cf15565b03dfd47dff0e8ecb4edb6880f33451f19f3352f4519c8d3f"
+    },
+    {
+      "path": "games/windforge-expedition/icon.svg.import",
+      "bytes": 1118,
+      "sha256": "3c8acd355c5f116f29b455dac42934fd4db88654aa0843e6c226b0c3496d852e"
+    },
+    {
+      "path": "games/windforge-expedition/project.godot",
+      "bytes": 889,
+      "sha256": "1a5d102a4a184b4cb0dda1087cf0fcc566cf7756d0459ba0acbb0194cc503104"
+    },
+    {
+      "path": "games/windforge-expedition/scenes/main.tscn",
+      "bytes": 159,
+      "sha256": "64fe18a0958e1fef9ff9ec8f3c85e59e993ca24463f9a3f23c77669fc1762313"
+    },
+    {
+      "path": "games/windforge-expedition/scripts/core/game_state.gd",
+      "bytes": 12029,
+      "sha256": "223e2ed33e95c02ae3e5a93ef0bd5b5cb78086ced11228e913ffc6c21cf929e5"
+    },
+    {
+      "path": "games/windforge-expedition/scripts/core/game_state.gd.uid",
+      "bytes": 20,
+      "sha256": "3ce7c93b043c5aa70f5f050f9e47e0b299c6214d8cc0b94af12a3f550ddb284a"
+    },
+    {
+      "path": "games/windforge-expedition/scripts/main.gd",
+      "bytes": 19267,
+      "sha256": "d69048c026918eddadfcf5af152a1ae313144289b0a29a57b7813890a80da03b"
+    },
+    {
+      "path": "games/windforge-expedition/scripts/main.gd.uid",
+      "bytes": 20,
+      "sha256": "cfb7d835f218839d7512a10f7c10b4f96b9027a8f5e276dec444cdaad0871700"
+    },
+    {
+      "path": "games/windforge-expedition/tests/test_game_state.gd",
+      "bytes": 5604,
+      "sha256": "7e7fa834c98410cd45ad661755771cb31c237b930bb28565c0720df80e1a29f0"
+    },
+    {
+      "path": "games/windforge-expedition/tests/test_game_state.gd.uid",
+      "bytes": 19,
+      "sha256": "0732e9e95d96d98bfe6d10d130640cbca7a75e26deefd7933cf51db323527b3b"
+    },
+    {
+      "path": "generators/blender/aaf3d_generator.py",
+      "bytes": 12758,
+      "sha256": "23262dfd23e5d4e2645d41445d0051c6be7a9de34813649405e6c535d19fe438"
+    },
+    {
+      "path": "generators/blender/render_previews.py",
+      "bytes": 5843,
+      "sha256": "eb4421737c951711b2ffc378a2b24ef2bfd9c6d5da3ed9f1797ac68ef14302dd"
+    },
+    {
+      "path": "generators/recipes/windforge-aaf3d-v1.json",
+      "bytes": 2537,
+      "sha256": "f5fa4d0951d18598cb4d7bbb908b712b0b8ab8aeda460b3512b0afe309a04f0e"
+    },
+    {
       "path": "generators/svg-glyph-v1.md",
       "bytes": 777,
       "sha256": "5a04fc7ac5f6d644e7bff89a534a82b16ebed0aa07ea344f89ec23445feb3ef6"
     },
     {
+      "path": "generators/windforge/audio_generator.py",
+      "bytes": 4565,
+      "sha256": "bf1d3c9d80e004c7765d55e1b65829d3081f7fa7bae437e61bcca106f3cd45b5"
+    },
+    {
       "path": "LICENSE-PENDING.md",
-      "bytes": 959,
-      "sha256": "923a5825cb04a2f6e0e582d8bdf2c4008e23c1b02fdd6dc304fef7a04038b504"
+      "bytes": 1029,
+      "sha256": "e8d3dace52a83d5db52ba9bb610a6470a08e02efe265a3a38ad5d82215956836"
     },
     {
       "path": "plugin.json",
       "bytes": 1107,
-      "sha256": "556bfa1d73334dec73bfe72a4cf973fca8583acd01411927bc37311aad2483c9"
+      "sha256": "8da59037ddd77457f03f6286ec96abad16eb9e6494a59f6437c0bfb103e08280"
     },
     {
       "path": "profiles/games/neon-tactics.json",
@@ -328,14 +798,34 @@
       "sha256": "cdae6e42d18a734f8a19a0fb3a134c1151d89097980881da746bf0d9bb0349a2"
     },
     {
+      "path": "profiles/games/windforge-expedition.json",
+      "bytes": 919,
+      "sha256": "26103a689d56f86e30df8dc33739d65d8168b85b126ba6fff16a3404e423d5c8"
+    },
+    {
+      "path": "profiles/production/godot-hybrid-3d-active.json",
+      "bytes": 4331,
+      "sha256": "96b987bdec29aa1b7a25979901ad24d863565d88a4fd026a9c8da71fa2b53a1e"
+    },
+    {
+      "path": "profiles/production/godot-hybrid-3d.json",
+      "bytes": 1658,
+      "sha256": "6a803acd074e0c0e95528270afbd62dcb2987556f61e5d460440a8af962cfc2f"
+    },
+    {
       "path": "profiles/production.json",
       "bytes": 915,
       "sha256": "966a4d3b538c47d36db3603e1171b7d45eced7ca58e79d504b346ef41e5dd16c"
     },
     {
+      "path": "profiles/toolchain-profiles.json",
+      "bytes": 1807,
+      "sha256": "c56bc462c6f985c94a48d80f0cc8b36f5814aec62261063724900ec4ed051ef1"
+    },
+    {
       "path": "README.md",
-      "bytes": 11142,
-      "sha256": "3ff893483ba63b9f79b37ec75b2614deb562b86a8c96461c442348a8b2ce9c07"
+      "bytes": 15840,
+      "sha256": "f2a1bc3a831a99850adfbfce616991b5871f50eb2abaf4631775a9475e40940e"
     },
     {
       "path": "requirements.txt",
@@ -394,8 +884,8 @@
     },
     {
       "path": "src/cnpgp/__init__.py",
-      "bytes": 209,
-      "sha256": "48ca19519493588c840b966751340fe485520ebf3fa75c96fca68c077eec0150"
+      "bytes": 296,
+      "sha256": "4854176df9940235933b286c6325143619d298a016ad3ecbd79930ae5a05c75f"
     },
     {
       "path": "src/cnpgp/__main__.py",
@@ -419,8 +909,8 @@
     },
     {
       "path": "src/cnpgp/cli.py",
-      "bytes": 14093,
-      "sha256": "37594801e31874a243dea985d9f6ccbf1e50f19f486e3f033a7bf36b5fcdffab"
+      "bytes": 14192,
+      "sha256": "4f5d51b65720b017400161f972b22202e25621af9309c5e5c6ac7bbb5a58d19a"
     },
     {
       "path": "src/cnpgp/evidence.py",
@@ -429,8 +919,8 @@
     },
     {
       "path": "src/cnpgp/evolution.py",
-      "bytes": 48922,
-      "sha256": "7dc3ea3a82ed87d3a891cde00adfae340a028c02636d9f3d74a57effbc2291c3"
+      "bytes": 49342,
+      "sha256": "2347a5ec32e685aa2fe19e3c12bd2dea9f433b052d9745ecaac3c8a5771055c0"
     },
     {
       "path": "src/cnpgp/experience.py",
@@ -444,8 +934,8 @@
     },
     {
       "path": "src/cnpgp/preflight.py",
-      "bytes": 6086,
-      "sha256": "6c24d21f03241e159d8e17fbbd3a25687e04b29ed23572bbdae5e1fa5fd003b8"
+      "bytes": 7579,
+      "sha256": "5c0e6b8d5a40853b00e407b098c3dba3f9c7b1c5564d8983d1b4cb256ccc23d5"
     },
     {
       "path": "src/cnpgp/triage.py",
@@ -453,10 +943,15 @@
       "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
     },
     {
+      "path": "stack/provider-registry.json",
+      "bytes": 181363,
+      "sha256": "71116ca94fba8d3351718d904be7bec0dac35945ea0c047fe7e685516bb02874"
+    },
+    {
       "path": "stack/toolchain.lock.json",
-      "bytes": 1478,
-      "sha256": "5122d48907e27fbde8715b0fb5162c5e2d47240db1445d62297cd9a005815b64"
+      "bytes": 26523,
+      "sha256": "70ba4f9df703de198191024815a0b1402d64f727f46f2a58880bc3a2159d088b"
     }
   ],
-  "tree_digest": "f219897e9abe94c1944486adceb78a676cdfbb404cdb856c585bb336e9b66f28"
+  "tree_digest": "13ffee80a650a89f932f450aa5ea2f74afb39da92784f900471c44423ce81608"
 }

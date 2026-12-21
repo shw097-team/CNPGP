@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CNPGP Game Work Package",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "kind",
+    "work_package_id",
+    "req_id",
+    "lifecycle_ids",
+    "asset_family",
+    "profile",
+    "needs",
+    "acquisition",
+    "authority",
+    "acceptance"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "kind": {"const": "CNPGP_GAME_WORK_PACKAGE"},
+    "work_package_id": {"type": "string", "minLength": 1},
+    "req_id": {"type": "string", "pattern": "^GAME-REQ-[0-9]{3,}$"},
+    "lifecycle_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[0-9]{3}$"}
+    },
+    "asset_family": {"type": "string", "minLength": 1},
+    "profile": {"enum": ["core", "godot-hybrid-3d", "web-code-native", "extended-on-demand"]},
+    "needs": {
+      "type": "object",
+      "required": ["capability", "editable_source", "distributable"],
+      "properties": {
+        "capability": {"type": "string", "minLength": 1},
+        "editable_source": {"type": "boolean"},
+        "distributable": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    },
+    "acquisition": {
+      "type": "object",
+      "required": ["depth", "decision_ref", "state", "research_handoff_digest"],
+      "properties": {
+        "depth": {"enum": ["R0", "R1", "R2", "R3"]},
+        "decision_ref": {"type": ["string", "null"]},
+        "state": {"enum": ["Reuse", "Adapt", "Build Delta", "Defer", "Reject", "HOLD"]},
+        "research_handoff_digest": {
+          "type": ["string", "null"],
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "authority": {
+      "type": "object",
+      "required": ["aes_grant_ref", "plan_revision_digest", "write_scope"],
+      "properties": {
+        "aes_grant_ref": {"type": ["string", "null"]},
+        "plan_revision_digest": {"type": ["string", "null"]},
+        "write_scope": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        }
+      },
+      "additionalProperties": false
+    },
+    "acceptance": {
+      "type": "object",
+      "required": ["cases", "required_oracles", "failure_disposition"],
+      "properties": {
+        "cases": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "required_oracles": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "failure_disposition": {"enum": ["BLOCKED", "HOLD", "FAIL"]}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

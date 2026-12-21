@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "mission_id": "CNPGP-E2E-DOGFOOD",
-  "revision": "2026.12.21-r3",
-  "base_ref": "empty-greenfield",
+  "revision": "2026.12.21-r4",
+  "base_ref": "AMBP/bundle@2026.12.21-r3#0432c2dbf1f8e30d9cfcf75d1792d04257a5c2e3fcd40f61dfc861e8fa66cddd",
   "target_ref": "refs/heads/main",
   "acceptance_ref": "AMBP/acceptance/cases.tsv",
-  "scope_ref": "scope:cnpgp-engineering-candidate",
+  "scope_ref": "scope:cnpgp-global-upgrade-construction-baseline",
   "source_refs": [
     {
       "turn": "USER-TASK-2026-12-21",
@@ -34,6 +34,62 @@
     {
       "turn": "DOGFOOD-ITER04-B3",
       "role": "inferred"
+    },
+    {
+      "turn": "OWNER-AMBP-R4-DIRECTIVE",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-01",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-02",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-03",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-04",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-05",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-06",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-07",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-08",
+      "role": "explicit"
+    },
+    {
+      "turn": "CONFLICT-AES-PIN-R4",
+      "role": "conflict"
+    },
+    {
+      "turn": "OWNER-UPGRADE-REJECTIONS",
+      "role": "rejected"
+    },
+    {
+      "turn": "CONFLICT-SBB-GRANULARITY",
+      "role": "conflict"
+    },
+    {
+      "turn": "CONFLICT-PROMPT-QUESTION-ADOPTION",
+      "role": "conflict"
+    },
+    {
+      "turn": "DELEGATION-WORKER-LANES-READONLY",
+      "role": "delegation"
     }
   ],
   "scope_state": "OPEN",
@@ -41,35 +97,35 @@
     {
       "path": "packs/01-intent-outcomes.md",
       "role": "pack01",
-      "sha256": "4d9d7f5d295ae366bac42594a15d941bfbf942f29cb6bc22cb6432b342b839b8"
+      "sha256": "d157329fc1c78f9a45c0a68d93022d3d237134dacc1f0affcd8af202f1ff4038"
     },
     {
       "path": "packs/02-domain-requirements.md",
       "role": "pack02",
-      "sha256": "fb9dcb4e9840a396da0684d1a925a36347f19b6b31e4da7b7f250010b2ce73b8"
+      "sha256": "ef27245a34221bbc8c93f7fe6c9b710d9ebbf8e34e65e0c1354cb287990c616a"
     },
     {
       "path": "packs/03-architecture-contracts.md",
       "role": "pack03",
-      "sha256": "19d7312c919379e0008be714a655695ef2671d3354022eb8da7f63429c402b22"
+      "sha256": "dc17fb0f94e6ddb56f4999013a951feda276f8e012e398d7d3c391465a1befce"
     },
     {
       "path": "packs/04-implementation-verification.md",
       "role": "pack04",
-      "sha256": "f682785d02ef1f67c02dcdfdc061db289c4d3fa24d5eeb5025e2d83a0589bc52"
+      "sha256": "165d4c90f5053e02358677615a3e8536fd8cb2ef59dc50a58752c108cfaf77f9"
     },
     {
       "path": "dag.tsv",
       "role": "dag",
-      "sha256": "e523e87ec5f339c49730f31c1c3faaf264e0437fa702058b6121d454a9022c2f"
+      "sha256": "4a758438e31c6ed38ba68fe29e47671042f93e538eb77b1af02391be68ddda74"
     },
     {
       "path": "discovery.json",
       "role": "discovery",
-      "sha256": "ae187d15be327277c39a8bd574c74f7009337b2750bc739b367a97441ae4fa5f"
+      "sha256": "36d3e114b4a64aeae04e1c46ed612e32c1a3934ea81c2c19129814d59955d7e6"
     }
   ],
-  "created_at": "2026-12-21T03:00:08+0800",
-  "content_digest": "f84a49b2f421098a1e4819ab92d23ae0ced336b590d12de3651baf2bebbf72e3",
-  "bundle_digest": "0432c2dbf1f8e30d9cfcf75d1792d04257a5c2e3fcd40f61dfc861e8fa66cddd"
+  "created_at": "2026-12-21T15:49:07+0800",
+  "content_digest": "8fbac6ae394dfbe9bbb4682790896a9c8256085da73a2b955b3ceb97c3ab4195",
+  "bundle_digest": "e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e"
 }

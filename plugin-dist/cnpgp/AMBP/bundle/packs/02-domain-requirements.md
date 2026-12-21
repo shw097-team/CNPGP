@@ -23,6 +23,17 @@
 - CNPGP-R19 — 供應鏈：SBOM、license pending、secret scan 0、無秘密入 repo；公開發布另需 Owner 核准。
 - CNPGP-R20 — 交付含 installable candidate、rollback、manifest、完整原始證據與 shw097-team/CNPGP remote readback。
 - CNPGP-R21 — Resume 必須把完整 checkpoint_digest、old_bundle、checkpoint_ref 綁回 applied switch journal；拒絕重算 digest 的偽造 ID、負 counter、resume_id 路徑逃逸；GLOBAL admission 必須有無 hard regression 的 holdout evaluation。
+- CNPGP-R22 — AES 最新 pin versioned compatibility：AES 0.6.0/AMBP r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1；strict same-DB 相容需以正向/跨 mission 負向/restart 重跑，舊 0.5.0/r6 只作 local legacy cohort，不得以版本字串冒充。
+- CNPGP-R23 — OIRP 原意原子、來源 locator/hash、owner role 與 Grill Me×OIRP / delegated design decision trace；缺失、衝突、未授權不可逆偏好 fail-closed，AI 建議不得升格為 Owner 明示。
+- CNPGP-R24 — 每個遊戲生產 work package 先取得 CKRS+SBB reuse-first acquisition decision（Reuse/Adapt/Build Delta/Defer/Reject），分開 maturity Stage0-3 與 Named→Selected→Qualified→Active；缺授權、准入或 grant 不得執行。
+- CNPGP-R25 — 新增 Godot Hybrid 3D profile 與 CNPGP adapter/薄契約為 Selected_NOT_QUALIFIED；保留既有 Web Profile、Canvas 及兩款原創參考遊戲，不強迫遷移、不重寫 game-neutral core，host/工具不相容時隔離回退。
+- CNPGP-R26 — 雙核心美術採用原創 Stylized Illustrative Hybrid 2D/3D profile 與 AAF-CN 3D recipe/UV/rig/LOD/collision/provenance；AD-VQA 七層 quality review 分開技術量測、風格/美感、場景整合與 fresh review，像素相似度不得冒充美感或人評。
+- CNPGP-R27 — 100 個生命週期項目逐項映射 domain、Gate、artifact 與單一責任人；不得空白，NOT_APPLICABLE 需凍結理由與獨立認可；設計覆蓋率不得冒充實測 PASS。
+- CNPGP-R28 — PDQS 60 criteria + 15 Hard Gates：整體>=85、各域>=75、Q02/Q03/Q04/Q06>=80、全部適用 HG PASS、無重大未解 gap、same-build evidence、兩獨立 review 取 conservative decision；缺/重複/未授權 N/A 拒絕，且不得稱 Valve 官方標準或人類偏好證明。
+- CNPGP-R29 — Provider qualification lock 必含實際 release/version/digest/origin/license/schemaDigest/smoke/rollback/expiry/TTL；zero hash、目錄字串、布林自簽或缺 lock 拒絕；OSV/SPDX/REUSE/CycloneDX/SLSA 經 AES 共用，不重複治理。
+- CNPGP-R30 — 原創 E2E 施工樣本 Windforge Expedition 需有原生 vertical slice 與真 journey、3D camera/GPU/frame time/input latency/audio sync/performance/store kit 證據；headless 只證功能，未取得 GPU/音訊/目標硬體/獨立驗收即 HOLD/NOT_RUN。
+- CNPGP-R31 — 本條為 R06/R08/R18/R21 的整合延伸，不新增重複 gate/oracle/scheduler：LOOP B 僅接受可重現 B2/B3 並以排他 RCA、protected Oracle、exact regression、獨立 unseen-game holdout、journal/CAS/fresh-grant 續跑與 rollback；自然 game incident、fixture、自硬化分欄，未觀察記 NOT_OBSERVED，GLOBAL 缺 holdout 必拒。
+- CNPGP-R32 — 正式 gate 需 fresh 獨立 verifier、protected exact-set、受保護 required check 與 provenance/rights；AES P8 OIRP/AIKD/SBB/CEE/RCA/CI runtime 未落地前僅 Stage0/1 advisory/shadow；AES B5/P8/CI/rights/release 由原權面，CNPGP 不製造第二控制面或自簽 formal。
 
 ## 領域概念
 
@@ -31,3 +42,12 @@
 - **LOOP B**：Engine Evolution Loop：blocker→checkpoint→RCA→candidate→獨立驗收→受控切換→同一 Goal 續跑。
 - **CAC**：CNPGP × AES Collaboration And Control 契約；十二條 fail-closed 條款。
 - **TEST_ENV_ONLY**：本地結構證據，不是 host attestation、J5、formal qualification 或 public release。
+- **OIRP**：Owner Intent Reconstruction & Preservation；來源→原子→裁決→接受規格；AI 建議不得升為 Owner 明示。
+- **SBB**：Search Before Build；reuse-first acquisition decision 與 Named→Selected→Qualified→Active 技術狀態，PLANNED runtime。
+- **AD-VQA**：Art Direction & Visual Quality Assurance；L0 原意/參考到 L6 fresh review 的七層責任分類，不是七個 agent。
+- **PDQS**：Professional Demo Quality Specification；12 域 60 criteria + 15 Hard Gates 的 CNPGP 內部候選品質協議。
+- **AAF-CN**：Agent Asset Factory — Code-Native；recipe/seed/provider/rights/cache/atomic rebuild 與可追溯輸出的資產工廠契約。
+- **Painted Frontier**：CNPGP 原創固定視角手繪混合 3D profile；只取技術方向，不複製 DuneCrawl 資產、世界觀或 UI。
+- **Inked Myth**：CNPGP 原創高對比/動態骨架與 VFX 美術 profile；只取 Hades 類風格語法，不複製其表達。
+- **Windforge Expedition**：候選《風爐遠征》原創 E2E 施工樣本；本輪只完成 profile/藍圖/契約，不宣稱遊戲已實作或驗收。
+- **Provider Qualification**：實際 version/commit/digest/origin/license/schemaDigest/smoke/rollback/expiry/TTL 證據通過後方可 Qualified/Active。

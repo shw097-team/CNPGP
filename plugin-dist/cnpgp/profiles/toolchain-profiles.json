@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_TOOLCHAIN_PROFILES",
+  "status": "PROJECTION_ONLY__NO_NEW_PROVIDER_QUALIFIED",
+  "current_local_smoke_profile_ref": "profiles/production/godot-hybrid-3d-active.json",
+  "current_local_smoke_status": "LOCAL_TOOL_SMOKE_VERIFIED_NOT_FORMAL",
+  "profiles": [
+    {
+      "id": "core",
+      "state": "ACTIVE_SHARED_CONTROL",
+      "providers_or_tools": ["AES", "CKRS", "PA-ASES", "Python", "Git", "JSON Schema", "pytest"],
+      "note": "Shared control/research/build contract; no second scheduler."
+    },
+    {
+      "id": "web-code-native",
+      "state": "PRESERVED_LOCAL_TESTED_CANDIDATE",
+      "profile_ref": "profiles/production.json",
+      "providers_or_tools": ["HTML", "CSS", "Canvas2D", "Node.js", "Microsoft Edge CDP"],
+      "note": "Existing R1/R2 Web games and local browser evidence remain unchanged."
+    },
+    {
+      "id": "godot-hybrid-3d",
+      "state": "SELECTED_NOT_QUALIFIED",
+      "profile_ref": "profiles/production/godot-hybrid-3d.json",
+      "providers_or_tools": ["Godot", "Godot Export Templates", "Blender", "glTF Validator", "GUT", "Godot Agent Kit", "FFmpeg"],
+      "note": "Future original vertical slice only after provider qualification and AES/PA grant."
+    },
+    {
+      "id": "extended-on-demand",
+      "state": "NAMED_ON_DEMAND",
+      "profile_ref": null,
+      "providers_or_tools": ["LimboAI", "GLoot", "Dialogic", "Ink", "GameFactory-3A", "GeoMeshy", "gated generation services"],
+      "note": "No bulk install; each capability needs SBB decision, rights, lock, smoke, rollback and grant."
+    }
+  ],
+  "rules": {
+    "same_game_uses": "core + one primary runtime profile + subset of extended",
+    "no_forced_migration": true,
+    "no_second_runtime_controller": true,
+    "selected_is_not_qualified": true
+  }
+}

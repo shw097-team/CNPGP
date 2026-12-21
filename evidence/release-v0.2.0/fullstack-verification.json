@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_FULLSTACK_VERIFICATION",
+  "status": "FULLSTACK_LOCAL_VERIFIED_COMPLETE",
+  "ok": true,
+  "completion": true,
+  "completion_reason": "All local LOOP nodes verified end-to-end.",
+  "pending_or_hold_nodes": [],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "background_only": true,
+  "visible_window_used": false,
+  "physical_input_used": false,
+  "local_artifacts_required": true,
+  "errors": [],
+  "checks": {
+    "plan_status_and_dag": true,
+    "toolchain_raw_and_lock_bindings": true,
+    "assets_validator_and_manifest_bindings": true,
+    "windforge_bridge_logs_and_receipts": true,
+    "windforge_pdqs_advqa": true,
+    "dogfood_rca_and_third_game_holdout": true,
+    "delivery_artifacts_install_and_inventory": true
+  },
+  "limitations": [
+    "Results are TEST_ENV_ONLY local engineering evidence bound to this workspace/toolchain snapshot.",
+    "Owner ruling records license/external-evaluation/stamp/store items as non-blocking optional future items in evidence/windforge/owner-ruling-nonblocking.md.",
+    "LKG rollback was tested with distinct build versions lkg-baseline and candidate-r1; sealed import-cache digest binds reproducibility."
+  ]
+}

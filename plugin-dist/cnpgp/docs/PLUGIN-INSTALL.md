@@ -2,12 +2,12 @@
 
 ## 取得產物
 
-- `dist/wheel/cnpgp-0.1.0-py3-none-any.whl`
-- `dist/cnpgp-0.1.0-plugin.zip`（archive root = `cnpgp/`，含 8 skills、CLI、contracts、profiles、games）
-- `dist/cnpgp-0.1.0-full.zip`
+- `dist/wheel/cnpgp-0.2.0-py3-none-any.whl`
+- `dist/cnpgp-0.2.0-plugin.zip`（archive root = `cnpgp/`，含 8 skills、CLI、contracts、profiles、games）
+- `dist/cnpgp-0.2.0-full.zip`
 - 校驗：`dist/SHA256SUMS.txt` / `dist/ARTIFACTS.json`
 
-Owner 已授權 `v0.1.0` 為 main-primary release；同一組檔案亦附於 GitHub Release `v0.1.0`。安裝仍是本機安裝，不變更 formal qualification 狀態。
+Owner 已授權 `v0.2.0` 為 main-primary release；同一組檔案亦附於 GitHub Release `v0.2.0`。歷史 `v0.1.0` tag／Release／assets 保持 immutable。安裝仍是本機安裝，不變更 formal qualification 狀態。
 
 ## 本地 Codex plugin 目錄
 
@@ -24,7 +24,7 @@ python -B <plugin-root>\scripts\cnpgp_cli.py doctor  # 目前 version/preflight 
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\python.exe -m pip install --no-index --no-deps dist\wheel\cnpgp-0.1.0-py3-none-any.whl
+.venv\Scripts\python.exe -m pip install --no-index --no-deps dist\wheel\cnpgp-0.2.0-py3-none-any.whl
 .venv\Scripts\python.exe -m cnpgp version
 ```
 

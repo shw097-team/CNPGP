@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_RELEASE_TOOLCHAIN_AUTHORITY_READBACK",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "aes_lock_path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\AES\\core\\AES.lock.json",
+  "aes_lock_status": "RELEASED_MAIN_PRIMARY_V0_7_0",
+  "components": {
+    "AES": {
+      "version": "0.7.0",
+      "ambp_revision": "2026.12.21-r8"
+    },
+    "AES-CKRS": {
+      "version": "0.6.0"
+    },
+    "AES-PA-ASES": {
+      "product_version": "0.1.0",
+      "plugins": {
+        "pa-ases-blueprint-compiler": "0.4.0",
+        "pa-ases-fde-stack": "0.2.0"
+      }
+    }
+  },
+  "mounted_plugin_manifests": {
+    "aes": {
+      "name": "aes",
+      "version": "0.7.0"
+    },
+    "ckrs": {
+      "name": "ckrs",
+      "version": "0.6.0"
+    },
+    "pa-ases-blueprint-compiler": {
+      "name": "pa-ases-blueprint-compiler",
+      "version": "0.4.0"
+    },
+    "pa-ases-fde-stack": {
+      "name": "pa-ases-fde-stack",
+      "version": "0.2.0"
+    }
+  },
+  "note": "This release session mounted and read the AES v0.7.0 lock/plugin manifests; CNPGP historical fullstack receipts remain AES 0.6.0/r7 and AMBP r4 is unchanged."
+}

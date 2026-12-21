@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "kind": "CNPGP_INSTALL_VERIFY",
+  "version": "0.2.0",
+  "tree_digest": "016477ebcdedad1fe0729699cc7976d4bf5a752cdfc2d7aba2acfe1e5cbf4dd7",
+  "file_count": 188,
+  "readback_ok": true
+}

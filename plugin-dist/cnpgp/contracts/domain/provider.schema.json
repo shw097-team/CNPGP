@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CNPGP Provider Qualification Record",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "provider_id",
+    "capability_ids",
+    "profile",
+    "state",
+    "qualification_status",
+    "version",
+    "digest",
+    "origin",
+    "license",
+    "schema_digest",
+    "smoke_receipt_ref",
+    "rollback_ref",
+    "expires_at",
+    "active_allowed"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "provider_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,95}$"},
+    "capability_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "profile": {"enum": ["core", "godot-hybrid-3d", "web-code-native", "extended-on-demand"]},
+    "state": {"enum": ["Named", "Selected", "Qualified", "Active"]},
+    "qualification_status": {
+      "enum": ["NOT_QUALIFIED", "PENDING", "QUALIFIED", "REVOKED", "EXPIRED"]
+    },
+    "version": {"type": ["string", "null"]},
+    "digest": {
+      "type": ["string", "null"],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "origin": {"type": ["string", "null"]},
+    "license": {"type": ["string", "null"]},
+    "schema_digest": {
+      "type": ["string", "null"],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "smoke_receipt_ref": {"type": ["string", "null"]},
+    "rollback_ref": {"type": ["string", "null"]},
+    "expires_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "active_allowed": {"type": "boolean"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"state": {"enum": ["Named", "Selected"]}}},
+      "then": {
+        "properties": {
+          "active_allowed": {"const": false}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"state": {"enum": ["Qualified", "Active"]}}},
+      "then": {
+        "properties": {
+          "qualification_status": {"const": "QUALIFIED"},
+          "version": {"type": "string", "minLength": 1},
+          "digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "origin": {"type": "string", "minLength": 1},
+          "license": {"type": "string", "minLength": 1},
+          "schema_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "smoke_receipt_ref": {"type": "string", "minLength": 1},
+          "rollback_ref": {"type": "string", "minLength": 1},
+          "expires_at": {"type": "string", "minLength": 1},
+          "active_allowed": {"const": true}
+        }
+      }
+    }
+  ],
+  "additionalProperties": false
+}

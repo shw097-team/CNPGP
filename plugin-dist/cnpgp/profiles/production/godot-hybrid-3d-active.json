@@ -1,0 +1,129 @@
+{
+  "kind": "CNPGP_HYBRID_PROFILE_CANDIDATE",
+  "schema_version": 1,
+  "profile_id": "godot-hybrid-3d-active-local-smoke",
+  "isAesActiveProfile": false,
+  "state": "LOCAL_TOOL_SMOKE_VERIFIED_NOT_FORMAL",
+  "base_profile": "core",
+  "target_platform": "windows-x86_64",
+  "provider_refs": [
+    "godot-editor",
+    "godot-export-templates",
+    "blender",
+    "gltf-validator",
+    "gut",
+    "godot-agent-kit",
+    "ffmpeg"
+  ],
+  "rights_policy": "reuse-first-no-unknown-rights",
+  "art_profile": "painted-frontier-original",
+  "release": {
+    "network_runtime": false,
+    "pdqs_profile": "professional-demo-v1-candidate",
+    "requires_protected_assure": true,
+    "allow_publication": false
+  },
+  "lock_digest": "70ba4f9df703de198191024815a0b1402d64f727f46f2a58880bc3a2159d088b",
+  "qualification_receipt": "evidence/toolchain-install/result.json",
+  "install_gate_ref": "AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md#tg-install-01",
+  "install_gate": "TG-INSTALL-01",
+  "install_gate_status": "PASS_LOCAL_TOOL_SMOKE",
+  "install_receipts": [
+    {
+      "tool_id": "CN-TL-GODOT-EDITOR",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-GODOT-EXPORT-TEMPLATES",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-BLENDER",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-GLTF-VALIDATOR",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-GUT",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-GODOT-AGENT-KIT",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-FFMPEG",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-PILLOW",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-TRIMESH",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-GODOGEN",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL_SELECTED_SKILLS_ONLY"
+    },
+    {
+      "tool_id": "CN-TL-OSV-SCANNER",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-REUSE-TOOL",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-SPDX",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-CYCLONEDX",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-SLSA",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    }
+  ],
+  "install_required_before_task": "T-U05",
+  "mandatory_install_tools": [
+    "CN-TL-GODOT-EDITOR",
+    "CN-TL-GODOT-EXPORT-TEMPLATES",
+    "CN-TL-BLENDER",
+    "CN-TL-GLTF-VALIDATOR",
+    "CN-TL-GUT",
+    "CN-TL-GODOT-AGENT-KIT",
+    "CN-TL-FFMPEG"
+  ],
+  "install_state": "INSTALLED_IN_IGNORED_TOOLCHAIN_ROOT_SMOKE_VERIFIED",
+  "quality_claim": "NOT_RUN_PDQS_HG_HUMAN_REVIEW",
+  "publicRelease": false,
+  "limitations": [
+    "Local tool smoke and local render evidence only; visual/screenshot capture stops under background-only user policy.",
+    "Not host attestation, PA-ASES J5, formal provider qualification, human review or publication authorization.",
+    "TG-INSTALL-03 supply tools are locally smoke-verified; CNPGP CycloneDX SBOM is generated and SLSA verifier negative test rejects non-matching provenance; no self-signature.",
+    "Godogen is selected skills only; godogen_assets is DO_NOT_INSTALL_GATED_OFF (CR-25)."
+  ],
+  "successor_of": "profiles/production/godot-hybrid-3d.json",
+  "taxonomy_state": "Selected_Installed_LocalSmokeVerified_NotFormalQualified"
+}

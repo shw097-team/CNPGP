@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "name": "cnpgp",
+  "version": "0.2.0",
+  "status": "MAIN_PRIMARY_RELEASED_V0_2_0_TEST_ENV_ONLY",
+  "releaseStatus": "MAIN_PRIMARY_RELEASED_V0_2_0",
+  "ambpRevision": "2026.12.21-r4",
+  "ambpStatus": "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION",
+  "evidenceScope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "publicReleaseAuthorized": true,
+  "formalQualification": false,
+  "hostAuthenticityVerified": false
+}

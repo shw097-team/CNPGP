@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_RELEASE_PROMOTION_DAG",
+  "version": "0.2.0",
+  "status": "READY_FOR_PUBLICATION",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "owner_authorization": "AMBP/OWNER-AUTHORIZATION-2026-12-21-RELEASE-v0.2.0.md",
+  "nodes": [
+    {"id": "R00", "task": "owner-authorization-goal-plan", "depends_on": [], "status": "VERIFIED_LOCAL"},
+    {"id": "R01", "task": "version-status-bump-and-metadata-rebind", "depends_on": ["R00"], "status": "VERIFIED_LOCAL"},
+    {"id": "R02", "task": "rebuild-deterministic-artifacts", "depends_on": ["R01"], "status": "VERIFIED_LOCAL"},
+    {"id": "R03", "task": "clean-venv-plugin-readback-and-lkg-rollback", "depends_on": ["R02"], "status": "VERIFIED_LOCAL"},
+    {"id": "R04", "task": "background-tests-and-structural-verifiers", "depends_on": ["R02"], "status": "VERIFIED_LOCAL"},
+    {"id": "R05", "task": "readme-agents-release-docs-restructure", "depends_on": ["R01"], "status": "VERIFIED_LOCAL"},
+    {"id": "R06", "task": "delivery-manifest-and-release-verification", "depends_on": ["R03", "R04", "R05"], "status": "VERIFIED_LOCAL"},
+    {"id": "R07", "task": "secret-scan-commit-main-tag-release", "depends_on": ["R06"], "status": "PENDING"},
+    {"id": "R08", "task": "remote-readback-and-evidence-push", "depends_on": ["R07"], "status": "PENDING"}
+  ]
+}

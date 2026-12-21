@@ -1,0 +1,25 @@
+{
+  "profileId": "cnpgp-windforge-expedition",
+  "isAesActiveProfile": false,
+  "controllerRef": "contracts/cac/collaboration.json",
+  "gameId": "windforge-expedition",
+  "genre": "original-3d-action-vertical-slice",
+  "runtimeCapability": "godot-hybrid-3d",
+  "targets": ["windows-x86_64-local"],
+  "assetPolicy": {
+    "preferredClasses": ["CN-3", "CN-2", "CN-4"],
+    "externalRequiresApproval": ["CN-0", "CN-1"],
+    "reconstructibleSource": true,
+    "requireProvenance": true
+  },
+  "quality": {
+    "target": "vertical-slice-local-candidate",
+    "rubricRef": "verification/QUALITY.md",
+    "hardwareProfileRef": "verification/hardware.local.json",
+    "requiredOracleIds": ["G02", "G03", "G04", "G05", "G06", "G07"],
+    "requiredJourneys": ["WINDFORGE-HEADLESS-ENGINE-JOURNEY"],
+    "noCriticalDefects": true
+  },
+  "limits": {"wallSeconds": 3600, "costBudget": 1, "maxRetries": 2},
+  "publicRelease": false
+}

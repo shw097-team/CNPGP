@@ -8,10 +8,27 @@
 - `CONFLICT-AES-PIN` [conflict] 執行方案記 AES release commit fcff6fd；本機 tag v0.5.0 實際 HEAD 為後續結案 commit f72472b。以實際 checkout doctor/version 與 tag 實測記錄，不改 AES。
 - `DELEGATION-COOPERATIVE` [delegation] 可使用 native multi-agent read-only lanes、PA compiler 與 AES 本地 CLI；host 未提供獨立 attestation 前所有結果限 TEST_ENV_ONLY。
 - `DOGFOOD-ITER04-B3` [inferred] 真實 B3 DOGFOOD 發現並修補 resume checkpoint/journal 綁定：舊版死碼守衛接受不屬於 journal 的 checkpoint；獨立 verifier 進一步用同 ID 重算 digest、負 strategy counter、resume_id 路徑逃逸否定第一版修補；最終版需綁完整 checkpoint_digest/old_bundle/checkpoint_ref、驗 checkpoint_id 推導與 counter/resume_id 安全，且 GLOBAL admission 需通過 holdout evaluation。
+- `OWNER-AMBP-R4-DIRECTIVE` [explicit] 完成「AES全棧」LOOP：以《CNPGP x AES_全域升級藍圖》為主藍圖並整合《CNPGP_升級_討論》，對 CNPGP 現版 AMBP 進行研究、比對、升級、施工、自檢、破壞性缺漏測試、回歸與驗收，產出可直接進入實作施工的新版定案 AMBP，並依授權將過程證據、產物與交付物推送至目標 REPO；修補升級新版 AMBP 升格為主用＋可執行施工。
+- `OWNER-PROMPT-01` [explicit] Owner 提出研究問題（非該回合的直接產品裁決）：以 CKRS 重新鑑定 AI CODE NATIVE 與 2.5D 像素/DuneCrawl 式 2D 手繪投影+3D 場景混合的技術適配，不得預設立場；r4 以本次明示委託與主藍圖作成施工投影。
+- `OWNER-PROMPT-02` [explicit] Owner 明確要求研究可學習的 DuneCrawl 類畫面遊戲與近兩個月高熱度開源工具/技術/方法論，避免重造輪子並支援 Agent E2E 原創可玩 DEMO（工具清單非安裝授權）。
+- `OWNER-PROMPT-03` [explicit] Owner 提出美術命名、是否重構及雙核心混合美術的評估問題（非已選定答案），並明確要求建立真正的 AI Code-Native 美術/美感檢查能力與專業級審查方向；r4 以本次委託採納主藍圖的 additive profile 路線。
+- `OWNER-PROMPT-04` [explicit] Owner 明確要求 CNPGP 與 AES/CKRS/PA-ASES 以薄契約最大化複用、不重造控制面，並用 FDE-SBB 在美術資產製作前做研究/資源複用裁定；原句『每次資產多輪』與主藍圖 family/R0–R3 的粒度差保留為 CR-22。
+- `OWNER-PROMPT-05` [explicit] Owner 提出研究問題（非該回合的採納裁決）：reuse-first 是否應擴展到全遊戲生命週期玩法、設計、開發與製作資產，並要求評估落地性與價值；r4 以本次明示委託採納主藍圖的 R0–R3 分層投影。
+- `OWNER-PROMPT-06` [explicit] Owner 明確要求整理新版完整工具鏈總表並重評舊版工具價值/必要性；此為研究清單，不構成安裝、Qualified 或 Active 授權。
+- `OWNER-PROMPT-07` [explicit] Owner 明確目標是從一句話構想到完整可發布試玩級 DEMO 的全 AI 全自動生命週期，並提出覆蓋/可行性問題；8 階段/20 域/100 項/7 gate 與 Windforge 是主藍圖方法投影，non-goal 不得當成 Owner 指定固定 steps。
+- `OWNER-PROMPT-08` [explicit] Owner 明確要求採用 Grill Me/非專業用戶前提與 AI 自行補足設計缺口，並建立排除訪談的專業 DEMO 品質 SPEC；是否導入其他方法論仍為開放問題，PDQS 60/15HG/分數是主藍圖提案而非 Valve 官方或 Owner 字面數字。
+- `CONFLICT-AES-PIN-R4` [conflict] r3 與舊 CAC 綁 AES 0.5.0/r6、Compiler 0.3.4；本輪實際掛載為 AES 0.6.0/AMBP r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1。r4 以實際 pin 編譯並保留 0.5.0/r6 僅作 local legacy cohort，strict same-DB 正向/跨 mission 負向/restart 仍為 CR-03 HOLD。
+- `OWNER-UPGRADE-REJECTIONS` [rejected] 拒絕：把工具清冊或 Selected 當成已安裝/Qualified/Active；把 PDQS 冒稱 Valve 官方規格或人類偏好證明；新增第二 scheduler/task store 或 CNPGP 替代 SBB/OIRP/RCA；修改 AES upstream 或自簽 formal/host attestation；擷取商業遊戲資產或逆向重作關卡；將 AMBP r4 升格偷渡為新產品 release/tag；未經授權安裝 Godot/Blender、付費或發布。
+- `CONFLICT-SBB-GRANULARITY` [conflict] 歷史 Owner 要求每次美術資產先做數輪研究；主藍圖 §5.3 改為 asset family/variant 共享 decision 並按 R0–R3 分層。r4 依本次明示委託採主藍圖作為施工投影，但該粒度差保留 CR-22，SBB 正式 enforcement 前需 Owner 確認。
+- `CONFLICT-PROMPT-QUESTION-ADOPTION` [conflict] 8 個歷史 Owner 段落含研究問句，不能被主藍圖 AI Response 偷升為該回合 Owner 決策。r4 採納 R22–R32 的權威是本次用戶明示委託與主藍圖主參考；歷史問句保留 OPEN 並列 CR-23。
+- `DELEGATION-WORKER-LANES-READONLY` [delegation] Main 為唯一 canonical writer；3 條子代理僅唯讀研究/審查 lane；CKRS 0.5.1 使用 brief/JIT/search/report-audit 動態研究；AES 0.6.0 M1/E1 或明確 local-limited control receipts；PA Compiler 0.3.5 真編譯；所有結果限 TEST_ENV_ONLY。
 
 ## 已記錄衝突／取代
 
 - `CONFLICT-AES-PIN` 取代 ['source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:107-123 的 fcff6fd metadata-only pin']: 執行方案記 AES release commit fcff6fd；本機 tag v0.5.0 實際 HEAD 為後續結案 commit f72472b。以實際 checkout doctor/version 與 tag 實測記錄，不改 AES。
+- `CONFLICT-AES-PIN-R4` 取代 ['contracts/cac/collaboration.json@0.1.0-candidate AES 0.5.0/r6', 'AMBP r3 host pin AES 0.5.0/r6 / Compiler 0.3.4']: r3 與舊 CAC 綁 AES 0.5.0/r6、Compiler 0.3.4；本輪實際掛載為 AES 0.6.0/AMBP r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1。r4 以實際 pin 編譯並保留 0.5.0/r6 僅作 local legacy cohort，strict same-DB 正向/跨 mission 負向/restart 仍為 CR-03 HOLD。
+- `CONFLICT-SBB-GRANULARITY` 取代 []: 歷史 Owner 要求每次美術資產先做數輪研究；主藍圖 §5.3 改為 asset family/variant 共享 decision 並按 R0–R3 分層。r4 依本次明示委託採主藍圖作為施工投影，但該粒度差保留 CR-22，SBB 正式 enforcement 前需 Owner 確認。
+- `CONFLICT-PROMPT-QUESTION-ADOPTION` 取代 []: 8 個歷史 Owner 段落含研究問句，不能被主藍圖 AI Response 偷升為該回合 Owner 決策。r4 採納 R22–R32 的權威是本次用戶明示委託與主藍圖主參考；歷史問句保留 OPEN 並列 CR-23。
 
 ## 非目標
 
@@ -21,3 +38,9 @@
 - 把特定遊戲角色、規則、關卡或世界觀寫入 game-neutral core
 - 擷取商業遊戲角色、圖像、音樂或關卡
 - 未經 Owner 公開發布或宣稱 formal qualification
+- 不在本輪安裝 Godot、Blender、FFmpeg、GUT、Godot Agent Kit 或任何外部套件；工具只能維持 Named/Selected 並帶 null lock 或 NOT_INSTALLED。
+- 不在本輪製作或宣稱完成 Windforge Expedition 遊戲、3D 資產、GPU/音訊/目標硬體或 PDQS 正式品質驗收。
+- 不把 AMBP r4 升格偷渡為 CNPGP 0.2.0 或新 GitHub Release/tag；v0.1.0 tag 與 release assets 保持 immutable。
+- PDQS 是 CNPGP 內部候選品質協議，不是 Valve 官方規格、不證明人類偏好、玩家喜好或購買意願，也不執行問卷/訪談。
+- 不建立新的 OIRP/AIKD/SBB/CEE/RCA/CI runtime；P8 未落地前只記 advisory/shadow 契約投影，正式啟用須 AES 原權面。
+- 不把測試清單、研究報告、bundle digest 或工具的 Selected 狀態冒充目標遊戲/目標硬體的 runtime PASS。

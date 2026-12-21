@@ -11,7 +11,7 @@ On explicit user authorization in the current session, `shw097-team/CNPGP` was c
 ## What this does and does not mean
 
 - **Does:** external AI systems and engineering teams can read the repository, history, artifacts, evidence, AMBP, skills, and candidate games without an account-specific grant.
-- **Does not by itself:** constitute formal qualification, host attestation, PA-ASES J5, or an OSS license grant. After source visibility, Owner separately authorized main-primary `v0.1.0` release (see `RELEASE-v0.1.0.md`); `LicenseRef-CNPGP-Proprietary-Pending` remains recorded.
+- **Does not by itself:** constitute formal qualification, host attestation, PA-ASES J5, or an OSS license grant. After source visibility, Owner separately authorized main-primary `v0.1.0` release (see `RELEASE-v0.1.0.md`) and later `v0.2.0` release (see `RELEASE-v0.2.0.md`); `LicenseRef-CNPGP-Proprietary-Pending` remains recorded. Historical `v0.1.0` tag/Release/assets remain immutable.
 - **Does not:** alter any prior `TEST_ENV_ONLY` / `FORMAL_HOLD` evidence status or authorize distribution of third-party components (for example local Edge/Chrome binaries are not bundled).
 
 ## Safety readback

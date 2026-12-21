@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_EVIDENCE_MANIFEST",
+  "created_at": "2026-12-21T12:17:50Z",
+  "files": [
+    {
+      "path": "cases.json",
+      "bytes": 1569,
+      "sha256": "9fea82936baf323be9b3a6025dfca9154189692a4172fed0c71f011e3d625475"
+    },
+    {
+      "path": "run_holdout.py",
+      "bytes": 3251,
+      "sha256": "34c430fc0fa2832228c397b18f4af1884a4007efcbddddfbaed8b2a27fc73e71"
+    }
+  ],
+  "manifest_digest": "193aadc42ff38ebf1c0c70141a34faaf685121f06d5e56f3847cd65b8fdf3d4c"
+}

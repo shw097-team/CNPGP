@@ -60,7 +60,7 @@
 | R03 Clean install／plugin readback／LKG rollback | VERIFIED_LOCAL | `evidence/release-v0.2.0/` receipts |
 | R04 Background tests／verifiers | VERIFIED_LOCAL | pytest 95 passed、R1/R2 Node、holdout 5/5、fullstack/AMBP/adjudication verifiers |
 | R05 README／AGENTS／release docs | VERIFIED_LOCAL | `README.md`、`AGENTS.md`、`RELEASE-v0.2.0.md`、`docs/PLUGIN-INSTALL.md` |
-| R06 Delivery manifest／release verifier／secret scan | PENDING | `DELIVERY-MANIFEST.json`、`evidence/release-v0.2.0/` |
+| R06 Delivery manifest／release verifier／secret scan | VERIFIED_LOCAL | `DELIVERY-MANIFEST.json`、`evidence/release-v0.2.0/release-verification.json`、`secret-scan.json` |
 | R07 main commit／tag `v0.2.0`／GitHub Release | PENDING | remote push + Release assets |
 | R08 Remote readback／evidence push | PENDING | `evidence/release-v0.2.0/remote-readback.json` |
 

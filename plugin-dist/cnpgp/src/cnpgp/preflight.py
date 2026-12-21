@@ -72,6 +72,26 @@ def _validate_lock(lock: Any, *, local: bool) -> list[dict[str, Any]]:
             raise CnpgpError("LOCK_CAPABILITY_MISSING", f"{provider['id']} has no capability")
         if len(provider["digest"]) != 64 or any(c not in "0123456789abcdef" for c in provider["digest"]):
             raise CnpgpError("LOCK_DIGEST_INVALID", f"{provider['id']} digest invalid")
+        if provider["digest"] == "0" * 64:
+            raise CnpgpError("LOCK_DIGEST_INVALID", f"{provider['id']} zero digest is not evidence")
+        schema_digest = provider.get("schemaDigest")
+        if (
+            not isinstance(schema_digest, str)
+            or len(schema_digest) != 64
+            or any(c not in "0123456789abcdef" for c in schema_digest)
+            or schema_digest == "0" * 64
+        ):
+            raise CnpgpError(
+                "LOCK_SCHEMA_DIGEST_INVALID",
+                f"{provider['id']} schemaDigest must be a nonzero sha256, not a directory/string label",
+            )
+        for ref_key in ("smokeReceiptRef", "rollbackRef"):
+            ref_value = provider.get(ref_key)
+            if not isinstance(ref_value, str) or not ref_value.strip() or ref_value.endswith("/"):
+                raise CnpgpError(
+                    "LOCK_EVIDENCE_REF_INVALID",
+                    f"{provider['id']} {ref_key} must point to a concrete receipt/file",
+                )
         if local and provider.get("localTested") is not True:
             raise CnpgpError("LOCK_LOCAL_NOT_TESTED", f"{provider['id']} is not local-tested")
     if local:
@@ -92,6 +112,9 @@ def formal_preflight(repo_root: str | Path, profile_path: str | Path, lock_path:
     if not lock_file.is_absolute():
         lock_file = repo / lock_file
     profile = _validate_profile(load_json(profile_file))
+    controller_ref = profile.get("controllerRef")
+    if not isinstance(controller_ref, str) or not (repo / controller_ref).is_file():
+        raise CnpgpError("PROFILE_CONTROLLER_MISSING", "profile controllerRef does not resolve to a file")
     lock = load_json(lock_file)
     _validate_lock(lock, local=False)
     # A self-declared JSON status is never a protected host verifier.
@@ -121,6 +144,9 @@ def local_candidate_preflight(
     if not lock_file.is_absolute():
         lock_file = repo / lock_file
     profile = _validate_profile(load_json(profile_file))
+    controller_ref = profile.get("controllerRef")
+    if not isinstance(controller_ref, str) or not (repo / controller_ref).is_file():
+        raise CnpgpError("PROFILE_CONTROLLER_MISSING", "profile controllerRef does not resolve to a file")
     lock = load_json(lock_file)
     providers = _validate_lock(lock, local=True)
     return {
