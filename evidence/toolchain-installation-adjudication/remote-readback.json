@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_SESSION_REMOTE_READBACK",
+  "observed_on": "2026-12-21",
+  "remote": "https://github.com/shw097-team/CNPGP.git",
+  "heads": {
+    "main": "32b765f1ce936aebc51ec984d45b76744136236e",
+    "candidate/cnpgp-ambp-r4": {
+      "commit": "7a25dfb80636b32a64a8350a4ca35e57f7c758a5",
+      "state": "DELETED_AFTER_CONTAINED_IN_MAIN"
+    }
+  },
+  "tags": {
+    "v0.1.0": {
+      "remote_tag_object": "8905ccc6fa647c8ae6bdb734a821bc99b037fe51",
+      "peeled_commit": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+      "immutable": true
+    }
+  },
+  "promotion_check": {
+    "ambp_r4_commit": "7a25dfb80636b32a64a8350a4ca35e57f7c758a5",
+    "install_adjudication_commit": "32b765f1ce936aebc51ec984d45b76744136236e",
+    "both_ancestors_of_main": true,
+    "candidate_commit_contained_in_main": true,
+    "candidate_branch_deleted_local_and_remote": true
+  },
+  "evidence_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "secrets_printed_or_stored": false,
+  "note": "This readback was captured during closeout hygiene before the final closeout-docs commit; the final closeout/HANDOFF commit is the latest main commit and remains based on 32b765f."
+}

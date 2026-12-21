@@ -16,7 +16,8 @@
 4. 機器抽取：`upgrade/lifecycle.tsv` 100、`pdqs.tsv` 60、`hard-gates.tsv` 15、`upgrade-cases.tsv` 33、`provider-matrix.tsv` 346（225+72+49）、`requirement-coverage.tsv`、`source-manifest.json`、`machine/*`（summary/change_plan/checkrun）。
 5. 契約/Profile：CAC r4＋schema、5 個新 domain schemas、toolchain lock 硬化、provider registry 投影、Godot Hybrid profile、toolchain profiles。
 6. 工具與測試：`extract_upgrade_contracts.py`、`build_ambp_r4.py`、`verify_ambp_upgrade.py`、`cnpgp_domain_guard.py`、`run_ambp_r4_aes_dogfood.py`、`tests/test_domain_guard.py`、`tests/test_ambp_upgrade.py`、preflight 增量。
-7. 證據：`evidence/ambp-upgrade-r4/`、`evidence/browser-r4/`、`research/ambp-upgrade-r4/`、`aes-dogfood/ambp-r4/`、`verification/AMBP-R4-ACCEPTANCE.md`、`docs/AMBP-R4-UPGRADE-NOTES.md`。
+7. 工具鏈安裝初步裁定：`TOOLCHAIN-INSTALLATION-ADJUDICATION.md`、`upgrade/toolchain-installation-adjudication.json/.tsv`、`contracts/domain/toolchain-installation-adjudication.schema.json`、`scripts/build_toolchain_adjudication.py`、`scripts/verify_toolchain_install_adjudication.py`、`tests/test_toolchain_install_adjudication.py`；三 gate `TG-INSTALL-01/02/03` 全 NOT_RUN。
+8. 證據：`evidence/ambp-upgrade-r4/`、`evidence/browser-r4/`、`evidence/toolchain-installation-adjudication/`、`research/ambp-upgrade-r4/`、`aes-dogfood/ambp-r4/`、`verification/AMBP-R4-ACCEPTANCE.md`、`docs/AMBP-R4-UPGRADE-NOTES.md`。AES 原始副本同步在 `C:\Projects\Agent_Workspace\AES_Workspace\cnpgp-dogfood\ambp-r4\`（61 files）。
 
 ## 3. 已實跑與未跑邊界
 
@@ -31,6 +32,7 @@ $env:PYTHONDONTWRITEBYTECODE = "1"
 $env:PYTHONPATH = "$PWD\src"
 python -B -m cnpgp version
 python -B scripts\verify_ambp_upgrade.py --out evidence\ambp-upgrade-r4\verification.json
+python -B scripts\verify_toolchain_install_adjudication.py --out evidence\toolchain-installation-adjudication\verification.json
 python -B -m pytest -q -rs -p no:cacheprovider
 python -B scripts\secret_scan.py --root .
 ```

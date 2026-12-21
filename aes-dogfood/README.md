@@ -6,6 +6,15 @@
 
 本目錄是 CNPGP repo 的可移交摘要與關鍵收據副本，便於外部 AI/工程團隊參照；不替代原始 receipt。
 
+## AMBP r4 M1 dogfood（2026-12-21；本次 SESSION）
+
+- 版本：AES `0.6.0` / AMBP `2026.12.21-r7`；mission `CNPGP-AMBP-R4-UPGRADE`；plan `plan-cnpgp-ambp-r4-r1`；M1 single-lane local receipts。
+- Repo 副本：`aes-dogfood/ambp-r4/summary.json`、`inputs/`、`raw/`、`results/`、ticket/grant/activation/result receipts 與 `state.db`。
+- 指定本地原始副本：`C:\Projects\Agent_Workspace\AES_Workspace\cnpgp-dogfood\ambp-r4\`（本次 hygiene 已同步 61 個檔案）。
+- 已實跑：goal/plan import-native、activation、T-U00 ticket → grant → verify-grant ALLOW；wrong-scope verify-grant DENY；record-result；host probe 顯示無 native Plan tool（portable fallback）。
+- 控制面 observation：T-U00 record-result 後 `orchestrate next` 回 `waiting=true/ticket=null`（`RESULT_RECORDED` 非 terminal；M1 無 host-event merge/delegation 過渡），保留 raw，列 B5 local seam；T-U01..T-U04 只有 workspace 驗證，不偽造第二張 AES ticket。
+- 證據上限：`TEST_ENV_ONLY`；不是 host attestation、PA-ASES J5 或 formal qualification；未修改 AES upstream。
+
 ## 實跑內容
 
 - AES v0.5.0 / AMBP 2026.12.20-r6；`doctor --ckrs-root` 實際 tree 與 profile 相符。

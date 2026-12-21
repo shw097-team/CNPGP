@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_SESSION_HYGIENE_2026_12_21",
+  "repository": "C:/Projects/Agent_Workspace/CNPGP_Workspace",
+  "findings": [
+    {
+      "item": "candidate/cnpgp-ambp-r4 branch",
+      "disposition": "DELETED_AFTER_MERGE",
+      "basis": "7a25dfb80636b32a64a8350a4ca35e57f7c758a5 is an ancestor of main 32b765f1ce936aebc51ec984d45b76744136236e; local and remote candidate refs removed."
+    },
+    {
+      "item": "CNPGP_Workspace/.tmp",
+      "disposition": "ABSENT_OR_REMOVED_IF_EMPTY",
+      "basis": "Test clones are cleaned by fixtures/atexit; no disposable cache remains."
+    },
+    {
+      "item": "AES_Workspace/scripts",
+      "disposition": "REMOVED_EMPTY_DIRECTORY",
+      "basis": "Empty directory created by an accidental intermediate patch path; no files remained."
+    },
+    {
+      "item": "AES raw dogfood placement",
+      "disposition": "COPIED_TO_DESIGNATED_WORKSPACE",
+      "source": "CNPGP_Workspace/aes-dogfood/ambp-r4",
+      "destination": "C:/Projects/Agent_Workspace/AES_Workspace/cnpgp-dogfood/ambp-r4",
+      "files": 61,
+      "basis": "Original local AES raw receipts/state are preserved under the AES dogfood workspace while the CNPGP repo keeps an inspectable copy."
+    },
+    {
+      "item": "historical release artifacts",
+      "disposition": "PRESERVED_IMMUTABLE",
+      "paths": [
+        "dist/",
+        "plugin-dist/",
+        "DELIVERY-MANIFEST.json",
+        "RELEASE-v0.1.0.md"
+      ],
+      "basis": "These are v0.1.0 release assets/manifest, not unapproved candidates. They were not rebuilt or rewritten; no new product version/tag was authorized."
+    }
+  ],
+  "credentials": {
+    "temporary_askpass_files_removed": true,
+    "temporary_credential_store_removed": true,
+    "stored_in_repo_or_logs": false
+  },
+  "cache_scan": {
+    "tmp_remaining": 0,
+    "pycache_or_pytest_cache_remaining": 0,
+    "status": "CLEAN"
+  },
+  "limitations": [
+    "Hygiene verification is local and read-only with respect to AES upstream repos.",
+    "Top-level dist/plugin-dist remain historical v0.1.0 assets and do not include post-release AMBP r4/adjudication source changes."
+  ]
+}

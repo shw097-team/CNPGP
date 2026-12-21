@@ -5,12 +5,12 @@
   "claim_scope": "TEST_ENV_ONLY",
   "bundle_digest": "e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e",
   "actual_install_performed": false,
-  "file_count": 131,
+  "file_count": 134,
   "files": [
     {
       "path": "AMBP/HANDOFF-AMBP-R4.md",
-      "bytes": 5999,
-      "sha256": "07e880cecfa3d5cb96bbc5c79231a62d92b76d3baf9f29a81930009fe25365b8"
+      "bytes": 6681,
+      "sha256": "3441604119f7794489129af499c6f32a56d6513d350b8389a54b80c939352cfc"
     },
     {
       "path": "AMBP/MASTER-BLUEPRINT.md",
@@ -433,9 +433,24 @@
       "sha256": "bfb3a240aaa7290a7538944123961039dabc07739d617232efeba3bf3cbde2d2"
     },
     {
+      "path": "evidence/toolchain-installation-adjudication/ckrs-manifest-verify.txt",
+      "bytes": 404,
+      "sha256": "c27cb2f017a186b1af4306ad107e7ab5af469f5740e8a80242380589bdc224b7"
+    },
+    {
       "path": "evidence/toolchain-installation-adjudication/pytest.txt",
       "bytes": 162,
       "sha256": "395138a05b769b809ac2f8e28b8de9b514f5f4e9be3e4f64a63232a984d1b0f4"
+    },
+    {
+      "path": "evidence/toolchain-installation-adjudication/remote-readback.json",
+      "bytes": 1175,
+      "sha256": "9c220b261bac83956dc29658b77884b9bae98d91e3b5d49a538a8ee235256617"
+    },
+    {
+      "path": "evidence/toolchain-installation-adjudication/session-hygiene-2026-12-21.json",
+      "bytes": 2148,
+      "sha256": "761b695c2d4d536c044453f2b54652a03356edbfe30eefa94e91686dd08842f8"
     },
     {
       "path": "evidence/toolchain-installation-adjudication/verification.json",
