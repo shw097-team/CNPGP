@@ -3,6 +3,7 @@
 > **最新版本：** `CNPGP 0.2.0` / `MAIN_PRIMARY_RELEASED_V0_2_0`；tag / GitHub Release `v0.2.0`；Release notes `RELEASE-v0.2.0.md`。  
 > **歷史 immutable：** `v0.1.0` tag／Release／assets 不改寫；`AMBP/bundle/` r4 digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e` 不改寫。  
 > **Release 證據：** `evidence/release-v0.2.0/`（plan、build、tests、verifiers、install/rollback、secret scan、remote readback）。  
+> **遠端發布讀回：** release/tag commit `c1011d9db434d4f435d05bf7bdd2951c48d6bf39`；annotated tag `v0.2.0` object `0dd911cd1e5db19f7c0d9c80e148831db9980089`；GitHub Release id `491169012`；6 個 assets 的 size／digest 全部讀回一致；`evidence/release-v0.2.0/remote-readback.json`。  
 > **當前工具鏈權威：** 本次升格使用 AES 0.7.0（AMBP r8）、CKRS 0.6.0、Compiler 0.4.0、FDE 0.2.0；歷史 r4 施工 compatibility pin 保留。  
 > **首頁：** `README.md` 與 `AGENTS.md` 已按 v0.2.0 全棧狀態重構。
 

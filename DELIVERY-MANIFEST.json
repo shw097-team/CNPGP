@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-21T12:20:01Z",
+  "created_at": "2026-12-21T12:23:50Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -3005,8 +3005,8 @@
     },
     {
       "path": "evidence/release-v0.2.0/plan.json",
-      "bytes": 1340,
-      "sha256": "c4f16cca1c0fc09aae3203daea136f01a287ed9a5d1b97b8a4584e1d36f39f50"
+      "bytes": 1343,
+      "sha256": "db9a486d76de50dea1ba3b324eddc8a1d992bcf901b41fd1a57adcb193218a16"
     },
     {
       "path": "evidence/release-v0.2.0/plugin-version-readback.json",
@@ -3027,6 +3027,11 @@
       "path": "evidence/release-v0.2.0/release-verification.json",
       "bytes": 545,
       "sha256": "5d4e04538a716e8e9eeec5f7abce92a8cdfbdaf630003c183d568060c381ab00"
+    },
+    {
+      "path": "evidence/release-v0.2.0/remote-readback.json",
+      "bytes": 3828,
+      "sha256": "b4d69a3d67695e2355b128742af0f2995c9c800d7fbdaab710d4de0286a29d94"
     },
     {
       "path": "evidence/release-v0.2.0/secret-scan-plugin-tree.json",
@@ -4415,8 +4420,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 6892,
-      "sha256": "fb534750e619cba05fe6b166d5248a6796db5d7df153318cab3bbae3f9ffe359"
+      "bytes": 7195,
+      "sha256": "773700bf35c0ba22a9ef4f95c8d00fe0cd514ed99902f382858f9c357f352852"
     },
     {
       "path": "LICENSE-PENDING.md",
@@ -6105,8 +6110,8 @@
     },
     {
       "path": "TASKS.md",
-      "bytes": 7759,
-      "sha256": "eabd45257badff4368a5793616e582a9c3c7dd4e02cd0c858ceda788c344d4f0"
+      "bytes": 7915,
+      "sha256": "44c445547430e710e9ffecdd3ba403d71f69e3cf76744d37440e06a58bfb5e9f"
     },
     {
       "path": "tests/conftest.py",
@@ -6239,5 +6244,5 @@
       "sha256": "48915d4ae7284020e2af45bb0b9cbf1442f6a29d9cc3f99a1cef3360709d3a30"
     }
   ],
-  "manifest_digest": "559156b21d78536a7b7b23cf00ab8a7bb84e29b1696521d28718f925c2a6bb8d"
+  "manifest_digest": "b1f6374319dd5a06f40cb0212dfab49e088b653edf31a4a9e9a02d39e0ad23f7"
 }
