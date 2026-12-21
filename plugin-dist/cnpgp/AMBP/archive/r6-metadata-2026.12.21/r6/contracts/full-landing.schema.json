@@ -1,0 +1,22 @@
+{
+  "additionalProperties": true,
+  "properties": {
+    "claim_scope": {
+      "type": "string"
+    },
+    "formal_qualification": {
+      "const": false
+    },
+    "host_authenticity_verified": {
+      "const": false
+    }
+  },
+  "required": [
+    "kind",
+    "claim_scope",
+    "formal_qualification",
+    "host_authenticity_verified"
+  ],
+  "title": "CNPGP AMBP r6 full landing gate",
+  "type": "object"
+}

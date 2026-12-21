@@ -65,7 +65,7 @@ def add_cube(mat, loc, scale) -> None:
 
 
 def add_uv_sphere(mat, loc, scale, segments=12, rings=6) -> None:
-    add_mesh("primitive_uv_sphere_add", mat, segments=segments, ring_count=rings, radius=1.0, location=loc)
+    add_mesh("primitive_uv_sphere_add", mat, segments=max(segments, 18), ring_count=max(rings, 9), radius=1.0, location=loc)
     obj = bpy.context.object
     obj.scale = scale
     bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
@@ -75,7 +75,7 @@ def add_cone(mat, loc, radius1, radius2, depth, vertices=8, rotation=(0, 0, 0)) 
     add_mesh(
         "primitive_cone_add",
         mat,
-        vertices=vertices,
+        vertices=max(vertices, 14),
         radius1=radius1,
         radius2=radius2,
         depth=depth,
@@ -90,7 +90,7 @@ def add_cylinder(mat, loc, radius, depth, vertices=10, rotation=(0, 0, 0)) -> No
     add_mesh(
         "primitive_cylinder_add",
         mat,
-        vertices=vertices,
+        vertices=max(vertices, 14),
         radius=radius,
         depth=depth,
         location=loc,
@@ -109,6 +109,10 @@ def build_scout(primary, secondary) -> None:
     add_cube(secondary, (0, 0.16, 1.04), (0.48, 0.05, 0.16))
     add_cube(primary, (-0.18, 0, 0.16), (0.17, 0.22, 0.32))
     add_cube(primary, (0.18, 0, 0.16), (0.17, 0.22, 0.32))
+    add_uv_sphere(secondary, (-0.44, 0, 1.12), (0.20, 0.24, 0.17), segments=12, rings=6)
+    add_uv_sphere(secondary, (0.44, 0, 1.12), (0.20, 0.24, 0.17), segments=12, rings=6)
+    add_cone(secondary, (0, 0.25, 1.15), 0.55, 0.03, 0.16, vertices=10, rotation=(math.radians(78), 0, 0))
+    add_cylinder(primary, (0, 0, 0.88), 0.36, 0.12, vertices=14)
 
 
 def build_hound(primary, secondary) -> None:
@@ -120,6 +124,10 @@ def build_hound(primary, secondary) -> None:
         for y in (-0.38, 0.40):
             add_cube(secondary, (x, y, 0.22), (0.13, 0.16, 0.44))
     add_cone(secondary, (0, 0.66, 0.72), 0.12, 0.02, 0.45, vertices=6, rotation=(math.radians(65), 0, 0))
+    for idx, y in enumerate((-0.30, 0.0, 0.30)):
+        add_cone(secondary, (0, y, 0.88), 0.11, 0.02, 0.28, vertices=8)
+    add_uv_sphere(secondary, (-0.20, -0.62, 0.78), (0.06, 0.08, 0.06), segments=10, rings=5)
+    add_uv_sphere(secondary, (0.20, -0.62, 0.78), (0.06, 0.08, 0.06), segments=10, rings=5)
 
 
 def build_sentry(primary, secondary) -> None:
@@ -129,6 +137,9 @@ def build_sentry(primary, secondary) -> None:
     add_cube(primary, (-0.48, 0, 0.92), (0.16, 0.24, 0.64))
     add_cube(primary, (0.48, 0, 0.92), (0.16, 0.24, 0.64))
     add_cone(primary, (0, 0, 0.35), 0.30, 0.12, 0.25, vertices=8)
+    add_cube(secondary, (0.0, -0.42, 0.95), (0.62, 0.10, 0.72))
+    add_cone(secondary, (-0.30, 0.0, 1.68), 0.10, 0.02, 0.36, vertices=10, rotation=(0, math.radians(-28), 0))
+    add_cone(secondary, (0.30, 0.0, 1.68), 0.10, 0.02, 0.36, vertices=10, rotation=(0, math.radians(28), 0))
 
 
 def build_colossus(primary, secondary) -> None:
@@ -140,12 +151,18 @@ def build_colossus(primary, secondary) -> None:
     add_cube(secondary, (-0.91, -0.10, 0.35), (0.38, 0.45, 0.68))
     add_cube(secondary, (0.91, -0.10, 0.35), (0.38, 0.45, 0.68))
     add_uv_sphere(secondary, (0, -0.92, 1.42), (0.26, 0.20, 0.34), segments=8, rings=4)
+    add_cone(secondary, (-0.62, -0.12, 2.55), 0.20, 0.03, 0.72, vertices=12, rotation=(0, math.radians(-32), 0))
+    add_cone(secondary, (0.62, -0.12, 2.55), 0.20, 0.03, 0.72, vertices=12, rotation=(0, math.radians(32), 0))
+    add_uv_sphere(secondary, (0, -0.42, 1.38), (0.28, 0.16, 0.30), segments=14, rings=7)
+    add_cone(primary, (0, 0.0, 2.78), 0.38, 0.04, 0.72, vertices=12)
 
 
 def build_crystal(primary, secondary) -> None:
     add_cone(primary, (0, 0, 0.48), 0.42, 0.03, 0.96, vertices=6)
     add_cone(secondary, (0, 0, 0.92), 0.24, 0.03, 0.52, vertices=6)
     add_cylinder(secondary, (0, 0, 0.08), 0.22, 0.16, vertices=6)
+    add_cone(primary, (0.22, 0.10, 0.34), 0.18, 0.02, 0.62, vertices=10, rotation=(0, math.radians(24), 0))
+    add_cone(secondary, (-0.20, -0.08, 0.30), 0.14, 0.02, 0.48, vertices=10, rotation=(0, math.radians(-22), 0))
 
 
 def build_gate(primary, secondary) -> None:
@@ -154,6 +171,9 @@ def build_gate(primary, secondary) -> None:
     add_cube(secondary, (0, 0, 2.48), (3.05, 0.55, 0.36))
     for x in (-0.72, 0.0, 0.72):
         add_cone(secondary, (x, -0.30, 1.52), 0.14, 0.04, 0.54, vertices=6)
+    add_cone(secondary, (-1.30, 0, 2.86), 0.18, 0.03, 0.58, vertices=10)
+    add_cone(secondary, (1.30, 0, 2.86), 0.18, 0.03, 0.58, vertices=10)
+    add_cylinder(primary, (0, 0, 2.48), 0.12, 2.70, vertices=14, rotation=(0, math.radians(90), 0))
 
 
 BUILDERS = {
@@ -222,6 +242,10 @@ def add_rig_and_clips(mesh_obj: bpy.types.Object, asset: dict) -> None:
         pose_bone.rotation_mode = "XYZ"
         if clip_name == "Attack":
             keys = [(1, 0.0), (6, 0.42), (12, -0.25), (24, 0.0)]
+        elif clip_name == "Walk":
+            keys = [(1, 0.0), (6, 0.18), (12, -0.18), (18, 0.18), (24, 0.0)]
+        elif clip_name == "Death":
+            keys = [(1, 0.0), (12, 1.05), (24, 1.35)]
         else:
             keys = [(1, 0.0), (12, 0.10), (24, 0.0)]
         for frame, angle in keys:

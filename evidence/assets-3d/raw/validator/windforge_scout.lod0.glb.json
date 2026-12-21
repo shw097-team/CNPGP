@@ -2,7 +2,7 @@
   "ok": true,
   "validatorVersion": "2.0.0-dev.3.10",
   "input": "windforge_scout.lod0.glb",
-  "inputBytes": 28224,
+  "inputBytes": 134744,
   "issues": {
     "numErrors": 0,
     "numWarnings": 1,
@@ -38,18 +38,18 @@
         "pointer": "/buffers/0",
         "mimeType": "application/gltf-buffer",
         "storage": "glb",
-        "byteLength": 22872
+        "byteLength": 127848
       }
     ],
-    "animationCount": 2,
+    "animationCount": 4,
     "materialCount": 2,
     "hasMorphTargets": false,
     "hasSkins": true,
     "hasTextures": false,
     "hasDefaultScene": true,
     "drawCallCount": 2,
-    "totalVertexCount": 396,
-    "totalTriangleCount": 196,
+    "totalVertexCount": 2292,
+    "totalTriangleCount": 1132,
     "maxUVs": 1,
     "maxInfluences": 4,
     "maxAttributes": 5

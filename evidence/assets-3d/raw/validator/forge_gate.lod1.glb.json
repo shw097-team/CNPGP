@@ -2,7 +2,7 @@
   "ok": true,
   "validatorVersion": "2.0.0-dev.3.10",
   "input": "forge_gate.lod1.glb",
-  "inputBytes": 6904,
+  "inputBytes": 20784,
   "issues": {
     "numErrors": 0,
     "numWarnings": 0,
@@ -32,7 +32,7 @@
         "pointer": "/buffers/0",
         "mimeType": "application/gltf-buffer",
         "storage": "glb",
-        "byteLength": 4764
+        "byteLength": 18628
       }
     ],
     "animationCount": 0,
@@ -42,8 +42,8 @@
     "hasTextures": false,
     "hasDefaultScene": true,
     "drawCallCount": 2,
-    "totalVertexCount": 138,
-    "totalTriangleCount": 58,
+    "totalVertexCount": 542,
+    "totalTriangleCount": 214,
     "maxUVs": 1,
     "maxInfluences": 0,
     "maxAttributes": 3

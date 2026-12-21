@@ -20,6 +20,10 @@ const AUDIO_FILES := {
 	"upgrade": "res://assets/audio/upgrade.wav",
 	"victory": "res://assets/audio/victory.wav",
 	"ambient": "res://assets/audio/forge_wind.wav",
+	"pickup": "res://assets/audio/pickup.wav",
+	"gate_open": "res://assets/audio/gate_open.wav",
+	"boss_horn": "res://assets/audio/boss_horn.wav",
+	"combat_drone": "res://assets/audio/combat_drone.wav",
 }
 
 var state = StateScript.new(71041)
@@ -33,10 +37,17 @@ var gate_actor: Node3D
 var actors_root: Node3D
 var sfx_player: AudioStreamPlayer
 var ambient_player: AudioStreamPlayer
+var music_player: AudioStreamPlayer
 var camera: Camera3D
+var decor_root: Node3D
+var ember_meshes: Array[MeshInstance3D] = []
 var hud_label: Label
 var banner_label: Label
 var helper_label: Label
+var hp_bar: ProgressBar
+var boss_bar: ProgressBar
+var overlay_panel: ColorRect
+var zone_pips: Array[ColorRect] = []
 var art_profile := "painted-frontier"
 var art_switches := 0
 var _last_attack_serial := 0
@@ -66,6 +77,20 @@ var _sfx_plays := 0
 var _frame_time_samples: Array[float] = []
 var _animation_plays := 0
 var _enemy_attack_animations := 0
+var _last_input_event_usec := 0
+var _pending_input_latency := false
+var _input_latency_samples: Array[float] = []
+var _audio_cue_events := 0
+var _audio_sync_groups: Dictionary = {}
+var _audio_sync_skew_max := 0
+var _music_signature := ""
+var _last_zone_applied := -1
+var _enemy_attack_until: Dictionary = {}
+var _last_defeat_serial := 0
+var _death_effects: Array = []
+var _enemy_death_animations := 0
+var _music_play_events := 0
+var _boss_horn_played := false
 
 
 func _parse_cli_art_profile() -> String:
@@ -81,9 +106,12 @@ func _parse_cli_art_profile() -> String:
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
+	if DisplayServer.get_name() != "headless":
+		DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_DISABLED)
 	art_profile = _parse_cli_art_profile()
 	DirAccess.make_dir_recursive_absolute("user://captures")
 	_build_world()
+	_build_decor()
 	_load_assets()
 	_build_ui()
 	_build_attack_vfx()
@@ -92,6 +120,7 @@ func _ready() -> void:
 	if audio_streams.has("ambient") and not ambient_player.playing:
 		ambient_player.play()
 	_sync_actors()
+	_sync_music()
 	_apply_art_profile(false)
 	_update_ui()
 	if _asset_error:
@@ -131,6 +160,9 @@ func _build_world() -> void:
 	light.light_color = Color(1.0, 0.82, 0.62)
 	light.light_energy = 1.6
 	light.shadow_enabled = true
+	light.directional_shadow_mode = DirectionalLight3D.SHADOW_PARALLEL_2_SPLITS
+	light.directional_shadow_max_distance = 28.0
+	light.shadow_bias = 0.035
 	add_child(light)
 
 	var ground := MeshInstance3D.new()
@@ -187,6 +219,158 @@ func _build_world() -> void:
 	camera.look_at(Vector3(0, 1.1, -0.5), Vector3.UP)
 
 
+func _decor_mesh(parent: Node3D, mesh: Mesh, material: Material, pos: Vector3, rot: Vector3 = Vector3.ZERO, scale_value: Vector3 = Vector3.ONE) -> MeshInstance3D:
+	var node := MeshInstance3D.new()
+	node.mesh = mesh
+	node.material_override = material
+	node.position = pos
+	node.rotation_degrees = rot
+	node.scale = scale_value
+	parent.add_child(node)
+	return node
+
+
+func _build_decor() -> void:
+	decor_root = Node3D.new()
+	decor_root.name = "Decor"
+	add_child(decor_root)
+	var stone := StandardMaterial3D.new()
+	stone.albedo_color = Color(0.19, 0.18, 0.17)
+	stone.roughness = 0.92
+	var dark_metal := StandardMaterial3D.new()
+	dark_metal.albedo_color = Color(0.12, 0.14, 0.17)
+	dark_metal.metallic = 0.45
+	dark_metal.roughness = 0.55
+	var lamp := StandardMaterial3D.new()
+	lamp.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	lamp.albedo_color = Color(1.0, 0.55, 0.20)
+	lamp.emission_enabled = true
+	lamp.emission = Color(1.0, 0.42, 0.12)
+	lamp.emission_energy_multiplier = 2.2
+	var rune := StandardMaterial3D.new()
+	rune.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	rune.albedo_color = Color(0.45, 0.85, 0.92)
+	rune.emission_enabled = true
+	rune.emission = Color(0.28, 0.70, 0.80)
+	rune.emission_energy_multiplier = 0.85
+
+	var pillar := CylinderMesh.new()
+	pillar.top_radius = 0.26
+	pillar.bottom_radius = 0.38
+	pillar.height = 3.6
+	pillar.radial_segments = 8
+	var pillar_ring := [
+		Vector3(-6.6, 1.8, -6.2), Vector3(6.6, 1.8, -6.2),
+		Vector3(-8.6, 1.8, 0.8), Vector3(8.6, 1.8, 0.8),
+		Vector3(-6.2, 1.8, 6.0), Vector3(6.2, 1.8, 6.0),
+	]
+	for i in range(pillar_ring.size()):
+		var p: Vector3 = pillar_ring[i]
+		_decor_mesh(decor_root, pillar, stone, p, Vector3(0, i * 23.0, 0), Vector3(1, 1 + 0.12 * (i % 2), 1))
+		var cap := BoxMesh.new()
+		cap.size = Vector3(0.72, 0.26, 0.72)
+		_decor_mesh(decor_root, cap, stone, p + Vector3(0, 1.92, 0), Vector3(0, i * 17.0, 0))
+		var lamp_box := BoxMesh.new()
+		lamp_box.size = Vector3(0.30, 0.16, 0.30)
+		var lp := _decor_mesh(decor_root, lamp_box, lamp, p + Vector3(0, 1.62, 0))
+		lp.name = "BrazierLamp%d" % i
+
+	var ridge_mesh := PrismMesh.new()
+	ridge_mesh.left_to_right = 0.72
+	ridge_mesh.size = Vector3(7.5, 4.2, 1.4)
+	var ridge_positions = [
+		Vector3(-11.5, 2.0, -10.0), Vector3(-4.0, 2.7, -11.0), Vector3(4.2, 2.3, -11.2),
+		Vector3(11.8, 2.1, -10.2), Vector3(-9.0, 1.4, -13.2), Vector3(9.0, 1.6, -13.2),
+	]
+	for i in range(ridge_positions.size()):
+		var rp: Vector3 = ridge_positions[i]
+		_decor_mesh(decor_root, ridge_mesh, dark_metal, rp, Vector3(0, 8.0 * (i - 2), 0), Vector3(1, 0.88 + 0.11 * (i % 3), 1))
+
+	var ring_mesh := TorusMesh.new()
+	ring_mesh.inner_radius = 2.35
+	ring_mesh.outer_radius = 2.46
+	ring_mesh.rings = 24
+	ring_mesh.ring_segments = 6
+	_decor_mesh(decor_root, ring_mesh, rune, Vector3(0, 0.035, 1.5), Vector3.ZERO, Vector3(1, 0.35, 1))
+	ring_mesh.inner_radius = 4.55
+	ring_mesh.outer_radius = 4.64
+	_decor_mesh(decor_root, ring_mesh, rune, Vector3(0, 0.032, -3.0), Vector3.ZERO, Vector3(1, 0.28, 1))
+	var spoke := BoxMesh.new()
+	spoke.size = Vector3(0.12, 0.035, 3.9)
+	for i in range(8):
+		_decor_mesh(decor_root, spoke, dark_metal, Vector3(sin(i * PI / 4.0) * 3.4, 0.03, -3.0 + cos(i * PI / 4.0) * 3.4), Vector3(0, i * 45.0, 0))
+
+	var anvil_base := BoxMesh.new()
+	anvil_base.size = Vector3(1.05, 0.38, 0.62)
+	_decor_mesh(decor_root, anvil_base, dark_metal, Vector3(1.35, 0.25, 1.78), Vector3(0, -18, 0))
+	var anvil_horn := PrismMesh.new()
+	anvil_horn.size = Vector3(0.68, 0.34, 0.46)
+	_decor_mesh(decor_root, anvil_horn, lamp, Vector3(2.04, 0.50, 1.78), Vector3(0, 72, 0))
+	var crate := BoxMesh.new()
+	crate.size = Vector3(0.64, 0.64, 0.64)
+	for i in range(4):
+		_decor_mesh(decor_root, crate, stone, Vector3(-1.55 - 0.12 * i, 0.32, 1.55 + 0.78 * (i % 2)), Vector3(0, 13.0 * i, 0))
+
+	var ember_mesh := SphereMesh.new()
+	ember_mesh.radius = 0.045
+	ember_mesh.height = 0.09
+	ember_mesh.radial_segments = 6
+	ember_mesh.rings = 3
+	for i in range(24):
+		var angle := float(i) * 2.399963
+		var radius := 2.2 + float(i % 7) * 0.86
+		var pos := Vector3(cos(angle) * radius, 0.9 + float(i % 5) * 0.66, -2.2 + sin(angle) * radius)
+		var ember := _decor_mesh(decor_root, ember_mesh, lamp, pos)
+		ember.name = "Ember%d" % i
+		ember.set_meta("base_pos", pos)
+		ember.set_meta("phase", float(i) * 0.77)
+		ember_meshes.append(ember)
+
+	# Three visibly distinct zone prop sets; only the active stage is shown.
+	for zone_idx in range(3):
+		var zone_group := Node3D.new()
+		zone_group.name = "ZoneDecor%d" % zone_idx
+		zone_group.visible = zone_idx == 0
+		decor_root.add_child(zone_group)
+		if zone_idx == 0:
+			var chain := CylinderMesh.new()
+			chain.top_radius = 0.035
+			chain.bottom_radius = 0.035
+			chain.height = 2.4
+			chain.radial_segments = 5
+			for i in range(6):
+				var ang := i * TAU / 6.0 + 0.35
+				_decor_mesh(zone_group, chain, lamp, Vector3(cos(ang) * 5.8, 2.8, sin(ang) * 5.8 - 1.4), Vector3(12, 0, 8))
+			var brazier := CylinderMesh.new()
+			brazier.top_radius = 0.46
+			brazier.bottom_radius = 0.26
+			brazier.height = 0.75
+			brazier.radial_segments = 10
+			for i in range(3):
+				var bp := Vector3(-4.4 + i * 4.4, 0.38, 4.2)
+				_decor_mesh(zone_group, brazier, dark_metal, bp)
+				var zone_lamp_mesh := BoxMesh.new()
+				zone_lamp_mesh.size = Vector3(0.30, 0.16, 0.30)
+				_decor_mesh(zone_group, zone_lamp_mesh, lamp, bp + Vector3(0, 0.48, 0), Vector3.ZERO, Vector3(0.75, 0.65, 0.75))
+		elif zone_idx == 1:
+			var spire := PrismMesh.new()
+			spire.size = Vector3(0.72, 2.8, 0.72)
+			for i in range(7):
+				var ang := i * TAU / 7.0
+				var pos := Vector3(cos(ang) * 6.5, 1.4 + 0.35 * (i % 2), sin(ang) * 6.5 - 1.0)
+				_decor_mesh(zone_group, spire, rune, pos, Vector3(0, i * 26.0, 0), Vector3(1, 0.8 + 0.22 * (i % 3), 1))
+		else:
+			var monolith := BoxMesh.new()
+			monolith.size = Vector3(0.95, 3.4, 0.62)
+			for i in range(5):
+				var ang := i * TAU / 5.0 + 0.2
+				var pos := Vector3(cos(ang) * 6.2, 1.7, sin(ang) * 6.2 - 1.2)
+				_decor_mesh(zone_group, monolith, dark_metal, pos, Vector3(0, i * 33.0, 0))
+				var rune_strip := BoxMesh.new()
+				rune_strip.size = Vector3(0.14, 2.1, 0.08)
+				_decor_mesh(zone_group, rune_strip, lamp, pos + Vector3(0, 0.1, 0.33), Vector3(0, i * 33.0, 0))
+
+
 func _load_assets() -> void:
 	for id in MODEL_FILES:
 		var resource = load(MODEL_FILES[id])
@@ -206,6 +390,8 @@ func _load_assets() -> void:
 	add_child(sfx_player)
 	ambient_player = AudioStreamPlayer.new()
 	add_child(ambient_player)
+	music_player = AudioStreamPlayer.new()
+	add_child(music_player)
 	if audio_streams.has("ambient"):
 		var ambient = audio_streams["ambient"]
 		if ambient is AudioStreamWAV:
@@ -213,6 +399,13 @@ func _load_assets() -> void:
 			ambient.loop_end = int(ambient.get_length() * ambient.mix_rate)
 		ambient_player.stream = ambient
 		ambient_player.volume_db = -18.0
+	if audio_streams.has("combat_drone"):
+		var drone = audio_streams["combat_drone"]
+		if drone is AudioStreamWAV:
+			drone.loop_mode = AudioStreamWAV.LOOP_FORWARD
+			drone.loop_end = int(drone.get_length() * drone.mix_rate)
+		music_player.stream = drone
+		music_player.volume_db = -24.0
 
 
 func _build_ui() -> void:
@@ -228,7 +421,7 @@ func _build_ui() -> void:
 	hud_label = Label.new()
 	hud_label.name = "HudLabel"
 	hud_label.position = Vector2(40, 24)
-	hud_label.size = Vector2(1200, 160)
+	hud_label.size = Vector2(870, 160)
 	hud_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	hud_label.add_theme_font_size_override("font_size", 18)
 	hud_label.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.9))
@@ -261,6 +454,59 @@ func _build_ui() -> void:
 	helper_label.modulate = Color(0.78, 0.90, 0.95)
 	layer.add_child(helper_label)
 
+	overlay_panel = ColorRect.new()
+	overlay_panel.name = "MenuOverlayPanel"
+	overlay_panel.position = Vector2(300, 250)
+	overlay_panel.size = Vector2(680, 180)
+	overlay_panel.color = Color(0.015, 0.022, 0.035, 0.78)
+	overlay_panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	layer.add_child(overlay_panel)
+	layer.move_child(overlay_panel, 0)
+
+	var top_accent := ColorRect.new()
+	top_accent.name = "TopAccent"
+	top_accent.position = Vector2(0, 0)
+	top_accent.size = Vector2(1280, 6)
+	top_accent.color = Color(0.94, 0.66, 0.28, 0.92)
+	top_accent.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	layer.add_child(top_accent)
+
+	var bottom_accent := ColorRect.new()
+	bottom_accent.name = "BottomAccent"
+	bottom_accent.position = Vector2(0, 714)
+	bottom_accent.size = Vector2(1280, 6)
+	bottom_accent.color = Color(0.20, 0.50, 0.62, 0.88)
+	bottom_accent.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	layer.add_child(bottom_accent)
+
+	hp_bar = ProgressBar.new()
+	hp_bar.name = "HpBar"
+	hp_bar.position = Vector2(920, 34)
+	hp_bar.size = Vector2(290, 22)
+	hp_bar.show_percentage = false
+	hp_bar.max_value = 100.0
+	hp_bar.value = 100.0
+	layer.add_child(hp_bar)
+
+	boss_bar = ProgressBar.new()
+	boss_bar.name = "BossBar"
+	boss_bar.position = Vector2(920, 64)
+	boss_bar.size = Vector2(290, 16)
+	boss_bar.show_percentage = false
+	boss_bar.max_value = 260.0
+	boss_bar.visible = false
+	layer.add_child(boss_bar)
+
+	for i in range(3):
+		var pip := ColorRect.new()
+		pip.name = "ZonePip%d" % i
+		pip.position = Vector2(40 + i * 44, 160)
+		pip.size = Vector2(34, 8)
+		pip.color = Color(0.18, 0.22, 0.24, 0.95)
+		pip.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		layer.add_child(pip)
+		zone_pips.append(pip)
+
 
 func _instance_model(id: String, scale_value: float = 1.0) -> Node3D:
 	var packed: PackedScene = models[id]
@@ -285,6 +531,10 @@ func _play_actor_animation(actor: Node3D, animation: String) -> bool:
 		player = _find_animation_player(actor)
 	if player == null or not player.has_animation(animation):
 		return false
+	if animation == "Idle" or animation == "Walk":
+		var anim := player.get_animation(animation)
+		if anim != null:
+			anim.loop_mode = Animation.LOOP_LINEAR
 	player.play(animation)
 	return true
 
@@ -328,6 +578,14 @@ func _sync_actors() -> void:
 		player_actor.name = "PlayerActor"
 		actors_root.add_child(player_actor)
 		_player_anim = _find_animation_player(player_actor)
+		if _player_anim != null:
+			for loop_name in ["Idle", "Walk"]:
+				if _player_anim.has_animation(loop_name):
+					var loop_anim := _player_anim.get_animation(loop_name)
+					if loop_anim != null:
+						loop_anim.loop_mode = Animation.LOOP_LINEAR
+			if not _player_anim.animation_started.is_connected(_on_player_anim_started):
+				_player_anim.animation_started.connect(_on_player_anim_started)
 		_play_actor_animation(player_actor, "Idle")
 		_style_actor(player_actor, "player")
 
@@ -383,17 +641,36 @@ func _sync_actors() -> void:
 			actor.name = key
 			actor.set_meta("base_scale", actor.scale)
 			actors_root.add_child(actor)
+			if kind == "mire_colossus" and not _boss_horn_played:
+				_boss_horn_played = true
+				_play_sfx("boss_horn")
+			var enemy_anim_player := _find_animation_player(actor)
+			if enemy_anim_player != null and not enemy_anim_player.animation_started.is_connected(_on_enemy_anim_started):
+				enemy_anim_player.animation_started.connect(_on_enemy_anim_started)
 			_play_actor_animation(actor, "Idle")
 			_style_actor(actor, "enemy")
 			actors[key] = actor
 		var enemy_actor: Node3D = actors[key]
 		var p: Vector2 = e["pos"]
+		var previous_enemy_pos := enemy_actor.position
 		enemy_actor.position = Vector3(p.x, 0.0, p.y)
 		var to_player := Vector2(state.player_pos.x - p.x, state.player_pos.y - p.y)
 		if to_player.length() > 0.05:
 			enemy_actor.rotation.y = atan2(to_player.x, to_player.y) + PI
 		var base_scale: Vector3 = enemy_actor.get_meta("base_scale", Vector3.ONE)
 		enemy_actor.scale = base_scale * (1.12 if _hit_flash_timer > 0.0 else 1.0)
+		if int(_enemy_attack_until.get(key, -1)) <= Engine.get_frames_drawn():
+			var enemy_moved := previous_enemy_pos.distance_to(enemy_actor.position) > 0.012
+			var enemy_wanted := "Walk" if enemy_moved else "Idle"
+			var enemy_anim := enemy_actor.find_child("AnimationPlayer", true, false) as AnimationPlayer
+			if enemy_anim == null:
+				enemy_anim = _find_animation_player(enemy_actor)
+			if enemy_anim != null and enemy_anim.has_animation(enemy_wanted) and enemy_anim.current_animation != enemy_wanted:
+				_play_actor_animation(enemy_actor, enemy_wanted)
+		if _enemy_attack_until.get(key, -1) > Engine.get_frames_drawn() + 1:
+			enemy_actor.set_meta("attacking", true)
+		else:
+			enemy_actor.set_meta("attacking", false)
 	for key in actors.keys():
 		var key_name := str(key)
 		if not live_ids.has(key_name):
@@ -409,14 +686,64 @@ func _sync_actors() -> void:
 	var lift := get_node_or_null("ExtractionLift") as MeshInstance3D
 	if lift != null:
 		lift.visible = state.phase == state.Phase.EXTRACT
+	if _last_zone_applied != state.stage:
+		_last_zone_applied = state.stage
+		ArtDirection.apply_zone_theme(self, art_profile, state.stage)
 
 
-func _play_sfx(id: String) -> void:
+func _mark_audio_sync(group: String) -> void:
+	if not _audio_sync_groups.has(group):
+		return
+	var entry: Dictionary = _audio_sync_groups[group]
+	if bool(entry.get("resolved", false)):
+		return
+	var frame := Engine.get_frames_drawn()
+	var skew := absi(frame - int(entry.get("frame", frame)))
+	entry["resolved"] = true
+	entry["skew_frames"] = skew
+	_audio_sync_skew_max = maxi(_audio_sync_skew_max, skew)
+
+
+func _on_player_anim_started(anim_name: StringName) -> void:
+	if str(anim_name) == "Attack":
+		_mark_audio_sync("attack:player")
+
+
+func _on_enemy_anim_started(anim_name: StringName) -> void:
+	if str(anim_name) == "Attack":
+		_mark_audio_sync("hurt:enemy")
+
+
+func _play_sfx(id: String, sync_group: String = "") -> void:
 	if not audio_streams.has(id):
 		return
 	sfx_player.stream = audio_streams[id]
 	sfx_player.play()
 	_sfx_plays += 1
+	_audio_cue_events += 1
+	if sync_group != "":
+		_audio_sync_groups[sync_group] = {
+			"frame": Engine.get_frames_drawn(),
+			"cue": id,
+			"tick_usec": Time.get_ticks_usec(),
+			"resolved": false,
+		}
+
+
+func _sync_music() -> void:
+	if music_player == null or not audio_streams.has("combat_drone"):
+		return
+	var signature := state.phase_name()
+	if signature == _music_signature:
+		return
+	_music_signature = signature
+	if state.phase == state.Phase.COMBAT or state.phase == state.Phase.UPGRADE:
+		if not music_player.playing:
+			music_player.play()
+			_music_play_events += 1
+	else:
+		if music_player.playing:
+			music_player.stop()
 
 
 func _quit_clean() -> void:
@@ -426,6 +753,9 @@ func _quit_clean() -> void:
 	if ambient_player != null:
 		ambient_player.stop()
 		ambient_player.stream = null
+	if music_player != null:
+		music_player.stop()
+		music_player.stream = null
 	get_tree().quit(0)
 
 
@@ -459,6 +789,7 @@ func _apply_settings(initial: bool = false) -> void:
 	var sfx_db := linear_to_db(maxf(linear, 0.001)) if linear > 0.0 else -80.0
 	sfx_player.volume_db = sfx_db
 	ambient_player.volume_db = (-18.0 + sfx_db) if linear > 0.0 else -80.0
+	music_player.volume_db = (-22.0 + sfx_db) if linear > 0.0 else -80.0
 	if not initial and DisplayServer.get_name() != "headless":
 		DisplayServer.window_set_mode(
 			DisplayServer.WINDOW_MODE_FULLSCREEN if _fullscreen else DisplayServer.WINDOW_MODE_WINDOWED
@@ -478,6 +809,7 @@ func settings_snapshot() -> Dictionary:
 
 func _apply_art_profile(announce: bool = true) -> void:
 	var info: Dictionary = ArtDirection.apply_scene(self, art_profile)
+	ArtDirection.apply_zone_theme(self, art_profile, state.stage)
 	ArtDirection.style_subtree(actors_root, art_profile, "actor")
 	if player_actor != null:
 		ArtDirection.style_subtree(player_actor, art_profile, "player")
@@ -550,14 +882,34 @@ func _unhandled_input(event: InputEvent) -> void:
 			return
 	elif not key_event.pressed or key_event.echo:
 		return
+	_last_input_event_usec = Time.get_ticks_usec()
+	_pending_input_latency = true
 	if state.phase == state.Phase.TITLE and key == KEY_ENTER:
 		state.start_run()
 		_paused = false
 		_play_sfx("upgrade")
 		print("WINDFORGE_JOURNEY_STARTED")
+	elif state.phase == state.Phase.END and key == KEY_ENTER:
+		state.start_run()
+		_journey_emitted = false
+		_paused = false
+		_last_zone_applied = -1
+		_boss_horn_played = false
+		_play_sfx("upgrade")
+		print("WINDFORGE_NEW_EXPEDITION_STARTED")
 	elif key == KEY_E:
+		var prev_phase: int = state.phase
+		var prev_repair: int = state.repair_level
+		var prev_resources: Dictionary = state.resources.duplicate()
 		if state.interact():
-			_play_sfx("upgrade")
+			if state.repair_level > prev_repair:
+				_play_sfx("upgrade")
+			elif prev_phase == state.Phase.EXPLORE and state.phase == state.Phase.EXPLORE and state.resources != prev_resources:
+				_play_sfx("pickup")
+			elif prev_phase == state.Phase.EXPLORE and state.phase == state.Phase.COMBAT:
+				_play_sfx("gate_open")
+			elif state.phase == state.Phase.END:
+				_play_sfx("victory")
 			_last_phase = -1
 			_sync_actors()
 			if state.phase == state.Phase.END:
@@ -630,11 +982,21 @@ func _process(delta: float) -> void:
 		input_vec.y = (1.0 if bool(_held_keys.get(KEY_S, false)) else 0.0) - (1.0 if bool(_held_keys.get(KEY_W, false)) else 0.0)
 	var action := bool(_held_keys.get(KEY_SPACE, false)) or bool(_held_keys.get(KEY_J, false))
 	_move_dir = input_vec.limit_length(1.0)
+	var pre_pos: Vector2 = state.player_pos
+	var pre_phase: int = state.phase
+	var pre_attack: int = state.attack_serial
+	var pre_events: int = state.journey_events.size()
 	if [state.Phase.TUTORIAL, state.Phase.EXPLORE, state.Phase.COMBAT, state.Phase.EXTRACT].has(state.phase) and not _paused:
 		state.step(input_vec, action, delta)
+	if _pending_input_latency and (state.player_pos != pre_pos or state.attack_serial != pre_attack or state.phase != pre_phase or state.journey_events.size() != pre_events):
+		var latency_ms := float(Time.get_ticks_usec() - _last_input_event_usec) / 1000.0
+		_input_latency_samples.append(clampf(latency_ms, 0.0, 1000.0))
+		if _input_latency_samples.size() > 600:
+			_input_latency_samples.pop_front()
+		_pending_input_latency = false
 	if state.attack_serial != _last_attack_serial:
 		_last_attack_serial = state.attack_serial
-		_play_sfx("attack")
+		_play_sfx("attack", "attack:player")
 		_player_attack_anim_timer = 0.24
 		if _player_anim != null and _player_anim.has_animation("Attack"):
 			_player_anim.play("Attack")
@@ -649,15 +1011,46 @@ func _process(delta: float) -> void:
 		_play_sfx("hit")
 	if state.damage_serial != _last_damage_serial:
 		_last_damage_serial = state.damage_serial
-		_play_sfx("hurt")
-		for actor_key in actors.keys():
-			var attacker: Node3D = actors[actor_key]
+		_play_sfx("hurt", "hurt:enemy")
+		var attacker_key := "enemy_%d" % int(state.last_damage_enemy_id)
+		var attacker: Node3D = actors.get(attacker_key, null) as Node3D
+		if attacker == null and not actors.is_empty():
+			attacker = actors.values()[0] as Node3D
+			attacker_key = str(actors.keys()[0])
+		if attacker != null:
+			_enemy_attack_until[attacker_key] = Engine.get_frames_drawn() + 20
 			if _play_actor_animation(attacker, "Attack"):
 				_enemy_attack_animations += 1
-	_player_attack_anim_timer = maxf(0.0, _player_attack_anim_timer - delta)
-	if _player_attack_anim_timer == 0.0 and _player_anim != null and _player_anim.has_animation("Idle"):
-		if _player_anim.current_animation != "Idle":
-			_player_anim.play("Idle")
+	_sync_music()
+	self._player_attack_anim_timer = maxf(0.0, self._player_attack_anim_timer - delta)
+	if self._player_attack_anim_timer <= 0.0 and _player_anim != null:
+		var wanted_anim := "Idle"
+		if state.phase == state.Phase.DEAD and _player_anim.has_animation("Death"):
+			wanted_anim = "Death"
+		elif _move_dir.length() > 0.1 and _player_anim.has_animation("Walk"):
+			wanted_anim = "Walk"
+		if _player_anim.has_animation(wanted_anim) and _player_anim.current_animation != wanted_anim:
+			_player_anim.play(wanted_anim)
+			_animation_plays += 1
+	if state.defeat_serial != _last_defeat_serial:
+		_last_defeat_serial = state.defeat_serial
+		if state.last_defeated_kind != "" and models.has(state.last_defeated_kind):
+			var corpse := _instance_model(state.last_defeated_kind, 1.0)
+			if corpse != null:
+				corpse.name = "Defeated_%d" % state.defeat_serial
+				corpse.position = Vector3(state.last_defeated_pos.x, 0.0, state.last_defeated_pos.y)
+				actors_root.add_child(corpse)
+				_style_actor(corpse, "enemy")
+				if _play_actor_animation(corpse, "Death"):
+					_enemy_death_animations += 1
+				_death_effects.append({"node": corpse, "until": Engine.get_frames_drawn() + 95})
+	for death_idx in range(_death_effects.size() - 1, -1, -1):
+		var death_effect: Dictionary = _death_effects[death_idx]
+		if Engine.get_frames_drawn() >= int(death_effect["until"]):
+			var dead_node: Node3D = death_effect["node"]
+			if is_instance_valid(dead_node):
+				dead_node.queue_free()
+			_death_effects.remove_at(death_idx)
 	_attack_vfx_timer = maxf(0.0, _attack_vfx_timer - delta)
 	if _attack_vfx_timer > 0.0:
 		_attack_vfx.position = Vector3(state.player_pos.x, 0.12, state.player_pos.y)
@@ -665,6 +1058,18 @@ func _process(delta: float) -> void:
 	else:
 		_attack_vfx.visible = false
 	_hit_flash_timer = maxf(0.0, _hit_flash_timer - delta)
+	var anim_time := Time.get_ticks_msec() / 1000.0
+	for ember in ember_meshes:
+		var base_pos: Vector3 = ember.get_meta("base_pos")
+		var phase_value: float = ember.get_meta("phase")
+		ember.position = base_pos + Vector3(sin(anim_time * 0.9 + phase_value) * 0.28, sin(anim_time * 1.7 + phase_value) * 0.34, cos(anim_time * 0.7 + phase_value) * 0.20)
+	if workshop_actor != null:
+		workshop_actor.position.y = 0.04 * sin(anim_time * 2.1)
+	if gate_actor != null:
+		gate_actor.position.y = 0.03 * sin(anim_time * 1.7 + 1.0)
+	for crystal_key in node_actors.keys():
+		var crystal_node: Node3D = node_actors[crystal_key]
+		crystal_node.position.y = 0.08 + 0.06 * sin(anim_time * 2.6 + float(str(crystal_key).length()))
 	_sync_actors()
 	_update_ui()
 	if state.phase == state.Phase.END and not _journey_emitted:
@@ -725,6 +1130,23 @@ func rendering_snapshot() -> Dictionary:
 	if sample_count > 0:
 		p95_s = float(sample_sorted[mini(sample_count - 1, maxi(0, int(ceil(float(sample_count) * 0.95)) - 1))])
 		max_s = float(sample_sorted[sample_count - 1])
+	var lat_sorted := _input_latency_samples.duplicate()
+	lat_sorted.sort()
+	var lat_count := lat_sorted.size()
+	var lat_mean := 0.0
+	var lat_p95 := 0.0
+	var lat_max := 0.0
+	if lat_count > 0:
+		for value in lat_sorted:
+			lat_mean += value
+		lat_mean /= float(lat_count)
+		lat_p95 = float(lat_sorted[mini(lat_count - 1, maxi(0, int(ceil(float(lat_count) * 0.95)) - 1))])
+		lat_max = float(lat_sorted[lat_count - 1])
+	var sync_total := _audio_sync_groups.size()
+	var sync_resolved := 0
+	for key in _audio_sync_groups:
+		if bool(_audio_sync_groups[key].get("resolved", false)):
+			sync_resolved += 1
 	return {
 		"display_driver": DisplayServer.get_name(),
 		"renderer": RenderingServer.get_current_rendering_method(),
@@ -744,8 +1166,19 @@ func rendering_snapshot() -> Dictionary:
 		"fps_from_mean_delta": roundi(int((1.0 / mean_s if mean_s > 0.0 else 0.0) * 1000.0)) / 1000.0,
 		"captures": _capture_count,
 		"sfx_plays": _sfx_plays,
+		"audio_cue_events": _audio_cue_events,
+		"audio_sync_groups": sync_total,
+		"audio_sync_resolved": sync_resolved,
+		"audio_sync_max_frame_skew": _audio_sync_skew_max,
+		"audio_music_played": music_player != null and music_player.playing,
+		"music_play_events": _music_play_events,
 		"animation_plays": _animation_plays,
 		"enemy_attack_animations": _enemy_attack_animations,
+		"enemy_death_animations": _enemy_death_animations,
+		"input_latency_samples": lat_count,
+		"input_latency_ms_mean": roundi(int(lat_mean * 1000.0)) / 1000.0,
+		"input_latency_ms_p95": roundi(int(lat_p95 * 1000.0)) / 1000.0,
+		"input_latency_ms_max": roundi(int(lat_max * 1000.0)) / 1000.0,
 		"audio_driver": AudioServer.get_driver_name(),
 		"phase": state.phase_name(),
 		"claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER",
@@ -796,8 +1229,8 @@ func _update_ui() -> void:
 			banner_label.text = "FALLEN IN THE FORGE\nPress [R] to retry the current encounter"
 			helper_label.text = "Repair progress, collected resources and boons are preserved"
 		state.Phase.END:
-			banner_label.text = "EXPEDITION COMPLETE\nForge wind freed • Extraction secured • [Q] Quit"
-			helper_label.text = "Full core loop verified: workshop → explore → gather → repair → combat → boss → extract"
+			banner_label.text = "EXPEDITION COMPLETE\nForge wind freed • Kills %d • Boons %d • [ENTER] New Expedition • [Q] Quit" % [state.kills, state.upgrades.size()]
+			helper_label.text = "[ENTER] New Expedition • [F2] Switch Art • Next destination: The Glass Foundry • %s" % ArtDirection.profile_info(art_profile)["display_name"]
 		_:
 			banner_label.text = ""
 			helper_label.text = ""
@@ -806,3 +1239,19 @@ func _update_ui() -> void:
 		helper_label.text = "Art profile: %s • Audio: %s • Volume: %d%%" % [
 			art_profile, "muted" if _muted else "on", 0 if _muted else _volume_step * 10
 		]
+	hp_bar.value = state.player_hp
+	hp_bar.max_value = state.player_max_hp
+	hp_bar.modulate = ArtDirection.profile_info(art_profile)["accent"]
+	var boss_visible := false
+	for enemy in state.enemies:
+		var e: Dictionary = enemy
+		if bool(e.get("boss", false)):
+			boss_bar.max_value = float(e.get("max_hp", 1.0))
+			boss_bar.value = float(e.get("hp", 0.0))
+			boss_bar.visible = true
+			boss_visible = true
+	if not boss_visible:
+		boss_bar.visible = false
+	overlay_panel.visible = _paused or state.phase == state.Phase.TITLE or state.phase == state.Phase.DEAD or state.phase == state.Phase.UPGRADE
+	for i in range(zone_pips.size()):
+		zone_pips[i].color = ArtDirection.profile_info(art_profile)["accent"] if i <= state.stage else Color(0.14, 0.18, 0.21, 0.85)

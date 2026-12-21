@@ -90,6 +90,43 @@ def tone(name: str) -> tuple[list[float], float]:
             value = sum(math.sin(2 * math.pi * f * t + idx * 0.2) for idx, f in enumerate(chord)) / len(chord)
             samples.append(envelope(t, duration, 0.02, 0.55) * 0.5 * value)
         return samples, duration
+    if name == "pickup":
+        duration = 0.24
+        samples = []
+        for i in range(int(RATE * duration)):
+            t = i / RATE
+            f = 660.0 + 440.0 * (t / duration)
+            samples.append(envelope(t, duration, 0.004, 0.15) * 0.30 * math.sin(2 * math.pi * f * t))
+        return samples, duration
+    if name == "gate_open":
+        duration = 0.72
+        n = Noise(505)
+        samples = []
+        for i in range(int(RATE * duration)):
+            t = i / RATE
+            f = 180.0 - 80.0 * (t / duration)
+            saw = 2.0 * ((t * f) % 1.0) - 1.0
+            samples.append(envelope(t, duration, 0.006, 0.30) * (0.20 * saw + 0.10 * n.next()))
+        return samples, duration
+    if name == "boss_horn":
+        duration = 1.25
+        samples = []
+        for i in range(int(RATE * duration)):
+            t = i / RATE
+            base = 98.0 if t < duration * 0.62 else 110.0
+            v = 0.34 * math.sin(2 * math.pi * base * t) + 0.18 * math.sin(2 * math.pi * base * 2.01 * t)
+            samples.append(envelope(t, duration, 0.03, 0.45) * v)
+        return samples, duration
+    if name == "combat_drone":
+        duration = 3.2
+        n = Noise(606)
+        samples = []
+        for i in range(int(RATE * duration)):
+            t = i / RATE
+            pulse = 0.58 + 0.28 * math.sin(2 * math.pi * 1.25 * t)
+            v = 0.16 * math.sin(2 * math.pi * 82.4 * t) + 0.08 * math.sin(2 * math.pi * 123.5 * t)
+            samples.append(envelope(t, duration, 0.10, 0.18) * pulse * (v + 0.025 * n.next()))
+        return samples, duration
     if name == "forge_wind":
         duration = 4.0
         n = Noise(404)
@@ -115,7 +152,7 @@ def main() -> int:
     args = parser.parse_args()
     out = Path(args.out)
     rows = []
-    for name in ["attack", "hit", "hurt", "upgrade", "victory", "forge_wind"]:
+    for name in ["attack", "hit", "hurt", "upgrade", "victory", "forge_wind", "pickup", "gate_open", "boss_horn", "combat_drone"]:
         samples, duration = tone(name)
         path = out / f"{name}.wav"
         write_wave(path, samples)

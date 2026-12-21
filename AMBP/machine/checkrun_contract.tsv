@@ -28,3 +28,8 @@ cnpgp-r6-dual-art-render	Main + build_art_direction	PASS_LOCAL_REAL_RENDER	HOLD 
 cnpgp-r6-qa-semantic-chain	Main + cnpgp_domain_guard	PASS_LOCAL_EXECUTION_FIRST	HOLD if PASS vs NOT_RUN or reviewer stale
 cnpgp-r6-per-wp-aes	Main + AES 0.9 E2E	PASS_LOCAL_CONTROL_RECEIPTS	HOLD if ticket/grant/ALLOW/DENY/result missing
 cnpgp-r6-sbb-runtime	Main + full_landing_runtime	PASS_LOCAL_SBB_RUNTIME	HOLD if decision missing/invalid
+cnpgp-r7-pdqs-85-75-80	Main + cnpgp_domain_guard	PASS_LOCAL_R7_BLUEPRINT_THRESHOLDS	FAIL_CLOSED on lower threshold/reviewer stale
+cnpgp-r7-real-qa-commands	Main + qa_execution_runner	PASS_LOCAL_R7_REAL_COMMAND_CHAIN	FAIL_CLOSED on missing command/raw/argv mismatch
+cnpgp-r7-wasapi-audio-latency	Main + render_capture	PASS_LOCAL_R7_AUDIO_LATENCY	FAIL_CLOSED on Dummy/skew/latency missing
+cnpgp-r7-item-lifecycle	Main + build_r7_evidence	PASS_LOCAL_R7_ITEM_EVIDENCE	FAIL_CLOSED on generic/missing receipt
+cnpgp-r7-current-truth	Main + full_landing verifier	PASS_LOCAL_R7_EXACT_TRACE	FAIL_CLOSED on OIRP/acceptance drift

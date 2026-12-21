@@ -1,0 +1,38 @@
+{
+  "check": {
+    "detail": "068 音訊、VFX及攝影機協調: WASAPI cues=55 sync=2/2 music_events=3",
+    "item": "音訊、VFX及攝影機協調",
+    "name": "item-specific:D14:068",
+    "passed": true,
+    "specific_refs": [
+      "evidence/repair-r7-2026-12-22/audio-cue-sync.json",
+      "evidence/render-capture/painted-frontier/report.json",
+      "games/windforge-expedition/assets/audio/combat_drone.wav"
+    ]
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D14",
+  "errors": [],
+  "evidence_refs": [
+    "evidence/windforge/gameplay-cases-results.json",
+    "evidence/render-capture/painted-frontier/report.json",
+    "evidence/render-capture/inked-myth/report.json",
+    "evidence/windforge/gut.log",
+    "evidence/repair-r7-2026-12-22/audio-cue-sync.json",
+    "games/windforge-expedition/assets/audio/combat_drone.wav"
+  ],
+  "evidence_sha256": {
+    "evidence/render-capture/inked-myth/report.json": "b811d93073c697f2940ee3b92c7e1c8b3ff183fc6d0cca3e496e08d2aa5d2242",
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
+    "evidence/repair-r7-2026-12-22/audio-cue-sync.json": "6806197dd776a506a69c7c5692d3d6cc45283dbf578cc3367f175e1d4c17f39f",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
+    "games/windforge-expedition/assets/audio/combat_drone.wav": "d05b93892161357bf66c14651ef201879bc22ec88f7e5cd4c4536781836133f6"
+  },
+  "item": "音訊、VFX及攝影機協調",
+  "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
+  "lifecycle_id": "068",
+  "revision": "2026.12.22-r7",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

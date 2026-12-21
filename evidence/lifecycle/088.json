@@ -1,0 +1,36 @@
+{
+  "check": {
+    "detail": "088 安裝、啟動及散布包裝: local delivery verified; clean/repro build; no Steam AppID/submission claim; supply-chain artifacts present",
+    "item": "安裝、啟動及散布包裝",
+    "name": "item-specific:D18:088",
+    "passed": true,
+    "specific_refs": [
+      "evidence/delivery-fullstack/report.json",
+      "evidence/store-kit/store-metadata.json",
+      "evidence/supply-chain/cyclonedx-cnpgp.cdx.json"
+    ]
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D18",
+  "errors": [],
+  "evidence_refs": [
+    "evidence/delivery-fullstack/report.json",
+    "evidence/delivery-fullstack/install-receipt.json",
+    "evidence/delivery-fullstack/local-private-inventory.json",
+    "evidence/store-kit/store-metadata.json",
+    "evidence/supply-chain/cyclonedx-cnpgp.cdx.json"
+  ],
+  "evidence_sha256": {
+    "evidence/delivery-fullstack/install-receipt.json": "8a431555ea8585a3a58b277f230221662e82e972464a888c7854861a6159564e",
+    "evidence/delivery-fullstack/local-private-inventory.json": "e74182c26d6bccc1c60f5a339c7317b5327dd4c4975bf6d21a3ae2d3e26f8dbb",
+    "evidence/delivery-fullstack/report.json": "512dd12488335f9761d93bfab69277c6ea024f84172388bc46fbe9a22698d73d",
+    "evidence/store-kit/store-metadata.json": "60ac16fd2a19d7ad17d28e17381ecdf693c97052e2a0e11fc210877a8e8ff367",
+    "evidence/supply-chain/cyclonedx-cnpgp.cdx.json": "3b1a559746d7fe8f771e6a95cd10d3cbb24649ff5ccf8c7318026d4ee5457f12"
+  },
+  "item": "安裝、啟動及散布包裝",
+  "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
+  "lifecycle_id": "088",
+  "revision": "2026.12.22-r7",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

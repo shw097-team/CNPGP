@@ -307,9 +307,33 @@
     {
       "expected": "commit/push/readback; tags and historical archive unchanged",
       "id": "CNPGP-R6-AC-13"
+    },
+    {
+      "expected": "rubric thresholds exactly 85/75/80; two bound reviewers conservative >=85/75/80",
+      "id": "CNPGP-R7-AC-01"
+    },
+    {
+      "expected": "60 criteria + 15 gates each have command/argv/cwd/exit/raw SHA and validate",
+      "id": "CNPGP-R7-AC-02"
+    },
+    {
+      "expected": "real WASAPI driver, audio sync skew<=1, >=20 latency samples, target hardware declared",
+      "id": "CNPGP-R7-AC-03"
+    },
+    {
+      "expected": "100 lifecycle rows each point to evidence/lifecycle/<id>.json with per-item checks",
+      "id": "CNPGP-R7-AC-04"
+    },
+    {
+      "expected": "R01-R63 coverage; acceptance evidence exists; OIRP unresolved=[]; thresholds aligned",
+      "id": "CNPGP-R7-AC-05"
+    },
+    {
+      "expected": "Compiler bundle, tests, renders, verifiers, manifest, push/readback, tags/archives unchanged",
+      "id": "CNPGP-R7-AC-06"
     }
   ],
-  "acceptance_ref": "AMBP/r6/acceptance-cases.tsv",
+  "acceptance_ref": "AMBP/r7/acceptance-cases.tsv",
   "attachments": [
     {
       "bytes": 77013,
@@ -364,9 +388,15 @@
       "id": "SRC-OWNER-AMBP-R6",
       "name": "OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
       "sha256": "01f80ccb60586a362304d18e501fdc752e64a1c5cd1a0e2dfc2a4e0c17c426b0"
+    },
+    {
+      "bytes": 2317,
+      "id": "SRC-OWNER-AMBP-R7",
+      "name": "OWNER-AUTHORIZATION-2026-12-22-AMBP-R7.md",
+      "sha256": "20de2379aa697d52220c7e4e38ddcb1650596d832c62c4f6dd6a40576059aa94"
     }
   ],
-  "base_ref": "AMBP/archive/bundle-2026.12.21-r5#5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018",
+  "base_ref": "AMBP/archive/bundle-2026.12.21-r6#e14fa2458109a3f455c4ded828c20ac41652cbfe77f382b7c4dac39ba91ef29a",
   "components": [
     {
       "name": "cnpgp.preflight",
@@ -471,6 +501,18 @@
     {
       "name": "Per-WP AES 0.9 E2E driver",
       "role": "9 個 M1 單任務 mission 的真實 ticket/grant/ALLOW/DENY/result"
+    },
+    {
+      "name": "R7 QA execution runner",
+      "role": "60 criteria + 15 gates real artifact checks executed by subprocess"
+    },
+    {
+      "name": "R7 lifecycle evidence builder",
+      "role": "100 item-specific receipts with hashes"
+    },
+    {
+      "name": "R7 WASAPI audio/latency runtime",
+      "role": "real audio driver, audio cue sync, input latency, decor/art enhancements"
     }
   ],
   "contracts": [
@@ -605,6 +647,26 @@
     {
       "name": "local_store_kit_boundary",
       "rule": "真實 rendered screenshots/local copy/trailer 可作 store readiness；不得虛構 AppID、提交或宣稱平台審核。"
+    },
+    {
+      "name": "pdqs_blueprint_threshold_enforcement",
+      "rule": "overall>=85/domain>=75/critical>=80；validator 拒自訂降門檻；reviewer 必綁 exact subject/build。"
+    },
+    {
+      "name": "qa_real_command_evidence",
+      "rule": "每條 criterion/gate 有 command/argv/cwd/exit/raw stdout sha；builder 不硬寫 PASS；validator 驗 raw argv/exit。"
+    },
+    {
+      "name": "lifecycle_item_evidence",
+      "rule": "100 lifecycle 每列指向 evidence/lifecycle/<id>.json，item-specific check + refs hashes。"
+    },
+    {
+      "name": "wasapi_audio_sync_input_latency",
+      "rule": "WASAPI audio driver、audio/animation cue sync skew<=1、input latency samples mean/p95、local target hardware budget。"
+    },
+    {
+      "name": "r7_immutable_history",
+      "rule": "r4/r5/r6 archive、v0.1.0/v0.2.0 tags/Release/assets 不改寫。"
     }
   ],
   "dag": [
@@ -883,6 +945,66 @@
       "expected": "Commit, safe push, remote readback, tags immutable",
       "task_id": "T-R6-10",
       "write_scope": ".git,evidence/full-landing-2026-12-21/remote-readback.json"
+    },
+    {
+      "depends_on": "T-R6-10",
+      "expected": "Freeze r6 archive and establish r7 audit-gap goal/plan/tasks",
+      "task_id": "T-R7-00",
+      "write_scope": "research/repair-r7-2026-12-22,AMBP/OWNER-AUTHORIZATION-2026-12-22-AMBP-R7.md"
+    },
+    {
+      "depends_on": "T-R7-00",
+      "expected": "Upgrade art/audio/UX and measure WASAPI audio sync + input latency",
+      "task_id": "T-R7-01",
+      "write_scope": "games/windforge-expedition,generators/windforge,scripts/run_rendered_journey.py"
+    },
+    {
+      "depends_on": "T-R7-01",
+      "expected": "Real QA execution commands 60+15, 85/75/80 enforcement, reviewer binding",
+      "task_id": "T-R7-02",
+      "write_scope": "scripts/qa_execution_runner.py,scripts/build_full_landing_qa.py,src/cnpgp/full_landing.py"
+    },
+    {
+      "depends_on": "T-R7-01",
+      "expected": "Lifecycle item-specific receipts, audio-sync/target hardware/build-load evidence",
+      "task_id": "T-R7-03",
+      "write_scope": "scripts/build_r7_evidence.py,evidence/lifecycle,verification/TARGET-HARDWARE.json"
+    },
+    {
+      "depends_on": "T-R7-02,T-R7-03",
+      "expected": "Full regression, fresh reviewers, negative tests, readback evidence",
+      "task_id": "T-R7-04",
+      "write_scope": "evidence/full-landing-2026-12-21/verification.json,evidence/repair-r7-2026-12-22"
+    },
+    {
+      "depends_on": "T-R7-04",
+      "expected": "Update r7 sources and compile true Compiler 0.4.0 bundle; current truth exact",
+      "task_id": "T-R7-05",
+      "write_scope": "AMBP/sources.json,AMBP/r7,AMBP/bundle,AMBP/current,AMBP/OIRP-*"
+    },
+    {
+      "depends_on": "T-R7-05",
+      "expected": "Harden verifiers and tests against threshold downgrade/reviewer None/missing command",
+      "task_id": "T-R7-06",
+      "write_scope": "scripts/verify_full_landing.py,scripts/cnpgp_domain_guard.py,tests"
+    },
+    {
+      "depends_on": "T-R7-06",
+      "expected": "Archive integrity, drift audit, full verifier acceptance",
+      "task_id": "T-R7-07",
+      "write_scope": "AMBP/archive/r6-metadata-2026.12.21,AMBP/r7,evidence/repair-r7-2026-12-22"
+    },
+    {
+      "depends_on": "T-R7-07",
+      "expected": "Rebuild dist/plugin/manifest/docs and release verification",
+      "task_id": "T-R7-08",
+      "write_scope": "dist,plugin-dist,DELIVERY-MANIFEST.json,docs,verification"
+    },
+    {
+      "depends_on": "T-R7-08",
+      "expected": "Commit, safe push, remote readback, clean worktree",
+      "task_id": "T-R7-09",
+      "write_scope": "evidence/repair-r7-2026-12-22/remote-readback.json,.git"
     }
   ],
   "domain_terms": [
@@ -1044,6 +1166,16 @@
       "host": "GitHub shw097-team/CNPGP",
       "role": "AMBP r6 full-landing push/readback; no new tag/release",
       "state": "OWNER_AUTHORIZED_PUSH__NO_TAG_OR_RELEASE"
+    },
+    {
+      "host": "Windows hidden/offscreen Godot 4.8 ANGLE + WASAPI",
+      "role": "real rendered/audio/input-latency capture for r7",
+      "state": "VERIFIED_LOCAL_RENDER_AUDIO_LATENCY"
+    },
+    {
+      "host": "GitHub shw097-team/CNPGP",
+      "role": "r7 audit remediation push/readback; no new tag/release",
+      "state": "OWNER_AUTHORIZED_PUSH__NO_TAG_OR_RELEASE"
     }
   ],
   "mission_id": "CNPGP-E2E-DOGFOOD",
@@ -1054,8 +1186,6 @@
     "把特定遊戲角色、規則、關卡或世界觀寫入 game-neutral core",
     "擷取商業遊戲角色、圖像、音樂或關卡",
     "未經 Owner 公開發布或宣稱 formal qualification",
-    "不在本輪安裝 Godot、Blender、FFmpeg、GUT、Godot Agent Kit 或任何外部套件；工具只能維持 Named/Selected 並帶 null lock 或 NOT_INSTALLED。",
-    "不在本輪製作或宣稱完成 Windforge Expedition 遊戲、3D 資產、GPU/音訊/目標硬體或 PDQS 正式品質驗收。",
     "不把 AMBP r4 升格偷渡為 CNPGP 0.2.0 或新 GitHub Release/tag；v0.1.0 tag 與 release assets 保持 immutable。",
     "PDQS 是 CNPGP 內部候選品質協議，不是 Valve 官方規格、不證明人類偏好、玩家喜好或購買意願，也不執行問卷/訪談。",
     "不建立新的 OIRP/AIKD/SBB/CEE/RCA/CI runtime；P8 未落地前只記 advisory/shadow 契約投影，正式啟用須 AES 原權面。",
@@ -1064,7 +1194,9 @@
     "不把 r4 historical baseline 的 PENDING_IMPLEMENTATION/NOT_RUN 直接回寫成 PASS；改由 current overlay 標示現況。",
     "不以 R5 acceptance structural PASS 代表全部目標遊戲功能已實作；目標實作仍需後續 WP 與 granted execution。",
     "不以 r6 local full landing 冒充新產品 tag/release、Steam AppID/提交、host attestation、J5、formal qualification、人類偏好或 OSS license 選擇。",
-    "不修改 v0.1.0/v0.2.0 tag/Release/assets、r4/r5 archive 或保護 CI/ruleset。"
+    "不修改 v0.1.0/v0.2.0 tag/Release/assets、r4/r5 archive 或保護 CI/ruleset。",
+    "不以 r7 local 85/75/80 evidence 冒充 formal qualification、host attestation、J5、Steam/store 提交、人類偏好或 OSS license 選擇。",
+    "不再以任何低於 85/75/80 的自訂 rubric threshold 作為 PDQS PASS；降門檻即 fail-closed。"
   ],
   "requirements": [
     {
@@ -1233,11 +1365,11 @@
     },
     {
       "id": "CNPGP-R42",
-      "text": "Current stack binding：AMBP r5 現行 construction stack 綁 AES 0.9.0/AMBP 2026.12.21-r10、CKRS 0.6.0 tree 6ec12a4d...、PA Blueprint Compiler 0.4.0、FDE Stack 0.2.0；doctor/version/tree/tree-pin 必須可重放且 ok；舊 AES 0.6.0/r7 與 0.7.0/r8 readback 只作歷史，不得冒充 current."
+      "text": "Current stack binding：AMBP r7 現行 construction stack 綁 AES 0.9.0/AMBP 2026.12.21-r10、CKRS 0.6.0 tree 6ec12a4d...、PA Blueprint Compiler 0.4.0、FDE Stack 0.2.0；doctor/version/tree-pin 可重放且 ok；舊版本只保留歷史 provenance。"
     },
     {
       "id": "CNPGP-R43",
-      "text": "Handoff/remote/immutability：所有 current 入口指向 r5；舊 r4 closeout/handoff 標 histórico/superseded；保持 v0.1.0/v0.2.0 tags/Release/assets 與 r4 archive 不變；推送後保存 remote main readback 與 tag check；Protected CI 未經 Owner 新授權只可明列 NOT_ADOPTED，不改 ruleset/required checks。"
+      "text": "Handoff/remote/immutability：所有 current 入口指向 r7；r4/r5/r6 closeout/handoff 標 historical/superseded；保持 v0.1.0/v0.2.0 tags/Release/assets 與 r4/r5/r6 archive 不變；推送後保存 remote main readback 與 tag check；Protected CI 依 Owner 範圍不改。"
     },
     {
       "id": "CNPGP-R44",
@@ -1257,7 +1389,7 @@
     },
     {
       "id": "CNPGP-R48",
-      "text": "Execution-first QA semantics：PDQS 60 criteria 與 HG15 每條綁 current execution record（command/exit/raw_ref/subject/build digest）與兩個 fresh local review arms；PASS 不得對 NOT_RUN、N/A 僅限 preregistered authority、缺證 fail-closed。"
+      "text": "Execution-first QA semantics：PDQS 60 criteria 與 HG15 每條綁 current execution record（真實 command/argv/cwd/exit/raw stdout hash/raw_ref/subject/build digest）與兩個 fresh local review arms；PASS 不得對 NOT_RUN、N/A 僅限 preregistered authority、缺證 fail-closed。"
     },
     {
       "id": "CNPGP-R49",
@@ -1273,7 +1405,7 @@
     },
     {
       "id": "CNPGP-R52",
-      "text": "Single Current Truth completion：AMBP r6 current overlay 對 100 lifecycle、33 upgrade cases、60 PDQS、15 HG 逐列 exact-set、具 evidence/hash/claim ceiling；歷史 r4/r5 immutable；本輪不再留 target HOLD/PLANNED/candidate runtime 缺口（外部平台提交除外並明列）。"
+      "text": "Single Current Truth completion：AMBP r7 current overlay 對 100 lifecycle（item-specific evidence）、33 upgrade cases、60 PDQS、15 HG 逐列 exact-set、具 evidence/hash/claim ceiling；歷史 r4/r5/r6 immutable；本輪不留 target HOLD/PLANNED/candidate runtime 或降級門檻缺口。"
     },
     {
       "id": "CNPGP-R53",
@@ -1293,11 +1425,35 @@
     },
     {
       "id": "CNPGP-R57",
-      "text": "Remote handoff／immutability：r6 current 文件/單一入口/readback 與 AMBP/HANDOFF-AMBP-R6 一致；v0.1.0/v0.2.0 tags/Release/assets 與 r4/r5 archive bytes 不改寫；commit/push main/readback。"
+      "text": "Remote handoff／immutability：r7 current 文件/單一入口/readback 與 AMBP/HANDOFF-AMBP-R7 一致；v0.1.0/v0.2.0 tags/Release/assets 與 r4/r5/r6 archive bytes 不改寫；commit/push main/readback。"
+    },
+    {
+      "id": "CNPGP-R58",
+      "text": "PDQS 門檻不得降級：維持原藍圖 85/75/80（overall>=85、每適用域>=75、Q02/Q03/Q04/Q06>=80）；validator 必須拒絕 any lower threshold；兩份 fresh review arms 各自綁定 exact subject/build digest，保守最小值仍達標。"
+    },
+    {
+      "id": "CNPGP-R59",
+      "text": "Execution-first QA 真正命令證據：PDQS 60 criteria 與 HG15 每條都必須有實際 command/argv/cwd/exit 與 stdout/stderr raw 檔 SHA-256；builder 不得硬寫 PASS/exit 0；validator 拒缺 command/raw/tamper/argv 不符。"
+    },
+    {
+      "id": "CNPGP-R60",
+      "text": "R30 真實音訊/硬體/延遲：rendered journey 使用 WASAPI 音訊；記錄 audio cue、audio/animation sync frame skew<=1、input latency mean/p95、draw calls/frame time；以宣告的本地目標硬體（Windows x86_64, GTX1080, 1280x720）與 target-hardware/performance budget 收據驗證；不得以 Dummy/headless 冒充。"
+    },
+    {
+      "id": "CNPGP-R61",
+      "text": "Lifecycle item-specific evidence：100 個 lifecycle 每列必須指向 `evidence/lifecycle/<id>.json`；每份 receipt 包含 item 專屬 check、證據 refs 與 SHA-256；不得以 15 個通用檔重複填滿。"
+    },
+    {
+      "id": "CNPGP-R62",
+      "text": "Traceability/current truth 修復：OIRP-COVERAGE unresolved_cr=[]（CR-01..31 標歷史 provenance）、acceptance evidence refs 全部存在、requirement-coverage 覆蓋 R01-R63 無缺列、machine_summary 與 rubric thresholds 都為 85/75/80、sources non_goals 無已失效舊禁令。"
+    },
+    {
+      "id": "CNPGP-R63",
+      "text": "r7 全量回歸/交付/不可變：真 Compiler 0.4.0 bundle、pytest/GUT/Node/render/window audit/domain guard/full-landing guard/secret scan/release verifier 全綠；commit/push/remote readback；v0.1.0/v0.2.0 tags 與 r4/r5/r6 archive immutable。"
     }
   ],
-  "revision": "2026.12.21-r6",
-  "scope_ref": "scope:cnpgp-full-landing-construction-baseline-r6",
+  "revision": "2026.12.22-r7",
+  "scope_ref": "scope:cnpgp-r7-audit-gap-full-remediation",
   "target_ref": "refs/heads/main",
   "turns": [
     {
@@ -1603,6 +1759,24 @@
         "r5 current target HOLD/PLANNED/candidate runtime gaps for this local scope"
       ],
       "text": "本輪 r6 以真實執行證據消除本 local scope 的候選/PLANNED/runtime 缺口；外部平台提交、host/J5/formal 與 OSS 授權仍只能依其權限誠實標示，不冒充完成。"
+    },
+    {
+      "id": "OWNER-R7-AUDIT-REMEDIATION",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-22-AMBP-R7.md"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "用戶授權 AES 全棧 LOOP，解決前回合確認檢查與 RCA 提出的全部主要未完成／被降級缺口，把藍圖、AMBP 與鑑定報告全部需求與設計原意完整全量落地。"
+    },
+    {
+      "id": "R7-MAIN-WRITER",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-22-AMBP-R7.md"
+      ],
+      "role": "delegation",
+      "speaker": "Main",
+      "text": "Main 唯一 canonical writer；子代理只讀研究與 fresh review；r6 archive 與 v0.1.0/v0.2.0 tags immutable。"
     }
   ]
 }

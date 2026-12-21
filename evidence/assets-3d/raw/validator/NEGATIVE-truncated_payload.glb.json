@@ -2,7 +2,7 @@
   "ok": false,
   "validatorVersion": "2.0.0-dev.3.10",
   "input": "truncated_payload.glb",
-  "inputBytes": 14112,
+  "inputBytes": 67372,
   "issues": {
     "numErrors": 1,
     "numWarnings": 1,
@@ -31,7 +31,7 @@
         "code": "GLB_UNEXPECTED_END_OF_CHUNK_DATA",
         "message": "Unexpected end of chunk data.",
         "severity": 0,
-        "offset": 14112
+        "offset": 67372
       }
     ],
     "truncated": false

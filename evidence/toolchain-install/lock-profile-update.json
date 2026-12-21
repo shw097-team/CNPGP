@@ -1,11 +1,11 @@
 {
   "active_profile": "profiles/production/godot-hybrid-3d-active.json",
-  "active_profile_sha256": "7a29a7a34ae728314fb35abd548e78c5bb7e625177093f1c630319a32882e26b",
+  "active_profile_sha256": "44f4890c842d8dce05007d8ff41e32e7e3c0847d2b29c7735f0d5f2da19ed507",
   "adjudication_sha256": "e4698aa4ccea9590aa9e01182cae340e3e9895eb9498474740e1d820ae28c293",
   "formalAdmission": false,
   "host_authenticity_verified": false,
   "kind": "CNPGP_TOOLCHAIN_LOCK_PROFILE_UPDATE",
-  "lock_sha256": "2674b97a1a8e788392b8737a4bc45a1f1d1e0251fd3566efe9ba404aa1bfacd4",
+  "lock_sha256": "b494dcacca7d606f8cf6b86426c456190f6ff8ffe90c04f20381cb2019fd12cc",
   "providers_added": [
     "godot-editor",
     "godot-export-templates",

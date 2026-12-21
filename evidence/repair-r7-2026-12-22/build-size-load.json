@@ -1,0 +1,28 @@
+{
+  "artifacts": [
+    {
+      "bytes": 37499927,
+      "path": "dist/cnpgp-0.2.0-full.zip",
+      "sha256": "8ae15debba99ae0b20c13b81c65949b7e6a2bf5181adcb2f311dc45fa39e8055"
+    },
+    {
+      "bytes": 1405378,
+      "path": "dist/cnpgp-0.2.0-plugin.zip",
+      "sha256": "1d9cd93ad09aba1ad7e39eeb0db740d3c90ebcc1b8fb7f4adb835b4cb219cec2"
+    },
+    {
+      "bytes": 56709,
+      "path": "dist/wheel/cnpgp-0.2.0-py3-none-any.whl",
+      "sha256": "806c44d3e3bd55941bdba6b3be0e6e772fefbb0dcd63ddec00187b9dceb3823c"
+    }
+  ],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "errors": [],
+  "game_project_bytes": 2488556,
+  "kind": "CNPGP_BUILD_SIZE_AND_LOAD_TIME",
+  "load_probe_ms_to_ready": 3022.014,
+  "ok": true,
+  "schema_version": 1,
+  "status": "BUILD_SIZE_LOAD_VERIFIED_LOCAL",
+  "target_hardware_ref": "verification/TARGET-HARDWARE.json"
+}

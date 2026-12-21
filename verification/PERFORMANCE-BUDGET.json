@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_LOCAL_RENDER_PERFORMANCE_BUDGET",
-  "profile_id": "local-720p-hidden-angle-v1",
+  "profile_id": "local-720p-hidden-angle-r7",
   "status": "CALIBRATED_LOCAL_NOT_HARDWARE_SLA",
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_PERFORMANCE_BUDGET",
   "target_hardware": "Windows x86_64, hidden/offscreen ANGLE OpenGL3, NVIDIA GeForce GTX 1080 (D3D11)",
@@ -16,8 +16,15 @@
     "max_primitives": 20000,
     "min_captured_frames": 20,
     "min_sfx_plays": 1,
-    "min_animation_plays": 1
+    "min_animation_plays": 1,
+    "min_audio_cues": 20,
+    "min_audio_sync_groups": 2,
+    "max_audio_sync_frame_skew": 1,
+    "require_audio_driver": "WASAPI",
+    "min_input_latency_samples": 20,
+    "max_input_latency_ms_mean": 20.0,
+    "max_input_latency_ms_p95": 60.0
   },
-  "scope_note": "Calibrated local background-only 720p prototype capture budget on the declared local GPU; this is not a 1080p60 target-hardware certification or store performance claim.",
-  "owner_authority_ref": "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+  "scope_note": "Declared local prototype target hardware: Windows x86_64, NVIDIA GTX 1080, 1280x720, hidden/offscreen ANGLE OpenGL3, WASAPI audio. This is a local target-baseline verification, not a 1080p60 store certification or formal qualification.",
+  "owner_authority_ref": "AMBP/OWNER-AUTHORIZATION-2026-12-22-AMBP-R7.md"
 }

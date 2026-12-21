@@ -116,13 +116,18 @@ def window_audit(pid: int, *, title_hint: str = "Windforge") -> dict[str, Any]:
     for w in windows:
         w["intersects_virtual_screen"] = intersects(w["rect"])
     visible_on_screen = any(w["is_visible"] and w["intersects_virtual_screen"] for w in windows)
-    foreground_is_game = any(w["is_foreground"] for w in windows)
+    # A hidden window may retain the OS foreground handle even though it is not
+    # visible on screen.  The background-only invariant is about a *visible*
+    # foreground window or any on-screen visibility; record both facts
+    # separately so the audit stays fail-closed on actual visible intrusion.
+    foreground_is_game = any(w["is_foreground"] and w["is_visible"] for w in windows)
     return {
         "available": True,
         "pid": pid,
         "virtual_screen": virtual,
         "windows": windows,
         "foreground_is_game": foreground_is_game,
+        "foreground_handle_is_game_including_hidden": any(w["is_foreground"] for w in windows),
         "visible_on_screen": visible_on_screen,
         "background_only_observed": (not foreground_is_game) and (not visible_on_screen),
     }

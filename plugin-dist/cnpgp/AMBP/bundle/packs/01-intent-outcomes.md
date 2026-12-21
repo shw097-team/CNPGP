@@ -31,6 +31,8 @@
 - `OWNER-FULL-LANDING-PREAUTH` [explicit] 授權使用指定本地 GitHub 憑證把執行過程、證據、產物和交付推送到執行目標 repo，供外部 AI 與工程團隊後續開發。
 - `R6-DELEGATION-MAIN-WRITER` [delegation] Main 唯一 canonical/merge writer；子代理只讀研究/review；所有實質工作包先取得 AES 0.9.0 ticket/grant 並於 effect 前 verify-grant，不新增第二 scheduler/task store/writer。
 - `R6-STRICT-NO-LEFTOVER` [conflict] 本輪 r6 以真實執行證據消除本 local scope 的候選/PLANNED/runtime 缺口；外部平台提交、host/J5/formal 與 OSS 授權仍只能依其權限誠實標示，不冒充完成。
+- `OWNER-R7-AUDIT-REMEDIATION` [explicit] 用戶授權 AES 全棧 LOOP，解決前回合確認檢查與 RCA 提出的全部主要未完成／被降級缺口，把藍圖、AMBP 與鑑定報告全部需求與設計原意完整全量落地。
+- `R7-MAIN-WRITER` [delegation] Main 唯一 canonical writer；子代理只讀研究與 fresh review；r6 archive 與 v0.1.0/v0.2.0 tags immutable。
 
 ## 已記錄衝突／取代
 
@@ -49,8 +51,6 @@
 - 把特定遊戲角色、規則、關卡或世界觀寫入 game-neutral core
 - 擷取商業遊戲角色、圖像、音樂或關卡
 - 未經 Owner 公開發布或宣稱 formal qualification
-- 不在本輪安裝 Godot、Blender、FFmpeg、GUT、Godot Agent Kit 或任何外部套件；工具只能維持 Named/Selected 並帶 null lock 或 NOT_INSTALLED。
-- 不在本輪製作或宣稱完成 Windforge Expedition 遊戲、3D 資產、GPU/音訊/目標硬體或 PDQS 正式品質驗收。
 - 不把 AMBP r4 升格偷渡為 CNPGP 0.2.0 或新 GitHub Release/tag；v0.1.0 tag 與 release assets 保持 immutable。
 - PDQS 是 CNPGP 內部候選品質協議，不是 Valve 官方規格、不證明人類偏好、玩家喜好或購買意願，也不執行問卷/訪談。
 - 不建立新的 OIRP/AIKD/SBB/CEE/RCA/CI runtime；P8 未落地前只記 advisory/shadow 契約投影，正式啟用須 AES 原權面。
@@ -60,3 +60,5 @@
 - 不以 R5 acceptance structural PASS 代表全部目標遊戲功能已實作；目標實作仍需後續 WP 與 granted execution。
 - 不以 r6 local full landing 冒充新產品 tag/release、Steam AppID/提交、host attestation、J5、formal qualification、人類偏好或 OSS license 選擇。
 - 不修改 v0.1.0/v0.2.0 tag/Release/assets、r4/r5 archive 或保護 CI/ruleset。
+- 不以 r7 local 85/75/80 evidence 冒充 formal qualification、host attestation、J5、Steam/store 提交、人類偏好或 OSS license 選擇。
+- 不再以任何低於 85/75/80 的自訂 rubric threshold 作為 PDQS PASS；降門檻即 fail-closed。

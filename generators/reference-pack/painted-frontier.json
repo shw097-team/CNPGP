@@ -38,7 +38,7 @@
   "reviewer_claim_ceiling": "Local rule-based and fresh local reviewer arms only; no human preference or formal qualification claim.",
   "schema_version": 1,
   "shader_ref": "games/windforge-expedition/shaders/painted_frontier.gdshader",
-  "shader_sha256": "daf5b1d876cc73dff04ae0172f8ee56d244746b24771df08ce18af180bb4240b",
+  "shader_sha256": "f300608798944543e447fc78d0bb025bbbad2c1b68f9c4388f771c4df33f9ed9",
   "source_policy": "100% original procedural meshes, shaders, colors, UI and audio recipes; no external assets or cloned game art",
   "style_rules": [
     "layered gouache brush bands driven by world position",

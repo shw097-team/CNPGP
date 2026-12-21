@@ -2,7 +2,7 @@
   "ok": true,
   "validatorVersion": "2.0.0-dev.3.10",
   "input": "aether_crystal.lod1.glb",
-  "inputBytes": 5268,
+  "inputBytes": 14788,
   "issues": {
     "numErrors": 0,
     "numWarnings": 0,
@@ -32,7 +32,7 @@
         "pointer": "/buffers/0",
         "mimeType": "application/gltf-buffer",
         "storage": "glb",
-        "byteLength": 3096
+        "byteLength": 12576
       }
     ],
     "animationCount": 0,
@@ -42,8 +42,8 @@
     "hasTextures": false,
     "hasDefaultScene": true,
     "drawCallCount": 2,
-    "totalVertexCount": 90,
-    "totalTriangleCount": 36,
+    "totalVertexCount": 363,
+    "totalTriangleCount": 160,
     "maxUVs": 1,
     "maxInfluences": 0,
     "maxAttributes": 3

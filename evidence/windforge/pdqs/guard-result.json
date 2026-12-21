@@ -7,7 +7,7 @@
   "formal_qualification": false,
   "host_authenticity_verified": false,
   "receipt": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\evidence\\windforge\\pdqs-receipt.json",
-  "subject_digest": "aacc520b2ea90e6a3c69941e4bc511c1ea8bcf71c1ff99a89e82af5c98b9fb72",
+  "subject_digest": "89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1",
   "checks": {
     "criteria_exact_60": true,
     "hard_gates_exact_15": true,

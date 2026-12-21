@@ -1,7 +1,7 @@
 {
   "all_pass": true,
   "asset_count": 6,
-  "build_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+  "build_digest": "012bff9b47f767b55881b12808ccf2020b4d96a5f7d95e221f82b4e57b048811",
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
   "files": [
     {
@@ -16,7 +16,7 @@
         "L6"
       ],
       "path": "evidence/windforge/ad-vqa/windforge_scout.json",
-      "sha256": "4aeec0c0173fdfaf5af092f6613764535f693798e55df05cfdc3a8561cb2b204",
+      "sha256": "098cf8c1c1b6a5c43b4ba9d56ec88810879ab85b752689241d65926ca818720d",
       "verdict": "PASS"
     },
     {
@@ -31,7 +31,7 @@
         "L6"
       ],
       "path": "evidence/windforge/ad-vqa/cinder_hound.json",
-      "sha256": "34c7cbf8d555e0495545803deb59efdd577d02728dcb960320267beefbc6512f",
+      "sha256": "6d1dc127a0ab92a29dce7925e3deb782e468b1c2edb39f6024a4942e4ef9ac78",
       "verdict": "PASS"
     },
     {
@@ -46,7 +46,7 @@
         "L6"
       ],
       "path": "evidence/windforge/ad-vqa/slag_sentry.json",
-      "sha256": "db22cc66173fe385040453149526b08a06a44f8769cb557f1454f188bb8573be",
+      "sha256": "592ac8dfbca68c8fdeee3a18afd701022c7f715c0bad9f898fb7e894c7486e3f",
       "verdict": "PASS"
     },
     {
@@ -61,7 +61,7 @@
         "L6"
       ],
       "path": "evidence/windforge/ad-vqa/mire_colossus.json",
-      "sha256": "8a09a1d84c60dbadd096584d4049f9ea627982ba9f9bcef876bf857fd9bc2adf",
+      "sha256": "957b789b2e992c7bba4c052b9f441ce3cae85280f897ba53cd576595d0b286ab",
       "verdict": "PASS"
     },
     {
@@ -76,7 +76,7 @@
         "L6"
       ],
       "path": "evidence/windforge/ad-vqa/aether_crystal.json",
-      "sha256": "77fad75f6edcd27cea34973b1d37363696332177beffb24bc082fc016cb6a67b",
+      "sha256": "8eaa68fb749d993b7c9ec618c5fb73e83fc54b22a6e4b6d60364603f1971fd07",
       "verdict": "PASS"
     },
     {
@@ -91,7 +91,7 @@
         "L6"
       ],
       "path": "evidence/windforge/ad-vqa/forge_gate.json",
-      "sha256": "ecfae218e9edd7e67a17cdc81a6bb6d86a054086fc51e4c8349be50d9f66feb0",
+      "sha256": "e6d1aa7616d4d32ff88693aec246b032ffbbdf4f21b19e64984face54473a8f8",
       "verdict": "PASS"
     }
   ],
@@ -99,5 +99,5 @@
   "layers_per_asset": 7,
   "profile_count": 2,
   "schema_version": 1,
-  "subject_digest": "aacc520b2ea90e6a3c69941e4bc511c1ea8bcf71c1ff99a89e82af5c98b9fb72"
+  "subject_digest": "89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1"
 }

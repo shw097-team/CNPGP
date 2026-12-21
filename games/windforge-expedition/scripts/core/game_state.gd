@@ -45,6 +45,10 @@ var message: String = ""
 var journey_events: Array[String] = []
 var _next_enemy_id: int = 1
 var _died_in_combat: bool = false
+var last_damage_enemy_id: int = -1
+var defeat_serial: int = 0
+var last_defeated_kind: String = ""
+var last_defeated_pos: Vector2 = Vector2.ZERO
 
 
 func _init(initial_seed: int = 71041) -> void:
@@ -121,6 +125,10 @@ func reset_title() -> void:
 	journey_events = []
 	_next_enemy_id = 1
 	_died_in_combat = false
+	last_damage_enemy_id = -1
+	defeat_serial = 0
+	last_defeated_kind = ""
+	last_defeated_pos = Vector2.ZERO
 
 
 func start_run() -> void:
@@ -265,6 +273,9 @@ func _attack() -> void:
 			hit_any = true
 			if float(e["hp"]) <= 0.0:
 				kills += 1
+				defeat_serial += 1
+				last_defeated_kind = str(e["kind"])
+				last_defeated_pos = Vector2(e["pos"])
 				journey_events.append("defeat:" + str(e["kind"]))
 			else:
 				remaining.append(e)
@@ -442,7 +453,7 @@ func step(input: Vector2, action: bool, dt: float) -> void:
 			e["pos"] = Vector2(e["pos"]) + offset.normalized() * float(e["speed"]) * delta
 		elif float(e["attack_timer"]) <= 0.0:
 			e["attack_timer"] = float(e["cooldown"])
-			_damage_player(float(e["damage"]))
+			_damage_player(float(e["damage"]), int(e["id"]))
 			if phase == Phase.DEAD:
 				return
 	var min_dist := 0.85
@@ -462,7 +473,8 @@ func step(input: Vector2, action: bool, dt: float) -> void:
 		enemies[i]["pos"] = Vector2(clampf(p.x, -ARENA_LIMIT, ARENA_LIMIT), clampf(p.y, -ARENA_LIMIT, ARENA_LIMIT))
 
 
-func _damage_player(amount: float) -> void:
+func _damage_player(amount: float, enemy_id: int = -1) -> void:
+	last_damage_enemy_id = enemy_id
 	player_hp = maxf(0.0, player_hp - amount)
 	damage_serial += 1
 	if player_hp <= 0.0 and phase == Phase.COMBAT:

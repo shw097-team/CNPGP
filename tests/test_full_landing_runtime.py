@@ -246,6 +246,16 @@ def _qa_fixture(tmp: Path):
     raw = raw_abs.removeprefix(tmp.as_posix() + "/")
     authority_abs = _write(tmp / "owner-ruling.md", "Owner local ruling\n")
     authority = authority_abs.removeprefix(tmp.as_posix() + "/")
+    cmd_argv = ["python", "-B", "fixture_qa_check.py"]
+    cmd_raw_abs = _write(tmp / "cmd_raw.json", json.dumps({
+        "argv": cmd_argv, "cwd": ".", "exit": 0, "stdout": "{\"verdict\":\"PASS\"}\n", "stderr": "",
+    }) + "\n")
+    cmd_raw = cmd_raw_abs.removeprefix(tmp.as_posix() + "/")
+    cmd_sha = sha256_file(cmd_raw_abs)
+    cmd_common = {
+        "command": "python -B fixture_qa_check.py", "argv": cmd_argv, "cwd": ".",
+        "command_raw_ref": cmd_raw, "command_raw_sha256": cmd_sha,
+    }
     subject_digest = "a" * 64
     build_digest = "b" * 64
     prereg_criteria = []
@@ -263,6 +273,7 @@ def _qa_fixture(tmp: Path):
             "id": cid, "domain": dom, "execution_status": status,
             "exit": 0, "raw_ref": raw, "evidence_refs": [raw],
             "subject_digest": subject_digest, "build_digest": build_digest,
+            **cmd_common,
         })
         ev = domain_files[dom]
         item = {
@@ -287,7 +298,7 @@ def _qa_fixture(tmp: Path):
         "criteria": exec_criteria,
         "hard_gates": [
             {"id": gid, "execution_status": "PASS", "exit": 0, "raw_ref": raw,
-             "evidence_refs": [raw], "subject_digest": subject_digest}
+             "evidence_refs": [raw], "subject_digest": subject_digest, **cmd_common}
             for gid in HARD_GATE_IDS
         ],
     }
@@ -366,3 +377,25 @@ def test_qa_semantic_chain_rejects_pass_vs_not_run_stale_tamper_and_self_review(
     )
     assert any("QA_REVIEWERS_NOT_DISTINCT" in e for e in errors3)
     assert any("QA_REVIEW_INVARIANT" in e for e in errors3)
+
+
+def test_qa_semantic_chain_rejects_threshold_downgrade_command_missing_and_unbound_review(tmp_path: Path):
+    prereg, execution, reviews, receipt = _qa_fixture(tmp_path / "threshold")
+    errors = validate_qa_semantic_chain(
+        prereg=prereg, execution=execution, reviews=reviews, receipt=receipt,
+        root=tmp_path / "threshold",
+        thresholds={"overall_min": 75.0, "domain_min": 65.0, "critical_min": 70.0},
+    )
+    assert any("QA_THRESHOLD_DOWNGRADE_FORBIDDEN" in e for e in errors)
+    prereg, execution, reviews, receipt = _qa_fixture(tmp_path / "command")
+    execution["criteria"][0].pop("command", None)
+    errors2 = validate_qa_semantic_chain(
+        prereg=prereg, execution=execution, reviews=reviews, receipt=receipt, root=tmp_path / "command"
+    )
+    assert "QA_EXECUTION_COMMAND_MISSING:Q01.1" in errors2
+    prereg, execution, reviews, receipt = _qa_fixture(tmp_path / "review")
+    reviews[0]["subject_digest"] = None
+    errors3 = validate_qa_semantic_chain(
+        prereg=prereg, execution=execution, reviews=reviews, receipt=receipt, root=tmp_path / "review"
+    )
+    assert any("QA_REVIEW_SUBJECT_MISSING_OR_STALE" in e for e in errors3)

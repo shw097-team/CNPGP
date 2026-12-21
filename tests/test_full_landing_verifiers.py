@@ -20,11 +20,16 @@ def test_full_landing_verifier_repository_passes():
     verifier = _load("verify_full_landing_test", "scripts/verify_full_landing.py")
     result = verifier.validate(REPO_ROOT)
     assert result["ok"] is True, result["errors"]
-    assert result["status"] == "CNPGP_FULL_LANDING_VERIFIED_LOCAL"
+    assert result["status"] == "CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7"
     assert result["formal_qualification"] is False
     assert result["host_authenticity_verified"] is False
     assert result["background_only"] is True
-    assert result["checks"]["current_truth"] == {"lifecycle": 100, "upgrade_cases": 33, "pdqs": 60, "hard_gates": 15}
+    assert result["checks"]["current_truth"]["lifecycle"] == 100
+    assert result["checks"]["current_truth"]["upgrade_cases"] == 33
+    assert result["checks"]["current_truth"]["pdqs"] == 60
+    assert result["checks"]["current_truth"]["hard_gates"] == 15
+    assert result["checks"]["current_truth"]["requirements"] == 63
+    assert result["checks"]["current_truth"]["acceptance_cases"] == 83
     assert result["checks"]["aes_sbb"]["per_wp_completed"] == 9
 
 
@@ -33,7 +38,7 @@ def test_verify_fullstack_and_verify_ambp_upgrade_compat_wrappers_pass():
     ambp = _load("verify_ambp_upgrade_test", "scripts/verify_ambp_upgrade.py")
     assert fullstack.validate(REPO_ROOT, require_local_artifacts=True)["ok"] is True
     # compatibility wrapper has a main(), not validate(); check module import + current status via subprocess-free path
-    assert fullstack.validate(REPO_ROOT)["status"] == "CNPGP_FULL_LANDING_VERIFIED_LOCAL"
+    assert fullstack.validate(REPO_ROOT)["status"] == "CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7"
     assert hasattr(ambp, "main")
 
 

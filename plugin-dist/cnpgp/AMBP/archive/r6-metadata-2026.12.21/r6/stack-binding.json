@@ -1,0 +1,28 @@
+{
+  "binding_status": "CURRENT_R6_BOUND_TO_AES_0_9_0_R10",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_CONTROL_RECEIPTS",
+  "current": {
+    "aes": {
+      "ambp_revision": "2026.12.21-r10",
+      "version": "0.9.0"
+    },
+    "aes_snapshot_root": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\research\\cnpgp-ambp-r5-2026-12-21\\tooling\\aes-v0.9.0",
+    "ckrs": {
+      "plugin_tree_sha256": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
+      "version": "0.6.0"
+    },
+    "ckrs_version_ref": "evidence/ambp-upgrade-r5/ckrs-v060-version.json",
+    "doctor_ref": "evidence/ambp-upgrade-r5/aes-v090-doctor.json",
+    "pa_blueprint_compiler": "0.4.0",
+    "pa_fde_stack": "0.2.0"
+  },
+  "formal_qualification": false,
+  "historical": {
+    "mid_readback": "AES 0.7.0/r8; AES 0.8.0/r9",
+    "r4_pin": "AES 0.6.0/r7, Compiler 0.3.5, FDE 0.1.1, CKRS 0.5.1"
+  },
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_AMBP_R6_STACK_BINDING",
+  "revision": "2026.12.21-r6",
+  "schema_version": 1
+}

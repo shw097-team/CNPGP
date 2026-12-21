@@ -112,6 +112,48 @@ def _ref_exists(root: Path, ref: Any) -> bool:
     return _safe_rel(ref) and (root / ref).is_file()
 
 
+def validate_command_record(
+    entry: dict[str, Any],
+    *,
+    root: str | Path | None,
+    errors: list[str],
+    prefix: str,
+) -> None:
+    """Require a real executed command plus hashed raw stdout/stderr record."""
+    command = entry.get("command")
+    argv = entry.get("argv")
+    if not isinstance(command, str) or not command.strip():
+        errors.append(f"{prefix}_COMMAND_MISSING:{entry.get('id')}")
+    if not isinstance(argv, list) or not argv or not all(isinstance(x, str) and x for x in argv):
+        errors.append(f"{prefix}_ARGV_INVALID:{entry.get('id')}")
+    if entry.get("cwd") != ".":
+        errors.append(f"{prefix}_CWD_INVALID:{entry.get('id')}")
+    raw_rel = entry.get("command_raw_ref")
+    raw_sha = entry.get("command_raw_sha256")
+    if not is_hex64(raw_sha):
+        errors.append(f"{prefix}_RAW_SHA_INVALID:{entry.get('id')}")
+    if root is None:
+        if not _safe_rel(raw_rel):
+            errors.append(f"{prefix}_COMMAND_RAW_INVALID:{entry.get('id')}")
+        return
+    base = Path(root).resolve()
+    if not _ref_exists(base, raw_rel):
+        errors.append(f"{prefix}_COMMAND_RAW_MISSING:{entry.get('id')}")
+        return
+    actual_sha = sha256_file(base / raw_rel)
+    if actual_sha != raw_sha:
+        errors.append(f"{prefix}_COMMAND_RAW_HASH_MISMATCH:{entry.get('id')}")
+    try:
+        raw = json.loads((base / raw_rel).read_text(encoding="utf-8"))
+    except Exception:
+        errors.append(f"{prefix}_COMMAND_RAW_UNREADABLE:{entry.get('id')}")
+        return
+    if raw.get("exit") != entry.get("exit"):
+        errors.append(f"{prefix}_RAW_EXIT_MISMATCH:{entry.get('id')}")
+    if raw.get("argv") != argv:
+        errors.append(f"{prefix}_RAW_ARGV_MISMATCH:{entry.get('id')}")
+
+
 def validate_acquisition_decision(
     decision: dict[str, Any],
     *,
@@ -487,9 +529,16 @@ def validate_qa_semantic_chain(
     errors: list[str] = []
     limits = {"overall_min": 85.0, "domain_min": 75.0, "critical_min": 80.0}
     if isinstance(thresholds, dict):
-        for key in ("overall_min", "domain_min", "critical_min"):
-            if isinstance(thresholds.get(key), (int, float)) and not isinstance(thresholds.get(key), bool):
-                limits[key] = float(thresholds[key])
+        floors = {"overall_min": 85.0, "domain_min": 75.0, "critical_min": 80.0}
+        for key, required in floors.items():
+            value = thresholds.get(key)
+            if not isinstance(value, (int, float)) or isinstance(value, bool):
+                errors.append(f"QA_THRESHOLD_INVALID:{key}")
+                continue
+            if float(value) < required:
+                errors.append(f"QA_THRESHOLD_DOWNGRADE_FORBIDDEN:{key}:{value}<{required}")
+            else:
+                limits[key] = float(value)
     base = Path(root).resolve() if root is not None else None
     if not all(isinstance(x, dict) for x in (prereg, execution, receipt)):
         return ["QA_CHAIN_INPUT_NOT_OBJECT"]
@@ -560,6 +609,7 @@ def validate_qa_semantic_chain(
             errors.append(f"QA_NA_NOT_PREREGISTERED:{cid}")
         if ex.get("exit") not in (0, "0"):
             errors.append(f"QA_EXECUTION_NONZERO_EXIT:{cid}:{ex.get('exit')}")
+        validate_command_record(ex, root=base, errors=errors, prefix="QA_EXECUTION")
         raw_ref = ex.get("raw_ref")
         if base is not None:
             if not _ref_exists(base, raw_ref):
@@ -609,6 +659,7 @@ def validate_qa_semantic_chain(
         status = eg.get("execution_status", eg.get("verdict"))
         if status != "PASS" or eg.get("subject_digest") != subject_digest or eg.get("exit") not in (0, "0"):
             errors.append(f"QA_GATE_NOT_EXECUTED_PASS:{gid}:{status}")
+        validate_command_record(eg, root=base, errors=errors, prefix="QA_GATE")
         if base is not None:
             if not _ref_exists(base, eg.get("raw_ref")):
                 errors.append(f"QA_GATE_RAW_MISSING:{gid}")
@@ -646,10 +697,10 @@ def validate_qa_semantic_chain(
                 errors.append(f"QA_REVIEW_INVARIANT:{rid}:{key}")
         if review.get("no_repair") is False:
             errors.append(f"QA_REVIEW_REPAIRED: {rid}")
-        if review.get("subject_digest") not in (None, subject_digest):
-            errors.append(f"QA_REVIEW_STALE_SUBJECT:{rid}")
-        if review.get("build_digest") not in (None, build_digest):
-            errors.append(f"QA_REVIEW_STALE_BUILD:{rid}")
+        if review.get("subject_digest") != subject_digest:
+            errors.append(f"QA_REVIEW_SUBJECT_MISSING_OR_STALE:{rid}")
+        if review.get("build_digest") != build_digest:
+            errors.append(f"QA_REVIEW_BUILD_MISSING_OR_STALE:{rid}")
         scores = review.get("scores")
         if not isinstance(scores, dict) or set(scores) != set(DOMAINS):
             errors.append(f"QA_REVIEW_SCORES_NOT_EXACT_12:{rid}")

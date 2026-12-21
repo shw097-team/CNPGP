@@ -2,16 +2,14 @@
   "canonical_writer": "main",
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
   "control_plane": {
-    "per_wp_aes_e2e": "COMPLETE_9_OF_9",
-    "sbb_runtime": "SBB_RUNTIME_VERIFIED_LOCAL",
-    "single_owner_git": "Main single-writer; 9 single-task AES missions",
-    "stack": "AES 0.9.0/r10, CKRS 0.6.0 tree 6ec12a4d..., Compiler 0.4.0, FDE 0.2.0"
+    "per_wp_aes_e2e": "COMPLETE_9_OF_9_R6__R7_CONTROLS_RECORDED",
+    "single_owner_git": "Main single-writer",
+    "stack": "AES 0.9.0/r10, CKRS 0.6.0, Compiler 0.4.0, FDE 0.2.0"
   },
   "denominators": {
     "hard_gates": {
       "baseline_rows": 15,
       "complete": true,
-      "current_disposition": "PASS_LOCAL_FULL_LANDING",
       "current_dispositions": {
         "VERIFIED_LOCAL_FULL_LANDING": 15
       },
@@ -24,42 +22,31 @@
         "VERIFIED_LOCAL_FULL_LANDING": 100
       },
       "current_ledger": "AMBP/current/lifecycle.tsv",
-      "current_rows": 100
+      "current_rows": 100,
+      "item_specific_receipts": 100
     },
     "pdqs": {
       "baseline_rows": 60,
       "complete": true,
-      "current_disposition": "LOCAL_QA_VERIFIED_SEMANTIC_CHAIN",
       "current_dispositions": {
         "PREREGISTERED_NA_OWNER_SCOPE": 5,
         "VERIFIED_LOCAL_FULL_LANDING": 55
       },
       "current_rows": 60,
-      "pass_verdict_with_nonpass_evidence": 0,
-      "receipt_na_declared": 5,
-      "receipt_pass_declared": 55,
-      "semantic_audit": "AMBP/r6/semantic-audit.json"
+      "semantic_audit": "AMBP/r7/semantic-audit.json",
+      "thresholds": {
+        "critical_min": 80,
+        "domain_min": 75,
+        "overall_min": 85
+      }
     },
     "sources": {
-      "compiler_cases": 77,
-      "dag_tasks": 46,
-      "r6_new_cases": 13,
-      "r6_new_dag_tasks": 11,
-      "r6_new_requirements": 13,
-      "requirements": 57
-    },
-    "tools": {
-      "coverage_file": "AMBP/r6/tool-coverage.json",
-      "local_tool_receipts": 16,
-      "local_tools_gated_off": 1,
-      "local_tools_verified": 15,
-      "matrix_rows": 346,
-      "normalized_provider_names": 267,
-      "registry_active_new": 0,
-      "registry_named": 255,
-      "registry_qualified": 0,
-      "registry_selected": 12,
-      "sbb_local_decisions": 9
+      "compiler_cases": 83,
+      "dag_tasks": 56,
+      "r7_new_cases": 6,
+      "r7_new_dag_tasks": 10,
+      "r7_new_requirements": 6,
+      "requirements": 63
     },
     "upgrade_cases": {
       "baseline_rows": 33,
@@ -71,22 +58,11 @@
       "current_rows": 33
     }
   },
-  "evidence_semantics": {
-    "ad_vqa": "LOCAL_RENDERED_GOLDEN_SUBSTANTIVE",
-    "dual_art": "DUAL_ART_REAL_RENDER_VERIFIED_LOCAL",
-    "pdqs": "LOCAL_QA_VERIFIED_SEMANTIC_CHAIN",
-    "rca_tutorial": {
-      "current_class": "B0_GAME_LOCAL_REPAIR",
-      "loop_b": "NOT_DEMONSTRATED_FOR_THIS_INCIDENT",
-      "natural_first_observation": "UNVERIFIED"
-    },
-    "render_capture": "REAL_OFFSCREEN_GPU_CAPTURE_VERIFIED_LOCAL"
-  },
   "generated_from": {
-    "r5_bundle_digest": "5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018",
-    "r5_sources": "AMBP/archive/sources-2026.12.21-r5.json",
-    "r6_bundle": "AMBP/bundle/bundle.json",
-    "r6_sources": "AMBP/sources.json"
+    "r6_bundle_digest": "e14fa2458109a3f455c4ded828c20ac41652cbfe77f382b7c4dac39ba91ef29a",
+    "r6_sources": "AMBP/archive/sources-2026.12.21-r6.json",
+    "r7_bundle": "AMBP/bundle/bundle.json",
+    "r7_sources": "AMBP/sources.json"
   },
   "kind": "CNPGP_AMBP_CURRENT_STATUS",
   "limitations": [
@@ -100,11 +76,25 @@
     "OSS license selection",
     "protected CI/ruleset changes"
   ],
+  "r7_remediation": {
+    "audit_ref": "research/audit-r6-2026-12-22/AUDIT-RCA-REPORT.md",
+    "closed": [
+      "AUDIT-R6-01",
+      "AUDIT-R6-02",
+      "AUDIT-R6-03",
+      "AUDIT-R6-04",
+      "AUDIT-R6-05"
+    ],
+    "item_specific_lifecycle": true,
+    "no_threshold_downgrade": true,
+    "real_command_qa": true,
+    "wasapi_audio_sync": true
+  },
   "remaining_holds": [],
-  "revision": "2026.12.21-r6",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
   "scope_state": "OPEN",
   "status": "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION",
-  "verification_status": "CNPGP_FULL_LANDING_VERIFIED_LOCAL",
-  "verified_at": "2026-12-21T15:47:35Z"
+  "verification_status": "CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7",
+  "verified_at": "2026-12-21T18:30:12Z"
 }

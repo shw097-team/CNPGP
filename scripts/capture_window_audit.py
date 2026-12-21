@@ -75,6 +75,24 @@ def main(argv: list[str] | None = None) -> int:
             errors.append(f"{profile}: no sfx play requests")
         if int(rend.get("animation_plays") or 0) + int(rend.get("enemy_attack_animations") or 0) < int(limits.get("min_animation_plays", 1)):
             errors.append(f"{profile}: no animation plays")
+        audio_driver = str(rend.get("audio_driver") or "")
+        required_driver = str(limits.get("require_audio_driver") or "")
+        if required_driver and audio_driver.upper() != required_driver.upper():
+            errors.append(f"{profile}: audio driver {audio_driver!r} != {required_driver!r}")
+        if int(rend.get("audio_cue_events") or 0) < int(limits.get("min_audio_cues", 1)):
+            errors.append(f"{profile}: too few audio cue events")
+        if int(rend.get("audio_sync_groups") or 0) < int(limits.get("min_audio_sync_groups", 1)):
+            errors.append(f"{profile}: too few audio sync groups")
+        if int(rend.get("audio_sync_resolved") or 0) != int(rend.get("audio_sync_groups") or -1):
+            errors.append(f"{profile}: unresolved audio sync group")
+        if int(rend.get("audio_sync_max_frame_skew") or 0) > int(limits.get("max_audio_sync_frame_skew", 1)):
+            errors.append(f"{profile}: audio sync skew above budget")
+        if int(rend.get("input_latency_samples") or 0) < int(limits.get("min_input_latency_samples", 1)):
+            errors.append(f"{profile}: too few input latency samples")
+        if float(rend.get("input_latency_ms_mean") or 999.0) > float(limits.get("max_input_latency_ms_mean", 20.0)):
+            errors.append(f"{profile}: input latency mean above budget")
+        if float(rend.get("input_latency_ms_p95") or 999.0) > float(limits.get("max_input_latency_ms_p95", 60.0)):
+            errors.append(f"{profile}: input latency p95 above budget")
         profiles[profile] = {
             "report": report_path.relative_to(root).as_posix(),
             "draw_calls_max": draw, "primitives_max": prim,
@@ -83,6 +101,15 @@ def main(argv: list[str] | None = None) -> int:
             "sfx_plays": rend.get("sfx_plays"),
             "animation_plays": rend.get("animation_plays"),
             "enemy_attack_animations": rend.get("enemy_attack_animations"),
+            "audio_driver": audio_driver,
+            "audio_cue_events": rend.get("audio_cue_events"),
+            "audio_sync_groups": rend.get("audio_sync_groups"),
+            "audio_sync_resolved": rend.get("audio_sync_resolved"),
+            "audio_sync_max_frame_skew": rend.get("audio_sync_max_frame_skew"),
+            "input_latency_samples": rend.get("input_latency_samples"),
+            "input_latency_ms_mean": rend.get("input_latency_ms_mean"),
+            "input_latency_ms_p95": rend.get("input_latency_ms_p95"),
+            "input_latency_ms_max": rend.get("input_latency_ms_max"),
             "captures": report.get("journey", {}).get("frame_count"),
             "background_only_observed": audit.get("background_only_observed"),
             "project_tree_digest": report.get("project_tree_digest"),

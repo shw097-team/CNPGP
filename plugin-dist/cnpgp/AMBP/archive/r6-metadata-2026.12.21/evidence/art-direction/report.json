@@ -1,0 +1,77 @@
+{
+  "art_bible": "generators/reference-pack/art-bible.md",
+  "art_bible_sha256": "3275c80b3c63037e50034cb1e99d6d3fa7a11b13b959c90587741922778c8b5f",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER",
+  "comparisons": {
+    "00-title-start": {
+      "distinct_profiles_verified": true,
+      "inked_sha256": "e5b8be43284327b373092e6e78467d756cd4b615fcadb4dcb85574fbf121ebeb",
+      "mean_abs_rgb_distance": 27.792,
+      "painted_sha256": "94dffa86961ea3a9ce62ac6d3f4f4043de97bffde8bf2c196f8ccb94236dc578"
+    },
+    "03-zone0-explore": {
+      "distinct_profiles_verified": true,
+      "inked_sha256": "b6754208d3b21cfff333df26712fa88380ade2b21faba51dc707173553c26658",
+      "mean_abs_rgb_distance": 27.4882,
+      "painted_sha256": "3fff48127f7b2490c87816dd1f7d817ff6ff00d30f8d7b5e61fb6099cbd2e422"
+    },
+    "07-zone0-combat": {
+      "distinct_profiles_verified": true,
+      "inked_sha256": "d05307d1afe24eafdcaf1df3ba656c9712e768f8d1937d15dd4fce219a614d09",
+      "mean_abs_rgb_distance": 28.8108,
+      "painted_sha256": "50c006f0dfefde7bd014af2a2b30f002ede92379d1d6186550b5c86aa8105091"
+    },
+    "23-end": {
+      "distinct_profiles_verified": true,
+      "inked_sha256": "4815a10c15984b31a1d6ffae8589201fbda61d816f1f3c66c37e3abad93cc8ec",
+      "mean_abs_rgb_distance": 28.0028,
+      "painted_sha256": "c3f35e74433b72da5f823f3b7622d586a82293d05bec698eb2c05bee5d2e039a"
+    },
+    "same_build_switch": {
+      "a_sha256": "94dffa86961ea3a9ce62ac6d3f4f4043de97bffde8bf2c196f8ccb94236dc578",
+      "b_sha256": "8a4902dfaf0ed313d4a4fc215b1c091e48515192ab9c5880f558115cc78c9881",
+      "distinct": true,
+      "mean_abs_rgb_distance": 25.8596,
+      "profile_a": "painted-frontier",
+      "profile_b": "inked-myth",
+      "same_build_switch_via_F2": true
+    }
+  },
+  "errors": [],
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_DUAL_ART_DIRECTION_VERIFICATION",
+  "ok": true,
+  "profiles": {
+    "inked-myth": {
+      "contact_sheet": "evidence/golden-art/inked-myth-contact-sheet.png",
+      "contact_sheet_sha256": "5ff600caffdc9c69a7332d383ccaa8486082f56c5a139bc6e00bcb7f4c1450e0",
+      "draw_calls_max": 208,
+      "golden_count": 7,
+      "golden_index": "evidence/golden-art/inked-myth/index.json",
+      "golden_index_sha256": "bb1417ceea5f5027ce96e8712443a832280dd472e6595d85072e9aba71e772ee",
+      "profile_switches": 2,
+      "reference_pack": "generators/reference-pack/inked-myth.json",
+      "reference_pack_sha256": "9c7a24c34a46d398648e24c830d236156ad290ddd030cfe5da8cf49e731dc13b",
+      "report_ref": "evidence/render-capture/inked-myth/report.json",
+      "report_sha256": "4fa3e8d37e6487da87cd4d1246faef398429ea3df0a04b2e97e6c82d5031199f",
+      "window_audit_background_only": true
+    },
+    "painted-frontier": {
+      "contact_sheet": "evidence/golden-art/painted-frontier-contact-sheet.png",
+      "contact_sheet_sha256": "a9f09ef879c2c87e84b9aee545a50747eb647cf4194431c35c43b49f07bd16b2",
+      "draw_calls_max": 199,
+      "golden_count": 7,
+      "golden_index": "evidence/golden-art/painted-frontier/index.json",
+      "golden_index_sha256": "a58abacad40e9b024edbb4011498dc1174222210234b6e11b28e52e7021bf212",
+      "profile_switches": 2,
+      "reference_pack": "generators/reference-pack/painted-frontier.json",
+      "reference_pack_sha256": "9d5ca68bf11b7108f50a11601bdaea8796b0abffdca18e7edc9c5d992c584d33",
+      "report_ref": "evidence/render-capture/painted-frontier/report.json",
+      "report_sha256": "95fba1e759acb0102892e5fa86283b8e554b97d5b78413f466204bd8da516143",
+      "window_audit_background_only": true
+    }
+  },
+  "schema_version": 1,
+  "status": "DUAL_ART_REAL_RENDER_VERIFIED_LOCAL"
+}

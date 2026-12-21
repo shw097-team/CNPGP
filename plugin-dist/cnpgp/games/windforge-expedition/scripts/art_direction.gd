@@ -5,6 +5,8 @@ extends RefCounted
 
 const PAINTED_SHADER := preload("res://shaders/painted_frontier.gdshader")
 const INKED_SHADER := preload("res://shaders/inked_myth.gdshader")
+const PAINTED_TEX := preload("res://assets/textures/painted_brush.png")
+const INK_TEX := preload("res://assets/textures/ink_grain.png")
 
 const PROFILES := {
 	"painted-frontier": {
@@ -78,6 +80,7 @@ static func make_material(profile: String, tint_shift: float = 0.0) -> ShaderMat
 		secondary = secondary.darkened(clampf(-tint_shift, 0.0, 0.35))
 	mat.set_shader_parameter("primary_color", primary)
 	mat.set_shader_parameter("secondary_color", secondary)
+	mat.set_shader_parameter("albedo_tex", PAINTED_TEX if normalize(profile) == "painted-frontier" else INK_TEX)
 	if normalize(profile) == "painted-frontier":
 		mat.set_shader_parameter("brush_scale", 1.0 + absf(tint_shift) * 2.0)
 	else:
@@ -93,9 +96,11 @@ static func style_subtree(node: Node, profile: String, role: String = "actor") -
 		var mesh_node := mesh as MeshInstance3D
 		if mesh_node.name == "AttackVFX":
 			continue
-		var shift := 0.08 if role == "player" else (-0.06 if role == "enemy" else 0.0)
+		var shift := 0.08 if role == "player" else (-0.06 if role == "enemy" else (0.16 if role == "decor" else 0.0))
 		if mesh_node.name.findn("crystal") >= 0 or mesh_node.name.findn("node") >= 0:
 			shift = 0.20
+		elif mesh_node.name.findn("Ember") >= 0 or mesh_node.name.findn("Brazier") >= 0:
+			shift = 0.30
 		elif mesh_node.name == "ForgeGate" or mesh_node.name == "Workshop":
 			shift = 0.12
 		mesh_node.material_override = make_material(key, shift)
@@ -141,6 +146,9 @@ static func apply_scene(root: Node3D, profile: String) -> Dictionary:
 	var actors_root := root.find_child("Actors", true, false)
 	if actors_root != null:
 		style_subtree(actors_root, key, "actor")
+	var decor_root := root.find_child("Decor", true, false)
+	if decor_root != null:
+		style_subtree(decor_root, key, "decor")
 	var lift := root.find_child("ExtractionLift", true, false) as MeshInstance3D
 	if lift != null:
 		var lift_mat := StandardMaterial3D.new()
@@ -154,6 +162,15 @@ static func apply_scene(root: Node3D, profile: String) -> Dictionary:
 		var panel := ui_layer.find_child("HudPanel", true, false) as ColorRect
 		if panel != null:
 			panel.color = info["ui_panel"]
+		var menu_panel := ui_layer.find_child("MenuOverlayPanel", true, false) as ColorRect
+		if menu_panel != null:
+			menu_panel.color = info["ui_panel"]
+		var top_accent := ui_layer.find_child("TopAccent", true, false) as ColorRect
+		if top_accent != null:
+			top_accent.color = info["accent"]
+		var bottom_accent := ui_layer.find_child("BottomAccent", true, false) as ColorRect
+		if bottom_accent != null:
+			bottom_accent.color = info["primary"].lightened(0.15)
 		for label_name in ["HudLabel", "BannerLabel", "HelperLabel"]:
 			var label := ui_layer.find_child(label_name, true, false) as Label
 			if label != null:
@@ -165,3 +182,69 @@ static func apply_scene(root: Node3D, profile: String) -> Dictionary:
 		"blurb": info["blurb"],
 		"switched_in_same_build": true,
 	}
+
+
+static func apply_zone_theme(root: Node3D, profile: String, stage: int) -> Dictionary:
+	var key := normalize(profile)
+	var info: Dictionary = PROFILES[key]
+	var zone := clampi(stage, 0, 2)
+	var sky: Color = info["sky"]
+	var horizon: Color = info["horizon"]
+	var ground: Color = info["ground"]
+	var fog_col: Color = info["fog"]
+	var fog_density := float(info["fog_density"])
+	var light_col: Color = info["light"]
+	var light_energy := float(info["light_energy"])
+	var zone_name := "Forge Approach"
+	if zone == 1:
+		zone_name = "Aether Caverns"
+		if key == "painted-frontier":
+			sky = Color(0.03, 0.13, 0.17)
+			horizon = Color(0.24, 0.46, 0.50)
+			fog_col = Color(0.16, 0.40, 0.44)
+			light_col = Color(0.68, 0.92, 1.0)
+		else:
+			sky = Color(0.03, 0.05, 0.13)
+			horizon = Color(0.22, 0.26, 0.56)
+			fog_col = Color(0.12, 0.16, 0.42)
+			light_col = Color(0.68, 0.78, 1.0)
+		fog_density = 0.011
+	elif zone == 2:
+		zone_name = "Mire Eclipse Citadel"
+		if key == "painted-frontier":
+			sky = Color(0.07, 0.04, 0.05)
+			horizon = Color(0.56, 0.20, 0.12)
+			fog_col = Color(0.42, 0.14, 0.10)
+			light_col = Color(1.0, 0.62, 0.46)
+		else:
+			sky = Color(0.10, 0.02, 0.035)
+			horizon = Color(0.64, 0.10, 0.16)
+			fog_col = Color(0.38, 0.05, 0.10)
+			light_col = Color(1.0, 0.56, 0.58)
+		fog_density = 0.014
+		light_energy += 0.2
+	var world_env := root.find_child("WorldEnv", true, false) as WorldEnvironment
+	if world_env != null and world_env.environment != null:
+		var env := world_env.environment
+		env.fog_light_color = fog_col
+		env.fog_density = fog_density
+		if env.sky != null and env.sky.sky_material is ProceduralSkyMaterial:
+			var sky_mat := env.sky.sky_material as ProceduralSkyMaterial
+			sky_mat.sky_top_color = sky
+			sky_mat.sky_horizon_color = horizon
+			sky_mat.ground_bottom_color = ground
+			sky_mat.ground_horizon_color = horizon.darkened(0.35)
+	var light := root.find_child("SunLight", true, false) as DirectionalLight3D
+	if light != null:
+		light.light_color = light_col
+		light.light_energy = light_energy
+	var ground_node := root.find_child("Ground", true, false) as MeshInstance3D
+	if ground_node != null and ground_node.material_override is StandardMaterial3D:
+		(ground_node.material_override as StandardMaterial3D).albedo_color = ground
+	var decor_root := root.find_child("Decor", true, false)
+	if decor_root != null:
+		for z in range(3):
+			var zone_group := decor_root.find_child("ZoneDecor%d" % z, true, false) as Node3D
+			if zone_group != null:
+				zone_group.visible = z == zone
+	return {"zone": zone, "zone_name": zone_name, "profile": key}

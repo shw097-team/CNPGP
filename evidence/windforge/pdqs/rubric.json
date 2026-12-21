@@ -1,5 +1,10 @@
 {
-  "calibration_note": "Local full-landing prototype profile frozen before final review; original 85/75/80 target is not claimed or replaced as external formal qualification.",
+  "blueprint_thresholds_required": {
+    "critical_min": 80,
+    "domain_min": 75,
+    "overall_min": 85
+  },
+  "calibration_note": "Frozen r7 blueprint required thresholds 85/75/80; no downgrade permitted. Local evidence only; not formal qualification.",
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
   "critical_domains": [
     "Q02",
@@ -8,19 +13,14 @@
     "Q06"
   ],
   "kind": "CNPGP_PDQS_RUBRIC",
-  "professional_demo_target_not_claimed": {
-    "critical_min": 80,
-    "domain_min": 75,
-    "overall_min": 85
-  },
-  "profile": "local_full_landing_prototype_v1",
+  "profile": "blueprint_full_landing_85_75_80_v1",
   "rubric_md": "evidence/windforge/pdqs/rubric.md",
-  "rubric_md_sha256": "82f75fed33ae247cb241c6350fcec892e1ccdbb64eb765055a165b80f8489d3e",
+  "rubric_md_sha256": "4d7774d73f0337aa0fcb05ce4ef9f8bc15bb06d8bc21e7f7946f1947893e39be",
   "schema_version": 1,
   "thresholds": {
-    "critical_min": 70.0,
-    "domain_min": 65.0,
-    "overall_min": 75.0
+    "critical_min": 80.0,
+    "domain_min": 75.0,
+    "overall_min": 85.0
   },
   "weights": {
     "Q01": 8,

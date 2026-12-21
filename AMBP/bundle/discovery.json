@@ -299,6 +299,24 @@
       "supersedes": [
         "r5 current target HOLD/PLANNED/candidate runtime gaps for this local scope"
       ]
+    },
+    {
+      "turn": "OWNER-R7-AUDIT-REMEDIATION",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "用戶授權 AES 全棧 LOOP，解決前回合確認檢查與 RCA 提出的全部主要未完成／被降級缺口，把藍圖、AMBP 與鑑定報告全部需求與設計原意完整全量落地。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-22-AMBP-R7.md"
+      ]
+    },
+    {
+      "turn": "R7-MAIN-WRITER",
+      "speaker": "Main",
+      "role": "delegation",
+      "text": "Main 唯一 canonical writer；子代理只讀研究與 fresh review；r6 archive 與 v0.1.0/v0.2.0 tags immutable。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-22-AMBP-R7.md"
+      ]
     }
   ],
   "missing": [],

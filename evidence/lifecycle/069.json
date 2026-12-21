@@ -1,0 +1,38 @@
+{
+  "check": {
+    "detail": "069 難度、資源及數值平衡: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "item": "難度、資源及數值平衡",
+    "name": "item-specific:D14:069",
+    "passed": true,
+    "specific_refs": [
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
+    ]
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D14",
+  "errors": [],
+  "evidence_refs": [
+    "evidence/windforge/gameplay-cases-results.json",
+    "evidence/render-capture/painted-frontier/report.json",
+    "evidence/render-capture/inked-myth/report.json",
+    "evidence/windforge/gut.log",
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/scripts/core/game_state.gd"
+  ],
+  "evidence_sha256": {
+    "evidence/render-capture/inked-myth/report.json": "b811d93073c697f2940ee3b92c7e1c8b3ff183fc6d0cca3e496e08d2aa5d2242",
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
+  },
+  "item": "難度、資源及數值平衡",
+  "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
+  "lifecycle_id": "069",
+  "revision": "2026.12.22-r7",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

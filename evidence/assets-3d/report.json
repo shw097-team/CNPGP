@@ -1,10 +1,10 @@
 {
-  "all_deterministic_rebuild": false,
+  "all_deterministic_rebuild": true,
   "all_raw_rebuild_byte_identical": false,
   "all_validator_positive_ok": true,
   "assets": 6,
   "build_reproducibility_policy": "FROZEN_OUTPUT_HASH_ONLY",
-  "canonical_rebuild_match_count": 10,
+  "canonical_rebuild_match_count": 12,
   "claim_scope": "TEST_ENV_ONLY",
   "contact_sheet": "evidence/assets-3d/palette-alpha-contact-sheet.png",
   "contact_sheet_sha256": "abdc7f5323fddd07c215c23e7d4e1ab6c3e64f2daffee530f4e35f19be3a822f",
@@ -15,7 +15,7 @@
   "host_authenticity_verified": false,
   "kind": "CNPGP_AAF3D_BUILD_REPORT",
   "manifest": "games/windforge-expedition/assets/models/manifest.json",
-  "manifest_sha256": "71246b4883ae01335336e529115515d45aeef493e7336654941386525ba515f3",
+  "manifest_sha256": "f9a6d7eb6c5e4e8d6deecc08244b2ecf4a2d26244224f251f0e712facf7035b6",
   "ok": true,
   "palette_alpha": [
     {
@@ -166,29 +166,31 @@
   "pillow_malformed_rejected": true,
   "pillow_version": "13.0.0",
   "recipe": "generators/recipes/windforge-aaf3d-v1.json",
-  "recipe_sha256": "f5fa4d0951d18598cb4d7bbb908b712b0b8ab8aeda460b3512b0afe309a04f0e",
+  "recipe_sha256": "a173e880ef73c934c3dca51e2e5fa6a0803ad8c4d3894ccb2ccf2d461d8bc028",
   "rows": [
     {
       "animations": [
         "Idle",
-        "Attack"
+        "Attack",
+        "Walk",
+        "Death"
       ],
       "archetype": "character",
       "asset_id": "windforge_scout",
       "bounds": [
         [
-          -0.445,
+          -0.633969,
           0.0,
-          -0.34
+          -0.442603
         ],
         [
-          0.445,
+          0.633969,
           1.73,
-          0.34
+          0.36
         ]
       ],
-      "bytes": 28224,
-      "canonical_geometry_digest": "b11ccc3039a9663d485824c167151c32c1338092b66e71cd40435449bd02e953",
+      "bytes": 134744,
+      "canonical_geometry_digest": "4aa7766b6fee691b053319bd683ab05ffc38269015aee967ddd2b36218a180a6",
       "collision": {
         "height": 1.7,
         "layer": 1,
@@ -201,34 +203,36 @@
       "lod": 0,
       "raw_rebuild_byte_identical": false,
       "rig": true,
-      "sha256": "7a1c949e4612e170f21a99ceb543790dc177efde610f17d9da1c9c42f0cb6f8d",
-      "triangles": 196,
+      "sha256": "6d636c204137e80bc00d89c18620bdaa85f0b186a87ee1706b29692d991f9839",
+      "triangles": 1132,
       "uv_present": true,
       "validator_errors": 0,
       "validator_report": "evidence/assets-3d/raw/validator/windforge_scout.lod0.glb.json",
-      "vertices": 396
+      "vertices": 2292
     },
     {
       "animations": [
         "Idle",
-        "Attack"
+        "Attack",
+        "Walk",
+        "Death"
       ],
       "archetype": "character",
       "asset_id": "windforge_scout",
       "bounds": [
         [
-          -0.445,
+          -0.633969,
           0.0,
-          -0.34
+          -0.442603
         ],
         [
-          0.445,
-          1.743198,
-          0.34
+          0.633969,
+          1.730604,
+          0.36
         ]
       ],
-      "bytes": 22568,
-      "canonical_geometry_digest": "76bc82199e95ad49063f600e54fdac537889e604e37bf42c66cb3c93bdf0d1fb",
+      "bytes": 107596,
+      "canonical_geometry_digest": "cc50e2ce56f15cf8b9eeac9fb0f55503ded079f90245534e1147e1b1d19d5798",
       "collision": {
         "height": 1.7,
         "layer": 1,
@@ -241,34 +245,36 @@
       "lod": 1,
       "raw_rebuild_byte_identical": false,
       "rig": true,
-      "sha256": "b4c618d2b3c0429c1a6a1094a34099fc74faa86172d62e04f1169bd82cf2cc3c",
-      "triangles": 120,
+      "sha256": "3bdd159d119ffd534c2bcec8c5bdb3140657240bad15586295e6c2563ee7f50f",
+      "triangles": 700,
       "uv_present": true,
       "validator_errors": 0,
       "validator_report": "evidence/assets-3d/raw/validator/windforge_scout.lod1.glb.json",
-      "vertices": 296
+      "vertices": 1820
     },
     {
       "animations": [
         "Idle",
-        "Attack"
+        "Attack",
+        "Walk",
+        "Death"
       ],
       "archetype": "enemy",
       "asset_id": "cinder_hound",
       "bounds": [
         [
-          -0.379894,
+          -0.407335,
           0.0,
           -0.914633
         ],
         [
-          0.379894,
+          0.407335,
           1.095,
           0.97
         ]
       ],
-      "bytes": 37412,
-      "canonical_geometry_digest": "64632eae5e2ece2946e87d2ab23a6970f68fe2e1e64b06f12290007f0c8e1ce5",
+      "bytes": 176368,
+      "canonical_geometry_digest": "6ddf8e9519c06c673d065f018f5477e96ba524cf07cc701e80857c5a4acd5893",
       "collision": {
         "layer": 2,
         "mask": 3,
@@ -284,34 +290,36 @@
       "lod": 0,
       "raw_rebuild_byte_identical": false,
       "rig": true,
-      "sha256": "e01902261f66427b7cf5e3e08e84561b3101406a30bc38be4e40043a3f83da78",
-      "triangles": 268,
+      "sha256": "378c433707dec258bdb141c4da8a7f71a8f5d30084334849ff9b267f67a3b75e",
+      "triangles": 1512,
       "uv_present": true,
       "validator_errors": 0,
       "validator_report": "evidence/assets-3d/raw/validator/cinder_hound.lod0.glb.json",
-      "vertices": 564
+      "vertices": 3048
     },
     {
       "animations": [
         "Idle",
-        "Attack"
+        "Attack",
+        "Walk",
+        "Death"
       ],
       "archetype": "enemy",
       "asset_id": "cinder_hound",
       "bounds": [
         [
-          -0.379894,
+          -0.407335,
           0.0,
-          -0.90284
+          -0.914633
         ],
         [
-          0.379894,
-          1.100493,
-          0.956536
+          0.407335,
+          1.095163,
+          0.968603
         ]
       ],
-      "bytes": 29832,
-      "canonical_geometry_digest": "8a9b96d77dedf5596063683b359a7c165af53ca689dcab860180f5b45fec75b0",
+      "bytes": 134740,
+      "canonical_geometry_digest": "e26e65c3dba94f5af2a68eee256e4df391685230824e95ed15133caa8b9bad2a",
       "collision": {
         "layer": 2,
         "mask": 3,
@@ -322,21 +330,24 @@
         ],
         "type": "box"
       },
-      "deterministic_rebuild": false,
+      "deterministic_rebuild": true,
       "file": "cinder_hound.lod1.glb",
       "lod": 1,
       "raw_rebuild_byte_identical": false,
       "rig": true,
-      "sha256": "b54caa9eed0568d1e157334946351b077a971162212a74fcd0d27dafde3ca26d",
-      "triangles": 166,
+      "sha256": "264697e4304077b2f94dae6efe161ada4a9bc889393160bd3083914315d8acf4",
+      "triangles": 936,
       "uv_present": true,
       "validator_errors": 0,
       "validator_report": "evidence/assets-3d/raw/validator/cinder_hound.lod1.glb.json",
-      "vertices": 430
+      "vertices": 2314
     },
     {
       "animations": [
-        "Idle"
+        "Idle",
+        "Attack",
+        "Walk",
+        "Death"
       ],
       "archetype": "enemy",
       "asset_id": "slag_sentry",
@@ -348,12 +359,12 @@
         ],
         [
           0.56,
-          1.64,
-          0.36
+          1.848085,
+          0.47
         ]
       ],
-      "bytes": 29264,
-      "canonical_geometry_digest": "f0009398481eb91e55ec17a5b12ef8fe9b7c615f233633621bca580d3587f7e1",
+      "bytes": 98564,
+      "canonical_geometry_digest": "b88f006c5f21eb0387642dcc09d5b5bf1f33c3fded9f130381ee59d89b233713",
       "collision": {
         "layer": 2,
         "mask": 3,
@@ -369,16 +380,19 @@
       "lod": 0,
       "raw_rebuild_byte_identical": false,
       "rig": true,
-      "sha256": "1625a043b9b85c99f41eb76f8b9b3a8b1ad6d95265df6f87946987fc7e5c4cf5",
-      "triangles": 208,
+      "sha256": "fecfbd0058b4392eb9ba6f22eddc02039c69434ef86ae4764a03eff3e954f5c6",
+      "triangles": 820,
       "uv_present": true,
       "validator_errors": 0,
       "validator_report": "evidence/assets-3d/raw/validator/slag_sentry.lod0.glb.json",
-      "vertices": 436
+      "vertices": 1632
     },
     {
       "animations": [
-        "Idle"
+        "Idle",
+        "Attack",
+        "Walk",
+        "Death"
       ],
       "archetype": "enemy",
       "asset_id": "slag_sentry",
@@ -390,12 +404,12 @@
         ],
         [
           0.56,
-          1.64,
-          0.36
+          1.848507,
+          0.47
         ]
       ],
-      "bytes": 22436,
-      "canonical_geometry_digest": "e24a759f5a1aa4f773317989fb8fbfcfe8ec0391a0b5c94493e43e3800309f8e",
+      "bytes": 78492,
+      "canonical_geometry_digest": "97c9c8142d227430619f72f4b5684e98ac19833d1208441f27db48437012042e",
       "collision": {
         "layer": 2,
         "mask": 3,
@@ -411,17 +425,19 @@
       "lod": 1,
       "raw_rebuild_byte_identical": false,
       "rig": true,
-      "sha256": "8ed72dfccb0550ee6a63b711a1e99a5286b2a36efe9bd1cae7e370d144dd60b9",
-      "triangles": 128,
+      "sha256": "95711a44c000efb34709d38addec1620910f24b8e18f9b0a6e0602909faad2f6",
+      "triangles": 508,
       "uv_present": true,
       "validator_errors": 0,
       "validator_report": "evidence/assets-3d/raw/validator/slag_sentry.lod1.glb.json",
-      "vertices": 314
+      "vertices": 1282
     },
     {
       "animations": [
         "Idle",
-        "Attack"
+        "Attack",
+        "Walk",
+        "Death"
       ],
       "archetype": "boss",
       "asset_id": "mire_colossus",
@@ -429,16 +445,16 @@
         [
           -1.115,
           0.01,
-          -0.68
+          -0.669669
         ],
         [
           1.115,
-          2.62,
-          1.12
+          3.14,
+          1.116961
         ]
       ],
-      "bytes": 44820,
-      "canonical_geometry_digest": "58e710b21165569b6e9386f7cd9e5301671d4514054cb217c235e8392855b9f0",
+      "bytes": 167008,
+      "canonical_geometry_digest": "c1b8390e50bee30900d50615257ecd250db3b59de95792cbc32cc69c2924e89e",
       "collision": {
         "layer": 2,
         "mask": 3,
@@ -452,19 +468,21 @@
       "deterministic_rebuild": true,
       "file": "mire_colossus.lod0.glb",
       "lod": 0,
-      "raw_rebuild_byte_identical": true,
+      "raw_rebuild_byte_identical": false,
       "rig": true,
-      "sha256": "7e543cf7f82fca86ebed7b5e6d7a13576cb24b90dbeb6bcba1d2f60d3c10d97d",
-      "triangles": 324,
+      "sha256": "88148efcfae39fcf369598864f0894a921e990142c8fb46e05a9d652ddcedc30",
+      "triangles": 1408,
       "uv_present": true,
       "validator_errors": 0,
       "validator_report": "evidence/assets-3d/raw/validator/mire_colossus.lod0.glb.json",
-      "vertices": 700
+      "vertices": 2880
     },
     {
       "animations": [
         "Idle",
-        "Attack"
+        "Attack",
+        "Walk",
+        "Death"
       ],
       "archetype": "boss",
       "asset_id": "mire_colossus",
@@ -472,16 +490,16 @@
         [
           -1.115,
           0.01,
-          -0.68
+          -0.669669
         ],
         [
           1.115,
-          2.629516,
-          1.12
+          3.140485,
+          1.11691
         ]
       ],
-      "bytes": 35960,
-      "canonical_geometry_digest": "32a3c5f6fce2644f65a5af36f0020e4a33de8a8b15ded3927433bbcea8fb3283",
+      "bytes": 131444,
+      "canonical_geometry_digest": "d96ce6cf4a3a2b37daeee4b5bb84ebb7b2d197d496de1ec154e3ba04d6cc122f",
       "collision": {
         "layer": 2,
         "mask": 3,
@@ -492,17 +510,17 @@
         ],
         "type": "box"
       },
-      "deterministic_rebuild": false,
+      "deterministic_rebuild": true,
       "file": "mire_colossus.lod1.glb",
       "lod": 1,
       "raw_rebuild_byte_identical": false,
       "rig": true,
-      "sha256": "654e781b09ea2e0eaf60be8e2da12097e887738d3ec64b8e021389540cd00b8f",
-      "triangles": 200,
+      "sha256": "8b02f97e9c017f251d4f2c3745d2017d33d5ab8cd9a9614c97733a9c99b1b816",
+      "triangles": 872,
       "uv_present": true,
       "validator_errors": 0,
       "validator_report": "evidence/assets-3d/raw/validator/mire_colossus.lod1.glb.json",
-      "vertices": 544
+      "vertices": 2258
     },
     {
       "animations": [],
@@ -510,18 +528,18 @@
       "asset_id": "aether_crystal",
       "bounds": [
         [
-          -0.363731,
-          0.0,
+          -0.40947,
+          -0.014576,
           -0.42
         ],
         [
-          0.363731,
+          0.40947,
           1.18,
           0.42
         ]
       ],
-      "bytes": 5992,
-      "canonical_geometry_digest": "71f13c4750bdb82707207f64709b744cd24602aaeb93b8be17fec9958d1e0469",
+      "bytes": 17212,
+      "canonical_geometry_digest": "df04b22c0bdd639a4bf47ecaf2638c09140c8cd74954f3bb90ace4031c0815a0",
       "collision": {
         "layer": 4,
         "mask": 1,
@@ -533,12 +551,12 @@
       "lod": 0,
       "raw_rebuild_byte_identical": true,
       "rig": false,
-      "sha256": "7f0298bb9d057f05a6ab6fe23dd7c44a430a6dd96b4d6f97dc98347b1b6da4ce",
-      "triangles": 60,
+      "sha256": "6ac5739ecce1c7e7e8426aa6249723ed0aac866559f892cfbb5acb9c6c677420",
+      "triangles": 260,
       "uv_present": true,
       "validator_errors": 0,
       "validator_report": "evidence/assets-3d/raw/validator/aether_crystal.lod0.glb.json",
-      "vertices": 108
+      "vertices": 420
     },
     {
       "animations": [],
@@ -546,18 +564,18 @@
       "asset_id": "aether_crystal",
       "bounds": [
         [
-          -0.363731,
-          0.0,
+          -0.40947,
+          -0.014576,
           -0.42
         ],
         [
-          0.363731,
-          1.190438,
+          0.40947,
+          1.180357,
           0.42
         ]
       ],
-      "bytes": 5268,
-      "canonical_geometry_digest": "3af76dfd6c26acfc9c8e406b284a674a473ab91c6f9ea624fba798e26c8621a3",
+      "bytes": 14788,
+      "canonical_geometry_digest": "da2afa221e1756c0597d02d31569217210a07a7ea7cd8ad272219d5ee18e35e2",
       "collision": {
         "layer": 4,
         "mask": 1,
@@ -569,12 +587,12 @@
       "lod": 1,
       "raw_rebuild_byte_identical": true,
       "rig": false,
-      "sha256": "b8fe6cfb6d7580da58bbc24f92e53dbee5527183b8e551450598dab0fb906de7",
-      "triangles": 36,
+      "sha256": "1839e688d58f09f6580f82c34fc8dbdf8062dae3f5d40a46ca62e44db4061d77",
+      "triangles": 160,
       "uv_present": true,
       "validator_errors": 0,
       "validator_report": "evidence/assets-3d/raw/validator/aether_crystal.lod1.glb.json",
-      "vertices": 90
+      "vertices": 363
     },
     {
       "animations": [],
@@ -588,12 +606,12 @@
         ],
         [
           1.525,
-          2.66,
+          3.15,
           0.44
         ]
       ],
-      "bytes": 8480,
-      "canonical_geometry_digest": "bf3462d31e8463e9fc1336584b3a05c7df13d3424a483858c95c3c16a91da2f8",
+      "bytes": 22680,
+      "canonical_geometry_digest": "c1677db08c94390c43296ee4f52034751eefef4d5555136f3028fa804c7865d2",
       "collision": {
         "layer": 1,
         "mask": 1,
@@ -609,12 +627,12 @@
       "lod": 0,
       "raw_rebuild_byte_identical": true,
       "rig": false,
-      "sha256": "0f3dab6fbf274760052f50fb084eb4a5bb9c062bc29eb2ad462b9bb3bbaaa48c",
-      "triangles": 96,
+      "sha256": "4a35eefb092df2642012aa9c5e3c49d371c23ef967145842c7a97f163cce1b29",
+      "triangles": 348,
       "uv_present": true,
       "validator_errors": 0,
       "validator_report": "evidence/assets-3d/raw/validator/forge_gate.lod0.glb.json",
-      "vertices": 180
+      "vertices": 576
     },
     {
       "animations": [],
@@ -628,12 +646,12 @@
         ],
         [
           1.525,
-          2.66,
+          3.150228,
           0.44
         ]
       ],
-      "bytes": 6904,
-      "canonical_geometry_digest": "0146a03a0d311933773741fcfc21b218befbcf42852341177103135b3ebc39be",
+      "bytes": 20784,
+      "canonical_geometry_digest": "5aea878469ae0b92098c4514535a992ba114d354815dbea13ca15a31918f35bb",
       "collision": {
         "layer": 1,
         "mask": 1,
@@ -649,12 +667,12 @@
       "lod": 1,
       "raw_rebuild_byte_identical": true,
       "rig": false,
-      "sha256": "6ae7de0bb89871e3a0ac6e945aecade238ab2300ec8cf9ccae25511ee6451572",
-      "triangles": 58,
+      "sha256": "52cd0b0ce69c7f1a806755a44fd4af984e3ad441c44bab3a9141edbcb61bc753",
+      "triangles": 214,
       "uv_present": true,
       "validator_errors": 0,
       "validator_report": "evidence/assets-3d/raw/validator/forge_gate.lod1.glb.json",
-      "vertices": 138
+      "vertices": 542
     }
   ],
   "schema_version": 1,

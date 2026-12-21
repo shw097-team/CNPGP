@@ -8,8 +8,8 @@
   "public_release_authorized": true,
   "formal_qualification": false,
   "host_authenticity_verified": false,
-  "built_at": "2026-12-21T15:51:37Z",
-  "source_commit": "a67c564d484ade49830ead10b7f8fe1f711d43b2",
+  "built_at": "2026-12-21T18:33:55Z",
+  "source_commit": "729c4f6058b9b53d05e89fde2743d48bd131890f",
   "core": {
     "schema_version": 1,
     "kind": "CNPGP_CORE_MANIFEST",
@@ -64,8 +64,8 @@
       },
       {
         "path": "full_landing.py",
-        "bytes": 36033,
-        "sha256": "61e32743f6364d9fe068ddff6ea0b10dcdddb0b21df73f4d13f73636be4354b1"
+        "bytes": 38233,
+        "sha256": "fffbc682886e64b8135d2b60baaeed2a771816ca8bfe3789224b284778ecb6b2"
       },
       {
         "path": "identity.py",
@@ -83,9 +83,9 @@
         "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
       }
     ],
-    "core_digest": "32d0430f3ac10d89fdb53096559251bf60c9e819b5e4eec9473febf6b2a14119"
+    "core_digest": "6fcf757b2c1d5ce9160ca3bd36cba9641825fa4b119a1cb77d971b165ad462d1"
   },
-  "plugin_tree_digest": "25a4989dfdaee5c0d69f45eaf8504d6679bf20cee9572634c02c253bdb2afc4f",
+  "plugin_tree_digest": "b777731fef807d73a5ff3baefd676253c15e1b2aac5a4a4efc1c90ad6035a9be",
   "skills": [
     "cnpgp",
     "cnpgp-ambp-domain",
@@ -99,18 +99,18 @@
   "artifacts": [
     {
       "path": "dist/wheel/cnpgp-0.2.0-py3-none-any.whl",
-      "bytes": 56709,
-      "sha256": "806c44d3e3bd55941bdba6b3be0e6e772fefbb0dcd63ddec00187b9dceb3823c"
+      "bytes": 57162,
+      "sha256": "33b7bbad1efe9e4eed4fcb66518c60171ed0b86a2577c0d710900cd87b97f5e7"
     },
     {
       "path": "dist/cnpgp-0.2.0-plugin.zip",
-      "bytes": 1405378,
-      "sha256": "1d9cd93ad09aba1ad7e39eeb0db740d3c90ebcc1b8fb7f4adb835b4cb219cec2"
+      "bytes": 2271295,
+      "sha256": "b1c9313809dd917ac3115da3a09e150b16de9821ec444f82d8485e1e4d1448be"
     },
     {
       "path": "dist/cnpgp-0.2.0-full.zip",
-      "bytes": 37499927,
-      "sha256": "8ae15debba99ae0b20c13b81c65949b7e6a2bf5181adcb2f311dc45fa39e8055"
+      "bytes": 68804174,
+      "sha256": "6d84d0d6f9db1d994287fcf85f92c720139f28fe54b9798058c3b16fe60cab9e"
     }
   ]
 }

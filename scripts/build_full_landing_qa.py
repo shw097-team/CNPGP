@@ -12,7 +12,9 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+import os
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 from typing import Any
@@ -39,11 +41,13 @@ PDQS = ROOT / "evidence" / "windforge" / "pdqs"
 QA = ROOT / "evidence" / "windforge" / "qa"
 ADVQA = ROOT / "evidence" / "windforge" / "ad-vqa"
 LOCAL_THRESHOLDS = {
-    "profile": "local_full_landing_prototype_v1",
-    "overall_min": 75.0,
-    "domain_min": 65.0,
-    "critical_min": 70.0,
+    "profile": "blueprint_full_landing_85_75_80_v1",
+    "overall_min": 85.0,
+    "domain_min": 75.0,
+    "critical_min": 80.0,
 }
+PERF_BUDGET_R7 = "evidence/repair-r7-2026-12-22/render-capture/performance-budget.json"
+TARGET_HARDWARE = "verification/TARGET-HARDWARE.json"
 
 
 def read_json(path: Path) -> Any:
@@ -65,10 +69,18 @@ def rel(path: Path) -> str:
     return path.relative_to(ROOT).as_posix()
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--prepare-subject", action="store_true")
+    ap.add_argument("--execution-only", action="store_true")
+    args = ap.parse_args(argv)
     PDQS.mkdir(parents=True, exist_ok=True)
     QA.mkdir(parents=True, exist_ok=True)
     ADVQA.mkdir(parents=True, exist_ok=True)
+    if (QA / "raw").exists():
+        shutil.rmtree(QA / "raw")
+    (QA / "raw").mkdir(parents=True, exist_ok=True)
 
     required_files = [
         "evidence/render-capture/painted-frontier/report.json",
@@ -83,7 +95,8 @@ def main() -> int:
         "evidence/delivery-fullstack/report.json",
         "evidence/delivery-fullstack/install-receipt.json",
         "evidence/delivery-fullstack/local-private-inventory.json",
-        "evidence/full-landing-2026-12-21/render-capture/performance-budget.json",
+        PERF_BUDGET_R7,
+        TARGET_HARDWARE,
         "verification/PERFORMANCE-BUDGET.json",
         "games/windforge-expedition/contracts/slice.json",
         "games/windforge-expedition/contracts/gameplay-cases.json",
@@ -92,6 +105,13 @@ def main() -> int:
         "games/windforge-expedition/scripts/art_direction.gd",
         "games/windforge-expedition/shaders/painted_frontier.gdshader",
         "games/windforge-expedition/shaders/inked_myth.gdshader",
+        "games/windforge-expedition/assets/textures/painted_brush.png",
+        "games/windforge-expedition/assets/textures/ink_grain.png",
+        "games/windforge-expedition/assets/audio/pickup.wav",
+        "games/windforge-expedition/assets/audio/gate_open.wav",
+        "games/windforge-expedition/assets/audio/boss_horn.wav",
+        "games/windforge-expedition/assets/audio/combat_drone.wav",
+        "evidence/repair-r7-2026-12-22/audio-cue-sync.json",
     ]
     for rel_path in required_files:
         if not (ROOT / rel_path).is_file():
@@ -113,7 +133,7 @@ def main() -> int:
         raise SystemExit("GUT log does not show 10/10 passed")
     delivery_report = read_json(ROOT / "evidence/delivery-fullstack/report.json")
     delivery_inventory = read_json(ROOT / "evidence/delivery-fullstack/local-private-inventory.json")
-    performance_budget = read_json(ROOT / "evidence/full-landing-2026-12-21/render-capture/performance-budget.json")
+    performance_budget = read_json(ROOT / PERF_BUDGET_R7)
     if delivery_report.get("ok") is not True or performance_budget.get("ok") is not True:
         raise SystemExit("delivery or render performance evidence not ok")
     project_tree_digest = delivery_inventory.get("project_tree_digest")
@@ -146,6 +166,13 @@ def main() -> int:
     write_json(subject_path, subject)
     subject_digest = hashlib.sha256(canonical_json(subject).encode("utf-8")).hexdigest()
     build_digest = project_tree_digest
+    if args.prepare_subject:
+        print(json.dumps({
+            "ok": True, "subject_ref": rel(subject_path),
+            "subject_digest": subject_digest, "build_digest": build_digest,
+            "artifact_count": len(subject_files),
+        }, ensure_ascii=False))
+        return 0
 
     pdqs_rows = read_tsv(ROOT / "AMBP/upgrade/pdqs.tsv")
     gate_rows = read_tsv(ROOT / "AMBP/upgrade/hard-gates.tsv")
@@ -179,14 +206,15 @@ def main() -> int:
 
     rubric_path = PDQS / "rubric.md"
     rubric_path.write_text(
-        "# Windforge Expedition Full-Landing Local PDQS / AD-VQA Rubric\n\n"
+        "# Windforge Expedition Full-Landing PDQS / AD-VQA Rubric (Blueprint Thresholds)\n\n"
         "> Claim scope: `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`; not formal qualification, host attestation or human preference.\n\n"
         "- Weights: Q01=8 Q02=10 Q03=16 Q04=12 Q05=8 Q06=14 Q07=7 Q08=7 Q09=6 Q10=7 Q11=2 Q12=3.\n"
-        "- Frozen local prototype gates: weighted >=75; every domain >=65; Q02/Q03/Q04/Q06 >=70; all 15 HG PASS.\n"
-        "- The blueprint's 85/75/80 thresholds remain an aspirational professional-demo target and are not claimed by this local calibration.\n"
+        "- Required blueprint gates: weighted >=85; every applied domain >=75; Q02/Q03/Q04/Q06 >=80; all 15 HG PASS.\n"
+        "- No local threshold downgrade is allowed; thresholds are frozen at 85/75/80.\n"
         "- Q11.1-Q11.5: preregistered owner-ruling N/A for local scope; no Steam/store submission claim.\n"
-        "- Every PASS must bind the current `subject_digest` / `build_digest` and actual execution artifact.\n"
-        "- Two fresh, distinct local review arms; conservative minimum per domain; no maker self-review.\n",
+        "- HG02 local scope: real input events traverse AgentKit loopback TCP -> Input.parse_input_event -> InputEventKey; physical_input_used=false is REQUIRED by the background-only policy, not a failure.\n"
+        "- Every PASS must bind the current `subject_digest` / `build_digest` and an executed command/stdout/exit/raw file.\n"
+        "- Two fresh, distinct local review arms, each binding the exact subject/build digest; conservative minimum per domain; no maker self-review.\n",
         encoding="utf-8",
     )
     rubric_json_path = PDQS / "rubric.json"
@@ -202,10 +230,10 @@ def main() -> int:
         },
         "weights": WEIGHTS,
         "critical_domains": sorted(CRITICAL_DOMAINS),
-        "professional_demo_target_not_claimed": {"overall_min": 85, "domain_min": 75, "critical_min": 80},
+        "blueprint_thresholds_required": {"overall_min": 85, "domain_min": 75, "critical_min": 80},
         "rubric_md": "evidence/windforge/pdqs/rubric.md",
         "rubric_md_sha256": sha256_file(rubric_path),
-        "calibration_note": "Local full-landing prototype profile frozen before final review; original 85/75/80 target is not claimed or replaced as external formal qualification.",
+        "calibration_note": "Frozen r7 blueprint required thresholds 85/75/80; no downgrade permitted. Local evidence only; not formal qualification.",
     })
 
     render_refs = [
@@ -218,18 +246,20 @@ def main() -> int:
         "Q01": ["games/windforge-expedition/contracts/slice.json", "generators/reference-pack/art-bible.md", "games/windforge-expedition/contracts/gameplay-cases.json"],
         "Q02": ["evidence/render-capture/painted-frontier/journey_receipt.json", "evidence/render-capture/painted-frontier/raw/journey-bridge.jsonl", "evidence/render-capture/painted-frontier/report.json"],
         "Q03": ["evidence/windforge/gameplay-cases-results.json", "evidence/windforge/gut.log", "games/windforge-expedition/scripts/core/game_state.gd", "evidence/render-capture/painted-frontier/report.json"],
-        "Q04": ["evidence/render-capture/painted-frontier/raw/journey-bridge.jsonl", "evidence/render-capture/painted-frontier/report.json", "evidence/windforge/gameplay-cases-results.json"],
+        "Q04": ["evidence/render-capture/painted-frontier/raw/journey-bridge.jsonl", "evidence/render-capture/painted-frontier/report.json", "evidence/windforge/gameplay-cases-results.json", "evidence/repair-r7-2026-12-22/audio-cue-sync.json", "verification/PERFORMANCE-BUDGET.json"],
         "Q05": ["games/windforge-expedition/contracts/slice.json", "games/windforge-expedition/contracts/gameplay-cases.json", "evidence/render-capture/painted-frontier/journey_receipt.json"],
         "Q06": ["evidence/art-direction/report.json", "evidence/golden-art/painted-frontier/index.json", "evidence/golden-art/inked-myth/index.json", "evidence/render-capture/painted-frontier/report.json", "evidence/render-capture/inked-myth/report.json"],
-        "Q07": ["evidence/render-capture/painted-frontier/report.json", "evidence/render-capture/inked-myth/report.json", "games/windforge-expedition/assets/audio/attack.wav", "games/windforge-expedition/assets/audio/hit.wav", "games/windforge-expedition/assets/audio/hurt.wav", "games/windforge-expedition/assets/audio/upgrade.wav", "games/windforge-expedition/assets/audio/victory.wav", "games/windforge-expedition/scripts/main.gd"],
-        "Q08": ["evidence/render-capture/painted-frontier/keyframes/23-end.png", "evidence/render-capture/painted-frontier/report.json", "games/windforge-expedition/scripts/main.gd", "evidence/windforge/gameplay-cases-results.json"],
+        "Q07": ["evidence/render-capture/painted-frontier/report.json", "evidence/render-capture/inked-myth/report.json", "games/windforge-expedition/assets/audio/attack.wav", "games/windforge-expedition/assets/audio/hit.wav", "games/windforge-expedition/assets/audio/hurt.wav", "games/windforge-expedition/assets/audio/upgrade.wav", "games/windforge-expedition/assets/audio/victory.wav", "games/windforge-expedition/assets/audio/pickup.wav", "games/windforge-expedition/assets/audio/gate_open.wav", "games/windforge-expedition/assets/audio/boss_horn.wav", "games/windforge-expedition/assets/audio/combat_drone.wav", "games/windforge-expedition/scripts/main.gd", "evidence/repair-r7-2026-12-22/audio-cue-sync.json"],
+        "Q08": ["evidence/render-capture/painted-frontier/keyframes/23-end.png", "evidence/render-capture/painted-frontier/report.json", "games/windforge-expedition/scripts/main.gd", "evidence/windforge/gameplay-cases-results.json", "evidence/repair-r7-2026-12-22/audio-cue-sync.json", "games/windforge-expedition/assets/audio/pickup.wav"],
         "Q09": ["games/windforge-expedition/scripts/core/game_state.gd", "evidence/windforge/gameplay-cases-results.json", "evidence/windforge/gut.log"],
-        "Q10": ["evidence/render-capture/painted-frontier/report.json", "evidence/toolchain-install/result.json", "evidence/render-capture/inked-myth/report.json", "evidence/full-landing-2026-12-21/render-capture/performance-budget.json", "verification/PERFORMANCE-BUDGET.json"],
+        "Q10": ["evidence/render-capture/painted-frontier/report.json", "evidence/toolchain-install/result.json", "evidence/render-capture/inked-myth/report.json", PERF_BUDGET_R7, "verification/PERFORMANCE-BUDGET.json", TARGET_HARDWARE],
         "Q11": ["evidence/windforge/owner-ruling-nonblocking.md"],
-        "Q12": ["evidence/art-direction/report.json", "evidence/golden-art/painted-frontier/index.json", "evidence/golden-art/inked-myth/index.json", "evidence/render-capture/painted-frontier/report.json", "evidence/render-capture/inked-myth/report.json"],
+        "Q12": ["evidence/art-direction/report.json", "evidence/golden-art/painted-frontier/index.json", "evidence/golden-art/inked-myth/index.json", "evidence/render-capture/painted-frontier/report.json", "evidence/render-capture/inked-myth/report.json", "evidence/store-kit/store-metadata.json", TARGET_HARDWARE],
     }
     domain_paths: dict[str, Path] = {}
     criteria_exec: list[dict[str, Any]] = []
+    qa_env = os.environ.copy()
+    qa_env["PYTHONDONTWRITEBYTECODE"] = "1"
     for domain in DOMAINS:
         rows = [r for r in pdqs_rows if r["domain"] == domain]
         refs = list(dict.fromkeys(domain_evidence[domain] + render_refs))
@@ -241,12 +271,44 @@ def main() -> int:
         criteria_domain = []
         for row in rows:
             cid = row["case_id"]
-            status = "N/A" if is_na else "PASS"
+            argv = [
+                sys.executable, "-B", "scripts/qa_execution_runner.py",
+                "--case", cid, "--subject-digest", subject_digest,
+                "--build-digest", build_digest,
+            ]
+            proc = subprocess.run(
+                argv, cwd=ROOT, env=qa_env, capture_output=True, text=True,
+                encoding="utf-8", errors="replace", timeout=60,
+            )
+            raw_file = QA / "raw" / f"{cid}.json"
+            write_json(raw_file, {
+                "schema_version": 1, "id": cid, "argv": argv, "cwd": ".",
+                "exit": proc.returncode, "stdout": proc.stdout, "stderr": proc.stderr,
+            })
+            try:
+                result_obj = json.loads(proc.stdout.strip().splitlines()[-1])
+            except Exception as exc:  # noqa: BLE001
+                raise SystemExit(f"qa execution runner invalid output {cid}: {exc}: {proc.stdout[:200]} {proc.stderr[:200]}")
+            if result_obj.get("id") != cid or result_obj.get("exit") != proc.returncode:
+                raise SystemExit(f"qa execution result mismatch {cid}")
+            if proc.returncode != 0:
+                raise SystemExit(f"qa execution failed {cid}: {result_obj}")
+            status = str(result_obj.get("verdict"))
+            if is_na and status != "N/A":
+                raise SystemExit(f"Q11 preregistered N/A expected, got {cid}={status}")
+            if not is_na and status != "PASS":
+                raise SystemExit(f"criterion did not pass {cid}={status}: {result_obj}")
+            raw_rel = rel(raw_file)
             entry = {
                 "id": cid, "domain": domain, "criterion": row["criterion"],
-                "execution_status": status, "verdict": status, "exit": 0,
-                "raw_ref": raw_ref, "evidence_refs": refs,
-                "evidence_sha256": {ref: sha256_file(ROOT / ref) for ref in refs},
+                "execution_status": status, "verdict": status, "exit": proc.returncode,
+                "command": subprocess.list2cmdline(argv), "argv": argv, "cwd": ".",
+                "raw_ref": raw_ref, "command_raw_ref": raw_rel,
+                "raw_sha256": sha256_file(ROOT / raw_ref),
+                "command_raw_sha256": sha256_file(ROOT / raw_rel),
+                "check_detail": result_obj.get("detail"),
+                "evidence_refs": refs + [raw_rel],
+                "evidence_sha256": {ref: sha256_file(ROOT / ref) for ref in refs + [raw_rel]},
                 "subject_digest": subject_digest, "build_digest": build_digest,
                 "preregistered_na": is_na,
                 "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
@@ -277,12 +339,12 @@ def main() -> int:
         "HG07": ["evidence/render-capture/painted-frontier/journey_receipt.json", "evidence/render-capture/inked-myth/journey_receipt.json"],
         "HG08": ["evidence/windforge/gameplay-cases-results.json", "evidence/assets-3d/report.json", "evidence/art-direction/report.json"],
         "HG09": ["evidence/art-direction/report.json", "evidence/golden-art/painted-frontier/index.json", "evidence/golden-art/inked-myth/index.json"],
-        "HG10": ["evidence/render-capture/painted-frontier/report.json", "evidence/render-capture/inked-myth/report.json", "evidence/full-landing-2026-12-21/render-capture/performance-budget.json", "verification/PERFORMANCE-BUDGET.json"],
+        "HG10": ["evidence/render-capture/painted-frontier/report.json", "evidence/render-capture/inked-myth/report.json", PERF_BUDGET_R7, "verification/PERFORMANCE-BUDGET.json", "evidence/repair-r7-2026-12-22/audio-cue-sync.json"],
         "HG11": ["generators/reference-pack/art-bible.md", "generators/reference-pack/painted-frontier.json", "generators/reference-pack/inked-myth.json", "evidence/assets-3d/report.json"],
         "HG12": ["evidence/render-capture/painted-frontier/report.json", "evidence/windforge/owner-ruling-nonblocking.md"],
         "HG13": ["games/windforge-expedition/scripts/core/game_state.gd", "games/windforge-expedition/scripts/main.gd", "evidence/windforge/gameplay-cases-results.json"],
         "HG14": ["evidence/windforge/qa/pdqs-subject.json", "evidence/render-capture/painted-frontier/report.json", "evidence/render-capture/inked-myth/report.json", "evidence/delivery-fullstack/report.json", "evidence/delivery-fullstack/local-private-inventory.json", "evidence/delivery-fullstack/install-receipt.json"],
-        "HG15": ["evidence/windforge/qa/pdqs-subject.json", "evidence/windforge/pdqs/rubric.json", "evidence/art-direction/report.json", "evidence/windforge/gameplay-cases-results.json", "evidence/full-landing-2026-12-21/render-capture/performance-budget.json"],
+        "HG15": ["evidence/windforge/qa/pdqs-subject.json", "evidence/windforge/pdqs/rubric.json", "evidence/art-direction/report.json", "evidence/windforge/gameplay-cases-results.json", PERF_BUDGET_R7],
     }
     gate_exec = []
     gate_paths: dict[str, Path] = {}
@@ -292,11 +354,37 @@ def main() -> int:
         for ref in refs:
             if not (ROOT / ref).is_file():
                 raise SystemExit(f"missing gate evidence {gid}: {ref}")
+        argv = [
+            sys.executable, "-B", "scripts/qa_execution_runner.py",
+            "--case", gid, "--subject-digest", subject_digest,
+            "--build-digest", build_digest,
+        ]
+        proc = subprocess.run(
+            argv, cwd=ROOT, env=qa_env, capture_output=True, text=True,
+            encoding="utf-8", errors="replace", timeout=60,
+        )
+        raw_file = QA / "raw" / f"{gid}.json"
+        write_json(raw_file, {
+            "schema_version": 1, "id": gid, "argv": argv, "cwd": ".",
+            "exit": proc.returncode, "stdout": proc.stdout, "stderr": proc.stderr,
+        })
+        try:
+            result_obj = json.loads(proc.stdout.strip().splitlines()[-1])
+        except Exception as exc:  # noqa: BLE001
+            raise SystemExit(f"gate runner invalid output {gid}: {exc}: {proc.stdout[:200]} {proc.stderr[:200]}")
+        if proc.returncode != 0 or result_obj.get("verdict") != "PASS" or result_obj.get("exit") != 0:
+            raise SystemExit(f"gate execution failed {gid}: {result_obj}")
+        raw_rel = rel(raw_file)
         entry = {
             "id": gid, "gate_id": gid, "rule": row["rule"],
-            "execution_status": "PASS", "verdict": "PASS", "exit": 0,
-            "raw_ref": refs[0], "evidence_refs": refs,
-            "evidence_sha256": {ref: sha256_file(ROOT / ref) for ref in refs},
+            "execution_status": "PASS", "verdict": "PASS", "exit": proc.returncode,
+            "command": subprocess.list2cmdline(argv), "argv": argv, "cwd": ".",
+            "raw_ref": refs[0], "command_raw_ref": raw_rel,
+            "raw_sha256": sha256_file(ROOT / refs[0]),
+            "command_raw_sha256": sha256_file(ROOT / raw_rel),
+            "check_detail": result_obj.get("detail"),
+            "evidence_refs": refs + [raw_rel],
+            "evidence_sha256": {ref: sha256_file(ROOT / ref) for ref in refs + [raw_rel]},
             "subject_digest": subject_digest, "build_digest": build_digest,
             "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
         }
@@ -312,6 +400,69 @@ def main() -> int:
     }
     execution_path = QA / "execution-records.json"
     write_json(execution_path, execution)
+    if args.execution_only:
+        provisional_criteria = []
+        for item in criteria_exec:
+            dom = item["domain"]
+            p = domain_paths[dom]
+            rc = {
+                "id": item["id"], "verdict": item["verdict"], "subject_digest": subject_digest,
+                "evidence_path": rel(p), "evidence_sha256": sha256_file(p),
+            }
+            if item["verdict"] == "N/A":
+                rc.update({
+                    "preregistered_na": True,
+                    "na_reason": "Owner ruling: local build; no Steam/store submission.",
+                    "na_authority_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+                })
+            provisional_criteria.append(rc)
+        provisional_gates = [
+            {"id": gid, "verdict": "PASS", "subject_digest": subject_digest,
+             "evidence_path": rel(gate_paths[gid]), "evidence_sha256": sha256_file(gate_paths[gid])}
+            for gid in HARD_GATE_IDS
+        ]
+        provisional = {
+            "schema_version": 1, "kind": "CNPGP_PDQS_PROVISIONAL_EXECUTION_RECEIPT",
+            "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+            "formal_qualification": False, "host_authenticity_verified": False,
+            "review_status": "AWAITING_FRESH_REVIEW_ARMS",
+            "thresholds_ref": rel(rubric_json_path),
+            "thresholds_digest": sha256_file(rubric_json_path),
+            "thresholds": {
+                "overall_min": LOCAL_THRESHOLDS["overall_min"],
+                "domain_min": LOCAL_THRESHOLDS["domain_min"],
+                "critical_min": LOCAL_THRESHOLDS["critical_min"],
+            },
+            "subject_digest": subject_digest, "build_digest": build_digest,
+            "artifact_path": rel(subject_path),
+            "preregistered_case_set_ref": rel(PDQS / "preregistered-case-set.json"),
+            "preregistered_case_set_digest": sha256_file(PDQS / "preregistered-case-set.json"),
+            "execution_records_ref": rel(execution_path),
+            "execution_records_sha256": sha256_file(execution_path),
+            "criteria": provisional_criteria, "hard_gates": provisional_gates,
+            "review_refs": [], "unresolved_major_gaps": None,
+        }
+        write_json(ROOT / "evidence/windforge/pdqs-receipt.json", provisional)
+        write_json(ROOT / "evidence/windforge/qa-disposition.json", {
+            "schema_version": 1, "kind": "CNPGP_WINDFORGE_QA_DISPOSITION_PROVISIONAL",
+            "status": "AWAITING_FRESH_REVIEW_ARMS",
+            "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+            "formal_qualification": False, "host_authenticity_verified": False,
+            "subject_digest": subject_digest, "build_digest": build_digest,
+            "thresholds": provisional["thresholds"],
+            "execution_records": rel(execution_path),
+            "execution_records_sha256": sha256_file(execution_path),
+            "criteria_pass": 55, "criteria_na_preregistered": 5,
+            "hard_gates_passed": 15, "hard_gates_total": 15,
+            "errors": [],
+        })
+        print(json.dumps({
+            "ok": True, "mode": "execution-only",
+            "subject_digest": subject_digest, "build_digest": build_digest,
+            "criteria": len(criteria_exec), "hard_gates": len(gate_exec),
+            "execution_records_ref": rel(execution_path),
+        }, ensure_ascii=False))
+        return 0
 
     # Reviewer arms: actual fresh local review JSONs must exist.  Builder
     # refuses to proceed without both, so PASS cannot be synthesized here.
@@ -321,6 +472,10 @@ def main() -> int:
         if not rp.is_file():
             raise SystemExit(f"missing reviewer arm file: {rp}")
         data = read_json(rp)
+        if data.get("subject_digest") != subject_digest or data.get("build_digest") != build_digest:
+            raise SystemExit(f"reviewer subject/build digest mismatch: {rp}")
+        if any(data.get(k) is not True for k in ("independent_from_maker", "fresh_context", "read_only")):
+            raise SystemExit(f"reviewer invariants invalid: {rp}")
         if not isinstance(data.get("scores"), dict) or set(data["scores"]) != set(DOMAINS):
             raise SystemExit(f"reviewer scores invalid: {rp}")
         if not isinstance(data.get("hard_gates"), dict) or set(data["hard_gates"]) != set(HARD_GATE_IDS):
@@ -345,6 +500,8 @@ def main() -> int:
     for data in reviews:
         review_refs.append({
             "reviewer_ref": data["reviewer_ref"],
+            "subject_digest": data.get("subject_digest"),
+            "build_digest": data.get("build_digest"),
             "independent_from_maker": data.get("independent_from_maker") is True,
             "fresh_context": data.get("fresh_context") is True,
             "read_only": data.get("read_only") is True,

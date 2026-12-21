@@ -20,7 +20,7 @@
       "archetype": "character",
       "lod_levels": [0, 1],
       "rig": true,
-      "animations": ["Idle", "Attack"],
+      "animations": ["Idle", "Attack", "Walk", "Death"],
       "collision": {"type": "capsule", "radius": 0.38, "height": 1.7, "layer": 1, "mask": 3},
       "palette": {"primary": [0.16, 0.42, 0.50, 1.0], "secondary": [0.80, 0.56, 0.24, 1.0]}
     },
@@ -29,7 +29,7 @@
       "archetype": "enemy",
       "lod_levels": [0, 1],
       "rig": true,
-      "animations": ["Idle", "Attack"],
+      "animations": ["Idle", "Attack", "Walk", "Death"],
       "collision": {"type": "box", "size": [0.9, 0.8, 1.25], "layer": 2, "mask": 3},
       "palette": {"primary": [0.66, 0.20, 0.12, 1.0], "secondary": [0.22, 0.12, 0.10, 1.0]}
     },
@@ -38,7 +38,7 @@
       "archetype": "enemy",
       "lod_levels": [0, 1],
       "rig": true,
-      "animations": ["Idle"],
+      "animations": ["Idle", "Attack", "Walk", "Death"],
       "collision": {"type": "box", "size": [0.8, 1.3, 0.8], "layer": 2, "mask": 3},
       "palette": {"primary": [0.38, 0.30, 0.55, 1.0], "secondary": [0.86, 0.36, 0.18, 1.0]}
     },
@@ -47,7 +47,7 @@
       "archetype": "boss",
       "lod_levels": [0, 1],
       "rig": true,
-      "animations": ["Idle", "Attack"],
+      "animations": ["Idle", "Attack", "Walk", "Death"],
       "collision": {"type": "box", "size": [1.5, 2.4, 1.4], "layer": 2, "mask": 3},
       "palette": {"primary": [0.26, 0.32, 0.22, 1.0], "secondary": [0.60, 0.44, 0.20, 1.0]}
     },

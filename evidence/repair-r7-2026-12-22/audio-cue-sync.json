@@ -1,0 +1,126 @@
+{
+  "audio_assets": [
+    {
+      "bytes": 19244,
+      "channels": 1,
+      "duration_seconds": 0.2,
+      "frames": 9600,
+      "path": "games/windforge-expedition/assets/audio/attack.wav",
+      "rate": 48000,
+      "sha256": "2d957ec540b9a69abc65d6b4dc80d3fdbfd6292f59fa70148464deafb3716ecf"
+    },
+    {
+      "bytes": 120044,
+      "channels": 1,
+      "duration_seconds": 1.25,
+      "frames": 60000,
+      "path": "games/windforge-expedition/assets/audio/boss_horn.wav",
+      "rate": 48000,
+      "sha256": "20d6ce1f9bb9c341010812c4894de9a0b8f1fb157672f9f8c46e428efb199519"
+    },
+    {
+      "bytes": 307244,
+      "channels": 1,
+      "duration_seconds": 3.2,
+      "frames": 153600,
+      "path": "games/windforge-expedition/assets/audio/combat_drone.wav",
+      "rate": 48000,
+      "sha256": "d05b93892161357bf66c14651ef201879bc22ec88f7e5cd4c4536781836133f6"
+    },
+    {
+      "bytes": 384044,
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "frames": 192000,
+      "path": "games/windforge-expedition/assets/audio/forge_wind.wav",
+      "rate": 48000,
+      "sha256": "e4dfbf96e08d51e945ec25a4d277e6d092589aa9e4439711bc4f6783664651ab"
+    },
+    {
+      "bytes": 69164,
+      "channels": 1,
+      "duration_seconds": 0.72,
+      "frames": 34560,
+      "path": "games/windforge-expedition/assets/audio/gate_open.wav",
+      "rate": 48000,
+      "sha256": "b6bb2de131bf38587f2ce8f7ce28a40863484d279135cc00f9b34f1837dffbc9"
+    },
+    {
+      "bytes": 16364,
+      "channels": 1,
+      "duration_seconds": 0.17,
+      "frames": 8160,
+      "path": "games/windforge-expedition/assets/audio/hit.wav",
+      "rate": 48000,
+      "sha256": "30e38172a8faca407da11353ba5dd0637ae7edb6a7531e98614021908498c121"
+    },
+    {
+      "bytes": 26924,
+      "channels": 1,
+      "duration_seconds": 0.28,
+      "frames": 13440,
+      "path": "games/windforge-expedition/assets/audio/hurt.wav",
+      "rate": 48000,
+      "sha256": "569d3032eb2ef00af64209aae7f1f52d080ae1dd571c49454502c810fcaf56ba"
+    },
+    {
+      "bytes": 23084,
+      "channels": 1,
+      "duration_seconds": 0.24,
+      "frames": 11520,
+      "path": "games/windforge-expedition/assets/audio/pickup.wav",
+      "rate": 48000,
+      "sha256": "f3248e5c9a77e6bdaa21cbd9d24f11ae80545ea5adc5d5f0dd803dd01a8053a0"
+    },
+    {
+      "bytes": 74924,
+      "channels": 1,
+      "duration_seconds": 0.78,
+      "frames": 37440,
+      "path": "games/windforge-expedition/assets/audio/upgrade.wav",
+      "rate": 48000,
+      "sha256": "c64415943a43598848874795fe4b1c0162b9758eb6ce6263ac2636ebae945412"
+    },
+    {
+      "bytes": 129644,
+      "channels": 1,
+      "duration_seconds": 1.35,
+      "frames": 64800,
+      "path": "games/windforge-expedition/assets/audio/victory.wav",
+      "rate": 48000,
+      "sha256": "b948a9540ebc60902d5f55a2bc047c5c678e7b5b5a0a35c11fcad07754673f70"
+    }
+  ],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "errors": [],
+  "kind": "CNPGP_R7_AUDIO_SYNC_AND_INPUT_LATENCY",
+  "ok": true,
+  "profiles": {
+    "inked-myth": {
+      "audio_cue_events": 55,
+      "audio_driver": "WASAPI",
+      "audio_sync_groups": 2,
+      "audio_sync_max_frame_skew": 0,
+      "audio_sync_resolved": 2,
+      "input_latency_ms_max": 10.03,
+      "input_latency_ms_mean": 0.212,
+      "input_latency_ms_p95": 0.112,
+      "input_latency_samples": 141,
+      "report": "evidence/render-capture/inked-myth/report.json"
+    },
+    "painted-frontier": {
+      "audio_cue_events": 55,
+      "audio_driver": "WASAPI",
+      "audio_sync_groups": 2,
+      "audio_sync_max_frame_skew": 0,
+      "audio_sync_resolved": 2,
+      "input_latency_ms_max": 5.61,
+      "input_latency_ms_mean": 0.178,
+      "input_latency_ms_p95": 0.118,
+      "input_latency_samples": 141,
+      "report": "evidence/render-capture/painted-frontier/report.json"
+    }
+  },
+  "schema_version": 1,
+  "status": "AUDIO_SYNC_AND_INPUT_LATENCY_VERIFIED_LOCAL"
+}

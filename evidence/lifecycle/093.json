@@ -1,0 +1,38 @@
+{
+  "check": {
+    "detail": "093 真實遊戲截圖及預告影片: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "item": "真實遊戲截圖及預告影片",
+    "name": "item-specific:D19:093",
+    "passed": true,
+    "specific_refs": [
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
+    ]
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D19",
+  "errors": [],
+  "evidence_refs": [
+    "evidence/store-kit/store-metadata.json",
+    "evidence/store-kit/README.md",
+    "evidence/store-kit/keyframe-trailer.mp4",
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/windforge/gameplay-cases-results.json"
+  ],
+  "evidence_sha256": {
+    "evidence/store-kit/README.md": "39395924fbdf54278cdddc3252149e92a693c0ba70a8a568534d37848968b35c",
+    "evidence/store-kit/keyframe-trailer.mp4": "47dd23774582048cd2506a66e94c4fabb3f4cdb039f2b362cd8ef4dbf249428a",
+    "evidence/store-kit/store-metadata.json": "60ac16fd2a19d7ad17d28e17381ecdf693c97052e2a0e11fc210877a8e8ff367",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
+  },
+  "item": "真實遊戲截圖及預告影片",
+  "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
+  "lifecycle_id": "093",
+  "revision": "2026.12.22-r7",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

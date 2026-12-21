@@ -28,6 +28,9 @@
 - **Dual-art director and Golden library**：Painted Frontier/Inked Myth shaders + real-frame goldens + reference packs
 - **Execution-first QA builder/guard**：PDQS 60/HG15/AD-VQA semantic chain + 2 review arms
 - **Per-WP AES 0.9 E2E driver**：9 個 M1 單任務 mission 的真實 ticket/grant/ALLOW/DENY/result
+- **R7 QA execution runner**：60 criteria + 15 gates real artifact checks executed by subprocess
+- **R7 lifecycle evidence builder**：100 item-specific receipts with hashes
+- **R7 WASAPI audio/latency runtime**：real audio driver, audio cue sync, input latency, decor/art enhancements
 
 ## 契約
 
@@ -64,6 +67,11 @@
 - `aes_per_wp_e2e`：F02-F10 各自 mission/ticket/grant/lease/verify ALLOW/DENY/result；不以傘狀票覆蓋；Main 單一 writer。
 - `sbb_runtime_gate`：每 WP AcquisitionDecision exact provider pin/digest/license/rights/smoke/rollback/TTL；Selected/Installed/Qualified/Active 分離。
 - `local_store_kit_boundary`：真實 rendered screenshots/local copy/trailer 可作 store readiness；不得虛構 AppID、提交或宣稱平台審核。
+- `pdqs_blueprint_threshold_enforcement`：overall>=85/domain>=75/critical>=80；validator 拒自訂降門檻；reviewer 必綁 exact subject/build。
+- `qa_real_command_evidence`：每條 criterion/gate 有 command/argv/cwd/exit/raw stdout sha；builder 不硬寫 PASS；validator 驗 raw argv/exit。
+- `lifecycle_item_evidence`：100 lifecycle 每列指向 evidence/lifecycle/<id>.json，item-specific check + refs hashes。
+- `wasapi_audio_sync_input_latency`：WASAPI audio driver、audio/animation cue sync skew<=1、input latency samples mean/p95、local target hardware budget。
+- `r7_immutable_history`：r4/r5/r6 archive、v0.1.0/v0.2.0 tags/Release/assets 不改寫。
 
 ## 宿主角色
 
@@ -80,3 +88,5 @@
 - GitHub shw097-team/CNPGP：main push and remote readback for AMBP r5; no new product release（OWNER_AUTHORIZED_PUSH__NO_TAG_OR_RELEASE）
 - Windows hidden/offscreen Godot 4.8 ANGLE OpenGL3 (NVIDIA GeForce GTX 1080)：real rendered frame capture for Painted Frontier and Inked Myth（VERIFIED_LOCAL_RENDER）
 - GitHub shw097-team/CNPGP：AMBP r6 full-landing push/readback; no new tag/release（OWNER_AUTHORIZED_PUSH__NO_TAG_OR_RELEASE）
+- Windows hidden/offscreen Godot 4.8 ANGLE + WASAPI：real rendered/audio/input-latency capture for r7（VERIFIED_LOCAL_RENDER_AUDIO_LATENCY）
+- GitHub shw097-team/CNPGP：r7 audit remediation push/readback; no new tag/release（OWNER_AUTHORIZED_PUSH__NO_TAG_OR_RELEASE）

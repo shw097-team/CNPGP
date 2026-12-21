@@ -50,6 +50,16 @@
 | T-R6-08 | T-R6-06,T-R6-07 | Full regression, destructive tests, drift/coverage verification |
 | T-R6-09 | T-R6-08 | Store kit, full build, manifest, docs and handoff |
 | T-R6-10 | T-R6-09 | Commit, safe push, remote readback, tags immutable |
+| T-R7-00 | T-R6-10 | Freeze r6 archive and establish r7 audit-gap goal/plan/tasks |
+| T-R7-01 | T-R7-00 | Upgrade art/audio/UX and measure WASAPI audio sync + input latency |
+| T-R7-02 | T-R7-01 | Real QA execution commands 60+15, 85/75/80 enforcement, reviewer binding |
+| T-R7-03 | T-R7-01 | Lifecycle item-specific receipts, audio-sync/target hardware/build-load evidence |
+| T-R7-04 | T-R7-02,T-R7-03 | Full regression, fresh reviewers, negative tests, readback evidence |
+| T-R7-05 | T-R7-04 | Update r7 sources and compile true Compiler 0.4.0 bundle; current truth exact |
+| T-R7-06 | T-R7-05 | Harden verifiers and tests against threshold downgrade/reviewer None/missing command |
+| T-R7-07 | T-R7-06 | Archive integrity, drift audit, full verifier acceptance |
+| T-R7-08 | T-R7-07 | Rebuild dist/plugin/manifest/docs and release verification |
+| T-R7-09 | T-R7-08 | Commit, safe push, remote readback, clean worktree |
 
 ## 驗收
 
@@ -130,3 +140,9 @@
 - `CNPGP-R6-AC-11`：9 real screenshots + keyframe trailer; no Steam claim
 - `CNPGP-R6-AC-12`：pytest/Node/GUT/Oracle verifiers/secret scan/release pass
 - `CNPGP-R6-AC-13`：commit/push/readback; tags and historical archive unchanged
+- `CNPGP-R7-AC-01`：rubric thresholds exactly 85/75/80; two bound reviewers conservative >=85/75/80
+- `CNPGP-R7-AC-02`：60 criteria + 15 gates each have command/argv/cwd/exit/raw SHA and validate
+- `CNPGP-R7-AC-03`：real WASAPI driver, audio sync skew<=1, >=20 latency samples, target hardware declared
+- `CNPGP-R7-AC-04`：100 lifecycle rows each point to evidence/lifecycle/<id>.json with per-item checks
+- `CNPGP-R7-AC-05`：R01-R63 coverage; acceptance evidence exists; OIRP unresolved=[]; thresholds aligned
+- `CNPGP-R7-AC-06`：Compiler bundle, tests, renders, verifiers, manifest, push/readback, tags/archives unchanged

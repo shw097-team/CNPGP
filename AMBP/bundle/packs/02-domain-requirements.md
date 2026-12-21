@@ -43,22 +43,28 @@
 - CNPGP-R39 — 雙核心美術：Painted Frontier 與 Inked Myth 兩個可切換 profile；共享 mesh/UV/rig/animation 標準，分離材質/相機/outline/palette/VFX preset；建立原創 Reference Pack、Golden Art Library、anti-reference 與逐資產、逐層 AD-VQA；每層以實際 rendered frames 與 fresh reviewer refs 驗收，禁止複製商業素材。
 - CNPGP-R40 — Windforge 完整核心循環：把現有競技場 slice 擴為可駕駛行動工坊、探索、資源採集、設備修理、戰鬥、Boss、撤返/失敗重試的完整垂直切片；更新 slice contract、30+ 預註冊 gameplay/negative cases、真實输入 journey、save/load 與 rendered QA 均綁同 build；局部 slice 不得稱完整 DuneCrawl 類型遊戲。
 - CNPGP-R41 — 無人值守有界自主：建立 no-progress/livelock detector、相同 failure signature 最多 2 策略、delivery 3 回合、工程迭代 5、active children<=3、UNKNOWN effect 先 reconcile 不盲重送；缺授權/預算/rights/scope 或不可逆發布時自動 HOLD 並輸出 machine-readable Owner decision request；不得無限重試、自簽或自行發布。
-- CNPGP-R42 — Current stack binding：AMBP r5 現行 construction stack 綁 AES 0.9.0/AMBP 2026.12.21-r10、CKRS 0.6.0 tree 6ec12a4d...、PA Blueprint Compiler 0.4.0、FDE Stack 0.2.0；doctor/version/tree/tree-pin 必須可重放且 ok；舊 AES 0.6.0/r7 與 0.7.0/r8 readback 只作歷史，不得冒充 current.
-- CNPGP-R43 — Handoff/remote/immutability：所有 current 入口指向 r5；舊 r4 closeout/handoff 標 histórico/superseded；保持 v0.1.0/v0.2.0 tags/Release/assets 與 r4 archive 不變；推送後保存 remote main readback 與 tag check；Protected CI 未經 Owner 新授權只可明列 NOT_ADOPTED，不改 ruleset/required checks。
+- CNPGP-R42 — Current stack binding：AMBP r7 現行 construction stack 綁 AES 0.9.0/AMBP 2026.12.21-r10、CKRS 0.6.0 tree 6ec12a4d...、PA Blueprint Compiler 0.4.0、FDE Stack 0.2.0；doctor/version/tree-pin 可重放且 ok；舊版本只保留歷史 provenance。
+- CNPGP-R43 — Handoff/remote/immutability：所有 current 入口指向 r7；r4/r5/r6 closeout/handoff 標 historical/superseded；保持 v0.1.0/v0.2.0 tags/Release/assets 與 r4/r5/r6 archive 不變；推送後保存 remote main readback 與 tag check；Protected CI 依 Owner 範圍不改。
 - CNPGP-R44 — 治理比例與完整覆蓋：保留 346 個工具矩陣列、267 個正規化 provider 名稱、12 Selected/255 Named/0 新增 Qualified/0 新增 Active 與所有具名工具/技術/工作流/OSS 防降級規則；增補 current local tool realization 不得改變上述名冊；不新增第四 plugin、第二 scheduler/task store/DB 或重複控制面；optional/store/external/J5/license 維持非阻斷，只有 scope 真變更才要求 Owner 決策。
 - CNPGP-R45 — Dual art direction：同一 build 可切換 Painted Frontier 與 Inked Myth 兩個原創 profile；共享 mesh/UV/rig/animation，分離 shader/material/palette/light/UI palette，真實 rendered frames 顯示可量測差異且可由 F2 切換。
 - CNPGP-R46 — Background-only 真實 rendered capture：不送實體鍵鼠、不搶前景；遮蔽/離屏視窗經 OS window audit 證明可見前景=false；Godot 實際 GPU frame 捕獲、draw_calls>0、frame/audio/timing/process refs、same-build digest；headless/Blender preview 不可冒充。
 - CNPGP-R47 — Windforge 完整核心循環：可駕駛行動工坊探索三區、scrap/aether/gear 採集、workshop 三級修復、戰鬥、三次 boon、Boss、撤返 lift、死亡重試、save/load/corrupt reject；預註冊至少 30 個 gameplay/negative cases 且全部真跑。
-- CNPGP-R48 — Execution-first QA semantics：PDQS 60 criteria 與 HG15 每條綁 current execution record（command/exit/raw_ref/subject/build digest）與兩個 fresh local review arms；PASS 不得對 NOT_RUN、N/A 僅限 preregistered authority、缺證 fail-closed。
+- CNPGP-R48 — Execution-first QA semantics：PDQS 60 criteria 與 HG15 每條綁 current execution record（真實 command/argv/cwd/exit/raw stdout hash/raw_ref/subject/build digest）與兩個 fresh local review arms；PASS 不得對 NOT_RUN、N/A 僅限 preregistered authority、缺證 fail-closed。
 - CNPGP-R49 — Per-WP AES E2E：以 AES 0.9.0/r10 真實 CLI 對 F02–F10 每個工作包建立 mission/GoalBinding/PlanRevision/activation/ticket/grant/lease、verify-grant ALLOW 與 wrong-scope DENY、record-result；不得用單一 umbrella ticket 覆蓋。
 - CNPGP-R50 — SBB acquisition runtime：每個 WP 有 schema-valid AcquisitionDecision（Reuse/Adapt/Build Delta/Defer/Reject、R0–R3），exact provider pin/version/digest/schema/license/rights/smoke/rollback/TTL；缺 decision、UNRESOLVED/latest/zero digest、Selected 冒 Qualified/Active 必拒。
 - CNPGP-R51 — Golden Art Library 與 Reference Pack：Painted Frontier/Inked Myth 各有原創 reference pack、negative constraints、Golden Art Library entries 與 contact sheets；每個資產 L0–L6 AD-VQA 收據引用真實 rendered goldens、rights 與 reviewer arms。
-- CNPGP-R52 — Single Current Truth completion：AMBP r6 current overlay 對 100 lifecycle、33 upgrade cases、60 PDQS、15 HG 逐列 exact-set、具 evidence/hash/claim ceiling；歷史 r4/r5 immutable；本輪不再留 target HOLD/PLANNED/candidate runtime 缺口（外部平台提交除外並明列）。
+- CNPGP-R52 — Single Current Truth completion：AMBP r7 current overlay 對 100 lifecycle（item-specific evidence）、33 upgrade cases、60 PDQS、15 HG 逐列 exact-set、具 evidence/hash/claim ceiling；歷史 r4/r5/r6 immutable；本輪不留 target HOLD/PLANNED/candidate runtime 或降級門檻缺口。
 - CNPGP-R53 — Unattended bounded autonomy runtime：可執行 no-progress/livelock detector、策略上限 2、delivery 3、engineering 5、active children≤3、UNKNOWN 先 reconcile、缺權/超支/自動發布一律 HOLD 並產 machine-readable Owner decision request。
 - CNPGP-R54 — RCA/Loop B fail-closed：分類由 changed_paths 與控制鏈決定；game-local 修補固定 B0_GAME_LOCAL_REPAIR，B2/B3 需 shared/core path 與 candidate/admission/activation/resume refs；自然首次觀察缺 raw 必 UNVERIFIED。
 - CNPGP-R55 — Local store-kit readiness：以真實 rendered frames 產生 local copy/metadata/9 screenshots/keyframe trailer；不虛構 Steam AppID、不提交商店、不宣稱平台審核；外部提交保持 Owner/platform 權限。
 - CNPGP-R56 — 全量回歸與交付：pytest/Node/GUT/Godot headless+rendered journeys/QA guard/domain guard/MBP verifier/secret scan/release manifest 全綠；既有兩款 Web games、Frost Lantern holdout、asset/toolchain/delivery 證據保留並重驗。
-- CNPGP-R57 — Remote handoff／immutability：r6 current 文件/單一入口/readback 與 AMBP/HANDOFF-AMBP-R6 一致；v0.1.0/v0.2.0 tags/Release/assets 與 r4/r5 archive bytes 不改寫；commit/push main/readback。
+- CNPGP-R57 — Remote handoff／immutability：r7 current 文件/單一入口/readback 與 AMBP/HANDOFF-AMBP-R7 一致；v0.1.0/v0.2.0 tags/Release/assets 與 r4/r5/r6 archive bytes 不改寫；commit/push main/readback。
+- CNPGP-R58 — PDQS 門檻不得降級：維持原藍圖 85/75/80（overall>=85、每適用域>=75、Q02/Q03/Q04/Q06>=80）；validator 必須拒絕 any lower threshold；兩份 fresh review arms 各自綁定 exact subject/build digest，保守最小值仍達標。
+- CNPGP-R59 — Execution-first QA 真正命令證據：PDQS 60 criteria 與 HG15 每條都必須有實際 command/argv/cwd/exit 與 stdout/stderr raw 檔 SHA-256；builder 不得硬寫 PASS/exit 0；validator 拒缺 command/raw/tamper/argv 不符。
+- CNPGP-R60 — R30 真實音訊/硬體/延遲：rendered journey 使用 WASAPI 音訊；記錄 audio cue、audio/animation sync frame skew<=1、input latency mean/p95、draw calls/frame time；以宣告的本地目標硬體（Windows x86_64, GTX1080, 1280x720）與 target-hardware/performance budget 收據驗證；不得以 Dummy/headless 冒充。
+- CNPGP-R61 — Lifecycle item-specific evidence：100 個 lifecycle 每列必須指向 `evidence/lifecycle/<id>.json`；每份 receipt 包含 item 專屬 check、證據 refs 與 SHA-256；不得以 15 個通用檔重複填滿。
+- CNPGP-R62 — Traceability/current truth 修復：OIRP-COVERAGE unresolved_cr=[]（CR-01..31 標歷史 provenance）、acceptance evidence refs 全部存在、requirement-coverage 覆蓋 R01-R63 無缺列、machine_summary 與 rubric thresholds 都為 85/75/80、sources non_goals 無已失效舊禁令。
+- CNPGP-R63 — r7 全量回歸/交付/不可變：真 Compiler 0.4.0 bundle、pytest/GUT/Node/render/window audit/domain guard/full-landing guard/secret scan/release verifier 全綠；commit/push/remote readback；v0.1.0/v0.2.0 tags 與 r4/r5/r6 archive immutable。
 
 ## 領域概念
 

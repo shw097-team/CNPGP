@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "failures": [],
+  "kind": "CNPGP_LIFECYCLE_EVIDENCE_SUMMARY",
+  "receipts": 100,
+  "revision": "2026.12.22-r7",
+  "rows": 100,
+  "schema_version": 1
+}

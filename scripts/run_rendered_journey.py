@@ -299,7 +299,7 @@ def main(argv: list[str] | None = None) -> int:
     env["GODOT_AGENT_RUNTIME_PORT"] = str(args.port)
     launch_args = [
         str(godot), "--path", str(project), "--display-driver", "windows",
-        "--rendering-driver", "opengl3_angle", "--audio-driver", "Dummy",
+        "--rendering-driver", "opengl3_angle", "--audio-driver", "WASAPI",
         "--resolution", "1280x720", "--position", "8000,4000", "--max-fps", "60",
         "--agent-bridge", "--", "--art-profile", profile,
     ]
@@ -320,7 +320,7 @@ def main(argv: list[str] | None = None) -> int:
                         hide_events.append({"hwnd": window["hwnd"], "ts": time.time()})
             except Exception:
                 pass
-            hide_stop.wait(0.02)
+            hide_stop.wait(0.10)
 
     hider_thread = threading.Thread(target=keep_window_hidden, name="godot-window-hider", daemon=True)
     hider_thread.start()
@@ -453,6 +453,21 @@ def main(argv: list[str] | None = None) -> int:
     max_prim = max([int(s.get("primitives_max", 0)) for s in rendering_samples if isinstance(s, dict)] or [0])
     if max_draw <= 0:
         errors.append(f"draw_calls not positive in rendered journey: {max_draw}")
+    render_audio = str(rendered.get("audio_driver", "")) if isinstance(rendered, dict) else ""
+    if render_audio.lower() == "dummy" or not render_audio:
+        errors.append(f"real audio driver required, got {render_audio!r}")
+    if int(rendered.get("audio_cue_events") or 0) < 20:
+        errors.append(f"too few audio cue events: {rendered.get('audio_cue_events')}")
+    if int(rendered.get("audio_sync_groups") or 0) < 2:
+        errors.append(f"audio sync groups too few: {rendered.get('audio_sync_groups')}")
+    if int(rendered.get("audio_sync_resolved") or 0) != int(rendered.get("audio_sync_groups") or -1):
+        errors.append("unresolved audio-sync groups in rendered journey")
+    if int(rendered.get("audio_sync_max_frame_skew") or 0) > 1:
+        errors.append(f"audio cue/animation skew too high: {rendered.get('audio_sync_max_frame_skew')} frames")
+    if int(rendered.get("input_latency_samples") or 0) < 20:
+        errors.append(f"too few input latency samples: {rendered.get('input_latency_samples')}")
+    if float(rendered.get("input_latency_ms_p95") or 999.0) > 80.0:
+        errors.append(f"input latency p95 too high: {rendered.get('input_latency_ms_p95')}ms")
     if len(captures) < 12:
         errors.append(f"too few captured rendered frames: {len(captures)}")
     stdout_text = (raw / "render.stdout.txt").read_text(encoding="utf-8", errors="replace")

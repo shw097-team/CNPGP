@@ -1,10 +1,10 @@
-# CNPGP Master Blueprint（AMBP r6 · Full-Landing Local Construction Baseline）
+# CNPGP Master Blueprint（AMBP r7 · Full-Landing Local Construction Baseline）
 
 > **狀態：** `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`；驗證狀態 `CNPGP_FULL_LANDING_VERIFIED_LOCAL`
-> **Revision：** `2026.12.21-r6`（r4、r5 完整封存於 `AMBP/archive/`；不改寫歷史 bytes）
+> **Revision：** `2026.12.22-r7`（r4、r5 完整封存於 `AMBP/archive/`；不改寫歷史 bytes）
 > **Bundle：** `AMBP/bundle/bundle.json`，真 PA-ASES Blueprint Compiler **0.4.0** 編譯，`scope_state=OPEN`，`bundle_digest=e14fa2458109a3f455c4ded828c20ac41652cbfe77f382b7c4dac39ba91ef29a`
 > **Current stack：** AES `0.9.0` / AMBP `2026.12.21-r10`；AES-CKRS `0.6.0` tree `6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1`；PA Blueprint Compiler `0.4.0`；FDE Stack `0.2.0`
-> **證據上限：** `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`；`host_authenticity_verified=false`、`formal_qualification=false`。r6 不是新產品 tag/Release、Steam 提交、J5、人類偏好或 OSS 授權選擇。
+> **證據上限：** `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`；`host_authenticity_verified=false`、`formal_qualification=false`。r7 不是新產品 tag/Release、Steam 提交、J5、人類偏好或 OSS 授權選擇。
 
 ## 0. 本輪 Full-Landing 授權與完成邊界
 
@@ -15,20 +15,20 @@
 
 ## 1. 本輪已落成的關鍵實作（解決鑑定報告缺口）
 
-| 前輪缺口 | r6 實際落地 | Same-build／可重放證據 |
+| 前輪缺口 | r7 實際落地 | Same-build／可重放證據 |
 |---|---|---|
 | 雙核心美術只有契約 | 同一 Godot build 以 F2 切換 **Painted Frontier**／**Inked Myth**；獨立 shader、palette、環境光與 UI palette，共享原創 mesh/rig/animation | `games/windforge-expedition/scripts/art_direction.gd`、`shaders/*.gdshader`、`evidence/art-direction/report.json`、`evidence/golden-art/` |
 | 真實 rendered capture 未執行 | **背景-only 真實 GPU render**：Godot Windows ANGLE/OpenGL3，`STARTUPINFO SW_HIDE` + offscreen；OS window audit 證明非前景且不在桌面可見；`draw_calls=199/208`、24 keyframes × 2 profiles、真實 audio 播放請求、frame-time/p95、bridge InputEventKey | `scripts/render_capture.py`、`scripts/run_rendered_journey.py`、`scripts/capture_window_audit.py`、`evidence/render-capture/`、`verification/PERFORMANCE-BUDGET.json` |
 | Windforge 僅競技場 slice | **完整 action-workshop loop**：三區探索 → scrap/aether/gear 採集 → 三級 workshop 修復 → 戰鬥 → 三次 boon → Mire Colossus → extraction lift → END；death/retry、save/load、corrupt/old-schema reject、combat enemy state 還原 | `games/windforge-expedition/scripts/core/game_state.gd`、`contracts/slice.json`、`contracts/gameplay-cases.json`；GUT 10/10、gameplay cases 40/40、rendered journey `journey_complete=true` |
-| PDQS PASS 與 NOT_RUN 矛盾 | **Execution-first QA**：60 criteria／15 HG 每條 execution record + raw_ref + subject/build digest；2 個 fresh local review arms 保守 min；`cnpgp_domain_guard.py` fail-closed | `scripts/build_full_landing_qa.py`、`scripts/cnpgp_domain_guard.py`、`evidence/windforge/qa/execution-records.json`、`evidence/windforge/pdqs-receipt.json`、`AMBP/r6/semantic-audit.json` |
-| AES 只有 L01 umbrella ticket | **Per-WP AES 0.9.0/r10 E2E**：F02–F10 各自獨立 M1 single-task mission，各有 GoalBinding/PlanRevision/activation/ticket/grant/lease、verify-grant ALLOW、wrong-scope DENY、record-result | `scripts/aes_per_wp.py`、`evidence/full-landing-2026-12-21/aes/state.db`、`evidence/full-landing-2026-12-21/aes/wps/F*/finished.json`、`AMBP/r6/per-wp-aes-e2e.json` |
+| PDQS PASS 與 NOT_RUN 矛盾 | **Execution-first QA**：60 criteria／15 HG 每條 execution record + raw_ref + subject/build digest；2 個 fresh local review arms 保守 min；`cnpgp_domain_guard.py` fail-closed | `scripts/build_full_landing_qa.py`、`scripts/cnpgp_domain_guard.py`、`evidence/windforge/qa/execution-records.json`、`evidence/windforge/pdqs-receipt.json`、`AMBP/r7/semantic-audit.json` |
+| AES 只有 L01 umbrella ticket | **Per-WP AES 0.9.0/r10 E2E**：F02–F10 各自獨立 M1 single-task mission，各有 GoalBinding/PlanRevision/activation/ticket/grant/lease、verify-grant ALLOW、wrong-scope DENY、record-result | `scripts/aes_per_wp.py`、`evidence/full-landing-2026-12-21/aes/state.db`、`evidence/full-landing-2026-12-21/aes/wps/F*/finished.json`、`AMBP/r7/per-wp-aes-e2e.json` |
 | SBB/provider 停留在 schema | **執行期 SBB runtime**：9 個 WP AcquisitionDecision，有效 provider refs、exact pin、nonzero digest、rights/license/smoke/rollback/TTL 檢查；state confusion／latest／zero digest fail-closed | `src/cnpgp/full_landing.py`、`scripts/full_landing_runtime.py`、`evidence/sbb-runtime/decisions/*.json`、`evidence/sbb-runtime/coverage.json` |
 | AD-VQA 只是 JSON 模板 | **Golden Art Library + Reference Pack**：真實 rendered golden entries、SHA/metrics、contact sheet、原創 rights/negative constraints；6 資產 L0–L6 真 frame refs | `generators/reference-pack/`、`evidence/golden-art/{painted-frontier,inked-myth}/`、`evidence/windforge/ad-vqa/` |
 | RCA 與有界自主只在文字 | 可執行 `classify_rca()`（game-only 強制 B0、B2/B3 需 shared/core paths + control refs、natural confirmed 需 raw）與 `unattended_step()`（no-progress/caps/UNKNOWN/auto_publish fail-closed） | `src/cnpgp/full_landing.py`、`tests/test_full_landing_runtime.py`、CLI `python -B -m cnpgp full-landing ...` |
 | 100 lifecycle／33 U-T current 不完整 | `AMBP/current/` 以 derived overlay exact-set：100 lifecycle、33 U-T、60 PDQS、15 HG 全部 local verified；歷史 baseline bytes 不動 | `AMBP/current/current-status.json`、`current/*.tsv`、`evidence/full-landing-2026-12-21/domain-evidence/` |
 | Store kit／履歷未備 | 本地 store readiness：9 張真實 rendered screenshots、original copy/metadata、AI-content disclosure、FFmpeg keyframe trailer；**不虛構 AppID、不提交商店** | `evidence/store-kit/` |
 
-## 2. 新增 r6 需求（R45–R57）與追溯
+## 2. 新增 r7 需求（R45–R57）與追溯
 
 | Req | 義務 | 主要落點 | 驗收證據 |
 |---|---|---|---|
@@ -39,7 +39,7 @@
 | CNPGP-R49 | Per-WP AES 0.9 E2E | `aes_per_wp.py` | 9 `finished.json`、`state.db`、result receipts |
 | CNPGP-R50 | SBB acquisition runtime | `full_landing.py`、`full_landing_runtime.py` | 9 decisions、`sbb-runtime/coverage.json` |
 | CNPGP-R51 | Golden Art Library / Reference Pack / AD-VQA | `build_art_direction.py`、`reference-pack/`、`golden-art/` | 14 golden entries、12 contact frames、AD-VQA 6 資產 L0–L6 |
-| CNPGP-R52 | Single Current Truth full completion | `AMBP/current/*`、`AMBP/r6/*` | exact-set 100/33/60/15、`remaining_holds=[]` |
+| CNPGP-R52 | Single Current Truth full completion | `AMBP/current/*`、`AMBP/r7/*` | exact-set 100/33/60/15、`remaining_holds=[]` |
 | CNPGP-R53 | Bounded unattended runtime guard | `unattended_step`、`unattended-policy.json` | positive/negative tests、Owner request template |
 | CNPGP-R54 | RCA/B0-B3 fail-closed | `classify_rca()`、CLI | negative tests：game-only 不得 B2/B3、缺 raw/control 拒絕 |
 | CNPGP-R55 | Local store-kit readiness | `evidence/store-kit/` | 9 screenshots、trailer、metadata、no Steam claim |
@@ -80,4 +80,44 @@ python -B -m pytest -q -rs -p no:cacheprovider
 
 - r5 archive：`AMBP/archive/sources-2026.12.21-r5.json`、`AMBP/archive/bundle-2026.12.21-r5/`、`AMBP/archive/r5-metadata-2026.12.21/`；r4 archive 仍完整。
 - 回滾 r5 只需還原 top-level sources/bundle/current、重綁 r5 current stack（AES 0.9/r10）並跑 r5 歷史 verifier；不得改寫 r4/r5 archive bytes。
-- 產品 `v0.1.0`／`v0.2.0` tag/Release/assets 未移動；r6 是 AMBP 施工基線，不是新產品 tag 或 Release。
+- 產品 `v0.1.0`／`v0.2.0` tag/Release/assets 未移動；r7 是 AMBP 施工基線，不是新產品 tag 或 Release。
+
+
+## r7 Audit-Gap Remediation Addendum
+
+- PDQS thresholds are frozen at 85/75/80; no downgrade accepted.
+- QA execution records include actual command/argv/cwd/exit/raw stdout SHA; reviewers bind subject/build.
+- WASAPI audio, audio cue sync, input latency and local target hardware evidence are in `evidence/repair-r7-2026-12-22/`.
+- All 100 lifecycle entries point to `evidence/lifecycle/<id>.json`.
+
+
+## r7 Audit-Gap Remediation Addendum
+
+- PDQS thresholds are frozen at 85/75/80; no downgrade accepted.
+- QA execution records include actual command/argv/cwd/exit/raw stdout SHA; reviewers bind subject/build.
+- WASAPI audio, audio cue sync, input latency and local target hardware evidence are in `evidence/repair-r7-2026-12-22/`.
+- All 100 lifecycle entries point to `evidence/lifecycle/<id>.json`.
+
+
+## r7 Audit-Gap Remediation Addendum
+
+- PDQS thresholds are frozen at 85/75/80; no downgrade accepted.
+- QA execution records include actual command/argv/cwd/exit/raw stdout SHA; reviewers bind subject/build.
+- WASAPI audio, audio cue sync, input latency and local target hardware evidence are in `evidence/repair-r7-2026-12-22/`.
+- All 100 lifecycle entries point to `evidence/lifecycle/<id>.json`.
+
+
+## r7 Audit-Gap Remediation Addendum
+
+- PDQS thresholds are frozen at 85/75/80; no downgrade accepted.
+- QA execution records include actual command/argv/cwd/exit/raw stdout SHA; reviewers bind subject/build.
+- WASAPI audio, audio cue sync, input latency and local target hardware evidence are in `evidence/repair-r7-2026-12-22/`.
+- All 100 lifecycle entries point to `evidence/lifecycle/<id>.json`.
+
+
+## r7 Audit-Gap Remediation Addendum
+
+- PDQS thresholds are frozen at 85/75/80; no downgrade accepted.
+- QA execution records include actual command/argv/cwd/exit/raw stdout SHA; reviewers bind subject/build.
+- WASAPI audio, audio cue sync, input latency and local target hardware evidence are in `evidence/repair-r7-2026-12-22/`.
+- All 100 lifecycle entries point to `evidence/lifecycle/<id>.json`.

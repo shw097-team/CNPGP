@@ -1,5 +1,13 @@
 # CNPGP — HANDOFF FOR NEW SESSION（v0.2.0 Main Primary Release / Closeout 2026-12-21）
 
+## 0.0 最新 AMBP r7 Audit-Gap Remediation（2026-12-22；new session 請先讀）
+
+- **AMBP current：** `2026.12.22-r7`／`MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`／`scope_state=OPEN`／`CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`；Compiler 0.4.0 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`。
+- **先讀：** `AMBP/MASTER-BLUEPRINT.md` → `AMBP/current/current-status.json` → `AMBP/r7/semantic-audit.json` → `AMBP/HANDOFF-AMBP-R7.md` → `verification/AMBP-R7-ACCEPTANCE.md` → `evidence/repair-r7-2026-12-22/verification.json`。
+- **核心證據：** PDQS thresholds 85/75/80 enforced；A7/B7 reviewers both bind current subject/build，conservative weighted **85.20**，domain min **82**，critical min **84**，15/15 HG PASS；75 real QA command records + raw argv/exit/hash；WASAPI audio sync event-driven 0-frame；input latency p95 ~0.12ms；mean frame 18.2–18.4ms/p95 16.666ms/~54fps；100 item-specific lifecycle receipts；OIRP unresolved_cr=[]；r6 archive preserved immutable。
+- **邊界：** 全部 local `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`；v0.1.0/v0.2.0 tags/Release/assets 不改；無 host attestation/J5/formal/Steam/human preference/OSS license claim。
+- **歷史：** 以下 r6／v0.2.0 段落保留作 provenance，不是 current AMBP。
+
 > **狀態：** `MAIN_PRIMARY_RELEASED_V0_2_0`；已發布 GitHub Release `v0.2.0`；本 session 已結案（`CLOSEOUT-v0.2.0-2026-12-21.md`），本地無阻斷未完成節點。  
 > **建議閱讀順序：** `CLOSEOUT-v0.2.0-2026-12-21.md` → `RELEASE-v0.2.0.md` → `evidence/release-v0.2.0/remote-readback.json` → `verification/FULLSTACK-2026-12-21.md` → `TASKS.md` → 本檔。  
 > **歷史 immutable：** `v0.1.0` tag／Release／assets（tag object `8905ccc6fa647c8ae6bdb734a821bc99b037fe51`，commit `6b82f2c0a42a95af2a143a286971e9954dca887c`）不改寫；`AMBP` r4 bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e` 不改寫。  

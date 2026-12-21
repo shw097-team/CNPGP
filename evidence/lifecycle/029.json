@@ -1,0 +1,38 @@
+{
+  "check": {
+    "detail": "029 資產清單、效能及成本預算: frame_mean=18.416ms p95=16.666ms fps=54.298 load_ms=3022.014",
+    "item": "資產清單、效能及成本預算",
+    "name": "item-specific:D06:029",
+    "passed": true,
+    "specific_refs": [
+      "evidence/repair-r7-2026-12-22/render-capture/performance-budget.json",
+      "evidence/repair-r7-2026-12-22/build-size-load.json",
+      "verification/TARGET-HARDWARE.json"
+    ]
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D06",
+  "errors": [],
+  "evidence_refs": [
+    "AMBP/sources.json",
+    "AMBP/r7/stack-binding.json",
+    "evidence/ambp-upgrade-r5/aes-v090-doctor.json",
+    "evidence/repair-r7-2026-12-22/render-capture/performance-budget.json",
+    "evidence/repair-r7-2026-12-22/build-size-load.json",
+    "verification/TARGET-HARDWARE.json"
+  ],
+  "evidence_sha256": {
+    "AMBP/r7/stack-binding.json": "cfd23adcb4f4331259aec8bcdc8e9e1c524d53d1285e0e8839d432d87419c4e2",
+    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
+    "evidence/ambp-upgrade-r5/aes-v090-doctor.json": "4377d3e1fcf789ffcdfa9db12723af3450c33192bbc11e7e8d045d737fed143b",
+    "evidence/repair-r7-2026-12-22/build-size-load.json": "05ff2268fc6f63dc830d50dbf7933973afa4251eaf8c9cc50ef610031483a9c6",
+    "evidence/repair-r7-2026-12-22/render-capture/performance-budget.json": "e1458b815243d5c34b5700daf622f5cad53f03f06f1a8a6718eabbcd3b4c1b3f",
+    "verification/TARGET-HARDWARE.json": "ae8ded381fee682727935ab644ea5987d6c5e1d76f438df035e5e26e66c7a36c"
+  },
+  "item": "資產清單、效能及成本預算",
+  "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
+  "lifecycle_id": "029",
+  "revision": "2026.12.22-r7",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

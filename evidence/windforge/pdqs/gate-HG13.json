@@ -1,22 +1,41 @@
 {
-  "build_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "scripts/qa_execution_runner.py",
+    "--case",
+    "HG13",
+    "--subject-digest",
+    "89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1",
+    "--build-digest",
+    "012bff9b47f767b55881b12808ccf2020b4d96a5f7d95e221f82b4e57b048811"
+  ],
+  "build_digest": "012bff9b47f767b55881b12808ccf2020b4d96a5f7d95e221f82b4e57b048811",
+  "check_detail": "required input and language display paths",
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "command": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe -B scripts/qa_execution_runner.py --case HG13 --subject-digest 89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1 --build-digest 012bff9b47f767b55881b12808ccf2020b4d96a5f7d95e221f82b4e57b048811",
+  "command_raw_ref": "evidence/windforge/qa/raw/HG13.json",
+  "command_raw_sha256": "4ab91fcf5cdca44682699b99cde1000688681730ece74f340a678a7181c27de6",
+  "cwd": ".",
   "evidence_refs": [
     "games/windforge-expedition/scripts/core/game_state.gd",
     "games/windforge-expedition/scripts/main.gd",
-    "evidence/windforge/gameplay-cases-results.json"
+    "evidence/windforge/gameplay-cases-results.json",
+    "evidence/windforge/qa/raw/HG13.json"
   ],
   "evidence_sha256": {
     "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "games/windforge-expedition/scripts/core/game_state.gd": "9a34324daad27f099d651edf6df9758dffecd07423712eafdc23c68b79924e65",
-    "games/windforge-expedition/scripts/main.gd": "e29ff6f610f9e130814aff8e9efda3de8faaf4726411b722225b16fd1043ada6"
+    "evidence/windforge/qa/raw/HG13.json": "4ab91fcf5cdca44682699b99cde1000688681730ece74f340a678a7181c27de6",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d",
+    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f"
   },
   "execution_status": "PASS",
   "exit": 0,
   "gate_id": "HG13",
   "id": "HG13",
   "raw_ref": "games/windforge-expedition/scripts/core/game_state.gd",
+  "raw_sha256": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d",
   "rule": "必要語言及輸入支援正常",
-  "subject_digest": "aacc520b2ea90e6a3c69941e4bc511c1ea8bcf71c1ff99a89e82af5c98b9fb72",
+  "subject_digest": "89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1",
   "verdict": "PASS"
 }

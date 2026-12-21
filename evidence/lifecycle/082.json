@@ -1,0 +1,38 @@
+{
+  "check": {
+    "detail": "082 美術、音訊及體驗總驗收: WASAPI cues=55 sync=2/2 music_events=3",
+    "item": "美術、音訊及體驗總驗收",
+    "name": "item-specific:D17:082",
+    "passed": true,
+    "specific_refs": [
+      "evidence/repair-r7-2026-12-22/audio-cue-sync.json",
+      "evidence/render-capture/painted-frontier/report.json",
+      "games/windforge-expedition/assets/audio/combat_drone.wav"
+    ]
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D17",
+  "errors": [],
+  "evidence_refs": [
+    "evidence/windforge/pdqs/rubric.json",
+    "evidence/windforge/qa/execution-records.json",
+    "evidence/repair-r7-2026-12-22/audio-cue-sync.json",
+    "evidence/art-direction/report.json",
+    "evidence/render-capture/painted-frontier/report.json",
+    "games/windforge-expedition/assets/audio/combat_drone.wav"
+  ],
+  "evidence_sha256": {
+    "evidence/art-direction/report.json": "666e4b83a74369e16e6cd05767b67bcc4fa9494c22c6b4ce6d09cf80008be16f",
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
+    "evidence/repair-r7-2026-12-22/audio-cue-sync.json": "6806197dd776a506a69c7c5692d3d6cc45283dbf578cc3367f175e1d4c17f39f",
+    "evidence/windforge/pdqs/rubric.json": "e662bb5b3d21740268fd18c3bcfe4af35a68a57977755b1a54e13c46c93ba3a5",
+    "evidence/windforge/qa/execution-records.json": "10055d97a1b8b8060709418fc0113bd13e51586f78a88c1bf31d85eee1669600",
+    "games/windforge-expedition/assets/audio/combat_drone.wav": "d05b93892161357bf66c14651ef201879bc22ec88f7e5cd4c4536781836133f6"
+  },
+  "item": "美術、音訊及體驗總驗收",
+  "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
+  "lifecycle_id": "082",
+  "revision": "2026.12.22-r7",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

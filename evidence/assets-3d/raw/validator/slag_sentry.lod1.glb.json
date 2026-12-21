@@ -2,7 +2,7 @@
   "ok": true,
   "validatorVersion": "2.0.0-dev.3.10",
   "input": "slag_sentry.lod1.glb",
-  "inputBytes": 22436,
+  "inputBytes": 78492,
   "issues": {
     "numErrors": 0,
     "numWarnings": 1,
@@ -38,18 +38,18 @@
         "pointer": "/buffers/0",
         "mimeType": "application/gltf-buffer",
         "storage": "glb",
-        "byteLength": 17816
+        "byteLength": 71584
       }
     ],
-    "animationCount": 1,
+    "animationCount": 4,
     "materialCount": 2,
     "hasMorphTargets": false,
     "hasSkins": true,
     "hasTextures": false,
     "hasDefaultScene": true,
     "drawCallCount": 2,
-    "totalVertexCount": 314,
-    "totalTriangleCount": 128,
+    "totalVertexCount": 1282,
+    "totalTriangleCount": 508,
     "maxUVs": 1,
     "maxInfluences": 4,
     "maxAttributes": 5

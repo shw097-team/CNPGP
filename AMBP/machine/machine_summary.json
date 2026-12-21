@@ -33,20 +33,20 @@
     "ckrs": "0.6.0",
     "ckrs_plugin_tree_sha256": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
     "cnpgp": "0.2.0",
-    "cnpgp_ambp_previous": "2026.12.21-r5",
-    "cnpgp_ambp_target": "2026.12.21-r6",
+    "cnpgp_ambp_previous": "2026.12.21-r6",
+    "cnpgp_ambp_target": "2026.12.22-r7",
     "compiler": "0.4.0",
     "fde": "0.2.0",
     "historical_r4_pin": "AES 0.6.0/r7, Compiler 0.3.5, FDE 0.1.1, CKRS 0.5.1"
   },
-  "blueprint": "CNPGP x AES Global Full Landing 2026.12.21-r6-AMBP",
+  "blueprint": "CNPGP x AES Global Full Landing 2026.12.22-r7-Audit-Gap-Remediation-AMBP",
   "caps": {
     "max_active_children": 3,
     "max_delivery_rounds": 3,
     "max_engineering_loop_iterations": 5,
     "max_same_root_cause_strategies": 2
   },
-  "construction": "AMBP_R6_FULL_LANDING_LOCAL_VERIFIED",
+  "construction": "AMBP_R7_AUDIT_GAP_FULL_REMEDIATION_LOCAL_VERIFIED",
   "decision": "APPROVED_FOR_CONSTRUCTION_BASELINE",
   "kind": "CNPGP_AMBP_UPGRADE_MACHINE_SUMMARY",
   "mandatory_shared": [
@@ -128,7 +128,7 @@
       "state": "NAMED_ON_DEMAND"
     }
   ],
-  "proof_status": "FULL_LANDING_VERIFIED_LOCAL__TEST_ENV_ONLY",
+  "proof_status": "FULL_LANDING_VERIFIED_LOCAL_R7__TEST_ENV_ONLY",
   "quality_hard_gates": [
     "HG01",
     "HG02",
@@ -196,10 +196,26 @@
     "CNPGP-R56",
     "CNPGP-R57"
   ],
+  "r7_acceptance_cases": [
+    "CNPGP-R7-AC-01",
+    "CNPGP-R7-AC-02",
+    "CNPGP-R7-AC-03",
+    "CNPGP-R7-AC-04",
+    "CNPGP-R7-AC-05",
+    "CNPGP-R7-AC-06"
+  ],
+  "r7_requirements": [
+    "CNPGP-R58",
+    "CNPGP-R59",
+    "CNPGP-R60",
+    "CNPGP-R61",
+    "CNPGP-R62",
+    "CNPGP-R63"
+  ],
   "recommendation": "ADD_DOMAIN_ADAPTERS_NO_CORE_REWRITE",
   "required_case_counts": {
-    "acceptance_total": 77,
-    "dag_total": 46,
+    "acceptance_total": 83,
+    "dag_total": 56,
     "hard_gates": 15,
     "lifecycle": 100,
     "oird_owner_prompts": 8,
@@ -209,11 +225,14 @@
     "r6_acceptance": 13,
     "r6_dag_tasks": 11,
     "r6_requirements": 13,
-    "requirements_total": 57,
+    "r7_acceptance": 6,
+    "r7_dag_tasks": 10,
+    "r7_requirements": 6,
+    "requirements_total": 63,
     "upgrade_regression": 33
   },
   "research_status": "RCA_INTEGRATED__LOCAL_STRUCTURAL_READY",
-  "revision": "2026.12.21-r6",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
   "selected_candidates": [
     "Godot editor",

@@ -1,10 +1,10 @@
-# CNPGP AMBP — 2026.12.21-r6 Full-Landing Executable Construction Baseline
+# CNPGP AMBP — 2026.12.22-r7 Full-Landing Executable Construction Baseline
 
-此目錄是 CNPGP 的 Agent-Ready Master Blueprint Package。`AMBP/sources.json` 是 r6 唯一編譯輸入；`AMBP/bundle/` 是 PA-ASES Blueprint Compiler `0.4.0` 的真實產物（不得手改）。r4/r5 的 sources、bundle、OIRP、machine、current、contracts 已完整封存在 `AMBP/archive/`。
+此目錄是 CNPGP 的 Agent-Ready Master Blueprint Package。`AMBP/sources.json` 是 r7 唯一編譯輸入；`AMBP/bundle/` 是 PA-ASES Blueprint Compiler `0.4.0` 的真實產物（不得手改）。r4/r5 的 sources、bundle、OIRP、machine、current、contracts 已完整封存在 `AMBP/archive/`。
 
 ## 目前狀態（唯一入口）
 
-- **Revision：** `2026.12.21-r6`
+- **Revision：** `2026.12.22-r7`
 - **驗證狀態：** `CNPGP_FULL_LANDING_VERIFIED_LOCAL`（`TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`）
 - **狀態：** `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`；`scope_state=OPEN`
 - **Bundle digest：** `e14fa2458109a3f455c4ded828c20ac41652cbfe77f382b7c4dac39ba91ef29a`
@@ -15,11 +15,11 @@
 ## 唯一入口
 
 1. `AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md` — Owner Full-Landing 授權與邊界。
-2. `AMBP/MASTER-BLUEPRINT.md` — r6 完整施工藍圖、R45–R57、實際落地與證據索引。
+2. `AMBP/MASTER-BLUEPRINT.md` — r7 完整施工藍圖、R45–R57、實際落地與證據索引。
 3. `AMBP/current/current-status.json` / `.tsv` 與 `AMBP/current/*.tsv` — 100 lifecycle／33 U-T／60 PDQS／15 HG 的 derived current truth。
-4. `AMBP/r6/per-wp-aes-e2e.json` — F02–F10 的 AES 0.9.0/r10 per-WP tickets/grants/ALLOW/DENY/result。
-5. `AMBP/r6/semantic-audit.json`、`evidence/windforge/pdqs-receipt.json` — execution-first QA。
-6. `AMBP/r6/stack-binding.json`、`AMBP/r6/tool-coverage.json` — stack 與 346/267/12/255/0/0 + local SBB 邊界；`AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md` 與 `TG-INSTALL-01` 收據維持歷史 provenance。
+4. `AMBP/r7/per-wp-aes-e2e.json` — F02–F10 的 AES 0.9.0/r10 per-WP tickets/grants/ALLOW/DENY/result。
+5. `AMBP/r7/semantic-audit.json`、`evidence/windforge/pdqs-receipt.json` — execution-first QA。
+6. `AMBP/r7/stack-binding.json`、`AMBP/r7/tool-coverage.json` — stack 與 346/267/12/255/0/0 + local SBB 邊界；`AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md` 與 `TG-INSTALL-01` 收據維持歷史 provenance。
 7. `AMBP/HANDOFF-AMBP-R6.md` — 新 session／子代理接手。
 
 ## 真編譯
@@ -52,5 +52,5 @@ python -B -m pytest -q -rs -p no:cacheprovider
 
 - `AMBP/archive/sources-2026.12.21-r5.json`、`AMBP/archive/bundle-2026.12.21-r5/`、`AMBP/archive/r5-metadata-2026.12.21/` — r5 LKG。
 - `AMBP/archive/bundle-2026.12.21-r4/`、`AMBP/archive/sources-2026.12.21-r4.json`、`AMBP/archive/r4-metadata-2026.12.21/` — r4 LKG。
-- `AMBP/HANDOFF-AMBP-R5.md`、`AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md`、r4 handoff/auth 只作 historical provenance；current 一律讀 r6 入口。
-- `AMBP/upgrade/` 與 legacy TSV 為 r4 baseline；不改寫，current 解讀只看 `AMBP/current/`、`AMBP/r6/`。
+- `AMBP/HANDOFF-AMBP-R5.md`、`AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md`、r4 handoff/auth 只作 historical provenance；current 一律讀 r7 入口。
+- `AMBP/upgrade/` 與 legacy TSV 為 r4 baseline；不改寫，current 解讀只看 `AMBP/current/`、`AMBP/r7/`。

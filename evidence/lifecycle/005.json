@@ -1,0 +1,38 @@
+{
+  "check": {
+    "detail": "005 設計支柱、核心特色及禁止事項: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "item": "設計支柱、核心特色及禁止事項",
+    "name": "item-specific:D01:005",
+    "passed": true,
+    "specific_refs": [
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
+    ]
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D01",
+  "errors": [],
+  "evidence_refs": [
+    "AMBP/sources.json",
+    "AMBP/OIRP-ATOMS.jsonl",
+    "generators/reference-pack/art-bible.md",
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/windforge/gameplay-cases-results.json"
+  ],
+  "evidence_sha256": {
+    "AMBP/OIRP-ATOMS.jsonl": "8ace9d02f01fd2bca750cf2cc3420d87c210cefa8dab5d0152e46df480d40304",
+    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d",
+    "generators/reference-pack/art-bible.md": "3275c80b3c63037e50034cb1e99d6d3fa7a11b13b959c90587741922778c8b5f"
+  },
+  "item": "設計支柱、核心特色及禁止事項",
+  "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
+  "lifecycle_id": "005",
+  "revision": "2026.12.22-r7",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

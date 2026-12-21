@@ -15,7 +15,7 @@
 		"z2-gear-b"
 	],
 	"enemy_state": [],
-	"generated_at_unix": 1797866977.08,
+	"generated_at_unix": 1797877264.021,
 	"journey_complete": true,
 	"journey_events": [
 		"run_started",
@@ -76,7 +76,7 @@
 	"player_max_hp": 100.0,
 	"player_pos": [
 		0.0,
-		-2.87538456916809
+		-2.77589082717896
 	],
 	"repair_level": 3,
 	"resources": {

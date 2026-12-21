@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_AMBP_R6_AUDIT_RCA",
+  "status": "PARTIAL_LOCAL_REQUIREMENTS_NOT_ALL_MET",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_AUDIT",
+  "aes_stack": {
+    "aes": "0.9.0",
+    "ambp": "2026.12.21-r10",
+    "ckrs": "0.6.0",
+    "ckrs_tree": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
+    "blueprint_compiler": "0.4.0",
+    "fde_stack": "0.2.0"
+  },
+  "previous_r6_verdict": {
+    "all_blueprint_and_ambp_requirements_complete": false,
+    "self_check_effective_for_all_requirements": false,
+    "summary": "substantial local implementation exists, but PDQS thresholds were lowered without requirement amendment, QA execution records are generated with hard-coded PASS/exit 0, reviewers are not bound to subject/build, and lifecycle 077/079/080/100 map to an unrelated render report."
+  },
+  "findings": [
+    {
+      "id": "AUDIT-R6-01",
+      "severity": "P0",
+      "requirement": "CNPGP-R28 / blueprint PDQS thresholds",
+      "fact": "Required overall>=85, domain>=75, Q02/Q03/Q04/Q06>=80. Current rubric uses 75/65/70; reviewers A/B conservative weighted 80.49, min domain 70/74, critical 78/79. Current truth still marks all 60 PDQS as verified full landing and remaining_holds=[].",
+      "evidence": [
+        "source/CNPGP x AES_全域升級藍圖.md:270",
+        "AMBP/bundle/packs/02-domain-requirements.md CNPGP-R28",
+        "evidence/windforge/pdqs/rubric.json:12-23",
+        "evidence/windforge/pdqs/reviewer-A.json",
+        "evidence/windforge/pdqs/reviewer-B.json",
+        "AMBP/current/current-status.json",
+        "AMBP/current/pdqs.tsv"
+      ],
+      "root_cause": "scripts/build_full_landing_qa.py:41-45 defines local thresholds 75/65/70 and scripts/verify_full_landing.py:266-270 feeds them into validator; src/cnpgp/full_landing.py:488-492 allows override."
+    },
+    {
+      "id": "AUDIT-R6-02",
+      "severity": "P0",
+      "requirement": "CNPGP-R48 execution-first QA evidence",
+      "fact": "execution-records.json criteria+hard_gates have 0/75 command fields; all records exit=0; criteria raw_ref is only two files. build_full_landing_qa.py writes PASS and exit 0 without running commands.",
+      "evidence": [
+        "AMBP/bundle/packs/02-domain-requirements.md CNPGP-R48",
+        "scripts/build_full_landing_qa.py:239-253",
+        "scripts/build_full_landing_qa.py:295-302",
+        "evidence/windforge/qa/execution-records.json"
+      ]
+    },
+    {
+      "id": "AUDIT-R6-03",
+      "severity": "P0",
+      "requirement": "CNPGP-R28/R48 fresh independent review evidence",
+      "fact": "reviewer-A/B JSON files have no subject_digest or build_digest; validator accepts None for these fields and only checks self-asserted boolean invariants.",
+      "evidence": [
+        "evidence/windforge/pdqs/reviewer-A.json",
+        "evidence/windforge/pdqs/reviewer-B.json",
+        "src/cnpgp/full_landing.py:649-652"
+      ]
+    },
+    {
+      "id": "AUDIT-R6-04",
+      "severity": "P1",
+      "requirement": "CNPGP-R30 audio sync/target hardware + CNPGP-R27 lifecycle",
+      "fact": "Render reports show audio_driver=Dummy, 1280x720 local budget, no input latency/audio sync fields. lifecycle 100/100 all verified, but verifier only checks evidence file exists. Items 077/079/080/100 point to render report which contains no load time/build size/accessibility/privacy/dogfood/evolution fields.",
+      "evidence": [
+        "AMBP/sources.json CNPGP-R30",
+        "evidence/render-capture/painted-frontier/report.json",
+        "evidence/render-capture/inked-myth/report.json",
+        "AMBP/current/lifecycle.tsv rows 077,079,080,100",
+        "scripts/verify_full_landing.py:215-219"
+      ]
+    },
+    {
+      "id": "AUDIT-R6-05",
+      "severity": "P2",
+      "requirement": "current truth/traceability consistency",
+      "fact": "OIRP-COVERAGE.json has formal_semantic_closure=false and unresolved_cr CR-01..CR-31; r6 acceptance-cases.tsv references 3 deleted test files; requirement-coverage only maps R45-R57; sources non_goals still contain superseded r4 prohibitions.",
+      "evidence": [
+        "AMBP/OIRP-COVERAGE.json",
+        "AMBP/OIRP-CR-OPEN.md",
+        "AMBP/r6/acceptance-cases.tsv",
+        "AMBP/r6/requirement-coverage.tsv",
+        "AMBP/sources.json non_goals"
+      ]
+    }
+  ],
+  "approval_service_rca": {
+    "root_cause": "auto_review uses a separate guardian_review subagent with model codex-auto-review (OpenAI native passthrough); router.ts forwards any non-go/no-slash model to chatgpt.com. Main model is DeepSeek and is not the cause.",
+    "main_model": "opencode-go/deepseek-v4.1-flash",
+    "reviewer_model_alias": "codex-auto-review",
+    "reviewer_model_specific_backend": "UNVERIFIED_OPENAI_ALIAS_ONLY",
+    "router_evidence": "C:/Users/user/.codex/desktop-model-router/router.ts:32,48-52",
+    "config_evidence": "C:/Users/user/.codex/config.toml:38,47",
+    "user_deepseek_instruction_utc": "2026-12-21T16:03:34.547Z",
+    "guardian_usage_after_instruction": {
+      "records": 7,
+      "total_tokens": 327912,
+      "all_model": "codex-auto-review"
+    },
+    "guardian_usage_current_thread_tree": {
+      "sessions": 4,
+      "records": 37,
+      "total_tokens": 1473174,
+      "input_tokens": 1468174,
+      "cached_input_tokens": 1224652,
+      "output_tokens": 5000,
+      "reasoning_output_tokens": 2440
+    },
+    "guardian_usage_all_2026_12_21_22": {
+      "sessions": 26,
+      "records": 343,
+      "total_tokens": 27978764,
+      "input_tokens": 27932272,
+      "cached_input_tokens": 25790424,
+      "output_tokens": 46492
+    }
+  },
+  "remediation_not_executed": [
+    "Restore R28 threshold enforcement or formally amend requirement via Owner-authorized source revision.",
+    "Make R48 execution records include real command/argv/cwd/exit/raw hash per criterion/gate; require reviewer subject/build digests.",
+    "Provide item-specific evidence for all 100 lifecycle entries; fix OIRP/acceptance drift.",
+    "Either provide real audio/target hardware evidence for R30 or mark HOLD/NOT_RUN.",
+    "Disable auto_review or configure a verified supported reviewer override to DeepSeek; do not rely on chat instruction or main model setting."
+  ]
+}

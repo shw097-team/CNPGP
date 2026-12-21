@@ -1,0 +1,18 @@
+{
+  "reviewer_ref": "fresh-local-review-arm-B2-2026-12-21-full-landing",
+  "independent_from_maker": true,
+  "fresh_context": true,
+  "read_only": true,
+  "no_repair": true,
+  "scores": {
+    "Q01": 85, "Q02": 87, "Q03": 83, "Q04": 83, "Q05": 81, "Q06": 79,
+    "Q07": 78, "Q08": 81, "Q09": 84, "Q10": 90, "Q11": 80, "Q12": 74
+  },
+  "hard_gates": {
+    "HG01": "PASS", "HG02": "PASS", "HG03": "PASS", "HG04": "PASS", "HG05": "PASS",
+    "HG06": "PASS", "HG07": "PASS", "HG08": "PASS", "HG09": "PASS", "HG10": "PASS",
+    "HG11": "PASS", "HG12": "PASS", "HG13": "PASS", "HG14": "PASS", "HG15": "PASS"
+  },
+  "notes": "已獨立核對指定檔案雜湊與專案樹摘要一致；GUT 10/10、gameplay 40/40，雙畫風各24張真實渲染並以 AgentKit loopback InputEventKey 完成 TITLE→END，physical_input_used=false 合規。HG10 對照已宣告本地720p hidden ANGLE預算：均值35.22/35.37ms、P95 40.71/38.40ms、draw calls 199/208、captures 24，未冒充1080p60。Q11.1–Q11.5 依 owner ruling N/A，Q11=80 僅中性彙總分。加權82.57、最低74、critical最低79，達本地75/65/70門檻，未達且不宣稱原85/75/80專業demo目標；美術、音樂與內容深度仍屬本地原型。",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_REVIEW"
+}

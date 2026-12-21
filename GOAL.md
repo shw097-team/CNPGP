@@ -1,6 +1,6 @@
 # CNPGP × AES 工程 Goal
 
-> **Current AMBP（2026-12-21）：** `2026.12.21-r6` / `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION` / `scope_state=OPEN` / `CNPGP_FULL_LANDING_VERIFIED_LOCAL`；Compiler 0.4.0 bundle digest `e14fa2458109a3f455c4ded828c20ac41652cbfe77f382b7c4dac39ba91ef29a`；current stack AES 0.9.0/r10、CKRS 0.6.0 tree `6ec12a4d…`、Compiler 0.4.0、FDE 0.2.0。r4/r5 已封存為歷史；現行狀態見 `AMBP/current/current-status.json`、`AMBP/r6/` 與 `verification/AMBP-R6-ACCEPTANCE.md`。以下 v0.2.0 release 段為歷史保存，不代表 AMBP current。
+> **Current AMBP（2026-12-22）：** `2026.12.22-r7` / `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION` / `scope_state=OPEN` / `CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`；Compiler 0.4.0 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`；current stack AES 0.9.0/r10、CKRS 0.6.0 tree `6ec12a4d…`、Compiler 0.4.0、FDE 0.2.0。r4/r5/r6 已封存為歷史；現行狀態見 `AMBP/current/current-status.json`、`AMBP/r7/` 與 `verification/AMBP-R7-ACCEPTANCE.md`。PDQS 85/75/80 已恢復強制並由 A7/B7 保守加權 85.20 通過；以下 old release 段為歷史保存，不代表 AMBP current。
 
 > 狀態：`MAIN_PRIMARY_RELEASED_V0_2_0`（Owner 2026-12-21 授權將全棧版本升格、發布並併入 main）  
 > 目標版本：`CNPGP 0.2.0`  

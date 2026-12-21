@@ -1,18 +1,20 @@
 {
-  "reviewer_ref": "fresh-local-review-arm-A2-2026-12-21-full-landing",
+  "reviewer_ref": "fresh-local-review-arm-A7-2026-12-22-r7",
+  "subject_digest": "89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1",
+  "build_digest": "012bff9b47f767b55881b12808ccf2020b4d96a5f7d95e221f82b4e57b048811",
   "independent_from_maker": true,
   "fresh_context": true,
   "read_only": true,
   "no_repair": true,
   "scores": {
-    "Q01": 86, "Q02": 88, "Q03": 83, "Q04": 82, "Q05": 75, "Q06": 78,
-    "Q07": 74, "Q08": 77, "Q09": 80, "Q10": 84, "Q11": 80, "Q12": 70
+    "Q01": 90, "Q02": 89, "Q03": 88, "Q04": 88, "Q05": 87, "Q06": 84,
+    "Q07": 87, "Q08": 83, "Q09": 86, "Q10": 88, "Q11": 85, "Q12": 87
   },
   "hard_gates": {
     "HG01": "PASS", "HG02": "PASS", "HG03": "PASS", "HG04": "PASS", "HG05": "PASS",
     "HG06": "PASS", "HG07": "PASS", "HG08": "PASS", "HG09": "PASS", "HG10": "PASS",
     "HG11": "PASS", "HG12": "PASS", "HG13": "PASS", "HG14": "PASS", "HG15": "PASS"
   },
-  "notes": "All listed artifact hashes and subject/build linkage verified; loopback InputEventKey full journey, 40/40 gameplay cases, GUT 10/10, dual-profile offscreen renders and declared 720p performance budget pass. Scores satisfy frozen local thresholds (overall 80.67, min critical 78, min domain 70) without claiming the 85/75/80 professional-demo target; Q11 is preregistered N/A under the owner ruling.",
+  "notes": "已以 Python 獨立驗證：pdqs-subject canonical JSON SHA-256 為 89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1；由 games/windforge-expedition 現況 70 個檔案重算 project_tree_digest 為 012bff9b47f767b55881b12808ccf2020b4d96a5f7d95e221f82b4e57b048811，與 inventory、渲染報告及鎖定 build_digest 一致；33 個 subject artifact 與 117 個執行證據參照雜湊全數相符。75 個唯一真命令紀錄為 55 PASS、5 預註冊 N/A、15 HG PASS，raw stdout/exit/digest 一致；100 份 lifecycle 收據皆 item-specific、ID/檢查名稱/細節各 100 個唯一且參照雜湊通過。兩個美術 profile 均完成 24 個 1280x720 影格、50 事件並抵達 END；golden 7+7 張 mail 雜湊與非空白指標通過，painted/inked 同場景平均 RGB 差 21.1 至 32.4。GLB 共 12 個、validator 0 錯誤，角色與敵人 LOD0 820 至 1512 tri 且 Idle/Attack/Walk/Death 四動畫；渲染紀錄 298 次動畫播放、3 次敵人攻擊、4 次死亡動畫。WASAPI 音訊 55 cue、3 次音樂事件、2 組同步皆解析且 skew 0；r7 效能 mean frame 18.214/18.416ms、p95 16.666ms、平均 FPS 54.9/54.3、輸入 mean 0.212/0.178ms、141 樣本、draw calls 271、primitives 19056，均在本地預算內。加權總分 86.99，最低域 Q08 83，關鍵域 Q02 89、Q03 88、Q04 88、Q06 84，達 85/75/80 門檻；Q11 依 Owner ruling 為 N/A，以中性 85 計，不算 PASS。扣分理由：Q06/Q12 美術仍以低多邊形程序幾何與 256px 程序貼圖為主、細節層次有限；Q07 僅四種動畫片段且音訊偏原型；Q08 無完整可點選選單、按鍵重綁或語系切換，16px 輔助字偏小；Q05 內容短、同構遭遇較多；Q04/Q10 有 150ms 單次最大 frame spike、FPS monitor 波動及 3.0s 載入，且無商業 AAA、人評或正式資格主張。",
   "claim_scope": "TEST_ENV_ONLY_LOCAL_REVIEW"
 }

@@ -45,3 +45,13 @@ T-R6-07	T-R6-03,T-R6-04,T-R6-05	scripts/build_full_landing_qa.py,scripts/cnpgp_d
 T-R6-08	T-R6-06,T-R6-07	tests,scripts/verify_full_landing.py,AMBP/current,verification	Full regression, destructive tests, drift/coverage verification
 T-R6-09	T-R6-08	evidence/store-kit,dist,plugin-dist,DELIVERY-MANIFEST.json,docs	Store kit, full build, manifest, docs and handoff
 T-R6-10	T-R6-09	.git,evidence/full-landing-2026-12-21/remote-readback.json	Commit, safe push, remote readback, tags immutable
+T-R7-00	T-R6-10	research/repair-r7-2026-12-22,AMBP/OWNER-AUTHORIZATION-2026-12-22-AMBP-R7.md	Freeze r6 archive and establish r7 audit-gap goal/plan/tasks
+T-R7-01	T-R7-00	games/windforge-expedition,generators/windforge,scripts/run_rendered_journey.py	Upgrade art/audio/UX and measure WASAPI audio sync + input latency
+T-R7-02	T-R7-01	scripts/qa_execution_runner.py,scripts/build_full_landing_qa.py,src/cnpgp/full_landing.py	Real QA execution commands 60+15, 85/75/80 enforcement, reviewer binding
+T-R7-03	T-R7-01	scripts/build_r7_evidence.py,evidence/lifecycle,verification/TARGET-HARDWARE.json	Lifecycle item-specific receipts, audio-sync/target hardware/build-load evidence
+T-R7-04	T-R7-02,T-R7-03	evidence/full-landing-2026-12-21/verification.json,evidence/repair-r7-2026-12-22	Full regression, fresh reviewers, negative tests, readback evidence
+T-R7-05	T-R7-04	AMBP/sources.json,AMBP/r7,AMBP/bundle,AMBP/current,AMBP/OIRP-*	Update r7 sources and compile true Compiler 0.4.0 bundle; current truth exact
+T-R7-06	T-R7-05	scripts/verify_full_landing.py,scripts/cnpgp_domain_guard.py,tests	Harden verifiers and tests against threshold downgrade/reviewer None/missing command
+T-R7-07	T-R7-06	AMBP/archive/r6-metadata-2026.12.21,AMBP/r7,evidence/repair-r7-2026-12-22	Archive integrity, drift audit, full verifier acceptance
+T-R7-08	T-R7-07	dist,plugin-dist,DELIVERY-MANIFEST.json,docs,verification	Rebuild dist/plugin/manifest/docs and release verification
+T-R7-09	T-R7-08	evidence/repair-r7-2026-12-22/remote-readback.json,.git	Commit, safe push, remote readback, clean worktree

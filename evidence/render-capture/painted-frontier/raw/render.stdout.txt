@@ -1,7 +1,7 @@
 Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
 OpenGL API OpenGL ES 3.0 (ANGLE 2.1.1 git hash: d39da9a2abc4) - Compatibility - Using Device: Google Inc. (NVIDIA) - ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.15.8278)
 
-[AgentBridge] runtime bridge listening on 127.0.0.1:6765
+[AgentBridge] runtime bridge listening on 127.0.0.1:6750
 WINDFORGE_READY phase=TITLE version=0.1.0 art_profile=painted-frontier
 WINDFORGE_CAPTURE label=00-title-start path=user://captures/00-title-start.png width=1280 height=720 err=0
 WINDFORGE_ART_PROFILE=inked-myth shader=res://shaders/inked_myth.gdshader switches=1

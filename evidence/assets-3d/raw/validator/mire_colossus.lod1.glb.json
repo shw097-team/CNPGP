@@ -2,7 +2,7 @@
   "ok": true,
   "validatorVersion": "2.0.0-dev.3.10",
   "input": "mire_colossus.lod1.glb",
-  "inputBytes": 35960,
+  "inputBytes": 131444,
   "issues": {
     "numErrors": 0,
     "numWarnings": 1,
@@ -38,18 +38,18 @@
         "pointer": "/buffers/0",
         "mimeType": "application/gltf-buffer",
         "storage": "glb",
-        "byteLength": 30592
+        "byteLength": 124520
       }
     ],
-    "animationCount": 2,
+    "animationCount": 4,
     "materialCount": 2,
     "hasMorphTargets": false,
     "hasSkins": true,
     "hasTextures": false,
     "hasDefaultScene": true,
     "drawCallCount": 2,
-    "totalVertexCount": 544,
-    "totalTriangleCount": 200,
+    "totalVertexCount": 2258,
+    "totalTriangleCount": 872,
     "maxUVs": 1,
     "maxInfluences": 4,
     "maxAttributes": 5

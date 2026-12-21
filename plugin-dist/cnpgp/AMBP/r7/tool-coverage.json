@@ -1,0 +1,23 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "formal_qualification": false,
+  "historical_r5_ref": "AMBP/archive/r5-metadata-2026.12.21/r5/tool-coverage.json",
+  "kind": "CNPGP_R6_TOOL_COVERAGE",
+  "local_tool_receipts": 16,
+  "local_tools_gated_off": 1,
+  "local_tools_verified": 15,
+  "matrix_rows": 346,
+  "normalized_provider_names": 267,
+  "not_a_formal_qualification": true,
+  "note": "CNPGP local tool receipts and AES r10 engineering toolchain are separate namespaces; no formal provider qualification claimed.",
+  "registry_counts": {
+    "active_new": 0,
+    "named": 255,
+    "qualified": 0,
+    "selected": 12
+  },
+  "revision": "2026.12.22-r7",
+  "sbb_local_decisions": 9,
+  "sbb_runtime_status": "SBB_RUNTIME_VERIFIED_LOCAL",
+  "schema_version": 1
+}

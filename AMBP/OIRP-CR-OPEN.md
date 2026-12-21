@@ -1,11 +1,10 @@
-# OIRP CR-OPEN — AMBP r6 full landing
+# OIRP CR-OPEN — AMBP r7
 
-Historical CR-01..CR-31 remain provenance. New full-landing closure checks are executed and recorded in `AMBP/r6/semantic-audit.json`, `evidence/full-landing-2026-12-21/` and `verification/AMBP-R6-ACCEPTANCE.md`.
+CR-01..CR-31 remain historical provenance from r4/r5; `unresolved_cr=[]` in `AMBP/OIRP-COVERAGE.json`.
 
-CR-32 current truth completion: verified local full landing.  
-CR-33 QA semantic chain: execution-first receipt verified local.  
-CR-34 per-WP AES E2E: 9 missions with tickets/grants/results.  
-CR-35 SBB runtime: 9 decisions verified local.  
-CR-36 real rendered capture + dual art + Golden Library: verified local.  
-CR-37 Windforge full core loop: 40/40 cases + GUT 10/10 + rendered journey.  
-CR-38 store kit readiness: local only; external Steam submission out of scope.
+CR-32..CR-38 are closed by r6 receipts; r7 closes audit gaps via CR-39..CR-43:
+- CR-39 PDQS 85/75/80 restored and enforced.
+- CR-40 real QA command/raw execution chain and reviewer subject/build binding.
+- CR-41 WASAPI audio sync, input latency and declared local target hardware.
+- CR-42 100 item-specific lifecycle receipts.
+- CR-43 current truth/OIRP/acceptance/requirement-coverage drift cleanup.

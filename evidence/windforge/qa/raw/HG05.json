@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "scripts/qa_execution_runner.py",
+    "--case",
+    "HG05",
+    "--subject-digest",
+    "89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1",
+    "--build-digest",
+    "012bff9b47f767b55881b12808ccf2020b4d96a5f7d95e221f82b4e57b048811"
+  ],
+  "cwd": ".",
+  "exit": 0,
+  "id": "HG05",
+  "schema_version": 1,
+  "stderr": "",
+  "stdout": "{\"build_digest\": \"012bff9b47f767b55881b12808ccf2020b4d96a5f7d95e221f82b4e57b048811\", \"claim_scope\": \"TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME\", \"detail\": \"save/load and corrupt-reject tests pass\", \"errors\": [], \"exit\": 0, \"id\": \"HG05\", \"kind\": \"CNPGP_QA_EXECUTION_RESULT\", \"schema_version\": 1, \"status\": \"PASS\", \"subject_digest\": \"89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1\", \"verdict\": \"PASS\"}\n"
+}

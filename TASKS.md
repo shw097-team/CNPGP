@@ -1,6 +1,6 @@
 # CNPGP Task List
 
-> **Current AMBP r6（2026-12-21）：** 追加 `T-R6-00..T-R6-10`（full-landing runtime、real render、dual art、Windforge 40 cases、AES per-WP E2E、SBB、execution-first QA、current truth、store kit、delivery/push/readback）；正式契約與追蹤見 `AMBP/sources.json`、`AMBP/bundle/dag.tsv`、`AMBP/r6/requirement-coverage.tsv`、`research/full-landing-2026-12-21-r1/TASKS.md`。以下 T01..、r4/r5 與 release 段落為歷史保存；`e749…`/`5869006a…` 是 r4/r5 archive，不是 current。
+> **Current AMBP r7（2026-12-22）：** audit-gap full remediation 完成：PDQS 85/75/80 強制、75 條真 QA command/raw、reviewer subject/build 綁定、WASAPI/audio sync/input latency/target hardware、100 item-specific lifecycle、R01–R63 traceability、63 req/83 acceptance/56 DAG/24 OIRP atoms、A7/B7 保守加權 85.20 全 HG PASS；正式契約見 `AMBP/sources.json`、`AMBP/bundle/dag.tsv`、`AMBP/r7/requirement-coverage.tsv`、`research/repair-r7-2026-12-22-r2/TASKS.md`。以下 T01..、r4/r5/r6 與 release 段落為歷史保存；r4/r5/r6 archive 不是 current。
 
 狀態用語：`READY`、`RUNNING`、`VERIFIED_LOCAL`、`FAILED`、`OPTIONAL_NONBLOCKING`。本表由 Main 更新。
 

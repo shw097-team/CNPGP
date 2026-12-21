@@ -1,0 +1,40 @@
+{
+  "check": {
+    "detail": "008 玩家評價、痛點及成功因素分析: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "item": "玩家評價、痛點及成功因素分析",
+    "name": "item-specific:D02:008",
+    "passed": true,
+    "specific_refs": [
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
+    ]
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D02",
+  "errors": [],
+  "evidence_refs": [
+    "AMBP/OIRP-COVERAGE.json",
+    "evidence/sbb-runtime/coverage.json",
+    "generators/reference-pack/painted-frontier.json",
+    "generators/reference-pack/inked-myth.json",
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/windforge/gameplay-cases-results.json"
+  ],
+  "evidence_sha256": {
+    "AMBP/OIRP-COVERAGE.json": "c1e6364007a1a93f44a4219dc416567cf0cbca218251a20cb56d224dc7fb1171",
+    "evidence/sbb-runtime/coverage.json": "18fa2880c9ad8876d2ab59e2f5945d36fe63bf0e2cf2ad4b84fa3e4581323ac5",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d",
+    "generators/reference-pack/inked-myth.json": "1b8c7eb674bfa77a6146f125165fc77a65a3f0e1095e39cc786293c96888f4ff",
+    "generators/reference-pack/painted-frontier.json": "70915cd4cc203d8c35816ae805e31f37160d3ae9cfae9bc1b9b679e6a5dc054d"
+  },
+  "item": "玩家評價、痛點及成功因素分析",
+  "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
+  "lifecycle_id": "008",
+  "revision": "2026.12.22-r7",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

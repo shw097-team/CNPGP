@@ -38,7 +38,7 @@
   "reviewer_claim_ceiling": "Local rule-based and fresh local reviewer arms only; no human preference or formal qualification claim.",
   "schema_version": 1,
   "shader_ref": "games/windforge-expedition/shaders/inked_myth.gdshader",
-  "shader_sha256": "044dbd8219a9a311b14fd25b0d2dba6341d6831799857c58bc7f1f3cacab70ef",
+  "shader_sha256": "47095920fde045689f02a5041f2985515886e8278b6c4d93e464425df0835d1f",
   "source_policy": "100% original procedural meshes, shaders, colors, UI and audio recipes; no external assets or cloned game art",
   "style_rules": [
     "high-contrast obsidian ink blocks with crimson identity accents",

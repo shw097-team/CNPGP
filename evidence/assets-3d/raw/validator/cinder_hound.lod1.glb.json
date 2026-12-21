@@ -2,7 +2,7 @@
   "ok": true,
   "validatorVersion": "2.0.0-dev.3.10",
   "input": "cinder_hound.lod1.glb",
-  "inputBytes": 29832,
+  "inputBytes": 134740,
   "issues": {
     "numErrors": 0,
     "numWarnings": 1,
@@ -38,18 +38,18 @@
         "pointer": "/buffers/0",
         "mimeType": "application/gltf-buffer",
         "storage": "glb",
-        "byteLength": 24460
+        "byteLength": 127816
       }
     ],
-    "animationCount": 2,
+    "animationCount": 4,
     "materialCount": 2,
     "hasMorphTargets": false,
     "hasSkins": true,
     "hasTextures": false,
     "hasDefaultScene": true,
     "drawCallCount": 2,
-    "totalVertexCount": 430,
-    "totalTriangleCount": 166,
+    "totalVertexCount": 2314,
+    "totalTriangleCount": 936,
     "maxUVs": 1,
     "maxInfluences": 4,
     "maxAttributes": 5

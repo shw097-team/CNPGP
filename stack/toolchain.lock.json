@@ -51,7 +51,7 @@
         "evidence",
         "preflight"
       ],
-      "digest": "29a9ab7dc8b32ad27e9a30a02bf12406727b4469463b9d0cc7916ddbd6601035",
+      "digest": "dbacdde0aea170b8ed7731eaaa9d1bd0795a072fe786e61082a636ae0c41c56d",
       "digestBasis": "sha256(canonical_json(sorted src/cnpgp/*.py path/sha256/bytes))",
       "formalQualified": false,
       "id": "cnpgp-local-engine",

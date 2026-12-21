@@ -1,0 +1,34 @@
+{
+  "check": {
+    "detail": "071 單元、整合及屬性測試: GUT 10/10, gameplay 40/40, dogfood report ok",
+    "item": "單元、整合及屬性測試",
+    "name": "item-specific:D15:071",
+    "passed": true,
+    "specific_refs": [
+      "evidence/windforge/gut.log",
+      "evidence/windforge/gameplay-cases-results.json",
+      "evidence/dogfood/fullstack/report.json"
+    ]
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D15",
+  "errors": [],
+  "evidence_refs": [
+    "evidence/windforge/gut.log",
+    "evidence/windforge/gameplay-cases-results.json",
+    "evidence/render-capture/painted-frontier/raw/journey-bridge.jsonl",
+    "evidence/dogfood/fullstack/report.json"
+  ],
+  "evidence_sha256": {
+    "evidence/dogfood/fullstack/report.json": "b973d51e389941cada3a9b1fe25346cd1438b36f7e9424a3165b9896ccc60655",
+    "evidence/render-capture/painted-frontier/raw/journey-bridge.jsonl": "576532d024a327fde45b16837034fa906ff511d0d74bd690d90174d770986c21",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154"
+  },
+  "item": "單元、整合及屬性測試",
+  "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
+  "lifecycle_id": "071",
+  "revision": "2026.12.22-r7",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

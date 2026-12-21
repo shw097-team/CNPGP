@@ -1,22 +1,41 @@
 {
-  "build_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "scripts/qa_execution_runner.py",
+    "--case",
+    "HG08",
+    "--subject-digest",
+    "89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1",
+    "--build-digest",
+    "012bff9b47f767b55881b12808ccf2020b4d96a5f7d95e221f82b4e57b048811"
+  ],
+  "build_digest": "012bff9b47f767b55881b12808ccf2020b4d96a5f7d95e221f82b4e57b048811",
+  "check_detail": "no placeholder/blank art",
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "command": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe -B scripts/qa_execution_runner.py --case HG08 --subject-digest 89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1 --build-digest 012bff9b47f767b55881b12808ccf2020b4d96a5f7d95e221f82b4e57b048811",
+  "command_raw_ref": "evidence/windforge/qa/raw/HG08.json",
+  "command_raw_sha256": "3ac287df5a63848107a1626b02d67973c08f8ca85daf65d72dcde82c7c0690a7",
+  "cwd": ".",
   "evidence_refs": [
     "evidence/windforge/gameplay-cases-results.json",
     "evidence/assets-3d/report.json",
-    "evidence/art-direction/report.json"
+    "evidence/art-direction/report.json",
+    "evidence/windforge/qa/raw/HG08.json"
   ],
   "evidence_sha256": {
-    "evidence/art-direction/report.json": "772089952f201510101657b087f6bd2e9f3036cce9c60ab487810ced7192b9c0",
-    "evidence/assets-3d/report.json": "bf585ccd3e08c34fb6d994e20c3332017dbb3e02277ab292b9d60e6faa6e18d6",
-    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7"
+    "evidence/art-direction/report.json": "666e4b83a74369e16e6cd05767b67bcc4fa9494c22c6b4ce6d09cf80008be16f",
+    "evidence/assets-3d/report.json": "ec5ed0e97c91f038276499d715c0a7212954ca10a145c3c5ad7585d02b6227f8",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "evidence/windforge/qa/raw/HG08.json": "3ac287df5a63848107a1626b02d67973c08f8ca85daf65d72dcde82c7c0690a7"
   },
   "execution_status": "PASS",
   "exit": 0,
   "gate_id": "HG08",
   "id": "HG08",
   "raw_ref": "evidence/windforge/gameplay-cases-results.json",
+  "raw_sha256": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
   "rule": "不存在重大占位素材及未完成核心功能",
-  "subject_digest": "aacc520b2ea90e6a3c69941e4bc511c1ea8bcf71c1ff99a89e82af5c98b9fb72",
+  "subject_digest": "89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1",
   "verdict": "PASS"
 }

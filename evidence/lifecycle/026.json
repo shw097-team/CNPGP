@@ -1,0 +1,38 @@
+{
+  "check": {
+    "detail": "026 DEMO範圍、功能優先級及排除項目: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "item": "DEMO範圍、功能優先級及排除項目",
+    "name": "item-specific:D06:026",
+    "passed": true,
+    "specific_refs": [
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
+    ]
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D06",
+  "errors": [],
+  "evidence_refs": [
+    "AMBP/sources.json",
+    "AMBP/r7/stack-binding.json",
+    "evidence/ambp-upgrade-r5/aes-v090-doctor.json",
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/windforge/gameplay-cases-results.json"
+  ],
+  "evidence_sha256": {
+    "AMBP/r7/stack-binding.json": "cfd23adcb4f4331259aec8bcdc8e9e1c524d53d1285e0e8839d432d87419c4e2",
+    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
+    "evidence/ambp-upgrade-r5/aes-v090-doctor.json": "4377d3e1fcf789ffcdfa9db12723af3450c33192bbc11e7e8d045d737fed143b",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
+  },
+  "item": "DEMO範圍、功能優先級及排除項目",
+  "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
+  "lifecycle_id": "026",
+  "revision": "2026.12.22-r7",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

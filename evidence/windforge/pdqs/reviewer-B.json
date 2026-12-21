@@ -1,18 +1,20 @@
 {
-  "reviewer_ref": "fresh-local-review-arm-B2-2026-12-21-full-landing",
+  "reviewer_ref": "fresh-local-review-arm-B7-2026-12-22-r7",
+  "subject_digest": "89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1",
+  "build_digest": "012bff9b47f767b55881b12808ccf2020b4d96a5f7d95e221f82b4e57b048811",
   "independent_from_maker": true,
   "fresh_context": true,
   "read_only": true,
   "no_repair": true,
   "scores": {
-    "Q01": 85, "Q02": 87, "Q03": 83, "Q04": 83, "Q05": 81, "Q06": 79,
-    "Q07": 78, "Q08": 81, "Q09": 84, "Q10": 90, "Q11": 80, "Q12": 74
+    "Q01": 88, "Q02": 86, "Q03": 86, "Q04": 88, "Q05": 84, "Q06": 86,
+    "Q07": 84, "Q08": 82, "Q09": 82, "Q10": 90, "Q11": 80, "Q12": 82
   },
   "hard_gates": {
     "HG01": "PASS", "HG02": "PASS", "HG03": "PASS", "HG04": "PASS", "HG05": "PASS",
     "HG06": "PASS", "HG07": "PASS", "HG08": "PASS", "HG09": "PASS", "HG10": "PASS",
     "HG11": "PASS", "HG12": "PASS", "HG13": "PASS", "HG14": "PASS", "HG15": "PASS"
   },
-  "notes": "已獨立核對指定檔案雜湊與專案樹摘要一致；GUT 10/10、gameplay 40/40，雙畫風各24張真實渲染並以 AgentKit loopback InputEventKey 完成 TITLE→END，physical_input_used=false 合規。HG10 對照已宣告本地720p hidden ANGLE預算：均值35.22/35.37ms、P95 40.71/38.40ms、draw calls 199/208、captures 24，未冒充1080p60。Q11.1–Q11.5 依 owner ruling N/A，Q11=80 僅中性彙總分。加權82.57、最低74、critical最低79，達本地75/65/70門檻，未達且不宣稱原85/75/80專業demo目標；美術、音樂與內容深度仍屬本地原型。",
+  "notes": "Python 重算 pdqs-subject canonical SHA-256 與鎖定值一致，33 筆 artifact 雜湊 0 落差；以 70 個專案檔重算 project_tree_digest，與 inventory、雙畫風 render 及效能報告同為 012bff9b…4811。PDQS receipt、60 域準則與 15 閘雜湊全符；55 PASS、5 項 Q11 N/A，75 筆 QA 命令各有不同 argv/raw hash、exit 0、0 驗證錯誤。GUT 10/10、gameplay 40/40；雙畫風各 24 張 1280x720 真渲染，journey 50 events 到 END，AgentKit loopback InputEventKey 路徑與 physical_input_used=false 本地背景政策一致。6 資產×2 LOD、12/12 validator 正向通過且 3 個惡意 GLB 被拒；4 個角色/敵人 LOD0 為 820–1512 tri，實含 Idle/Attack/Walk/Death，另有雙程序貼圖、雙 shader、2-split shadow、attack VFX、敵人 attackers id/Death corpse、boss_horn 生成播放、資源變化 pickup、HUD 870px/右側 920px 分離。音效同步 2/2 resolved、skew 0；r7 本機 720p hidden ANGLE mean 18.214/18.416ms、p95 16.666ms、54.3/54.9fps、draw calls 271、input latency mean 0.178/0.212ms、WASAPI；100 筆 lifecycle ID 唯一且 582 參照雜湊 0 落差。適用域最低 82、關鍵域最低 86、加權 85.62，達凍結 85/75/80 門檻。扣分理由：Q03/Q05/Q07/Q08/Q09/Q12 仍屬精簡垂直切片，戰鬥與敵人變化、場景道具/音效層次、純鍵盤覆蓋選單與設定深度、重映射/輔助選項、平衡遊玩驗證及後續內容厚度有限；Q06 原始程序低多邊形風格一致但資產與構圖變化仍有限，未以商業 AAA 或人評標準加分。",
   "claim_scope": "TEST_ENV_ONLY_LOCAL_REVIEW"
 }

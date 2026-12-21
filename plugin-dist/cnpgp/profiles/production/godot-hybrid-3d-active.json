@@ -91,7 +91,7 @@
     "TG-INSTALL-03 supply tools are locally smoke-verified; CNPGP CycloneDX SBOM is generated and SLSA verifier negative test rejects non-matching provenance; no self-signature.",
     "Godogen is selected skills only; godogen_assets is DO_NOT_INSTALL_GATED_OFF (CR-25)."
   ],
-  "lock_digest": "2674b97a1a8e788392b8737a4bc45a1f1d1e0251fd3566efe9ba404aa1bfacd4",
+  "lock_digest": "b494dcacca7d606f8cf6b86426c456190f6ff8ffe90c04f20381cb2019fd12cc",
   "mandatory_install_tools": [
     "CN-TL-GODOT-EDITOR",
     "CN-TL-GODOT-EXPORT-TEMPLATES",
