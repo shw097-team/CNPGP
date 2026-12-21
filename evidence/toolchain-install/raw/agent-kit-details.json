@@ -1,0 +1,84 @@
+{
+  "headless_screenshot_expected_reject": {
+    "error": "Game runs headless: nothing is rendered.",
+    "id": 3,
+    "ok": false
+  },
+  "historical_pre_background_policy_screenshot": {
+    "captured_before_background_only_user_instruction": true,
+    "file": "evidence/toolchain-install/raw/agent-kit-historical-render.png",
+    "probe": "evidence/toolchain-install/raw/agent-kit-historical-probe.jsonl",
+    "probe_contains_png_base64": true,
+    "sha256": "1cedeb2e917db0a19e2ded331dd550fa6a526b5b7b073e0a01a0ac8487eb955e"
+  },
+  "input": {
+    "id": 2,
+    "ok": true,
+    "result": {
+      "asserts": [
+        {
+          "label": "root.state.phase == 1",
+          "ok": true
+        }
+      ],
+      "events": 5,
+      "passed": true
+    }
+  },
+  "listen_lines": [],
+  "loopback_only": true,
+  "non_loopback_connect_attempts": [
+    {
+      "connected": false,
+      "error": "TimeoutError",
+      "ip": "172.18.48.1"
+    },
+    {
+      "connected": false,
+      "error": "TimeoutError",
+      "ip": "182.155.43.14"
+    }
+  ],
+  "ping": {
+    "id": 1,
+    "ok": true,
+    "result": {
+      "pong": true,
+      "port": 6652,
+      "side": "runtime"
+    }
+  },
+  "source_binds_loopback": true,
+  "stats": {
+    "id": 6,
+    "ok": true,
+    "result": {
+      "current_scene": "res://scenes/main.tscn",
+      "draw_calls": 0.0,
+      "fps": 145.0,
+      "frame": 303,
+      "nodes": 59.0,
+      "orphan_nodes": 0.0,
+      "paused": false,
+      "static_memory_mb": 47.8,
+      "time_scale": 1.0,
+      "window_size": "Vector2(1280, 720)"
+    }
+  },
+  "timeout_negative": {
+    "id": 5,
+    "ok": true,
+    "result": {
+      "events": 0,
+      "stopped": {
+        "reason": "until timed out: false",
+        "step": 0
+      }
+    }
+  },
+  "unknown_command": {
+    "error": "Unknown runtime command 'definitely.unknown'. Use 'help'.",
+    "id": 4,
+    "ok": false
+  }
+}

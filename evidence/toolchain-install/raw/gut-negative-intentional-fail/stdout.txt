@@ -1,0 +1,50 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+---  GUT  ---
+[1m[INFO]:  [0musing [C:/Projects/Agent_Workspace/CNPGP_Workspace/.tmp/toolchain-gates-1797849388/gut-appdata/Godot/app_userdata/Windforge Expedition] for temporary output.
+Godot version:  4.8.0
+GUT version:  9.6.1
+[4m
+
+res://tests/test_game_state.gd
+[0m* test_tutorial_to_stage0_spawns_two_archetypes_and_has_original_copy
+* test_deterministic_replay_and_changed_input_diverges
+* test_full_slice_end_uses_three_upgrades_boss_and_complete_events
+* test_death_without_attack_and_retry_restores_current_stage
+* test_upgrade_entry_validation_and_boss_spawn_after_two_choices
+* test_save_roundtrip_and_malformed_or_old_schema_rejection
+* test_upgrade_math_and_stage_bounds_are_consistent
+[1m7/7 passed.
+[0m[4m
+
+res://tests/test_intentional_fail.gd
+[0m* test_intentional_failure
+[31m    [Failed]:  [0m[4] expected to equal [5]:  
+      at line 3
+[1m0/1 passed.
+[0m
+
+
+
+[33m==============================================
+[0m[33m= Run Summary
+[0m[33m==============================================
+[0m[4m
+res://tests/test_intentional_fail.gd
+[0m- test_intentional_failure
+[31m    [Failed]:  [0m[4] expected to equal [5]:  
+          at line 3
+
+Totals
+------
+Scripts               2
+Tests                 8
+Passing Tests         7
+Failing Tests         1
+Asserts           68/69
+Time              0.411s
+
+
+[31m---- 1 failing tests ----
+[0mGUT 9.7.1:  https://github.com/bitwes/Gut/releases/tag/v9.7.1 is now available!
+

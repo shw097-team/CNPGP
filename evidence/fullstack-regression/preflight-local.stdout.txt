@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "status": "LOCAL_CANDIDATE_ONLY",
+  "scope": "TEST_ENV_ONLY",
+  "profileId": "cnpgp-windforge-expedition",
+  "gameId": "windforge-expedition",
+  "providerIds": [
+    "cnpgp-local-engine",
+    "edge-cdp-local",
+    "godot-editor",
+    "godot-export-templates",
+    "blender",
+    "gltf-validator",
+    "gut",
+    "godot-agent-kit",
+    "ffmpeg",
+    "pillow",
+    "trimesh",
+    "godogen-skills"
+  ],
+  "formalAdmission": false,
+  "hostAuthenticityVerified": false,
+  "blockersRemain": [
+    "AES_HOST_ATTESTATION_NOT_PROVIDED",
+    "PA_ASES_J5_PENDING",
+    "PROVIDER_FORMAL_ADMISSION_PENDING"
+  ],
+  "limitations": [
+    "Not host attestation, not PA-ASES J5, not formal qualification.",
+    "Not a public release authorization."
+  ]
+}

@@ -59,3 +59,14 @@
 - AES 真 CLI 紀錄可讀回，失敗與成功皆保留；
 - GitHub repo 建立、push、remote readback 成功且 secret scan clean。
 
+## Active Additive LOOP — 2026-12-21 Full-Stack Construction
+
+> 使用者本輪明示授權：以 AES 全棧 LOOP（JIT orchestration＋HARNESS＋多子代理＋動態 DAG）讀取跨 session HANDOFF，完整落地 AMBP r4 的後續施工，對 CNPGP 做可實跑的施工、升級與擴充，保存證據/限制並上推 `shw097-team/CNPGP`。
+
+- Goal ID：`goal-cnpgp-fullstack-2026-12-21`；Mission：`CNPGP-FULLSTACK-2026-12-21`；狀態：`LIMITED_LOCAL_SLICE_VERIFIED_WITH_HOLD`（`completion=false`；L06/L08/L09 具名 HOLD，不宣稱完整全棧完成）。
+- 前置：`HANDOFF.md`、`AMBP/HANDOFF-AMBP-R4.md`、`AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md`；r4 bundle 不改寫。
+- 施工主線：`T-U04B/TG-INSTALL-01 → TG-INSTALL-02 → T-U05/T-U06 → T-U07 → T-U08 → TG-INSTALL-03/T-U09 → T-U10/T-U11 → 回歸/審查/上推`。
+- 證據上限：所有本地執行保持 `TEST_ENV_ONLY`；不得宣稱 host attestation、PA-ASES J5、formal qualification、人類喜好、Steam/store 通過或新產品 release。
+- 硬 HOLD：無 fresh 獨立 reviewer、目標 GPU/音訊/實體輸入證據、unseen-game holdout、protected CI 或商店授權時，對應 T-U08–T-U11 保持明確 HOLD，不用文件或 headless smoke 冒充。
+- 完成條件：所有可落地切片有真實命令/exit/raw/digest/receipt；工具 gate、Godot adapter/graybox、原創 3D 資產、Windforge slice、private Windows 交付與回滾有可重現證據；殘餘 HOLD 具名；secret scan/回歸/獨立審查完成；commit/push/remote readback 成功。
+

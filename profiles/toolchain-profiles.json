@@ -2,6 +2,8 @@
   "schema_version": 1,
   "kind": "CNPGP_TOOLCHAIN_PROFILES",
   "status": "PROJECTION_ONLY__NO_NEW_PROVIDER_QUALIFIED",
+  "current_local_smoke_profile_ref": "profiles/production/godot-hybrid-3d-active.json",
+  "current_local_smoke_status": "LOCAL_TOOL_SMOKE_VERIFIED_NOT_FORMAL",
   "profiles": [
     {
       "id": "core",

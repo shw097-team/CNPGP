@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "AES_RESULT_RECEIPT",
+  "ok": true,
+  "mission_id": "CNPGP-FULLSTACK-2026-12-21",
+  "task_id": "L01",
+  "ticket_id": "tkt-b542a3a421fe0c7c",
+  "grant_id": "grant-a7c4c7d9c2da7459",
+  "result_digest": "195266c468bfe48994554b4c38ebfa3f40270b902ac17712d393b03a6edaa509",
+  "raw_result_ref": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\aes-dogfood\\fullstack-2026-12-21\\results\\L01.json",
+  "reused": false,
+  "recorded_by": "main",
+  "recorded_at": "2026-12-21T10:39:18Z",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "digest": "ade535201c6c1d3781e7919686dcd70589947cbfdc0057168ce45e89ea6f5766"
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "kind": "AES_TASK_RESULT_V1",
+  "task_id": "L01",
+  "producer": "main",
+  "claim_scope": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "formal_qualification": false,
+  "status": "APPLIED_LOCAL",
+  "summary": "TG-INSTALL-01/02 local smoke verified; TG-INSTALL-03 named blocked; active-local profile added without overwriting r4 baseline.",
+  "evidence_refs": {
+    "toolchain_result": "evidence/toolchain-install/result.json",
+    "lock_profile_update": "evidence/toolchain-install/lock-profile-update.json",
+    "fullstack_verification": "evidence/loops/2026-12-21-fullstack/verification.json"
+  },
+  "evidence_hashes": {
+    "toolchain_result": "86f3b0a38eae204cc9b52380d474a0a934b4c818a1b5e518d4986b15bd90b46e",
+    "lock": "083d246a79ebb0a0e8af435162485a2a1b02324beeb195fd80f005ad3d38f318",
+    "active_profile": "6a844f5d88575c347700aea30bd9e9f04b5c68764af4e7992cff4797bef7b889"
+  },
+  "explicit_holds": [
+    "TG-INSTALL-03 BLOCKED_SHARED_AVAILABILITY",
+    "T-U08 independent reviewer/native visual HOLD (background-only)",
+    "T-U10 natural/holdout not observed",
+    "T-U11 protected CI HOLD"
+  ]
+}

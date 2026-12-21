@@ -1,0 +1,30 @@
+{
+  "goal_id": "goal-cnpgp-fullstack-2026-12-21",
+  "mission_id": "CNPGP-FULLSTACK-2026-12-21",
+  "objective": "以 AES 0.6.0 M1 local receipts 記錄 CNPGP r4 後續全棧施工：工具鏈安裝閘門、3D AAF、原創 Windforge headless slice、private Windows 交付與殘餘 HOLD；背景-only，不前景搶螢幕/鍵鼠。",
+  "constraints": [
+    "AES upstream read-only; AES/CKRS/PA authority preserved",
+    "Main is single canonical writer",
+    "TEST_ENV_ONLY; no host attestation, J5, formal qualification, human preference or Store release",
+    "No foreground window or physical input; Godot/Agent Kit checks run with --headless",
+    "No secrets in repo/log/argv",
+    "TG-INSTALL-03 blocked and T-U08/T-U10/T-U11 remain explicit HOLD where required"
+  ],
+  "verification": [
+    "scripts/toolchain_smoke.py writes local tool receipts",
+    "scripts/build_aaf3d.py validates 12 GLB with Khronos validator and negative fixtures",
+    "scripts/run_windforge_journey.py completes headless Agent Kit InputEventKey journey",
+    "scripts/deliver_windforge.py reproduces sealed-cache Windows export and LKG rollback",
+    "scripts/verify_fullstack.py returns FULLSTACK_LOCAL_SLICE_VERIFIED_WITH_HOLD",
+    "pytest + R1/R2 Node regression + secret scan pass"
+  ],
+  "stop_conditions": [
+    "max 5 engineering iterations",
+    "max 2 strategies per root cause",
+    "UNKNOWN effect blocks until reconcile",
+    "missing protected authority remains HOLD"
+  ],
+  "acceptance_ref": "AMBP/acceptance/cases.tsv",
+  "scope_ref": "scope:cnpgp-fullstack-2026-12-21",
+  "source": "PORTABLE_GOAL"
+}

@@ -1,0 +1,6 @@
+Extensions: writing cache failed ([WinError 5] 存取被拒。: 'C:\\Users\\user\\AppData\\Roaming\\Blender Foundation').
+18:37:13 | INFO: Data are loaded, start creating Blender stuff
+18:37:13 | INFO: Blender create Mesh node Cube
+18:37:13 | INFO: glTF import finished in 0.00s
+BLENDER_IMPORT_OK 1
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)

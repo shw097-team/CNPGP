@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Projects\Agent_Workspace\CNPGP_Workspace\.toolchain\installed\cn-tl-godogen\07eaa1d\godogen-07eaa1d11e82dc15bfdee1fcda994ec09cb6d965\skills\asset-gen\scripts\asset_gen.py", line 32, in <module>
+    import openai
+ModuleNotFoundError: No module named 'openai'

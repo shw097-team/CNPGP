@@ -1,0 +1,1 @@
+{"ok":true,"numErrors":0,"numWarnings":1,"totalTriangleCount":324,"animationCount":2,"hasSkins":true}

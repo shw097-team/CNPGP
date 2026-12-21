@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "kind": "GRANT_VERIFICATION_RECEIPT",
+  "verification_id": "gv-e02c714007abc80c",
+  "grant_id": "grant-a7c4c7d9c2da7459",
+  "mission_id": "CNPGP-FULLSTACK-2026-12-21",
+  "lease_id": "lease-7e6a96b10bf9d785",
+  "attempt_id": "98476a2c629a11462c0f45122d2ca0dc6d6c8353c3e2adf687d9929f957b383c",
+  "role": "implementer",
+  "verified_at": "2026-12-21T10:39:17Z",
+  "state_revision": 5,
+  "inputs_digest": "21d5ce65723d7c13915673f1bb6d690e78149ecbc812bfb1831667fa4ee69374",
+  "decision": "ALLOW",
+  "reasons": [],
+  "task_id": "L01",
+  "lane_id": "lane-main",
+  "write_scope": [
+    "evidence/toolchain-install",
+    "profiles",
+    "stack"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "host_authenticity_verified": false,
+  "digest": "f666f3d51de56fbaf257df785bb57c0636343e44ae27910e11221f30811ec643",
+  "ok": true,
+  "exit_code": 0
+}

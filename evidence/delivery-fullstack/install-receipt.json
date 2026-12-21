@@ -1,0 +1,33 @@
+{
+  "after_rollback_meta_name": "lkg",
+  "candidate_exe_sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+  "candidate_pck_sha256": "c05c79ba9bdc84ca85388da35f88984819d45714223b461677ce5c42d52da319",
+  "claim_scope": "TEST_ENV_ONLY",
+  "distinct_version_rollback": true,
+  "installed_baseline": "lkg",
+  "installed_candidate_meta_name": "candidate",
+  "installed_versions": {
+    "candidate": "candidate-r1",
+    "lkg": "lkg-baseline",
+    "rollback_lkg": "lkg-baseline"
+  },
+  "kind": "CNPGP_PRIVATE_INSTALL_RECEIPT",
+  "launch_exit_codes": {
+    "candidate": 0,
+    "lkg": 0,
+    "rollback_lkg": 0
+  },
+  "launch_stdout_refs": {
+    "candidate": "evidence/delivery-fullstack/raw/install-candidate-launch.stdout.txt",
+    "lkg": "evidence/delivery-fullstack/raw/install-lkg-launch.stdout.txt",
+    "rollback_lkg": "evidence/delivery-fullstack/raw/install-rollback-launch.stdout.txt"
+  },
+  "lkg_pck_sha256": "62348715c5eabd9a44b3cca1b12e635fb3b2f4c04abb2e5f26f7b5b50a0cdc80",
+  "ok": true,
+  "private_root_relative": ".toolchain/delivery/private-install",
+  "rollback_exe_sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+  "rollback_pck_sha256": "62348715c5eabd9a44b3cca1b12e635fb3b2f4c04abb2e5f26f7b5b50a0cdc80",
+  "same_digest_note": "LKG baseline uses build version lkg-baseline and candidate uses candidate-r1, giving distinct PCK hashes; candidate and candidate_repro are separate byte-identical exports for reproducibility proof.",
+  "schema_version": 1,
+  "status": "PRIVATE_INSTALL_AND_LKG_ROLLBACK_VERIFIED_TEST_ENV_ONLY"
+}

@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "checks": {
+    "profile": {
+      "ok": true,
+      "profile": "aes-joint",
+      "version": "0.6.0"
+    },
+    "ambp_bundle": {
+      "ok": true,
+      "bundle_digest": "210291a570e5e728ce325b2032400c70cd4bc9c1b8375330eb4f304f07ea0a99",
+      "revision": "2026.12.21-r7",
+      "files_verified": 6
+    },
+    "ckrs_live_binding": {
+      "ok": null,
+      "checked": false,
+      "status": "NOT_PROVIDED",
+      "note": "pass --ckrs-root to verify live ckrs@0.5.1 version/tree"
+    },
+    "version": {
+      "ok": true,
+      "version": "0.6.0",
+      "ambp_revision": "2026.12.21-r7"
+    }
+  },
+  "limitations": [
+    "doctor is read-only and structural; no host attestation or formal qualification"
+  ]
+}

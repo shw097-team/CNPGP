@@ -1,0 +1,82 @@
+INFO Draco is available, use library at C:\Projects\Agent_Workspace\CNPGP_Workspace\.toolchain\installed\cn-tl-blender\5.3.1\blender-5.3.1-windows-x64\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Projects\Agent_Workspace\CNPGP_Workspace\.toolchain\installed\cn-tl-blender\5.3.1\blender-5.3.1-windows-x64\blender.shared\bf_intern_meshopt_bridge.dll
+18:03:12 | INFO: Starting glTF 2.0 export
+18:03:12 | INFO: Extracting primitive: Cone
+18:03:12 | INFO: Primitives created: 2
+18:03:12 | INFO: Finished glTF 2.0 export in 0.030059337615966797 s
+
+AAF3D_ROW {"asset_id": "windforge_scout", "lod": 0, "sha256": "7a1c949e4612e170f21a99ceb543790dc177efde610f17d9da1c9c42f0cb6f8d", "triangles": 196}
+18:03:12 | INFO: Starting glTF 2.0 export
+18:03:12 | INFO: Extracting primitive: Cone
+18:03:12 | INFO: Primitives created: 2
+18:03:12 | INFO: Finished glTF 2.0 export in 0.02352595329284668 s
+
+AAF3D_ROW {"asset_id": "windforge_scout", "lod": 1, "sha256": "b4c618d2b3c0429c1a6a1094a34099fc74faa86172d62e04f1169bd82cf2cc3c", "triangles": 120}
+18:03:12 | INFO: Starting glTF 2.0 export
+18:03:12 | INFO: Extracting primitive: Cone
+18:03:12 | INFO: Primitives created: 2
+18:03:12 | INFO: Finished glTF 2.0 export in 0.02215862274169922 s
+
+AAF3D_ROW {"asset_id": "cinder_hound", "lod": 0, "sha256": "e01902261f66427b7cf5e3e08e84561b3101406a30bc38be4e40043a3f83da78", "triangles": 268}
+18:03:13 | INFO: Starting glTF 2.0 export
+18:03:13 | INFO: Extracting primitive: Cone
+18:03:13 | INFO: Primitives created: 2
+18:03:13 | INFO: Finished glTF 2.0 export in 0.022245168685913086 s
+
+AAF3D_ROW {"asset_id": "cinder_hound", "lod": 1, "sha256": "b54caa9eed0568d1e157334946351b077a971162212a74fcd0d27dafde3ca26d", "triangles": 166}
+18:03:13 | INFO: Starting glTF 2.0 export
+18:03:13 | INFO: Extracting primitive: Cone
+18:03:13 | INFO: Primitives created: 2
+18:03:13 | INFO: Finished glTF 2.0 export in 0.01507878303527832 s
+
+AAF3D_ROW {"asset_id": "slag_sentry", "lod": 0, "sha256": "1625a043b9b85c99f41eb76f8b9b3a8b1ad6d95265df6f87946987fc7e5c4cf5", "triangles": 208}
+18:03:13 | INFO: Starting glTF 2.0 export
+18:03:13 | INFO: Extracting primitive: Cone
+18:03:13 | INFO: Primitives created: 2
+18:03:13 | INFO: Finished glTF 2.0 export in 0.01567983627319336 s
+
+AAF3D_ROW {"asset_id": "slag_sentry", "lod": 1, "sha256": "8ed72dfccb0550ee6a63b711a1e99a5286b2a36efe9bd1cae7e370d144dd60b9", "triangles": 128}
+18:03:13 | INFO: Starting glTF 2.0 export
+18:03:13 | INFO: Extracting primitive: Cone
+18:03:13 | INFO: Primitives created: 2
+18:03:13 | INFO: Finished glTF 2.0 export in 0.022181034088134766 s
+
+AAF3D_ROW {"asset_id": "mire_colossus", "lod": 0, "sha256": "7e543cf7f82fca86ebed7b5e6d7a13576cb24b90dbeb6bcba1d2f60d3c10d97d", "triangles": 324}
+18:03:13 | INFO: Starting glTF 2.0 export
+18:03:13 | INFO: Extracting primitive: Cone
+18:03:13 | INFO: Primitives created: 2
+18:03:13 | INFO: Finished glTF 2.0 export in 0.021579980850219727 s
+
+AAF3D_ROW {"asset_id": "mire_colossus", "lod": 1, "sha256": "654e781b09ea2e0eaf60be8e2da12097e887738d3ec64b8e021389540cd00b8f", "triangles": 200}
+18:03:13 | INFO: Starting glTF 2.0 export
+18:03:13 | INFO: Extracting primitive: Cone
+18:03:13 | INFO: Primitives created: 2
+18:03:13 | INFO: Finished glTF 2.0 export in 0.00478363037109375 s
+
+AAF3D_ROW {"asset_id": "aether_crystal", "lod": 0, "sha256": "7f0298bb9d057f05a6ab6fe23dd7c44a430a6dd96b4d6f97dc98347b1b6da4ce", "triangles": 60}
+18:03:13 | INFO: Starting glTF 2.0 export
+18:03:13 | INFO: Extracting primitive: Cone
+18:03:13 | INFO: Primitives created: 2
+18:03:13 | INFO: Finished glTF 2.0 export in 0.004599094390869141 s
+
+AAF3D_ROW {"asset_id": "aether_crystal", "lod": 1, "sha256": "b8fe6cfb6d7580da58bbc24f92e53dbee5527183b8e551450598dab0fb906de7", "triangles": 36}
+18:03:13 | INFO: Starting glTF 2.0 export
+18:03:13 | INFO: Extracting primitive: Cone
+18:03:13 | INFO: Primitives created: 2
+18:03:13 | INFO: Finished glTF 2.0 export in 0.0055429935455322266 s
+
+AAF3D_ROW {"asset_id": "forge_gate", "lod": 0, "sha256": "0f3dab6fbf274760052f50fb084eb4a5bb9c062bc29eb2ad462b9bb3bbaaa48c", "triangles": 96}
+18:03:13 | INFO: Starting glTF 2.0 export
+18:03:13 | INFO: Extracting primitive: Cone
+18:03:13 | INFO: Primitives created: 2
+18:03:13 | INFO: Finished glTF 2.0 export in 0.008234739303588867 s
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+AAF3D_ROW {"asset_id": "forge_gate", "lod": 1, "sha256": "6ae7de0bb89871e3a0ac6e945aecade238ab2300ec8cf9ccae25511ee6451572", "triangles": 58}
+AAF3D_DONE [{"animations": ["Idle", "Attack"], "asset_id": "windforge_scout", "bounds_blender_z_up": {"max": [0.4449999928474426, 0.3400000035762787, 1.7300000190734863], "min": [-0.4449999928474426, -0.3400000035762787, 0.0]}, "bytes": 28224, "lod": 0, "path": "windforge_scout.lod0.glb", "rig": true, "sha256": "7a1c949e4612e170f21a99ceb543790dc177efde610f17d9da1c9c42f0cb6f8d", "triangles": 196, "vertices": 114}, {"animations": ["Idle", "Attack"], "asset_id": "windforge_scout", "bounds_blender_z_up": {"max": [0.4449999928474426, 0.3400000035762787, 1.7431981563568115], "min": [-0.4449999928474426, -0.3400000035762787, 0.0]}, "bytes": 22568, "lod": 1, "path": "windforge_scout.lod1.glb", "rig": true, "sha256": "b4c618d2b3c0429c1a6a1094a34099fc74faa86172d62e04f1169bd82cf2cc3c", "triangles": 120, "vertices": 76}, {"animations": ["Idle", "Attack"], "asset_id": "cinder_hound", "bounds_blender_z_up": {"max": [0.37989357113838196, 0.9146334528923035, 1.0950000286102295], "min": [-0.37989357113838196, -0.9700000286102295, 0.0]}, "bytes": 37412, "lod": 0, "path": "cinder_hound.lod0.glb", "rig": true, "sha256": "e01902261f66427b7cf5e3e08e84561b3101406a30bc38be4e40043a3f83da78", "triangles": 268, "vertices": 152}, {"animations": ["Idle", "Attack"], "asset_id": "cinder_hound", "bounds_blender_z_up": {"max": [0.37989357113838196, 0.9028396010398865, 1.1004925966262817], "min": [-0.37989357113838196, -0.9565357565879822, 0.0]}, "bytes": 29832, "lod": 1, "path": "cinder_hound.lod1.glb", "rig": true, "sha256": "b54caa9eed0568d1e157334946351b077a971162212a74fcd0d27dafde3ca26d", "triangles": 166, "vertices": 101}, {"animations": ["Idle"], "asset_id": "slag_sentry", "bounds_blender_z_up": {"max": [0.5600000023841858, 0.36000001430511475, 1.6399999856948853], "min": [-0.5600000023841858, -0.36000001430511475, 0.22499999403953552]}, "bytes": 29264, "lod": 0, "path": "slag_sentry.lod0.glb", "rig": true, "sha256": "1625a043b9b85c99f41eb76f8b9b3a8b1ad6d95265df6f87946987fc7e5c4cf5", "triangles": 208, "vertices": 116}, {"animations": ["Idle"], "asset_id": "slag_sentry", "bounds_blender_z_up": {"max": [0.5600000023841858, 0.36000001430511475, 1.6399999856948853], "min": [-0.5600000023841858, -0.36000001430511475, 0.22499999403953552]}, "bytes": 22436, "lod": 1, "path": "slag_sentry.lod1.glb", "rig": true, "sha256": "8ed72dfccb0550ee6a63b711a1e99a5286b2a36efe9bd1cae7e370d144dd60b9", "triangles": 128, "vertices": 76}, {"animations": ["Idle", "Attack"], "asset_id": "mire_colossus", "bounds_blender_z_up": {"max": [1.1150000095367432, 0.6800000667572021, 2.620000123977661], "min": [-1.1150000095367432, -1.1200000047683716, 0.009999990463256836]}, "bytes": 44820, "lod": 0, "path": "mire_colossus.lod0.glb", "rig": true, "sha256": "7e543cf7f82fca86ebed7b5e6d7a13576cb24b90dbeb6bcba1d2f60d3c10d97d", "triangles": 324, "vertices": 178}, {"animations": ["Idle", "Attack"], "asset_id": "mire_colossus", "bounds_blender_z_up": {"max": [1.1150000095367432, 0.6800000667572021, 2.629516363143921], "min": [-1.1150000095367432, -1.1200000047683716, 0.009999990463256836]}, "bytes": 35960, "lod": 1, "path": "mire_colossus.lod1.glb", "rig": true, "sha256": "654e781b09ea2e0eaf60be8e2da12097e887738d3ec64b8e021389540cd00b8f", "triangles": 200, "vertices": 116}, {"animations": [], "asset_id": "aether_crystal", "bounds_blender_z_up": {"max": [0.36373063921928406, 0.41999998688697815, 1.1800000667572021], "min": [-0.36373063921928406, -0.41999998688697815, 0.0]}, "bytes": 5992, "lod": 0, "path": "aether_crystal.lod0.glb", "rig": false, "sha256": "7f0298bb9d057f05a6ab6fe23dd7c44a430a6dd96b4d6f97dc98347b1b6da4ce", "triangles": 60, "vertices": 36}, {"animations": [], "asset_id": "aether_crystal", "bounds_blender_z_up": {"max": [0.36373063921928406, 0.41999998688697815, 1.1904380321502686], "min": [-0.36373063921928406, -0.41999998688697815, 0.0]}, "bytes": 5268, "lod": 1, "path": "aether_crystal.lod1.glb", "rig": false, "sha256": "b8fe6cfb6d7580da58bbc24f92e53dbee5527183b8e551450598dab0fb906de7", "triangles": 36, "vertices": 24}, {"animations": [], "asset_id": "forge_gate", "bounds_blender_z_up": {"max": [1.5249998569488525, 0.27500003576278687, 2.6600000858306885], "min": [-1.524999976158142, -0.4399999976158142, 0.0]}, "bytes": 8480, "lod": 0, "path": "forge_gate.lod0.glb", "rig": false, "sha256": "0f3dab6fbf274760052f50fb084eb4a5bb9c062bc29eb2ad462b9bb3bbaaa48c", "triangles": 96, "vertices": 60}, {"animations": [], "asset_id": "forge_gate", "bounds_blender_z_up": {"max": [1.5249998569488525, 0.27500003576278687, 2.6600000858306885], "min": [-1.524999976158142, -0.4399999976158142, 0.0]}, "bytes": 6904, "lod": 1, "path": "forge_gate.lod1.glb", "rig": false, "sha256": "6ae7de0bb89871e3a0ac6e945aecade238ab2300ec8cf9ccae25511ee6451572", "triangles": 58, "vertices": 41}]
+
+--- STDERR ---
+C:\Projects\Agent_Workspace\CNPGP_Workspace\generators\blender\aaf3d_generator.py:43: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+C:\Projects\Agent_Workspace\CNPGP_Workspace\generators\blender\aaf3d_generator.py:43: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True

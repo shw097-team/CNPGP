@@ -1,0 +1,21 @@
+{
+  "ok": false,
+  "validatorVersion": "2.0.0-dev.3.10",
+  "input": "malformed.glb",
+  "inputBytes": 15,
+  "issues": {
+    "numErrors": 1,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "messages": [
+      {
+        "code": "GLB_INVALID_MAGIC",
+        "message": "Invalid GLB magic value (762605422).",
+        "severity": 0,
+        "offset": 0
+      }
+    ],
+    "truncated": false
+  }
+}

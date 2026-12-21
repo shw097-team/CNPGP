@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_TOOLCHAIN_LOCK_PROFILE_UPDATE",
+  "status": "LOCAL_TOOL_SMOKE_VERIFIED_NOT_FORMAL",
+  "lock_sha256": "083d246a79ebb0a0e8af435162485a2a1b02324beeb195fd80f005ad3d38f318",
+  "active_profile": "profiles/production/godot-hybrid-3d-active.json",
+  "active_profile_sha256": "6a844f5d88575c347700aea30bd9e9f04b5c68764af4e7992cff4797bef7b889",
+  "r4_base_profile_preserved": "profiles/production/godot-hybrid-3d.json",
+  "r4_base_profile_sha256": "6a803acd074e0c0e95528270afbd62dcb2987556f61e5d460440a8af962cfc2f",
+  "adjudication_sha256": "e4698aa4ccea9590aa9e01182cae340e3e9895eb9498474740e1d820ae28c293",
+  "receipt_sha256": "86f3b0a38eae204cc9b52380d474a0a934b4c818a1b5e518d4986b15bd90b46e",
+  "formalAdmission": false,
+  "host_authenticity_verified": false,
+  "providers_added": [
+    "godot-editor",
+    "godot-export-templates",
+    "blender",
+    "gltf-validator",
+    "gut",
+    "godot-agent-kit",
+    "ffmpeg",
+    "pillow",
+    "trimesh",
+    "godogen-skills"
+  ]
+}

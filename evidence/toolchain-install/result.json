@@ -1,0 +1,721 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "download_hashes": {
+    "blender-win64.zip": "7545c1e6e505297e8ba63d2cd6939daeba6c90c91946a8f6b7ef741e334b8005",
+    "gltf-validator-2.0.0-dev.3.10.tgz": "4e03dbdc3bc0d1342afd5d2d7ae341a7e3474502ccb872b02dbbaddaee0fdec6",
+    "gltf-validator-npm-pack.json": "78ad6e07f8f9e58a6fa52ad62d45629db93191d02ef52af0cd9c5ba06557f31b",
+    "godogen-pinned.zip": "42d824344d61e773b44c03f7f5166ad84dc111b89cfc57eb96bf805828967165",
+    "godot-agent-kit-0.2.0.zip": "4f812d0f39d374ad61c838ca13af90b4aa0b613ecaa576d2e43c0536b16c6b1c",
+    "godot-templates.tpz": "b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78",
+    "godot-win64.zip": "a7e86c1dcbf8a1846f5f26c3d35a2bdd222459b5fc74c52f13f4422941e38001",
+    "gut-v9.6.1.zip": "3901c72603b7573d7772cad2462f50a0f50ba8748e38f8727599344ce3aadfef",
+    "numpy-2.4.6-cp311-cp311-win_amd64.whl": "1e254a00cdf42b1e4d5b3d68d33af63268d41340d8885df2ab6470f2e1500147",
+    "pillow-13.0.0-cp311-cp311-win_amd64.whl": "d7710eb676e9bb68965cb045be0d333b4c0d7f9dfbaa7fbf121385b1588683d3",
+    "trimesh-5.2.5-py3-none-any.whl": "4e0bc8cfa393a2367d3a08a442f9f41e2de36537cb9f258ce7d7cba2d523f503"
+  },
+  "errors": [],
+  "formal_qualification": false,
+  "gates": {
+    "TG-INSTALL-01": {
+      "blocks_task_until_pass_or_named_block": "T-U05",
+      "claim_scope": "TEST_ENV_ONLY",
+      "status": "PASS_LOCAL_TOOL_SMOKE"
+    },
+    "TG-INSTALL-02": {
+      "blocks_task_until_pass_or_named_block": "T-U06",
+      "claim_scope": "TEST_ENV_ONLY",
+      "cr25_disposition": "DO_NOT_INSTALL_GATED_OFF",
+      "status": "PASS_LOCAL_TOOL_SMOKE_WITH_CR25_OFF"
+    },
+    "TG-INSTALL-03": {
+      "blocks_formal_supply_claim": true,
+      "blocks_task_until_pass_or_named_block": "T-U09",
+      "claim_scope": "TEST_ENV_ONLY_NAMED_BLOCKED",
+      "private_delivery_allowed_with_named_block": true,
+      "raw_where_logs": {
+        "CN-TL-CYCLONEDX": {
+          "cyclonedx": {
+            "command": [
+              "where.exe",
+              "cyclonedx"
+            ],
+            "exit": 1,
+            "stderr": "evidence/toolchain-install/raw/supply-availability-cyclonedx-where/stderr.txt",
+            "stdout": "evidence/toolchain-install/raw/supply-availability-cyclonedx-where/stdout.txt",
+            "which_path": null
+          },
+          "cyclonedx-cli": {
+            "command": [
+              "where.exe",
+              "cyclonedx-cli"
+            ],
+            "exit": 1,
+            "stderr": "evidence/toolchain-install/raw/supply-availability-cyclonedx-cli-where/stderr.txt",
+            "stdout": "evidence/toolchain-install/raw/supply-availability-cyclonedx-cli-where/stdout.txt",
+            "which_path": null
+          },
+          "cyclonedx-py": {
+            "command": [
+              "where.exe",
+              "cyclonedx-py"
+            ],
+            "exit": 1,
+            "stderr": "evidence/toolchain-install/raw/supply-availability-cyclonedx-py-where/stderr.txt",
+            "stdout": "evidence/toolchain-install/raw/supply-availability-cyclonedx-py-where/stdout.txt",
+            "which_path": null
+          }
+        },
+        "CN-TL-OSV-SCANNER": {
+          "osv-scanner": {
+            "command": [
+              "where.exe",
+              "osv-scanner"
+            ],
+            "exit": 1,
+            "stderr": "evidence/toolchain-install/raw/supply-availability-osv-scanner-where/stderr.txt",
+            "stdout": "evidence/toolchain-install/raw/supply-availability-osv-scanner-where/stdout.txt",
+            "which_path": null
+          },
+          "osv_scanner": {
+            "command": [
+              "where.exe",
+              "osv_scanner"
+            ],
+            "exit": 1,
+            "stderr": "evidence/toolchain-install/raw/supply-availability-osv_scanner-where/stderr.txt",
+            "stdout": "evidence/toolchain-install/raw/supply-availability-osv_scanner-where/stdout.txt",
+            "which_path": null
+          }
+        },
+        "CN-TL-REUSE-TOOL": {
+          "reuse": {
+            "command": [
+              "where.exe",
+              "reuse"
+            ],
+            "exit": 1,
+            "stderr": "evidence/toolchain-install/raw/supply-availability-reuse-where/stderr.txt",
+            "stdout": "evidence/toolchain-install/raw/supply-availability-reuse-where/stdout.txt",
+            "which_path": null
+          }
+        },
+        "CN-TL-SLSA": {
+          "attestation": {
+            "command": [
+              "where.exe",
+              "attestation"
+            ],
+            "exit": 1,
+            "stderr": "evidence/toolchain-install/raw/supply-availability-attestation-where/stderr.txt",
+            "stdout": "evidence/toolchain-install/raw/supply-availability-attestation-where/stdout.txt",
+            "which_path": null
+          },
+          "slsa-verifier": {
+            "command": [
+              "where.exe",
+              "slsa-verifier"
+            ],
+            "exit": 1,
+            "stderr": "evidence/toolchain-install/raw/supply-availability-slsa-verifier-where/stderr.txt",
+            "stdout": "evidence/toolchain-install/raw/supply-availability-slsa-verifier-where/stdout.txt",
+            "which_path": null
+          }
+        },
+        "CN-TL-SPDX": {
+          "spdx": {
+            "command": [
+              "where.exe",
+              "spdx"
+            ],
+            "exit": 1,
+            "stderr": "evidence/toolchain-install/raw/supply-availability-spdx-where/stderr.txt",
+            "stdout": "evidence/toolchain-install/raw/supply-availability-spdx-where/stdout.txt",
+            "which_path": null
+          },
+          "spdx-sbom-generator": {
+            "command": [
+              "where.exe",
+              "spdx-sbom-generator"
+            ],
+            "exit": 1,
+            "stderr": "evidence/toolchain-install/raw/supply-availability-spdx-sbom-generator-where/stderr.txt",
+            "stdout": "evidence/toolchain-install/raw/supply-availability-spdx-sbom-generator-where/stdout.txt",
+            "which_path": null
+          }
+        }
+      },
+      "status": "BLOCKED_SHARED_AVAILABILITY",
+      "tools": {
+        "CN-TL-CYCLONEDX": {
+          "commands_checked": [
+            "cyclonedx",
+            "cyclonedx-cli",
+            "cyclonedx-py"
+          ],
+          "found": [],
+          "note": "Shared AES supply-chain CLI availability check only; CNPGP does not self-install or self-sign formal provenance.",
+          "python_library_present": true,
+          "python_library_version": "11.12.0",
+          "raw_where_logs": {
+            "cyclonedx": {
+              "command": [
+                "where.exe",
+                "cyclonedx"
+              ],
+              "exit": 1,
+              "stderr": "evidence/toolchain-install/raw/supply-availability-cyclonedx-where/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-availability-cyclonedx-where/stdout.txt",
+              "which_path": null
+            },
+            "cyclonedx-cli": {
+              "command": [
+                "where.exe",
+                "cyclonedx-cli"
+              ],
+              "exit": 1,
+              "stderr": "evidence/toolchain-install/raw/supply-availability-cyclonedx-cli-where/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-availability-cyclonedx-cli-where/stdout.txt",
+              "which_path": null
+            },
+            "cyclonedx-py": {
+              "command": [
+                "where.exe",
+                "cyclonedx-py"
+              ],
+              "exit": 1,
+              "stderr": "evidence/toolchain-install/raw/supply-availability-cyclonedx-py-where/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-availability-cyclonedx-py-where/stdout.txt",
+              "which_path": null
+            }
+          },
+          "status": "BLOCKED_SHARED_CLI_ABSENT"
+        },
+        "CN-TL-OSV-SCANNER": {
+          "commands_checked": [
+            "osv-scanner",
+            "osv_scanner"
+          ],
+          "found": [],
+          "note": "Shared AES supply-chain CLI availability check only; CNPGP does not self-install or self-sign formal provenance.",
+          "raw_where_logs": {
+            "osv-scanner": {
+              "command": [
+                "where.exe",
+                "osv-scanner"
+              ],
+              "exit": 1,
+              "stderr": "evidence/toolchain-install/raw/supply-availability-osv-scanner-where/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-availability-osv-scanner-where/stdout.txt",
+              "which_path": null
+            },
+            "osv_scanner": {
+              "command": [
+                "where.exe",
+                "osv_scanner"
+              ],
+              "exit": 1,
+              "stderr": "evidence/toolchain-install/raw/supply-availability-osv_scanner-where/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-availability-osv_scanner-where/stdout.txt",
+              "which_path": null
+            }
+          },
+          "status": "BLOCKED_SHARED_CLI_ABSENT"
+        },
+        "CN-TL-REUSE-TOOL": {
+          "commands_checked": [
+            "reuse"
+          ],
+          "found": [],
+          "note": "Shared AES supply-chain CLI availability check only; CNPGP does not self-install or self-sign formal provenance.",
+          "raw_where_logs": {
+            "reuse": {
+              "command": [
+                "where.exe",
+                "reuse"
+              ],
+              "exit": 1,
+              "stderr": "evidence/toolchain-install/raw/supply-availability-reuse-where/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-availability-reuse-where/stdout.txt",
+              "which_path": null
+            }
+          },
+          "status": "BLOCKED_SHARED_CLI_ABSENT"
+        },
+        "CN-TL-SLSA": {
+          "commands_checked": [
+            "slsa-verifier",
+            "attestation"
+          ],
+          "found": [],
+          "note": "Shared AES supply-chain CLI availability check only; CNPGP does not self-install or self-sign formal provenance.",
+          "raw_where_logs": {
+            "attestation": {
+              "command": [
+                "where.exe",
+                "attestation"
+              ],
+              "exit": 1,
+              "stderr": "evidence/toolchain-install/raw/supply-availability-attestation-where/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-availability-attestation-where/stdout.txt",
+              "which_path": null
+            },
+            "slsa-verifier": {
+              "command": [
+                "where.exe",
+                "slsa-verifier"
+              ],
+              "exit": 1,
+              "stderr": "evidence/toolchain-install/raw/supply-availability-slsa-verifier-where/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-availability-slsa-verifier-where/stdout.txt",
+              "which_path": null
+            }
+          },
+          "status": "BLOCKED_SHARED_CLI_ABSENT"
+        },
+        "CN-TL-SPDX": {
+          "commands_checked": [
+            "spdx",
+            "spdx-sbom-generator"
+          ],
+          "found": [],
+          "note": "Shared AES supply-chain CLI availability check only; CNPGP does not self-install or self-sign formal provenance.",
+          "raw_where_logs": {
+            "spdx": {
+              "command": [
+                "where.exe",
+                "spdx"
+              ],
+              "exit": 1,
+              "stderr": "evidence/toolchain-install/raw/supply-availability-spdx-where/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-availability-spdx-where/stdout.txt",
+              "which_path": null
+            },
+            "spdx-sbom-generator": {
+              "command": [
+                "where.exe",
+                "spdx-sbom-generator"
+              ],
+              "exit": 1,
+              "stderr": "evidence/toolchain-install/raw/supply-availability-spdx-sbom-generator-where/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-availability-spdx-sbom-generator-where/stdout.txt",
+              "which_path": null
+            }
+          },
+          "status": "BLOCKED_SHARED_CLI_ABSENT"
+        }
+      }
+    }
+  },
+  "host_authenticity_verified": false,
+  "install_root_ignored": ".toolchain/",
+  "kind": "CNPGP_TOOLCHAIN_INSTALL_RESULT",
+  "ok": true,
+  "reference_hashes": {
+    "contracts/domain": "402aede78db90c8eabd4616fe093361f1b4cfb04df986ca437567a9886ef00f8",
+    "scripts/toolchain_smoke.py": "220105a86c80f0cee7defa5de52253df3cc46e3c3e24174a9e6a429490774a2d",
+    "src/cnpgp": "e5190a849ada5cd45efbfeb70f6d43b63a7a0dfdcc2cbc6afc6c51f5d22141ba"
+  },
+  "revision": "2026.12.21-fullstack-1",
+  "schema_version": 1,
+  "status": "TOOLCHAIN_LOCAL_SMOKE_VERIFIED_TEST_ENV_ONLY",
+  "tools": {
+    "CN-TL-BLENDER": {
+      "archive_sha256": "7545c1e6e505297e8ba63d2cd6939daeba6c90c91946a8f6b7ef741e334b8005",
+      "binary_sha256": "ec3f3c8b219a91de7bd6afe48d2e5dd46ce2b4e39d057b9ce6a39ba6a2df6820",
+      "commit": "6dba84d904e6",
+      "digest_basis": "sha256(blender executable)",
+      "install_root": ".toolchain/installed/cn-tl-blender/5.3.1/blender-5.3.1-windows-x64",
+      "installed": true,
+      "license": "GPL-3.0-or-later",
+      "negative": {
+        "malformed_glb": {
+          "exit": 1,
+          "rejected_nonzero": true,
+          "stderr": "evidence/toolchain-install/raw/blender-malformed-negative/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/blender-malformed-negative/stdout.txt"
+        }
+      },
+      "official_sha256": "7545c1e6e505297e8ba63d2cd6939daeba6c90c91946a8f6b7ef741e334b8005",
+      "origin": "https://download.blender.org/release/Blender5.3/blender-5.3.1-windows-x64.zip",
+      "rights": "Official Blender Foundation binary retained only in ignored isolated toolchain root; output GLB is original generated data",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-blender/5.3.1; generated GLBs remain immutable originals in games/windforge-expedition/assets/models.",
+      "smoke": {
+        "geometry_and_glb_export": {
+          "exit": 0,
+          "glb_sha256": "e38c9766a1dc1344a0735f3ced4abb2e668b0fe2dec0275771e5b25ec1e5605c",
+          "stderr": "evidence/toolchain-install/raw/blender-geometry-positive/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/blender-geometry-positive/stdout.txt"
+        },
+        "glb_import": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/blender-import-positive/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/blender-import-positive/stdout.txt"
+        },
+        "version": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/blender-version/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/blender-version/stdout.txt"
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-BLENDER",
+      "version": "5.3.1"
+    },
+    "CN-TL-FFMPEG": {
+      "binary_sha256": "d1e2a156261ecc675081943197a85f08f2868784a0af499171ede89353edad31",
+      "digest_basis": "sha256(ffmpeg.exe)",
+      "ffprobe_sha256": "70872c3ffbc43d0b2c570f9837f54d6e9a832f4ca25463e9735b6a3ec0621478",
+      "install_root": ".toolchain/installed/cn-tl-ffmpeg/8.1-full_build",
+      "installed": true,
+      "license": "GPL-3.0-or-later",
+      "negative": {
+        "malformed_media": {
+          "exit": 3199971767,
+          "rejected_nonzero": true,
+          "stderr": "evidence/toolchain-install/raw/ffmpeg-malformed-negative/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/ffmpeg-malformed-negative/stdout.txt"
+        }
+      },
+      "origin": "existing local WinGet Gyan.FFmpeg 8.1 full build; copied into ignored isolated root",
+      "rights": "Local evidence/audio-processing tool only; not linked into game runtime or redistributed",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-ffmpeg/8.1-full_build; game runtime has no FFmpeg dependency.",
+      "smoke": {
+        "decode": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/ffmpeg-decode/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/ffmpeg-decode/stdout.txt"
+        },
+        "encode": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/ffmpeg-encode/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/ffmpeg-encode/stdout.txt"
+        },
+        "mp4_sha256": "d3261899ef20ee38e5cc4c1d023c17e6a4247d4bbda73ee5988c43c88e490e71",
+        "probe": {
+          "audio_duration": 2.0,
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/ffmpeg-probe/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/ffmpeg-probe/stdout.txt",
+          "sync_delta": 0.0,
+          "video_duration": 2.0
+        },
+        "runtime_dependency": false,
+        "wav_sha256": "7aedf5bea36ebaec67a4085652200d606b105bf438ebe827bc6c3071e2d98f91"
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-FFMPEG",
+      "version": "8.1-full_build-www.gyan.dev"
+    },
+    "CN-TL-GLTF-VALIDATOR": {
+      "archive_sha256": "4e03dbdc3bc0d1342afd5d2d7ae341a7e3474502ccb872b02dbbaddaee0fdec6",
+      "digest_basis": "sha256(canonical_json(package relative path and sha256))",
+      "install_root": ".toolchain/installed/cn-tl-gltf-validator/2.0.0-dev.3.10/package",
+      "installed": true,
+      "license": "Apache-2.0",
+      "negative": {
+        "malformed": {
+          "exit": 1,
+          "rejected": true,
+          "report": "evidence/toolchain-install/raw/gltf-validator-negative.json",
+          "stderr": "evidence/toolchain-install/raw/gltf-validator-negative/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/gltf-validator-negative/stdout.txt"
+        }
+      },
+      "npm_integrity": "sha512-odJ4k0tRkGXiDGn78yDBg+fBbAIvBnXxh3RwAta0emSxGtyagFE8B4xELB1oYe3S5RD8Ci3uZAsZaascH2LAEQ==",
+      "origin": "https://registry.npmjs.org/gltf-validator/-/gltf-validator-2.0.0-dev.3.10.tgz",
+      "rights": "Khronos glTF Validator npm package; retained in ignored isolated root; CLI wrapper is repository code",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-gltf-validator/2.0.0-dev.3.10; asset validation falls back to HOLD without reducing claims.",
+      "smoke": {
+        "positive": {
+          "exit": 0,
+          "ok": true,
+          "report": "evidence/toolchain-install/raw/gltf-validator-positive.json",
+          "stderr": "evidence/toolchain-install/raw/gltf-validator-positive/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/gltf-validator-positive/stdout.txt"
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-GLTF-VALIDATOR",
+      "tree_sha256": "e12b0b9fb7018a70c288609b46b3030d18a55ce4c5fa8ccfb45767dabeb477cd",
+      "version": "2.0.0-dev.3.10"
+    },
+    "CN-TL-GODOGEN": {
+      "archive_sha256": "42d824344d61e773b44c03f7f5166ad84dc111b89cfc57eb96bf805828967165",
+      "commit": "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965",
+      "install_root": ".toolchain/installed/cn-tl-godogen/07eaa1d/godogen-07eaa1d11e82dc15bfdee1fcda994ec09cb6d965",
+      "installed": true,
+      "license": "MIT",
+      "origin": "https://github.com/htdt/godogen/archive/07eaa1d11e82dc15bfdee1fcda994ec09cb6d965.zip",
+      "original_sample_asset_ref": "games/windforge-expedition/assets/models/manifest.json",
+      "original_sample_asset_sha256": "71246b4883ae01335336e529115515d45aeef493e7336654941386525ba515f3",
+      "rights": "Selected engine-guide/asset-gen skill markdown only; no scheduler, paid API call or workflow takeover",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-godogen/07eaa1d; no runtime dependency.",
+      "scheduler_or_hook_manifest_present": false,
+      "selected_skill_dirs": [
+        "asset-gen",
+        "engine-guide"
+      ],
+      "selected_skill_docs": [
+        "skills/asset-gen/SKILL.md",
+        "skills/engine-guide/SKILL.md"
+      ],
+      "smoke": {
+        "paid_api_help_not_loaded_without_dependency": {
+          "exit": 1,
+          "note": "asset_gen.py imports optional paid provider SDK; no paid dependency or API key was installed or used.",
+          "stderr": "evidence/toolchain-install/raw/godogen-optional-paid-deps-not-installed/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/godogen-optional-paid-deps-not-installed/stdout.txt"
+        },
+        "scope_ok": true,
+        "selected_skills_compile": {
+          "exit": 0,
+          "ok": true,
+          "stderr": "evidence/toolchain-install/raw/godogen-selected-skill-smoke/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/godogen-selected-skill-smoke/stdout.txt"
+        }
+      },
+      "status": "VERIFIED_LOCAL_SELECTED_SKILLS_ONLY",
+      "tool_id": "CN-TL-GODOGEN",
+      "tree_sha256": "523427b5ecce7e2e6ad7f0896700c7fc1cc5b892e041a6ee716e408836b00b0d",
+      "version": "git-07eaa1d11e82dc15bfdee1fcda994ec09cb6d965"
+    },
+    "CN-TL-GODOGEN-ASSETS": {
+      "cr25_decision": "DO_NOT_INSTALL_GATED_OFF: no separate GPU/data/HuggingFace-token/license consent was provided for this gated generator; original Blender/procedural pipeline is used instead.",
+      "disposition": "DO_NOT_INSTALL_GATED_OFF",
+      "install_attempted": false,
+      "installed": false,
+      "license": "Upstream gated; not downloaded",
+      "reason": "CR-25 explicit disposition; no silent pending and no gated service activation.",
+      "rollback_ref": "No installation exists; keep OFF.",
+      "status": "DO_NOT_INSTALL_GATED_OFF",
+      "tool_id": "CN-TL-GODOGEN-ASSETS"
+    },
+    "CN-TL-GODOT-AGENT-KIT": {
+      "archive_sha256": "4f812d0f39d374ad61c838ca13af90b4aa0b613ecaa576d2e43c0536b16c6b1c",
+      "commit": "41b73921cdfc70e1667dd025034dddb722346a00",
+      "digest_basis": "sha256(canonical_json(adapter relative path and sha256))",
+      "install_root": ".toolchain/installed/cn-tl-godot-agent-kit/0.2.0/godot-agent-kit-41b73921cdfc70e1667dd025034dddb722346a00",
+      "installed": true,
+      "license": "MIT",
+      "negative": {
+        "loopback_only": true,
+        "timeout_rejected": true,
+        "unknown_command_rejected": true
+      },
+      "origin": "https://github.com/Godot4-Addons/godot-agent-kit/archive/41b73921cdfc70e1667dd025034dddb722346a00.zip",
+      "rights": "Localhost-only adapter; installed into temporary project copy and invoked only with --agent-bridge",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-godot-agent-kit/0.2.0 and project addon copies; use native Godot input/logs fallback with explicit TEST_ENV_ONLY limitation.",
+      "smoke": {
+        "details": "evidence/toolchain-install/raw/agent-kit-details.json",
+        "import": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/agent-kit-project-import/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/agent-kit-project-import/stdout.txt"
+        },
+        "install_bridge": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/agent-kit-install-bridge/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/agent-kit-install-bridge/stdout.txt"
+        },
+        "ok": true,
+        "status": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/agent-kit-status/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/agent-kit-status/stdout.txt"
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-GODOT-AGENT-KIT",
+      "tree_sha256": "ba6feafd00167947ea86a1baf760ecff4ba7dde0d0023055bfa002411e8d3468",
+      "version": "0.2.0"
+    },
+    "CN-TL-GODOT-EDITOR": {
+      "archive_sha256": "a7e86c1dcbf8a1846f5f26c3d35a2bdd222459b5fc74c52f13f4422941e38001",
+      "binary_sha256": "8c7728414c31641c0ce9411dc0e00f2f06915890d7fbf94e63b6592379ee491c",
+      "commit": "6b1d9928d",
+      "console_sha256": "ed6b4ff9746751385a42427bc2000307002a220d3672a9aed9c0fea44669527e",
+      "digest_basis": "sha256(main editor executable)",
+      "install_root": ".toolchain/installed/cn-tl-godot-editor/4.8-stable",
+      "installed": true,
+      "license": "MIT",
+      "negative": {
+        "wrong_template_version": {
+          "exit": 1,
+          "rejected": true,
+          "stderr": "evidence/toolchain-install/raw/godot-wrong-template-negative/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/godot-wrong-template-negative/stdout.txt"
+        }
+      },
+      "official_sha256": "a7e86c1dcbf8a1846f5f26c3d35a2bdd222459b5fc74c52f13f4422941e38001",
+      "origin": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip",
+      "rights": "Official Godot Engine release; binary retained only in ignored isolated toolchain root",
+      "rollback_ref": "Remove ignored .toolchain/installed/cn-tl-godot-editor/4.8-stable and continue using profiles/production/godot-hybrid-3d.json SELECTED_NOT_QUALIFIED baseline.",
+      "smoke": {
+        "exported_launch_headless": {
+          "exit": 0,
+          "ok": true,
+          "stderr": "evidence/toolchain-install/raw/godot-exported-launch/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/godot-exported-launch/stdout.txt"
+        },
+        "headless_import": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/godot-headless-import/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/godot-headless-import/stdout.txt"
+        },
+        "native_render_pre_background_policy": {
+          "captured_before_background_only_user_instruction": true,
+          "exported_launch_png": "evidence/toolchain-install/pre-background-policy/godot-exported-smoke-render.png",
+          "exported_launch_png_sha256": "18ad2d01992086c5fec9650039f5afa74cd78c87492aa105485bfa4b8679c743",
+          "png": "evidence/toolchain-install/pre-background-policy/godot-native-smoke-render.png",
+          "png_sha256": "18ad2d01992086c5fec9650039f5afa74cd78c87492aa105485bfa4b8679c743",
+          "stdout": "evidence/toolchain-install/pre-background-policy/godot-native-render/stdout.txt"
+        },
+        "version_log": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/godot-version/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/godot-version/stdout.txt"
+        },
+        "windows_export": {
+          "exe_sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+          "exit": 0,
+          "pck_sha256": "06ed0818f237a40d0da1b6b73dec178210639da4ec922e3395526b3fecfbdaa5",
+          "stderr": "evidence/toolchain-install/raw/godot-windows-export/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/godot-windows-export/stdout.txt"
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-GODOT-EDITOR",
+      "version": "4.8.stable.official.6b1d9928d"
+    },
+    "CN-TL-GODOT-EXPORT-TEMPLATES": {
+      "archive_sha256": "b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78",
+      "digest": "5fa606dfda5c904af25a537d063b204fb3324823f978e90d33c8745a411c8c86",
+      "digest_basis": "sha256(canonical_json(selected template file names and sha256))",
+      "install_root": ".toolchain/installed/cn-tl-godot-export-templates/4.8-stable/templates",
+      "installed": true,
+      "license": "MIT",
+      "matched_editor_version": "4.8.stable.official.6b1d9928d",
+      "negative": {
+        "wrong_template_version": {
+          "exit": 1,
+          "rejected": true,
+          "stderr": "evidence/toolchain-install/raw/godot-wrong-template-negative/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/godot-wrong-template-negative/stdout.txt"
+        }
+      },
+      "official_sha256": "b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78",
+      "origin": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_export_templates.tpz",
+      "rights": "Official Godot Engine templates; Windows x64 and version.txt extracted into ignored isolated toolchain root",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-godot-export-templates/4.8-stable and temporary AppData template copies; block exports.",
+      "selected_files_sha256": {
+        "icudt_godot.dat": "9d0c71952bcb1d0109e4ec345a2e5df5398e1a4866e5af589c381a01b17202c5",
+        "version.txt": "e176cfdca00931c30c1f60a3958fd0003733c662b59e8d60e551c20c71373d4f",
+        "windows_debug_x86_64.exe": "041d12f97eb9ec348c6d83c0797f8555b0443f3967e277d2997a2476dc1f185e",
+        "windows_debug_x86_64_console.exe": "fcbe56377ade52d361246e4e20e735802bfdbae4e9cfb82ef31c568a2c146908",
+        "windows_release_x86_64.exe": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+        "windows_release_x86_64_console.exe": "807045fc41f3a28a2340e142399b9985c39de764fee3f07dcd682da0596e9abe"
+      },
+      "smoke": {
+        "exported_launch_headless": {
+          "exit": 0,
+          "ok": true,
+          "stderr": "evidence/toolchain-install/raw/godot-exported-launch/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/godot-exported-launch/stdout.txt"
+        },
+        "fresh_windows_export": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/godot-windows-export/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/godot-windows-export/stdout.txt"
+        },
+        "installed_template_dir": "godot-appdata/Godot/export_templates/4.8.stable"
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-GODOT-EXPORT-TEMPLATES",
+      "version": "4.8.stable"
+    },
+    "CN-TL-GUT": {
+      "archive_sha256": "3901c72603b7573d7772cad2462f50a0f50ba8748e38f8727599344ce3aadfef",
+      "commit": "cf45f668709d988346e766afee916d4169a9283b",
+      "digest_basis": "sha256(canonical_json(addon relative path and sha256))",
+      "install_root": ".toolchain/installed/cn-tl-gut/9.6.1/Gut-9.6.1/addons/gut",
+      "installed": true,
+      "license": "MIT (see upstream repository LICENSE)",
+      "negative": {
+        "gdunit4_present": false,
+        "intentional_fail": {
+          "exit": 1,
+          "rejected_nonzero": true,
+          "stderr": "evidence/toolchain-install/raw/gut-negative-intentional-fail/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/gut-negative-intentional-fail/stdout.txt"
+        }
+      },
+      "origin": "https://github.com/bitwes/Gut/archive/refs/tags/v9.6.1.zip",
+      "rights": "Public MIT test runner; copied into isolated temp project, not committed",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-gut/9.6.1; GdUnit4 remains NOT_INSTALLED and tests use local Python verifier only.",
+      "smoke": {
+        "import": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/gut-project-import/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/gut-project-import/stdout.txt"
+        },
+        "pass": {
+          "exit": 0,
+          "ok": true,
+          "ratio": "7/7 passed",
+          "stderr": "evidence/toolchain-install/raw/gut-positive/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/gut-positive/stdout.txt"
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-GUT",
+      "tree_sha256": "85359030b571c60b456284cb004158f423b4215327b65b569988113bfeffe92d",
+      "version": "9.6.1"
+    },
+    "CN-TL-PILLOW": {
+      "digest_basis": "sha256(canonical_json(PIL package relative path and sha256))",
+      "install_root": ".toolchain/installed/cn-tl-pillow/13.0.0",
+      "installed": true,
+      "license": "MIT-CMU",
+      "origin": "https://pypi.org/project/pillow/13.0.0/",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-pillow/13.0.0; build_aaf3d reports HOLD without image smoke.",
+      "smoke": {
+        "exit": 0,
+        "ok": true,
+        "palette_alpha_negative": true,
+        "stderr": "evidence/toolchain-install/raw/pillow-positive-negative/stderr.txt",
+        "stdout": "evidence/toolchain-install/raw/pillow-positive-negative/stdout.txt"
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-PILLOW",
+      "tree_sha256": "c0f03e4d934387d81e70a9117b2f04bc9186d313b0d2e77eee133306586905b5",
+      "version": "13.0.0",
+      "wheel": "pillow-13.0.0-cp311-cp311-win_amd64.whl",
+      "wheel_sha256": "d7710eb676e9bb68965cb045be0d333b4c0d7f9dfbaa7fbf121385b1588683d3"
+    },
+    "CN-TL-TRIMESH": {
+      "dependency": {
+        "name": "numpy",
+        "version": "2.4.6",
+        "wheel_sha256": "1e254a00cdf42b1e4d5b3d68d33af63268d41340d8885df2ab6470f2e1500147"
+      },
+      "digest_basis": "sha256(canonical_json(trimesh+numpy relative path and sha256))",
+      "install_root": ".toolchain/installed/cn-tl-trimesh/5.2.5",
+      "installed": true,
+      "license": "MIT",
+      "origin": "https://pypi.org/project/trimesh/5.2.5/",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-trimesh/5.2.5; asset manifest verification uses frozen hashes only.",
+      "smoke": {
+        "exit": 0,
+        "ok": true,
+        "stderr": "evidence/toolchain-install/raw/trimesh-positive-negative/stderr.txt",
+        "stdout": "evidence/toolchain-install/raw/trimesh-positive-negative/stdout.txt"
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-TRIMESH",
+      "tree_sha256": "d85d054d178d3c3317c73f3cd409bcd4f2af02e7a218c412ba63d5e11b49df59",
+      "version": "5.2.5",
+      "wheel": "trimesh-5.2.5-py3-none-any.whl",
+      "wheel_sha256": "4e0bc8cfa393a2367d3a08a442f9f41e2de36537cb9f258ce7d7cba2d523f503"
+    }
+  }
+}

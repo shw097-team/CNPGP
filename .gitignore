@@ -9,3 +9,5 @@ chrome-profile/
 *.sqlite-wal
 *.sqlite-shm
 
+.toolchain/
+.godot/

@@ -1,0 +1,11 @@
+ERROR: Safe save failed. This may be a permissions problem, but also may happen because you are running a paranoid antivirus. If this is the case, please switch to Windows Defender or disable the 'safe save' option in editor settings. This makes it work, but increases the risk of file corruption in a crash.
+   at: _close (drivers/windows/file_access_windows.cpp:277)
+ERROR: Cannot export project with preset "Windows Desktop" due to configuration errors:
+在預期路徑找不到匯出範本：
+C:/Projects/Agent_Workspace/CNPGP_Workspace/.tmp/toolchain-gates-1797849388/godot-wrong-template-appdata/Godot/export_templates/4.8.stable/windows_debug_x86_64.exe
+在預期路徑找不到匯出範本：
+C:/Projects/Agent_Workspace/CNPGP_Workspace/.tmp/toolchain-gates-1797849388/godot-wrong-template-appdata/Godot/export_templates/4.8.stable/windows_release_x86_64.exe
+
+   at: _fs_changed (editor/editor_node.cpp:1471)
+ERROR: Project export for preset "Windows Desktop" failed.
+   at: _fs_changed (editor/editor_node.cpp:1487)

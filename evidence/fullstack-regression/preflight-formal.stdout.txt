@@ -1,0 +1,7 @@
+{
+  "ok": false,
+  "error": {
+    "code": "FORMAL_LOCK_NOT_ADMITTED",
+    "message": "formal provider lock is not admitted"
+  }
+}

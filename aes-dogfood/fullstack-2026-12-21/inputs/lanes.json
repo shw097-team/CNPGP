@@ -1,0 +1,23 @@
+[
+  {
+    "lane_id": "lane-main",
+    "role": "implementer",
+    "write_scope": [
+      "evidence",
+      "research",
+      "stack",
+      "profiles",
+      "scripts",
+      "games",
+      "generators",
+      "tests",
+      "docs",
+      "verification"
+    ],
+    "read_only": false,
+    "canonical_writer": false,
+    "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+    "base_commit": "eedd08f13cab50f2f71c4f935e738171ac0cd467",
+    "single_lane_reason": "M1 portable control receipts; all checks background-only; subagents are read-only review lanes."
+  }
+]

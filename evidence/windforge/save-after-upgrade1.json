@@ -1,0 +1,16 @@
+{
+	"attack_damage": 43.0,
+	"attack_range": 3.15,
+	"boss_defeated": false,
+	"boss_spawned": false,
+	"kills": 2,
+	"move_speed": 4.6,
+	"player_hp": 100.0,
+	"player_max_hp": 100.0,
+	"schema_version": 1,
+	"seed": 71041,
+	"stage": 1,
+	"upgrades": [
+		"Storm Edge"
+	]
+}

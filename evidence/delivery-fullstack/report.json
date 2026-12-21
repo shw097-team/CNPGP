@@ -1,0 +1,73 @@
+{
+  "artifact_root": ".toolchain/delivery/windforge-expedition/builds/candidate",
+  "background_only": true,
+  "builds": {
+    "candidate": {
+      "dir": ".toolchain/delivery/windforge-expedition/builds/candidate",
+      "files": {
+        "WindforgeExpedition.exe": {
+          "bytes": 104544768,
+          "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
+        },
+        "WindforgeExpedition.pck": {
+          "bytes": 277000,
+          "sha256": "c05c79ba9bdc84ca85388da35f88984819d45714223b461677ce5c42d52da319"
+        }
+      }
+    },
+    "candidate_repro": {
+      "dir": ".toolchain/delivery/windforge-expedition/builds/candidate_repro",
+      "files": {
+        "WindforgeExpedition.exe": {
+          "bytes": 104544768,
+          "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
+        },
+        "WindforgeExpedition.pck": {
+          "bytes": 277000,
+          "sha256": "c05c79ba9bdc84ca85388da35f88984819d45714223b461677ce5c42d52da319"
+        }
+      }
+    },
+    "lkg": {
+      "dir": ".toolchain/delivery/windforge-expedition/builds/lkg",
+      "files": {
+        "WindforgeExpedition.exe": {
+          "bytes": 104544768,
+          "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
+        },
+        "WindforgeExpedition.pck": {
+          "bytes": 277000,
+          "sha256": "62348715c5eabd9a44b3cca1b12e635fb3b2f4c04abb2e5f26f7b5b50a0cdc80"
+        }
+      }
+    }
+  },
+  "claim_scope": "TEST_ENV_ONLY_PRIVATE_CANDIDATE",
+  "errors": [],
+  "exported_headless_launch": {
+    "exit": 0,
+    "raw_stdout": "evidence/delivery-fullstack/raw/exported-headless-launch.stdout.txt",
+    "stdout_contains_ready": true
+  },
+  "formal_provenance": false,
+  "formal_qualification": false,
+  "install_receipt": "evidence/delivery-fullstack/install-receipt.json",
+  "kind": "CNPGP_FULLSTACK_DELIVERY_REPORT",
+  "local_inventory": "evidence/delivery-fullstack/local-private-inventory.json",
+  "ok": true,
+  "physical_input_used": false,
+  "reproducibility": {
+    "basis": "sealed imported cache snapshot + two fresh project copies and Windows releases with pinned Godot 4.8 + templates",
+    "clean_empty_cache_limit": "Fresh empty-cache imports are not byte-identical because Godot 4.8 importer cache bytes vary; sealed cache digest is bound into this build.",
+    "exe_byte_identical": true,
+    "full_build_files_identical": true,
+    "pck_byte_identical": true,
+    "sealed_import_cache_digest": "5b49d2c3755dac20f83dccd00ef45d33f9ccd2ffc962826a52144c23c5d022b3",
+    "sealed_import_cache_relative": ".toolchain/delivery/windforge-import-cache/.godot"
+  },
+  "schema_version": 1,
+  "status": "PRIVATE_WINDOWS_DELIVERY_VERIFIED_TEST_ENV_ONLY",
+  "store_release_authorized": false,
+  "tg_install_03_status": "BLOCKED_SHARED_AVAILABILITY",
+  "visible_window_used": false
+}

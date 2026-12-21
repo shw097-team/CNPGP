@@ -5,8 +5,11 @@
 ## 當前狀態
 
 - Product / main primary：`MAIN_PRIMARY_RELEASED_V0_1_0`，tag / GitHub Release `v0.1.0`（歷史 immutable）。
-- AMBP construction baseline：`2026.12.21-r4`、`MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`、`scope_state=OPEN`，真 Compiler 0.3.5 bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`。
-- Toolchain installation adjudication：`INITIAL_RULING_ACTIVE_FOR_T-U04B`；`TG-INSTALL-01` 阻擋 T-U05、`TG-INSTALL-02` 阻擋 T-U06、`TG-INSTALL-03` 阻擋 T-U09；三者皆 `NOT_RUN`，本 SESSION 未安裝任何外部工具。
+- AMBP construction baseline：`2026.12.21-r4`、`MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`、`scope_state=OPEN`，真 Compiler 0.3.5 bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`；r4 bundle 未改寫。
+- Full-stack local extension：`FULLSTACK_LOCAL_SLICE_VERIFIED_WITH_HOLD`（`completion=false`，L06/L08/L09 HOLD）；TG-INSTALL-01 `PASS_LOCAL_TOOL_SMOKE`（7 工具在 ignored `.toolchain/installed`）、TG-INSTALL-02 `PASS_LOCAL_TOOL_SMOKE_WITH_CR25_OFF`、TG-INSTALL-03 `BLOCKED_SHARED_AVAILABILITY`；active-local profile 在 `profiles/production/godot-hybrid-3d-active.json`，r4 `SELECTED_NOT_QUALIFIED` baseline profile/adjudication 保留不改。
+- Background-only 執行規則：使用者已糾正不可搶螢幕/鍵鼠；所有新測試只准 `--headless` 或背景程序，不得開前景 Godot 視窗或送實體輸入。先前 pre-policy render/screenshot 只留作明確標註的歷史證據。
+- 主要交付：`games/windforge-expedition/`（原創 3D vertical slice）、`generators/`（3D AAF/音訊）、`evidence/toolchain-install/`、`evidence/assets-3d/`、`evidence/windforge/`、`evidence/delivery-fullstack/`、`scripts/verify_fullstack.py`、`verification/FULLSTACK-2026-12-21.md`、`docs/FULLSTACK-2026-12-21.md`。
+- 未關閉 HOLD：PDQS 60/HG15/AD-VQA 獨立審查、背景政策下 native 視覺截圖/真機 GPU/audio telemetry、TG-INSTALL-03 formal supply/SBOM、自然 game/holdout、protected CI、Steam/store、host/J5/formal qualification。`godogen_assets=DO_NOT_INSTALL_GATED_OFF`。
 - 技術證據：`TEST_ENV_ONLY_LOCAL_STRUCTURAL`；不得宣稱 host attestation、PA-ASES J5、formal qualification、新產品發布或人類偏好。
 - License：`LicenseRef-CNPGP-Proprietary-Pending`；Owner 已授權 public source 與 main-primary release，未選定 OSS license。
 
@@ -25,6 +28,7 @@
 - `AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md`、`AMBP/upgrade/toolchain-installation-adjudication.json`
 - `RELEASE-v0.1.0.md`、`HANDOFF.md`、`CLOSEOUT.md`
 - `AMBP/README.md`、`AMBP/bundle/bundle.json`
+- `verification/FULLSTACK-2026-12-21.md`、`docs/FULLSTACK-2026-12-21.md`、`research/fullstack-2026-12-21/research-report.md`、`evidence/loops/2026-12-21-fullstack/`
 - `README.md`
 - `verification/ACCEPTANCE.md`
 - `evidence/loops/`
@@ -35,6 +39,7 @@
 $env:PYTHONPATH = "$PWD\src"
 python -B -m cnpgp version
 python -B scripts\verify_ambp_upgrade.py --out evidence\ambp-upgrade-r4\verification.json
+python -B scripts\verify_fullstack.py --out evidence\loops\2026-12-21-fullstack\verification.json
 python -B -m pytest -q -p no:cacheprovider
 python -B .\scripts\secret_scan.py --root .
 python -B -m cnpgp version

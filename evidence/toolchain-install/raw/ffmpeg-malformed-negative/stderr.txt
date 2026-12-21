@@ -1,0 +1,4 @@
+[in#0 @ 000001b05aeaa1c0] moov atom not found
+[in#0 @ 000001b05aea9f00] Error opening input: Invalid data found when processing input
+Error opening input file C:\Projects\Agent_Workspace\CNPGP_Workspace\.tmp\toolchain-gates-1797849388\ffmpeg\bad.mp4.
+Error opening input files: Invalid data found when processing input

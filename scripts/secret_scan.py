@@ -14,7 +14,7 @@ PATTERNS = {
     "aws_access_key": re.compile(r"\bAKIA[0-9A-Z]{16}\b"),
     "private_key_block": re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----"),
 }
-SKIP_DIRS = {".git", ".tmp", "__pycache__", ".pytest_cache", "chrome-profile", "build", "plugin-dist", "dist"}
+SKIP_DIRS = {".git", ".toolchain", ".tmp", "__pycache__", ".pytest_cache", "chrome-profile", "build", "plugin-dist", "dist"}
 TEXT_SUFFIX = {".md", ".txt", ".json", ".py", ".js", ".mjs", ".css", ".html", ".tsv", ".yml", ".yaml", ".toml", ".ps1", ".sh", ""}
 
 

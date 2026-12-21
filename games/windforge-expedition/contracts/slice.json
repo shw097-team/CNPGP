@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_GAME_SLICE_CONTRACT",
+  "game_id": "windforge-expedition",
+  "title": "Windforge Expedition",
+  "original": true,
+  "art_profile": "painted-frontier-original",
+  "runtime_profile": "godot-hybrid-3d",
+  "scope": {
+    "player_characters": 1,
+    "enemy_archetypes": ["cinder_hound", "slag_sentry"],
+    "bosses": ["mire_colossus"],
+    "upgrades": 3,
+    "journey": ["title", "tutorial", "stage0", "upgrade0", "stage1", "upgrade1", "boss", "upgrade2", "end", "death", "retry", "save_reload"]
+  },
+  "claim_ceiling": "TEST_ENV_ONLY_LOCAL_PLAYABLE_CANDIDATE",
+  "formal_qualification": false,
+  "human_review_performed": false
+}

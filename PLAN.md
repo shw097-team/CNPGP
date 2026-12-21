@@ -34,10 +34,31 @@
 | T-U02 | T-U01 | VERIFIED_LOCAL_STRUCTURAL_R4 | R22–R32、OIRP、真 compiler bundle、CKRS strict audit |
 | T-U03 | T-U01,T-U02 | VERIFIED_LOCAL_STRUCTURAL_R4 | SBB/acquisition/provider/PDQS/AD-VQA schema 與反例 |
 | T-U04A | T-U03 | VERIFIED_LOCAL_STRUCTURAL_R4 | Godot Hybrid `SELECTED_NOT_QUALIFIED` profile（null lock）＋domain guard＋安裝裁定 `TOOLCHAIN-INSTALLATION-ADJUDICATION` |
-| T-U04B / TG-INSTALL-01 | T-U04A | NOT_RUN | 實際安裝/嘗試 Godot Editor、匹配 Export Templates、Blender、glTF Validator、GUT、Godot Agent Kit、FFmpeg；smoke/授權/lock/rollback 通過前 **HOLD T-U05** |
-| TG-INSTALL-02 | T-U04B | NOT_RUN | T-U06 前安裝 Pillow/Trimesh、嘗試 Godogen、裁決 godogen_assets CR-25；未過 HOLD T-U06 |
-| TG-INSTALL-03 | T-U04B | NOT_RUN | T-U09 前確認 AES-shared OSV/REUSE/SPDX/CycloneDX/SLSA 可用性或具名 BLOCKED |
-| T-U05–T-U11 | 依 DAG | NOT_RUN / HOLD | Godot adapter/graybox、3D AAF、Windforge、PDQS/GPU/音頻、delivery/store、natural/holdout、protected CI；任何 provider/install/grant 需另案授權 |
+| T-U04B / TG-INSTALL-01 | T-U04A | VERIFIED_LOCAL_TOOL_SMOKE | Godot 4.8/templates、Blender 5.3.1、glTF Validator、GUT 9.6.1、Agent Kit 0.2.0、FFmpeg 8.1 隔離安裝＋positive/negative/rollback；見 `evidence/toolchain-install/` |
+| TG-INSTALL-02 | T-U04B | VERIFIED_LOCAL_CR25_OFF | Pillow/Trimesh/Godogen selected skills smoke；`godogen_assets=DO_NOT_INSTALL_GATED_OFF` |
+| TG-INSTALL-03 | T-U04B | BLOCKED_SHARED_AVAILABILITY | 5 個 shared supply CLI 未取得可用 receipt；具名 blocked，formal supply/SBOM 不宣稱 |
+| T-U05–T-U07 | 依 DAG | VERIFIED_LOCAL_HEADLESS_OR_FROZEN_HASH | Godot headless adapter/graybox、12 GLB 3D AAF（validator/tamper）、Windforge headless Engine Input 旅程；見 `verification/FULLSTACK-2026-12-21.md` |
+| T-U08–T-U11 | 依 DAG | PARTIAL_LOCAL / HOLD | T-U08 無 fresh 獨立 reviewer/背景-only下無新 native visual/真機 GPU/audio；T-U09 private export/install/LKG 通過但 supply blocked；T-U10 natural/holdout HOLD；T-U11 protected CI HOLD |
 
 每個節點退出前必須跑 `scripts/verify_ambp_upgrade.py`、原生 tests、secret scan（有限範圍）並保存 raw；不得以文件或工具表冒稱實作 PASS。AES M1 控制鏈 observation：T-U00 result 後 next 等待（B5 local seam），T-U01–T-U04 只記 workspace 驗證，不偽造第二張 AES ticket。
+
+## Active Additive JIT DAG — 2026-12-21 Full-Stack Construction
+
+狀態以 `TASKS.md`、`evidence/loops/2026-12-21-fullstack/plan.json` 與最新 receipts 為準。節點只有在依賴已驗證/已具名 HOLD 且 write scope 不重疊時才可前進；任何來源、契約、build 或 receipt digest 變更都使下游證據 stale。
+
+| Node | Depends on | Lane / write scope | 目標 | 退出條件 |
+|---|---|---|---|---|
+| L00 | — | main / `evidence/loops/2026-12-21-fullstack/`, `GOAL.md`, `PLAN.md`, `TASKS.md` | 跨 session intake、native Goal、JIT DAG、AES M1 輸入 | plan JSON 可讀、DAG 無環、goal/plan/tasks 對齊 |
+| L01 / T-U04B | L00 | main / `.toolchain/`(ignored), `evidence/toolchain-install/`, `stack/`, `profiles/` | TG-INSTALL-01：實際安裝/嘗試 7 工具、checksum/license/smoke/negative/rollback | 7/7 有 local receipt 或具名 blocked fallback；gate verifier PASS_LOCAL |
+| L02 / TG-INSTALL-02 | L01 | main / `.toolchain/`(ignored), `evidence/toolchain-install/`, `stack/` | Pillow/Trimesh/Godogen attempt、CR-25 明示裁決 | 4/4 disposition；godogen_assets 不 silent pending |
+| L03 / T-U05 | L01 | main / `src/cnpgp/`, `contracts/`, `tests/`, `scripts/`, `games/windforge-expedition/` | Godot adapter、灰盒 runtime、真輸入事件/replay/export 接縫 | adapter tests + Godot headless graybox + 舊 games 回歸 |
+| L04 / T-U06 | L01,L02,L03 | main / `generators/`, `games/windforge-expedition/`, `evidence/assets-3d/` | AAF-CN 3D recipe、GLB/UV/rig/animation/collision/LOD/provenance | Blender 生成＋glTF Validator accept、malformed reject、determinism |
+| L05 / T-U07 | L03,L04 | main / `games/windforge-expedition/`, `evidence/windforge/` | 原創 Windforge Expedition vertical slice | 1 玩家/2 敵人/1 boss/2–3 升級/start-tutorial-death-retry-save-end 可実行 |
+| L06 / T-U08 | L05 | main / `evidence/windforge/`, `verification/` | PDQS/HG/AD-VQA/native 實測 | 本地可測 receipt 與缺口清單；無獨立 reviewer/真機資料處保持 HOLD |
+| L07 / T-U09 | L02,L06 | main / `evidence/delivery-fullstack/`, `stack/` | TG-INSTALL-03 availability、Windows export、private install/LKG/SBOM | 5/5 availability/blocked receipt；export/install/rollback/readback PASS_LOCAL |
+| L08 / T-U10 | L07 | main / `evidence/loops/` | 自然 game blocker/old games regression/unseen holdout 分欄 | 舊 games 回歸 PASS_LOCAL；自然 incident/holdout 如缺保持 NOT_OBSERVED/HOLD |
+| L09 / T-U11 | L07,L08 | main / `verification/`, `AMBP/machine/`, `docs/` | protected CI/required checks/formal governance | 無 protected authority 時精確 BLOCKED/HOLD，不自簽 |
+| L10 | L01–L09 | main / 全 repo evidence/docs/hygiene | 獨立審查、CKRS audit、secret scan、manifest、commit/push/readback | fresh reviewer 收據、回歸、無 secrets、remote SHA 讀回 |
+
+LOOP 上限：本 additive 迴圈最多 5 次工程迭代；同一根因最多 2 策略。UNKNOWN effect 先 reconcile；任何 gate 未過不得越級宣稱下游 PASS。
 

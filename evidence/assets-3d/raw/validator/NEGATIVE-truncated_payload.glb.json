@@ -1,0 +1,39 @@
+{
+  "ok": false,
+  "validatorVersion": "2.0.0-dev.3.10",
+  "input": "truncated_payload.glb",
+  "inputBytes": 14112,
+  "issues": {
+    "numErrors": 1,
+    "numWarnings": 1,
+    "numInfos": 2,
+    "numHints": 0,
+    "messages": [
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/0/primitives/1/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "NODE_SKINNED_MESH_NON_ROOT",
+        "message": "Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.",
+        "severity": 1,
+        "pointer": "/nodes/2"
+      },
+      {
+        "code": "GLB_UNEXPECTED_END_OF_CHUNK_DATA",
+        "message": "Unexpected end of chunk data.",
+        "severity": 0,
+        "offset": 14112
+      }
+    ],
+    "truncated": false
+  }
+}

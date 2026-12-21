@@ -1,0 +1,1 @@
+{"ok": true, "palette_mode": "P", "alpha_mode": "RGBA"}

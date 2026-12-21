@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "kind": "PLAN_REVISION",
+  "plan_id": "plan-cnpgp-fullstack-2026-12-21-r1",
+  "revision": 1,
+  "mission_id": "CNPGP-FULLSTACK-2026-12-21",
+  "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "goal_id": "goal-cnpgp-fullstack-2026-12-21",
+  "status": "ACTIVE",
+  "tasks": [
+    {
+      "task_id": "L01",
+      "depends_on": [],
+      "lane_id": "lane-main",
+      "write_scope": [
+        "evidence/toolchain-install",
+        "stack",
+        "profiles"
+      ],
+      "expected": "TG-INSTALL-01/02/03 local receipts and active-local profile",
+      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "acceptance_ref": "AMBP/acceptance/cases.tsv",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+    },
+    {
+      "task_id": "L02",
+      "depends_on": [
+        "L01"
+      ],
+      "lane_id": "lane-main",
+      "write_scope": [
+        "evidence/toolchain-install",
+        "stack"
+      ],
+      "expected": "TG-INSTALL-02 and CR-25 disposition",
+      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "acceptance_ref": "AMBP/acceptance/cases.tsv",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+    },
+    {
+      "task_id": "L03",
+      "depends_on": [
+        "L01"
+      ],
+      "lane_id": "lane-main",
+      "write_scope": [
+        "games/windforge-expedition",
+        "scripts"
+      ],
+      "expected": "T-U05 Godot headless adapter/graybox",
+      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "acceptance_ref": "AMBP/acceptance/cases.tsv",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+    },
+    {
+      "task_id": "L04",
+      "depends_on": [
+        "L01",
+        "L02",
+        "L03"
+      ],
+      "lane_id": "lane-main",
+      "write_scope": [
+        "generators",
+        "games/windforge-expedition/assets"
+      ],
+      "expected": "T-U06 3D AAF recipe/GLB/LOD/provenance",
+      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "acceptance_ref": "AMBP/acceptance/cases.tsv",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+    },
+    {
+      "task_id": "L05",
+      "depends_on": [
+        "L03",
+        "L04"
+      ],
+      "lane_id": "lane-main",
+      "write_scope": [
+        "games/windforge-expedition",
+        "evidence/windforge"
+      ],
+      "expected": "T-U07 Windforge vertical slice",
+      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "acceptance_ref": "AMBP/acceptance/cases.tsv",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+    },
+    {
+      "task_id": "L06",
+      "depends_on": [
+        "L05"
+      ],
+      "lane_id": "lane-main",
+      "write_scope": [
+        "evidence/windforge",
+        "verification"
+      ],
+      "expected": "T-U08 local QA partial, independent review/visual HOLD",
+      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "acceptance_ref": "AMBP/acceptance/cases.tsv",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+    },
+    {
+      "task_id": "L07",
+      "depends_on": [
+        "L02",
+        "L06"
+      ],
+      "lane_id": "lane-main",
+      "write_scope": [
+        "evidence/delivery-fullstack"
+      ],
+      "expected": "T-U09 private Windows export/install/LKG; supply gate blocked",
+      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "acceptance_ref": "AMBP/acceptance/cases.tsv",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+    },
+    {
+      "task_id": "L08",
+      "depends_on": [
+        "L07"
+      ],
+      "lane_id": "lane-main",
+      "write_scope": [
+        "evidence/fullstack-regression"
+      ],
+      "expected": "T-U10 old games regression; natural/holdout HOLD",
+      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "acceptance_ref": "AMBP/acceptance/cases.tsv",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+    },
+    {
+      "task_id": "L09",
+      "depends_on": [
+        "L07",
+        "L08"
+      ],
+      "lane_id": "lane-main",
+      "write_scope": [
+        "verification"
+      ],
+      "expected": "T-U11 protected CI authority HOLD",
+      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "acceptance_ref": "AMBP/acceptance/cases.tsv",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+    },
+    {
+      "task_id": "L10",
+      "depends_on": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "L06",
+        "L07",
+        "L08",
+        "L09"
+      ],
+      "lane_id": "lane-main",
+      "write_scope": [
+        "evidence",
+        "research",
+        "docs"
+      ],
+      "expected": "independent audit, regression, push/readback",
+      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "acceptance_ref": "AMBP/acceptance/cases.tsv",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+    }
+  ],
+  "change_reason": "Native Goal/Plan projection for AES M1 local receipts of the background-only full-stack loop; only L01 has an AES ticket. Workspace evidence covers downstream nodes and explicit HOLDs.",
+  "actor": "main",
+  "created_at": "2026-12-21T10:39:16Z",
+  "digest": "848c9372afa1fb9b31d54f9e17e37637c215178086891105b4332c0d5515210b"
+}

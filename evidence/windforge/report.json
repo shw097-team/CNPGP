@@ -1,0 +1,118 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_ENGINE_INPUT_HEADLESS",
+  "death_retry": {
+    "ok": true
+  },
+  "errors": [],
+  "formal_qualification": false,
+  "headless": true,
+  "headless_screenshot_negative": {
+    "error": "Game runs headless: nothing is rendered.",
+    "id": 24,
+    "ok": false
+  },
+  "host_authenticity_verified": false,
+  "input_path": "AgentRuntime TCP 127.0.0.1 game.input -> Input.parse_input_event -> Godot InputEventKey",
+  "journey": {
+    "death_retries_in_winning_run": 0,
+    "events": [
+      "run_started",
+      "tutorial_complete",
+      "spawn:cinder_hound",
+      "spawn:slag_sentry",
+      "defeat:cinder_hound",
+      "defeat:slag_sentry",
+      "upgrade_gate:0",
+      "upgrade:Storm Edge",
+      "spawn:cinder_hound",
+      "spawn:slag_sentry",
+      "stage_started:1",
+      "defeat:cinder_hound",
+      "defeat:slag_sentry",
+      "upgrade_gate:1",
+      "upgrade:Storm Edge",
+      "spawn:mire_colossus",
+      "stage_started:2",
+      "defeat:mire_colossus",
+      "upgrade_gate:2",
+      "upgrade:Storm Edge",
+      "journey_end"
+    ],
+    "final_state": {
+      "boss_defeated": true,
+      "boss_spawned": true,
+      "enemies": 0,
+      "events": [
+        "run_started",
+        "tutorial_complete",
+        "spawn:cinder_hound",
+        "spawn:slag_sentry",
+        "defeat:cinder_hound",
+        "defeat:slag_sentry",
+        "upgrade_gate:0",
+        "upgrade:Storm Edge",
+        "spawn:cinder_hound",
+        "spawn:slag_sentry",
+        "stage_started:1",
+        "defeat:cinder_hound",
+        "defeat:slag_sentry",
+        "upgrade_gate:1",
+        "upgrade:Storm Edge",
+        "spawn:mire_colossus",
+        "stage_started:2",
+        "defeat:mire_colossus",
+        "upgrade_gate:2",
+        "upgrade:Storm Edge",
+        "journey_end"
+      ],
+      "hp": 100.0,
+      "journey_complete": true,
+      "kills": 5,
+      "phase": 5,
+      "phase_name": "END",
+      "stage": 2,
+      "upgrades": [
+        "Storm Edge",
+        "Storm Edge",
+        "Storm Edge"
+      ]
+    },
+    "journey_receipt": "evidence/windforge/journey-receipt.json",
+    "journey_receipt_present": true,
+    "stats": {
+      "id": 23,
+      "ok": true,
+      "result": {
+        "current_scene": "res://scenes/main.tscn",
+        "draw_calls": 0.0,
+        "fps": 145.0,
+        "frame": 2342,
+        "nodes": 59.0,
+        "orphan_nodes": 0.0,
+        "paused": false,
+        "static_memory_mb": 47.9,
+        "time_scale": 1.0,
+        "window_size": "Vector2(1280, 720)"
+      }
+    },
+    "upgrade_choices": 3
+  },
+  "kind": "CNPGP_WINDFORGE_JOURNEY_REPORT",
+  "ok": true,
+  "physical_input_used": false,
+  "raw": {
+    "corrupt_bridge_log": "evidence/windforge/raw/corrupt-save-bridge.jsonl",
+    "death_retry_bridge_log": "evidence/windforge/raw/death-retry-bridge.jsonl",
+    "journey_bridge_log": "evidence/windforge/raw/journey-bridge.jsonl",
+    "load_bridge_log": "evidence/windforge/raw/load-bridge.jsonl"
+  },
+  "save_load": {
+    "corrupt_save_rejected": true,
+    "f9_restore_ok": true,
+    "save_ref": "evidence/windforge/save-stage2.json"
+  },
+  "schema_version": 1,
+  "status": "WINDFORGE_HEADLESS_ENGINE_INPUT_JOURNEY_VERIFIED_TEST_ENV_ONLY",
+  "visible_window_used": false,
+  "visual_native_evidence": "NOT_RUN_BACKGROUND_ONLY_POLICY"
+}

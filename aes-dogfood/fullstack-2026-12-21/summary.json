@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "AES_CNPGP_FULLSTACK_DOGFOOD_SUMMARY",
+  "status": "LOCAL_TEST_ENV_ONLY_M1_L01_RECEIPT_COMPLETE",
+  "claim_scope": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "host_authenticity_verified": false,
+  "formal_qualification": false,
+  "background_only": true,
+  "visible_window_used": false,
+  "aes": {
+    "version": "0.6.0",
+    "ambp_revision": "2026.12.21-r7",
+    "doctor_ok": true
+  },
+  "host_probe": {
+    "status": "AVAILABLE",
+    "plan_available": false,
+    "plan_mode": "portable_execplan_fallback",
+    "host_authenticity_verified": false
+  },
+  "mission_id": "CNPGP-FULLSTACK-2026-12-21",
+  "mode": "M1",
+  "goal_binding_digest": "1c990dc6cce3f24e9c52f0c117b8b25ade9bc96ab7cdb103e0d1b0d8b42f1678",
+  "plan_id": "plan-cnpgp-fullstack-2026-12-21-r1",
+  "plan_digest": "848c9372afa1fb9b31d54f9e17e37637c215178086891105b4332c0d5515210b",
+  "activation_digest": null,
+  "executed_tasks": {
+    "L01": {
+      "ticket": "ticket-L01.json",
+      "grant": "grant-L01.json",
+      "verify_allow": "raw/verify-grant-L01-allow.json",
+      "verify_deny": "raw/verify-grant-L01-deny.json",
+      "result": "results/L01.json",
+      "result_receipt": "result-receipt-L01.json",
+      "result_digest": "195266c468bfe48994554b4c38ebfa3f40270b902ac17712d393b03a6edaa509"
+    }
+  },
+  "workspace_slices_without_second_aes_ticket": [
+    "L02",
+    "L03",
+    "L04",
+    "L05",
+    "L06",
+    "L07",
+    "L08",
+    "L09",
+    "L10"
+  ],
+  "control_plane_finding": {
+    "classification": "B5_AES_LOCAL_SEAM",
+    "code": "M1_RESULT_RECORDED_NON_TERMINAL_WAITING",
+    "observed": "After L01 record-result, orchestrate next returned waiting=true/ticket=null because RESULT_RECORDED is non-terminal in M1 without host-event merge.",
+    "action": "AES upstream not modified; downstream slices have workspace verifier/evidence and explicit HOLDs instead of fabricated extra tickets.",
+    "raw": "raw/10-post-result-next.json",
+    "sequential_waiting": true
+  },
+  "limitations": [
+    "AES M1 local receipts are structural control evidence, not host attestation, J5 or formal qualification.",
+    "Only L01 has an AES task ticket; downstream slices are verified in workspace, not fabricated AES tickets.",
+    "Background-only user policy applies to all test execution."
+  ],
+  "evidence_hashes": {
+    "toolchain_result": "86f3b0a38eae204cc9b52380d474a0a934b4c818a1b5e518d4986b15bd90b46e",
+    "fullstack_verification": "6f1fd25fc0f77d13eaf540227a94887c03aad66af19bb06c1787288602a59217"
+  }
+}

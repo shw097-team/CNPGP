@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_FULLSTACK_VERIFICATION",
+  "status": "FULLSTACK_LOCAL_SLICE_VERIFIED_WITH_HOLD",
+  "ok": true,
+  "completion": false,
+  "completion_reason": "Explicit holds remain (PDQS/HG/AD-VQA, supply gate, natural/holdout, protected CI); this verifier proves local slices only.",
+  "pending_or_hold_nodes": [
+    "L06",
+    "L08",
+    "L09",
+    "L10"
+  ],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "background_only": true,
+  "visible_window_used": false,
+  "physical_input_used": false,
+  "local_artifacts_required": true,
+  "errors": [],
+  "checks": {
+    "plan_status_and_dag": true,
+    "toolchain_raw_and_lock_bindings": true,
+    "assets_validator_and_manifest_bindings": true,
+    "windforge_bridge_logs_and_receipts": true,
+    "delivery_artifacts_install_and_inventory": true
+  },
+  "limitations": [
+    "Local engineering evidence only; not host attestation, PA-ASES J5, formal qualification, human review or Store release.",
+    "PDQS/HG/AD-VQA independent visual review remains HOLD under background-only policy and missing independent reviewer.",
+    "TG-INSTALL-03 shared supply-chain CLI availability is BLOCKED; local inventory is not a formal SBOM/provenance attestation.",
+    "Natural game incident, unseen-game holdout and protected CI remain HOLD/NOT_OBSERVED.",
+    "LKG rollback was tested with distinct build versions lkg-baseline and candidate-r1; Godot clean empty-cache PCK remains non-reproducible outside sealed import cache."
+  ]
+}

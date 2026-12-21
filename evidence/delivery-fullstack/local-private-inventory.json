@@ -1,0 +1,304 @@
+{
+  "build_tools_not_redistributed": [
+    {
+      "license": "MIT",
+      "name": "Godot Engine",
+      "version": "4.8.stable"
+    },
+    {
+      "license": "GPL-3.0-or-later",
+      "name": "Blender",
+      "version": "5.3.1"
+    },
+    {
+      "license": "Apache-2.0",
+      "name": "glTF Validator",
+      "version": "2.0.0-dev.3.10"
+    },
+    {
+      "license": "MIT",
+      "name": "GUT",
+      "version": "9.6.1"
+    },
+    {
+      "license": "MIT-CMU",
+      "name": "Pillow",
+      "version": "13.0.0"
+    },
+    {
+      "license": "MIT",
+      "name": "Trimesh",
+      "version": "5.2.5"
+    },
+    {
+      "license": "GPL-3.0-or-later",
+      "name": "FFmpeg",
+      "version": "8.1"
+    }
+  ],
+  "claim_scope": "LOCAL_PRIVATE_INVENTORY_NOT_FORMAL_SBOM_NOT_ATTESTATION",
+  "formal_sbom": false,
+  "kind": "CNPGP_LOCAL_PRIVATE_INVENTORY",
+  "project_files": [
+    {
+      "bytes": 19244,
+      "path": "games/windforge-expedition/assets/audio/attack.wav",
+      "sha256": "2d957ec540b9a69abc65d6b4dc80d3fdbfd6292f59fa70148464deafb3716ecf"
+    },
+    {
+      "bytes": 489,
+      "path": "games/windforge-expedition/assets/audio/attack.wav.import",
+      "sha256": "538aa27060dc5bd7029f9163b38e4493f2f50255ecfe537ab8252e283692330a"
+    },
+    {
+      "bytes": 384044,
+      "path": "games/windforge-expedition/assets/audio/forge_wind.wav",
+      "sha256": "e4dfbf96e08d51e945ec25a4d277e6d092589aa9e4439711bc4f6783664651ab"
+    },
+    {
+      "bytes": 501,
+      "path": "games/windforge-expedition/assets/audio/forge_wind.wav.import",
+      "sha256": "63a4997296d77bc960f42d4b68b786a06ac96f427bfd602e32014eb01a70b307"
+    },
+    {
+      "bytes": 16364,
+      "path": "games/windforge-expedition/assets/audio/hit.wav",
+      "sha256": "30e38172a8faca407da11353ba5dd0637ae7edb6a7531e98614021908498c121"
+    },
+    {
+      "bytes": 480,
+      "path": "games/windforge-expedition/assets/audio/hit.wav.import",
+      "sha256": "1694a63a9b4deac9d787c0218034cfa965749f18102ac855240c3083ef356202"
+    },
+    {
+      "bytes": 26924,
+      "path": "games/windforge-expedition/assets/audio/hurt.wav",
+      "sha256": "569d3032eb2ef00af64209aae7f1f52d080ae1dd571c49454502c810fcaf56ba"
+    },
+    {
+      "bytes": 483,
+      "path": "games/windforge-expedition/assets/audio/hurt.wav.import",
+      "sha256": "233183c89addc1eafca3c6e1cf64111b44beeda5205083c8dcceab636a12e356"
+    },
+    {
+      "bytes": 74924,
+      "path": "games/windforge-expedition/assets/audio/upgrade.wav",
+      "sha256": "c64415943a43598848874795fe4b1c0162b9758eb6ce6263ac2636ebae945412"
+    },
+    {
+      "bytes": 492,
+      "path": "games/windforge-expedition/assets/audio/upgrade.wav.import",
+      "sha256": "d43e18dc36c5ac75c30a437675d11224319572d4d767a167429bd00c3dcb5b83"
+    },
+    {
+      "bytes": 129644,
+      "path": "games/windforge-expedition/assets/audio/victory.wav",
+      "sha256": "b948a9540ebc60902d5f55a2bc047c5c678e7b5b5a0a35c11fcad07754673f70"
+    },
+    {
+      "bytes": 492,
+      "path": "games/windforge-expedition/assets/audio/victory.wav.import",
+      "sha256": "62c29c862a781675cfcf73272d3a6ace2896dd2c8e4483a0f64ad454fc4a5eb1"
+    },
+    {
+      "bytes": 5992,
+      "path": "games/windforge-expedition/assets/models/aether_crystal.lod0.glb",
+      "sha256": "7f0298bb9d057f05a6ab6fe23dd7c44a430a6dd96b4d6f97dc98347b1b6da4ce"
+    },
+    {
+      "bytes": 1238,
+      "path": "games/windforge-expedition/assets/models/aether_crystal.lod0.glb.import",
+      "sha256": "2abb17cf37822076fdd08344f846d2dd5216f8fbbe13d317faa8c2d30572dbaf"
+    },
+    {
+      "bytes": 5268,
+      "path": "games/windforge-expedition/assets/models/aether_crystal.lod1.glb",
+      "sha256": "b8fe6cfb6d7580da58bbc24f92e53dbee5527183b8e551450598dab0fb906de7"
+    },
+    {
+      "bytes": 1238,
+      "path": "games/windforge-expedition/assets/models/aether_crystal.lod1.glb.import",
+      "sha256": "55bf9675cff1871f04f9c169e2393e8a080097f91ac8b7fcaee15be3e1207e66"
+    },
+    {
+      "bytes": 37412,
+      "path": "games/windforge-expedition/assets/models/cinder_hound.lod0.glb",
+      "sha256": "e01902261f66427b7cf5e3e08e84561b3101406a30bc38be4e40043a3f83da78"
+    },
+    {
+      "bytes": 1232,
+      "path": "games/windforge-expedition/assets/models/cinder_hound.lod0.glb.import",
+      "sha256": "658baf5ee2ed294ffbf51e97d142c78fe6539bc95848f785403186b1ddbc1bfe"
+    },
+    {
+      "bytes": 29832,
+      "path": "games/windforge-expedition/assets/models/cinder_hound.lod1.glb",
+      "sha256": "b54caa9eed0568d1e157334946351b077a971162212a74fcd0d27dafde3ca26d"
+    },
+    {
+      "bytes": 1231,
+      "path": "games/windforge-expedition/assets/models/cinder_hound.lod1.glb.import",
+      "sha256": "6fbbb01bdf6b3d560bd990707cb57ce5c79d2b2004e71c608e5fd00d5595ed1f"
+    },
+    {
+      "bytes": 8480,
+      "path": "games/windforge-expedition/assets/models/forge_gate.lod0.glb",
+      "sha256": "0f3dab6fbf274760052f50fb084eb4a5bb9c062bc29eb2ad462b9bb3bbaaa48c"
+    },
+    {
+      "bytes": 1225,
+      "path": "games/windforge-expedition/assets/models/forge_gate.lod0.glb.import",
+      "sha256": "098138d2df6f89c49e084cea8e27907039c76a091429cb08f1f38a3544eb77c6"
+    },
+    {
+      "bytes": 6904,
+      "path": "games/windforge-expedition/assets/models/forge_gate.lod1.glb",
+      "sha256": "6ae7de0bb89871e3a0ac6e945aecade238ab2300ec8cf9ccae25511ee6451572"
+    },
+    {
+      "bytes": 1226,
+      "path": "games/windforge-expedition/assets/models/forge_gate.lod1.glb.import",
+      "sha256": "b9036bc9011bd6dee0a5984499a630983c6bd71da9ea7d56dcd3e173ef3f5ca5"
+    },
+    {
+      "bytes": 13239,
+      "path": "games/windforge-expedition/assets/models/manifest.json",
+      "sha256": "71246b4883ae01335336e529115515d45aeef493e7336654941386525ba515f3"
+    },
+    {
+      "bytes": 44820,
+      "path": "games/windforge-expedition/assets/models/mire_colossus.lod0.glb",
+      "sha256": "7e543cf7f82fca86ebed7b5e6d7a13576cb24b90dbeb6bcba1d2f60d3c10d97d"
+    },
+    {
+      "bytes": 1234,
+      "path": "games/windforge-expedition/assets/models/mire_colossus.lod0.glb.import",
+      "sha256": "dd823ac84587793bc1f2e7b474a85a6bc26f2bfd30193bbae7b5eff4bf0c40a1"
+    },
+    {
+      "bytes": 35960,
+      "path": "games/windforge-expedition/assets/models/mire_colossus.lod1.glb",
+      "sha256": "654e781b09ea2e0eaf60be8e2da12097e887738d3ec64b8e021389540cd00b8f"
+    },
+    {
+      "bytes": 1235,
+      "path": "games/windforge-expedition/assets/models/mire_colossus.lod1.glb.import",
+      "sha256": "464010fb2a9ce905064f66740391e4d2095d7925e9dc06b4c238f6b0663b7010"
+    },
+    {
+      "bytes": 29264,
+      "path": "games/windforge-expedition/assets/models/slag_sentry.lod0.glb",
+      "sha256": "1625a043b9b85c99f41eb76f8b9b3a8b1ad6d95265df6f87946987fc7e5c4cf5"
+    },
+    {
+      "bytes": 1229,
+      "path": "games/windforge-expedition/assets/models/slag_sentry.lod0.glb.import",
+      "sha256": "6204dca56f02439715e22109180b59b54adf9ba1cc80f9d5cbf211aaa24eb282"
+    },
+    {
+      "bytes": 22436,
+      "path": "games/windforge-expedition/assets/models/slag_sentry.lod1.glb",
+      "sha256": "8ed72dfccb0550ee6a63b711a1e99a5286b2a36efe9bd1cae7e370d144dd60b9"
+    },
+    {
+      "bytes": 1229,
+      "path": "games/windforge-expedition/assets/models/slag_sentry.lod1.glb.import",
+      "sha256": "9aa6afd925957f06a79acbb56a8c961070ff5eaa8c304c23a3b106401b6cc12b"
+    },
+    {
+      "bytes": 28224,
+      "path": "games/windforge-expedition/assets/models/windforge_scout.lod0.glb",
+      "sha256": "7a1c949e4612e170f21a99ceb543790dc177efde610f17d9da1c9c42f0cb6f8d"
+    },
+    {
+      "bytes": 1241,
+      "path": "games/windforge-expedition/assets/models/windforge_scout.lod0.glb.import",
+      "sha256": "afaeb97dbb44902140a238c312ae0114a677be47b966856e0408f38fd6f84003"
+    },
+    {
+      "bytes": 22568,
+      "path": "games/windforge-expedition/assets/models/windforge_scout.lod1.glb",
+      "sha256": "b4c618d2b3c0429c1a6a1094a34099fc74faa86172d62e04f1169bd82cf2cc3c"
+    },
+    {
+      "bytes": 1241,
+      "path": "games/windforge-expedition/assets/models/windforge_scout.lod1.glb.import",
+      "sha256": "d24c82664a37a41df125b3d0dffdcb3aaea9e34788c8ba10c9c6edc0f82f3d77"
+    },
+    {
+      "bytes": 668,
+      "path": "games/windforge-expedition/contracts/slice.json",
+      "sha256": "f2a9251eeef88fe7012d295135ee7622398bb4a0febb7a18c8f347d5ad07e8a6"
+    },
+    {
+      "bytes": 1203,
+      "path": "games/windforge-expedition/export_presets.cfg",
+      "sha256": "4961f42584e526d2fb52d3f2bd9b63128a34e4ae2aadb91aeff4a7347adcd143"
+    },
+    {
+      "bytes": 321,
+      "path": "games/windforge-expedition/icon.svg",
+      "sha256": "881c4e73cf15565b03dfd47dff0e8ecb4edb6880f33451f19f3352f4519c8d3f"
+    },
+    {
+      "bytes": 1118,
+      "path": "games/windforge-expedition/icon.svg.import",
+      "sha256": "3c8acd355c5f116f29b455dac42934fd4db88654aa0843e6c226b0c3496d852e"
+    },
+    {
+      "bytes": 866,
+      "path": "games/windforge-expedition/project.godot",
+      "sha256": "b81633af36c3c17eebe074478a800f5feb9144c26309b4a6e23968266866ca05"
+    },
+    {
+      "bytes": 159,
+      "path": "games/windforge-expedition/scenes/main.tscn",
+      "sha256": "64fe18a0958e1fef9ff9ec8f3c85e59e993ca24463f9a3f23c77669fc1762313"
+    },
+    {
+      "bytes": 10932,
+      "path": "games/windforge-expedition/scripts/core/game_state.gd",
+      "sha256": "6415586768f87ccb750527e3eb4a852bb2d661e2d062397dfe26969774ac84f2"
+    },
+    {
+      "bytes": 20,
+      "path": "games/windforge-expedition/scripts/core/game_state.gd.uid",
+      "sha256": "3ce7c93b043c5aa70f5f050f9e47e0b299c6214d8cc0b94af12a3f550ddb284a"
+    },
+    {
+      "bytes": 12531,
+      "path": "games/windforge-expedition/scripts/main.gd",
+      "sha256": "c701a8e0257875d78f9c40d203e70fd4c0f4f1224d020b509e3ad3c0e511dc31"
+    },
+    {
+      "bytes": 20,
+      "path": "games/windforge-expedition/scripts/main.gd.uid",
+      "sha256": "cfb7d835f218839d7512a10f7c10b4f96b9027a8f5e276dec444cdaad0871700"
+    },
+    {
+      "bytes": 4873,
+      "path": "games/windforge-expedition/tests/test_game_state.gd",
+      "sha256": "97d1d058e6e4a52389d48676931c8eee02504f279fff1da0aa1d7dbc4ed01980"
+    },
+    {
+      "bytes": 19,
+      "path": "games/windforge-expedition/tests/test_game_state.gd.uid",
+      "sha256": "0732e9e95d96d98bfe6d10d130640cbca7a75e26deefd7933cf51db323527b3b"
+    }
+  ],
+  "project_tree_digest": "cbd30d09dfd53458876e7890b9be2071e9d28150477aafccfa45be3592e0591e",
+  "runtime_distributed_components": [
+    {
+      "license": "LicenseRef-CNPGP-Proprietary-Pending",
+      "name": "Windforge Expedition project code/assets",
+      "original": true
+    },
+    {
+      "license": "MIT",
+      "name": "Godot Engine runtime template",
+      "version": "4.8.stable"
+    }
+  ],
+  "schema_version": 1,
+  "shared_supply_gate": "BLOCKED_SHARED_AVAILABILITY"
+}

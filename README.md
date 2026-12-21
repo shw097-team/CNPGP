@@ -13,6 +13,8 @@ Session closeout：[`CLOSEOUT.md`](CLOSEOUT.md)｜[`HANDOFF.md`](HANDOFF.md)｜[
 
 > **2026-12-21 AMBP r4 additive update：** 新版 AMBP `2026.12.21-r4` 已由本次用戶授權升格為 `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`，真 Compiler 0.3.5 bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`；此為可施工藍圖基線，**不是**新產品版本/Release，`v0.1.0` tag/assets 不改寫。入口：[`AMBP/MASTER-BLUEPRINT.md`](AMBP/MASTER-BLUEPRINT.md)、[`AMBP/HANDOFF-AMBP-R4.md`](AMBP/HANDOFF-AMBP-R4.md)、[`verification/AMBP-R4-ACCEPTANCE.md`](verification/AMBP-R4-ACCEPTANCE.md)、[`docs/AMBP-R4-UPGRADE-NOTES.md`](docs/AMBP-R4-UPGRADE-NOTES.md)。
 
+> **2026-12-21 Full-Stack LOOP additive update：** 已實際隔離安裝/smoke TG-INSTALL-01 七工具、TG-INSTALL-02 資產工具與 CR-25 `DO_NOT_INSTALL_GATED_OFF`、產出 12 個原創 GLB（6 資產 × 2 LOD）、原創 `Windforge Expedition` Godot 4.8 vertical slice、headless Agent Kit `InputEventKey` journey、private Windows export/install/LKG rollback；TG-INSTALL-03 為 `BLOCKED_SHARED_AVAILABILITY`。背景-only 政策下沒有新前景視窗或實體鍵鼠測試；PDQS/HG/AD-VQA 獨立審查、自然 game/holdout、protected CI、Store/formal/J5 仍 HOLD。入口：[`verification/FULLSTACK-2026-12-21.md`](verification/FULLSTACK-2026-12-21.md)、[`docs/FULLSTACK-2026-12-21.md`](docs/FULLSTACK-2026-12-21.md)、[`HANDOFF.md`](HANDOFF.md)、[`research/fullstack-2026-12-21/research-report.md`](research/fullstack-2026-12-21/research-report.md)。
+
 ## 為何是泛用引擎，而不是單一遊戲工具
 
 - **Game-neutral core**：`src/cnpgp` 不含任何遊戲的規則、角色、關卡、世界觀或品牌；只有身分/前綴、AMBP、契約、程序化資產、blocker/RCA、checkpoint/evolution、experience、evidence。
@@ -31,6 +33,7 @@ Session closeout：[`CLOSEOUT.md`](CLOSEOUT.md)｜[`HANDOFF.md`](HANDOFF.md)｜[
 | AES native E2E | `LOCAL_M1_TEST_ENV_ONLY`（真 AES CLI 收據；M3 strict/J5 HOLD） |
 | cnpgp engine | `LOCAL_CANDIDATE_IMPLEMENTED_TESTED`（87 Python tests〔r4 77＋install-adjudication 10〕+ 12 Node tests + Edge CDP E2E） |
 | AMBP construction baseline | `2026.12.21-r4 / MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`（scope OPEN；r3 legacy archive；不是新 product release） |
+| full-stack local extension | `FULLSTACK_LOCAL_SLICE_VERIFIED_WITH_HOLD`：工具鏈/3D AAF/Godot Windforge headless journey/private Windows delivery；TG-INSTALL-03 blocked；PDQS/HG/AD-VQA/natural/holdout/protected CI HOLD |
 | game R1 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
 | game R2 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
 | nested DOGFOOD | `CNPGP_SELF_HARDENING_RCA_LOCAL / NATURAL_GAME_DOGFOOD_NOT_OBSERVED / GLOBAL_HOLD` |
@@ -159,6 +162,7 @@ dist/                  wheel + plugin ZIP + full source ZIP + hashes
 - 本地 journal/pointer/checkpoint/bundle 是未簽章 self-digest；可抵抗 stale/偽造 checkpoint、單邊改寫與 partial rollback，但不能抵抗同一 root attacker 同時任意重寫全部狀態；外部 host anchor 仍缺。
 - 視覺/音訊/「好玩」無獨立人評；headless frame sample 只作本地 advisory。
 - 第三方遊戲引擎（Three.js/Blender）與外部 provider 未安裝/未准入；本候選用零依賴 Python + Canvas + Edge CDP。
+- Full-Stack extension 已在本機 ignored `.toolchain/` 隔離安裝/驗證 Godot 4.8、Blender 5.3.1、glTF Validator、GUT、Agent Kit、FFmpeg、Pillow、Trimesh、Godogen 選定 skills；formal provider admission/J5 仍 false，TG-INSTALL-03 shared supply CLI 不可用且維持 blocked。Windforge 的 headless 旅程與 private Windows 交付可用，但沒有背景-only政策後的新 native 視覺截圖、真機 GPU/audio telemetry 或 fresh 獨立 reviewer，詳見 `verification/FULLSTACK-2026-12-21.md`。
 - PA-ASES J5、formal provider admission、formal qualification 仍由原權面決定；本 repo 不放寬任何正式資格 HOLD。
 
 ## License
