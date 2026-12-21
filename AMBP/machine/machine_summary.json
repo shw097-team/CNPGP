@@ -1,80 +1,4 @@
 {
-  "schema_version": 1,
-  "kind": "CNPGP_AMBP_UPGRADE_MACHINE_SUMMARY",
-  "blueprint": "CNPGP x AES Global Upgrade 2026.12.21-r4-AMBP",
-  "decision": "APPROVED_FOR_CONSTRUCTION_BASELINE",
-  "construction": "AMBP_UPGRADE_AND_REVERSIBLE_FUTURE_IMPLEMENTATION",
-  "research_status": "LIMITED",
-  "recommendation": "ADD_DOMAIN_ADAPTERS_NO_CORE_REWRITE",
-  "base": {
-    "cnpgp": "0.1.0",
-    "cnpgp_ambp_previous": "2026.12.21-r3",
-    "cnpgp_ambp_target": "2026.12.21-r4",
-    "aes": "0.6.0",
-    "aes_ambp": "2026.12.21-r7",
-    "ckrs": "0.5.1",
-    "compiler": "0.3.5",
-    "fde": "0.1.1"
-  },
-  "authority": {
-    "controller": "AES",
-    "canonical_writer": "Main",
-    "single_accountable_owner": "Main",
-    "new_scheduler": false,
-    "game_neutral": true,
-    "amBp_main_primary_approved_for_construction": true,
-    "formal_qualification": false,
-    "public_release_authorized_for_new_version": false,
-    "host_authenticity_verified": false,
-    "pa_product_hold": true,
-    "p8_runtime": "PLANNED",
-    "sbb_runtime": "PLANNED_SHADOW_ONLY",
-    "cee": "DESCRIPTIVE_ONLY",
-    "owner_authority_note": "User explicitly promoted the repaired AMBP r4 to main-use executable construction baseline; this is not a new product release or formal qualification."
-  },
-  "profiles": [
-    {
-      "id": "core",
-      "state": "ACTIVE_SHARED_CONTROL",
-      "note": "AES/CKRS/PA/Python/Git/JSON/pytest; no new runtime controller"
-    },
-    {
-      "id": "web-code-native",
-      "state": "PRESERVED_LOCAL_TESTED_CANDIDATE",
-      "note": "existing Canvas/Edge/two games; no forced migration"
-    },
-    {
-      "id": "godot-hybrid-3d",
-      "state": "SELECTED_NOT_QUALIFIED",
-      "note": "Godot+Blender+export templates+GLB/GUT/FFmpeg; lock=null, qualification=null"
-    },
-    {
-      "id": "extended-on-demand",
-      "state": "NAMED_ON_DEMAND",
-      "note": "no bulk install; per-need SBB/rights/grant required"
-    }
-  ],
-  "selected_candidates": [
-    "Godot editor",
-    "Godot matching export templates",
-    "Blender",
-    "Godogen selected Skills",
-    "Godot Agent Kit",
-    "GUT",
-    "FFmpeg",
-    "glTF Validator",
-    "Pillow",
-    "Trimesh"
-  ],
-  "mandatory_shared": [
-    "AES 0.6.0",
-    "CKRS 0.5.1",
-    "PA-ASES Compiler 0.3.5",
-    "FDE Stack 0.1.1",
-    "Python 3.11+",
-    "Git",
-    "existing JSON Schema/pytest"
-  ],
   "artifact_gates": [
     "G00",
     "G01",
@@ -87,6 +11,124 @@
     "G08",
     "G09"
   ],
+  "authority": {
+    "amBp_main_primary_approved_for_construction": true,
+    "canonical_writer": "Main",
+    "cee": "DESCRIPTIVE_ONLY",
+    "controller": "AES",
+    "formal_qualification": false,
+    "game_neutral": true,
+    "host_authenticity_verified": false,
+    "new_scheduler": false,
+    "owner_authority_note": "Current user explicitly authorized AMBP r5 upgrade, self-check, destructive tests, promotion to main-use executable construction baseline, and push; not a new product release.",
+    "p8_runtime": "IMPLEMENTED_LOCAL_TESTED_AES090",
+    "pa_product_hold": true,
+    "public_release_authorized_for_new_version": false,
+    "sbb_runtime": "STAGE1_CONTRACT_PROJECTION__RUNTIME_ENFORCEMENT_NEXT",
+    "single_accountable_owner": "Main"
+  },
+  "base": {
+    "aes": "0.9.0",
+    "aes_ambp": "2026.12.21-r10",
+    "ckrs": "0.6.0",
+    "ckrs_plugin_tree_sha256": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
+    "cnpgp": "0.2.0",
+    "cnpgp_ambp_previous": "2026.12.21-r4",
+    "cnpgp_ambp_target": "2026.12.21-r5",
+    "compiler": "0.4.0",
+    "fde": "0.2.0",
+    "historical_r4_pin": "AES 0.6.0/r7, Compiler 0.3.5, FDE 0.1.1, CKRS 0.5.1"
+  },
+  "blueprint": "CNPGP x AES Global Upgrade 2026.12.21-r5-AMBP",
+  "caps": {
+    "max_active_children": 3,
+    "max_delivery_rounds": 3,
+    "max_engineering_loop_iterations": 5,
+    "max_same_root_cause_strategies": 2
+  },
+  "construction": "AMBP_R5_UPGRADE_AND_EXECUTABLE_CONSTRUCTION_READINESS",
+  "decision": "APPROVED_FOR_CONSTRUCTION_BASELINE",
+  "kind": "CNPGP_AMBP_UPGRADE_MACHINE_SUMMARY",
+  "mandatory_shared": [
+    "AES 0.9.0",
+    "AMBP 2026.12.21-r10",
+    "CKRS 0.6.0 tree 6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
+    "PA-ASES Blueprint Compiler 0.4.0",
+    "PA FDE Stack 0.2.0",
+    "Python 3.11+",
+    "Git",
+    "existing JSON Schema/pytest"
+  ],
+  "open_cr": [
+    "CR-01",
+    "CR-02",
+    "CR-03",
+    "CR-04",
+    "CR-05",
+    "CR-06",
+    "CR-07",
+    "CR-08",
+    "CR-09",
+    "CR-10",
+    "CR-11",
+    "CR-12",
+    "CR-13",
+    "CR-14",
+    "CR-15",
+    "CR-16",
+    "CR-17",
+    "CR-18",
+    "CR-19",
+    "CR-20",
+    "CR-21",
+    "CR-22",
+    "CR-23",
+    "CR-24",
+    "CR-25",
+    "CR-26",
+    "CR-27",
+    "CR-28",
+    "CR-29",
+    "CR-30",
+    "CR-31"
+  ],
+  "pdqs_candidate": {
+    "critical_domains": [
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q06"
+    ],
+    "critical_min": 80,
+    "domain_min": 75,
+    "no_human_preference_claim": true,
+    "not_valve_official": true,
+    "overall_min": 85,
+    "requires_all_applicable_hard_gates": true
+  },
+  "profiles": [
+    {
+      "id": "core",
+      "note": "AES/CKRS/PA/Python/Git/JSON/pytest; no new runtime controller",
+      "state": "ACTIVE_SHARED_CONTROL"
+    },
+    {
+      "id": "web-code-native",
+      "note": "existing Canvas/Edge/two games; no forced migration",
+      "state": "PRESERVED_LOCAL_TESTED_CANDIDATE"
+    },
+    {
+      "id": "godot-hybrid-3d",
+      "note": "Godot+Blender+export templates+GLB/GUT/FFmpeg; lock=null, qualification=null",
+      "state": "SELECTED_NOT_QUALIFIED"
+    },
+    {
+      "id": "extended-on-demand",
+      "note": "no bulk install; per-need SBB/rights/grant required",
+      "state": "NAMED_ON_DEMAND"
+    }
+  ],
+  "proof_status": "AMBP_R5_STRUCTURAL_VERIFIED_LOCAL__TARGET_IMPLEMENTATION_NOT_RUN",
   "quality_hard_gates": [
     "HG01",
     "HG02",
@@ -104,6 +146,70 @@
     "HG14",
     "HG15"
   ],
+  "r5_contracts": [
+    "current_truth_layering",
+    "qa_evidence_semantics",
+    "rca_classification",
+    "per_work_package_grant",
+    "sbb_tool_realization",
+    "offscreen_render_capture",
+    "dual_art_delivery",
+    "unattended_loop_guard",
+    "governance_proportion"
+  ],
+  "recommendation": "ADD_DOMAIN_ADAPTERS_NO_CORE_REWRITE",
+  "required_case_counts": {
+    "hard_gates": 15,
+    "lifecycle": 100,
+    "oird_owner_prompts": 8,
+    "pdqs": 60,
+    "r5_acceptance": 12,
+    "r5_dag_tasks": 11,
+    "upgrade_regression": 33
+  },
+  "research_status": "RCA_INTEGRATED__LOCAL_STRUCTURAL_READY",
+  "schema_version": 1,
+  "selected_candidates": [
+    "Godot editor",
+    "Godot matching export templates",
+    "Blender",
+    "Godogen selected Skills",
+    "Godot Agent Kit",
+    "GUT",
+    "FFmpeg",
+    "glTF Validator",
+    "Pillow",
+    "Trimesh"
+  ],
+  "source_refs": [
+    "AES090",
+    "G1",
+    "G10",
+    "G2",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8",
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5",
+    "OWNER-AMBP-R5",
+    "U",
+    "W1",
+    "W11",
+    "W2",
+    "W3"
+  ],
+  "truthfulness_constraints": {
+    "amPP_approval_is_not_product_release": true,
+    "runtime_claims_require_same_build_evidence": true,
+    "scaffold_tests_are_not_game_pdqs": true,
+    "selected_is_not_qualified": true,
+    "tool_list_is_not_installation": true
+  },
   "upgrade_tests": [
     "U-T01",
     "U-T02",
@@ -138,87 +244,5 @@
     "U-T31",
     "U-T32",
     "U-T33"
-  ],
-  "open_cr": [
-    "CR-01",
-    "CR-02",
-    "CR-03",
-    "CR-04",
-    "CR-05",
-    "CR-06",
-    "CR-07",
-    "CR-08",
-    "CR-09",
-    "CR-10",
-    "CR-11",
-    "CR-12",
-    "CR-13",
-    "CR-14",
-    "CR-15",
-    "CR-16",
-    "CR-17",
-    "CR-18",
-    "CR-19",
-    "CR-20",
-    "CR-21",
-    "CR-22",
-    "CR-23",
-    "CR-24",
-    "CR-25"
-  ],
-  "proof_status": "AMBP_STRUCTURAL_VERIFIED_LOCAL__TARGET_IMPLEMENTATION_NOT_RUN",
-  "required_case_counts": {
-    "lifecycle": 100,
-    "pdqs": 60,
-    "hard_gates": 15,
-    "upgrade_regression": 33,
-    "oird_owner_prompts": 8
-  },
-  "caps": {
-    "max_delivery_rounds": 3,
-    "max_same_root_cause_strategies": 2,
-    "max_engineering_loop_iterations": 5,
-    "max_active_children": 3
-  },
-  "pdqs_candidate": {
-    "overall_min": 85,
-    "domain_min": 75,
-    "critical_min": 80,
-    "critical_domains": [
-      "Q02",
-      "Q03",
-      "Q04",
-      "Q06"
-    ],
-    "requires_all_applicable_hard_gates": true,
-    "no_human_preference_claim": true,
-    "not_valve_official": true
-  },
-  "truthfulness_constraints": {
-    "tool_list_is_not_installation": true,
-    "selected_is_not_qualified": true,
-    "amPP_approval_is_not_product_release": true,
-    "scaffold_tests_are_not_game_pdqs": true,
-    "runtime_claims_require_same_build_evidence": true
-  },
-  "source_refs": [
-    "U",
-    "N1",
-    "N2",
-    "N3",
-    "N4",
-    "N5",
-    "G1",
-    "G2",
-    "G4",
-    "G5",
-    "G6",
-    "G7",
-    "G8",
-    "G10",
-    "W1",
-    "W2",
-    "W3",
-    "W11"
   ]
 }

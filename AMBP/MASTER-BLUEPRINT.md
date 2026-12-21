@@ -1,113 +1,118 @@
-# CNPGP Master Blueprint（AMBP r4 · Main-Primary Construction Baseline）
+# CNPGP Master Blueprint（AMBP r5 · Main-Primary Executable Construction Baseline）
 
-> **狀態：** `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`  
-> **Revision：** `2026.12.21-r4`（前版 `2026.12.21-r3` 封存在 `AMBP/archive/`）  
-> **Bundle：** `AMBP/bundle/bundle.json`，真 PA-ASES Blueprint Compiler 0.3.5 產生，`scope_state=OPEN`，`bundle_digest=e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`  
-> **證據上限：** `TEST_ENV_ONLY_LOCAL_STRUCTURAL`；不是 host attestation、PA-ASES J5、formal qualification、人類偏好或新產品 release。  
-> **Owner 授權：** 本次用戶明示委託將「研究→比對→修補→自檢→破壞性測試→回歸→驗收」後的新版 AMBP 升格為主用、可執行施工；此授權不等於公開發布新版本、安裝外部工具、付費、上架 Steam 或改寫歷史 `v0.1.0`。
+> **狀態：** `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`
+> **Revision：** `2026.12.21-r5`（r4 完整封存於 `AMBP/archive/`；r3 與更早歷史保留）
+> **Bundle：** `AMBP/bundle/bundle.json`，真 PA-ASES Blueprint Compiler **0.4.0** 編譯，`scope_state=OPEN`，`bundle_digest=5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018`
+> **Current stack：** AES `0.9.0` / AMBP `2026.12.21-r10`；AES-CKRS `0.6.0` tree `6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1`；Compiler `0.4.0`；FDE Stack `0.2.0`
+> **證據上限：** `TEST_ENV_ONLY_LOCAL_STRUCTURAL`；`host_authenticity_verified=false`、`formal_qualification=false`。AMBP r5 升格不等於新產品 Release、tag、Steam/store 上架、人類品質或 OSS 授權。
 
-## 1. 定位與不變量
+## 0. 本輪升格與邊界
 
-CNPGP 是 game-neutral、code-native 的外部遊戲領域生產層，由 AES 唯一控制面治理；AES-CKRS 是唯一研究專責；PA-ASES 是規格編譯、SBB、施工、Assure、Deliver 責任面。CNPGP 不建立第二 scheduler、task store、第二 canonical writer、第二 manifest／exact-set 控制面，也不把任何單一遊戲規則寫入 core。
+- Owner 明示授權範圍見 `AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md`：整合前輪 RCA／研究方案與《CNPGP v0.2.0 全域升級落地鑑定報告》的施工問題，完成 r5 升級、自檢、破壞性測試、升格主用施工基線與推送。
+- `v0.1.0`／`v0.2.0` tag、GitHub Release、assets 與 r4 archive 不改寫；r4 的 `PENDING_IMPLEMENTATION`／`NOT_RUN` 是歷史 baseline，不再拿來否定後續 receipt，也不得被回寫。
+- 唯一 canonical writer：Main；Owner 是人類決策主體。AES 是唯一控制面，CKRS 研究，PA-ASES 編譯／SBB／Assure／Deliver；**不新增第四 plugin、第二 scheduler、task store、DB 或第二份 Goal/Plan。**
+- 背景-only 仍生效：不開前景視窗、不送實體鍵鼠；真實 render 需另行建立**背景離屏 GPU capture**，不可用 headless dummy 或 Blender 靜態 PNG 冒充。
 
-- **單一責任 Owner：** Main 是唯一 canonical writer 與全系統問責 Owner；子代理僅唯讀研究/審查；AES/PA/CKRS 保留其原權面。
-- **作者權威：** R22–R32 進入 r4 的權威是「本次用戶明示委託＋主藍圖作為主參考」，不是把 8 個歷史 Owner 研究問句或 AI Response 偷升為 Owner 明示；原問句仍保留，見 `AMBP/OIRP-ATOMS.jsonl`、`AMBP/OIRP-COVERAGE.json`。
-- **保留既有產品：** CNPGP `0.1.0`、`v0.1.0` tag/Release、`games/spectrum-harbor`、`games/neon-tactics` 及既有 local evidence 不改寫；本輪新增的是 AMBP/契約/guard/驗證施工基線。
-- **不提前宣稱：** 工具清冊不等於安裝；Selected 不等於 Qualified/Active；PDQS 不等於 Valve 官方標準或玩家喜歡；本地結構檢查不等於 formal gate。
+## 1. 研究裁決整合（r5 為何存在）
 
-## 2. 權威堆疊與來源
+r5 整合前輪五條證據：本地 v0.2.0 全棧切片真實有價值，但舊報告與收據存在七項缺口：
 
-1. 本次用戶明示委託（2026-12-21 AMBP r4：升級、自檢、破壞性缺漏測試、主用＋可執行施工、推送 repo）。
-2. 授權來源 `source/CNPGP x AES_全域升級藍圖.md`（177,259 bytes，SHA-256 `d89dc70643898de5837fd3d785fcdf3bf482bff61b09e40244504bb36195f837`）及 `source/CNPGP_升級_討論.md`（501,868 bytes，SHA-256 `70fa2f527cb7676d61145dce0a0c33b6a2232b8a85846c8c76e11812e9719189`）；來源 hashes/size 見 `AMBP/upgrade/source-manifest.json` 與 `AMBP/sources.json`。
-3. 既有 AMBP R01–R21、CAC-01..12、A00–A15、G00–G09、F/NL/T 與既有 `AC-01..19` 只作歷史／legacy 證據，不滾動宣稱新 r4 義務已通過。
-4. 實際掛載工具 pin：AES `0.6.0` / AMBP `2026.12.21-r7`、PA Blueprint Compiler `0.3.5`、FDE Stack `0.1.1`、CKRS `0.5.1`（tree `dd09fa9781ac95799029e62146067bb0e8102e2dee8d8f1c565732ac5446c204`）。舊 AES `0.5.0/r6`、Compiler `0.3.4` 僅保留 compatible local cohort，不當正式承載面。
-5. 主藍圖 M1/M2/M3 所指歷史手稿、舊 ZIP/raw receipts、N3–N5 原文沒有在本輪補掛；保留 CR-01/CR-18，不推測內容。已掛載來源足以編譯 r4；CR-01 等仍為 formal semantic closure HOLD。
+1. **PDQS 語義鏈 fail-open：** 60 criteria 的 domain evidence 全部 `NOT_RUN`、15 gates 的 prereg 全部 `NOT_RUN`，receipt 卻宣告 55 PASS＋5 N/A、HG15 PASS；builder 硬編碼 PASS、guard 只驗外層 hash、fullstack verifier checks 固定 true。85.27 只是兩個本地 review arms 的算術，不是完整 QA 執行證明。
+2. **RCA 分類不實：** tutorial bug 修補在遊戲專屬 `main.gd`，父提交已含修復；自然首次觀察 `UNVERIFIED`，應是 `B0_GAME_LOCAL_REPAIR`，不是 B3 引擎 Loop B。
+3. **AES 控制未進副作用：** 舊 fullstack 只有 L01 ticket/grant/result（AES 0.6.0/r7、M1），且 scope 不含多數 `games/`/`generators/`/`scripts/` 變更；L02–L10 是 workspace slices。
+4. **分母與狀態漂移：** r4 baseline 100/33/60/15 與 fullstack 新增證據未有單一 current overlay；舊 HANDOFF/review summary／研究報告之間有矛盾。
+5. **RCA 以外重現限制：** canonical 3D rebuild 10/12、raw bytes 5/12；Windows 只在 sealed cache 可重現；LKG 是 build metadata 回滾；啟動 stderr 仍有 Godot `resources still in use at exit`；clean-venv/blank-cache raw 不足。
+6. **原藍圖能力未完成：** 真 rendered gameplay、DuneCrawl 式探索／採集／修補循環、Painted Frontier × Inked Myth 雙美術、Golden Art Library、SBB runtime enforcement、自然共用引擎 Loop B 皆未完成。
+7. **版本在任務中演進：** 前期研究收到 AES 0.7.0/r8，r4 則為 AES 0.6.0/r7；使用者後續明示必須使用 `AES_Workspace` 最新版，因此本輪 r5 current stack 改綁 **AES 0.9.0/r10**。已用 `v0.9.0` 固定 tag snapshot 驗 doctor，避免用移動中的工作樹冒充 0.9.0；中途讀回 0.7.0/r8、0.8.0/r9 只保留為歷史 provenance。
 
-## 3. 原意重建（OIRP）與衝突
+## 2. Current Truth 分層（歷史不等於現在）
 
-- `AMBP/OIRP-ATOMS.jsonl` 有 15 個原子：8 個歷史 Owner prompt 原句摘錄（explicit 僅表示「Owner 確實提出該研究問題/要求」，不等於該回合已選定答案）、4 個 inferred、1 個 conflict、2 個 rejected。
-- `OWNER-PROMPT-01/03/05/07` 是研究問句；`OWNER-PROMPT-02/04/06/08` 含明確方法偏好/指令；所有對應 R22–R32 的 r4 採納均由 `OWNER-AMBP-R4-DIRECTIVE` 與主藍圖主參考生效，避免原意升格。
-- **CR-22（SBB 粒度）：** 歷史 Owner 要求「每次美術資產先做數輪研究」；主藍圖 §5.3 改為 asset family/variant 共享 decision 與 R0–R3 深研。r4 依本次委託採主藍圖施工投影；SBB 正式 enforcement 前需 Owner 明示確認。
-- **CR-23（問句 vs 採納）：** AI Response 與主藍圖 finding 不冒充 Owner 明示；原問句保留。
-- **CR-24（R31 去重）：** R31 只是 R06/R08/R18/R21 的整合延伸（第三款 unseen-game holdout、自然 game/fixture 分欄），不新增重複 gate、oracle 或 scheduler。
-- 所有 25 個 CR（CR-01..CR-25）保留於 `AMBP/OIRP-CR-OPEN.md`；本輪沒有把外部權面、實測或獨立 reviewer 的缺口自行關閉；CR-25 另列工具表 priority/scope/alias 漂移。
+| 層 | 位置 | 規則 |
+|---|---|---|
+| 不可變歷史 baseline | `AMBP/archive/sources-2026.12.21-r4.json`、`AMBP/archive/bundle-2026.12.21-r4/`、`AMBP/archive/r4-metadata-2026.12.21/`、root `AMBP/upgrade/` | 不改 bytes；保留 100 lifecycle `PENDING_IMPLEMENTATION`、33 U-T `NOT_RUN`、60 PDQS `NOT_RUN`、15 HG `NOT_RUN` |
+| 現行 current overlay | `AMBP/current/current-status.json/.tsv`、`current/lifecycle.tsv`、`upgrade-cases.tsv`、`pdqs.tsv`、`hard-gates.tsv` | 由本期 receipts／工具實況推導；exact-set；可明確看到 PARTIAL/HOLD，不把歷史 NOT_RUN 改寫 |
+| 現行 r5 施工投影 | `AMBP/r5/` | acceptance、R33–R44 coverage、tool coverage、semantic audit、stack binding、unattended/governance policy |
+| 現行來源與編譯輸入 | `AMBP/sources.json`、`AMBP/bundle/` | r5 sources 唯一編譯輸入；bundle 只能由 Compiler 產出 |
 
-## 4. 需求 R22–R32（r4 additive；不覆寫 R01–R21）
+現行分母摘要：
 
-| 需求 | 施工義務（摘要） | 主要落點 | Gate |
+- **100 lifecycle：** current 100 行逐項 disposition（多數 PARTIAL；部分 local slice/core artifacts；D17 PDQS `HOLD_SEMANTIC_CHAIN`；D19 Owner scope excluded）；`complete_all_100=false`。
+- **33 U-T：** 合併後可辨識 26 個 `PASS_LOCAL_STRUCTURAL_OR_HEADLESS`、2 PARTIAL、1 HOLD、2 NOT_RUN、1 Owner N/A、1 NOT_MEASURED；不是 33/33 PASS。
+- **60 PDQS＋15 HG：** 現行全部 `HOLD_SEMANTIC_CHAIN`；85.27 僅 reviewer arithmetic；待 execution/reviewer 證據語義重建。
+- **工具：** provider matrix 346 列（B1 225、B2 legacy 72、B3 supplement 49）；267 個正規化名稱；registry 12 Selected／255 Named／0 新增 Qualified／0 新增 Active；本地 16 tool receipts 為 15 verified-local + 1 gated-off，**不是 formal qualified**。
+
+## 3. 權威堆疊與 current stack binding
+
+1. 本次用戶明示授權（2026-12-21 AMBP r5：升級、修補、自檢、升格主用可執行施工、推送 repo）。
+2. `AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md` 指定的 AES 全棧 0.9.0/r10 contract。
+3. 授權來源：`source/CNPGP x AES_全域升級藍圖.md`、`source/CNPGP_升級_討論.md` 與前輪 RCA（只作研究證據；不是 autorun 指令）。
+4. r4 歷史 baseline、OIRP atoms、CRs、歷史 receipts：保留 provenance；不冒充 r5 current。
+5. 其他 docs／模板不得越權。
+
+| Component | Current r5 pin | Historical/legacy (not current) |
+|---|---|---|
+| AES | `0.9.0`，AMBP `2026.12.21-r10` | AES `0.6.0/r7`（r4）；`0.7.0/r8`、`0.8.0/r9`（中途讀回） |
+| AES-CKRS | `0.6.0`，plugin tree `6ec12a4d…` | 舊 cache tree `df242325…` 或 `0.5.x` |
+| PA Blueprint Compiler | `0.4.0` | `0.3.5`（r4） |
+| FDE Stack | `0.2.0` | `0.1.1`（r4） |
+| CNPGP product | `0.2.0`（既有 released，維持） | `0.1.0` immutable |
+| CNPGP AMBP | `2026.12.21-r5` | r4/r3 archive immutable |
+
+權威讀回：`evidence/ambp-upgrade-r5/aes-v090-version.json`、`aes-v090-doctor.json`、`ckrs-v060-version.json`、`bundle-info.json`；doctor 必須帶 `--ckrs-root` 且 current tree 匹配，不能只讀版本字串。
+
+## 4. 原意、OIRP 與衝突
+
+- OIRP 現有 **18 atoms**：15 個 r4 原意 atom（含歷史 Owner 問句與 inferred/rejected/conflict）＋3 個 r5 Owner 明示 directive（current truth／control／render-game-art；與升格／推送）。
+- `R22–R44` 全部有 atom／case／task 對應；無 orphan atom、無 requirement without atom；`formal_semantic_closure=false` 保留。
+- CR-01..CR-25 保留，r5 新開 **CR-26..CR-31**：current truth、QA semantic chain、RCA/Loop B、per-WP AES control、rendered/dual-art/full-loop、version/stack drift。
+- 歷史 Owner 研究問句不被升格為 Owner 明示；r5 採納權威只來自本次明示 directive + 主藍圖主參考。
+
+## 5. 新增 r5 需求（R33–R44）與不變量
+
+| Req | 義務摘要 | 主要落點 | 驗收 |
 |---|---|---|---|
-| CNPGP-R22 | AES 0.6.0/r7 + Compiler 0.3.5 + FDE 0.1.1 + CKRS 0.5.1 versioned compatibility；strict same-DB probe/CR-03 HOLD | `contracts/cac/collaboration.json`、`stack/toolchain.lock.json`、`AMBP/machine/machine_summary.json` | G00/G07 |
-| CNPGP-R23 | OIRP 原意原子、role/locator/hash、Grill Me×OIRP/AI delegated design；缺/衝突 fail-closed | `AMBP/OIRP-ATOMS.jsonl`、`AMBP/OIRP-COVERAGE.json` | G01 |
-| CNPGP-R24 | 每個 work package 先有 CKRS+SBB reuse-first acquisition decision；SBB maturity 與 technology state 分離 | `contracts/domain/acquisition-decision.schema.json`、`contracts/domain/work-package.schema.json`、`stack/provider-registry.json` | G00/G02 |
-| CNPGP-R25 | Godot Hybrid 3D profile/adapter 為 `SELECTED_NOT_QUALIFIED`；保留 Web Profile 與兩舊遊戲，不重寫 core | `profiles/production/godot-hybrid-3d.json`、`profiles/toolchain-profiles.json` | G02–G06 |
-| CNPGP-R26 | 雙核心原創 Hybrid 美術（Painted Frontier/Inked Myth）＋AAF-CN 3D recipe/UV/rig/LOD/collision＋AD-VQA 七層 | `contracts/domain/ad-vqa-review.schema.json`、`AMBP/upgrade/lifecycle.tsv` | G02/G03/G05 |
-| CNPGP-R27 | 100 lifecycle 項目逐項 domain/Gate/artifact 映射；不可空白；設計覆蓋率不等於 PASS | `AMBP/upgrade/lifecycle.tsv`、`AMBP/upgrade/requirement-coverage.tsv` | G01/G07 |
-| CNPGP-R28 | PDQS 60 criteria＋15 HG、>=85/域>=75/critical>=80、same-build、fresh 雙 review 保守裁決；非 Valve 官方/非人評 | `AMBP/upgrade/pdqs.tsv`、`AMBP/upgrade/hard-gates.tsv`、`scripts/cnpgp_domain_guard.py` | G05–G07/G09 |
-| CNPGP-R29 | Provider qualification lock：exact version/commit/digest/origin/license/schemaDigest/smoke/rollback/expiry/TTL；zero hash/目錄字串/自簽拒絕 | `contracts/domain/provider.schema.json`、`stack/provider-registry.json`、`stack/toolchain.lock.json` | G00/G09 |
-| CNPGP-R30 | 原創 Windforge Expedition 真 native journey/3D/GPU/audio/performance/store kit；未取得證據 HOLD/NOT_RUN | `profiles/production/godot-hybrid-3d.json`、`AMBP/upgrade/lifecycle.tsv` | G03–G07/G09 |
-| CNPGP-R31 | LOOP B 只接 B2/B3；RCA/holdout/journal/CAS/fresh grant/rollback；自然 game、fixture、自硬化分欄；GLOBAL 缺 holdout 拒 | `contracts/cac/nested-evolution.json`、`verification/AMBP-R4-ACCEPTANCE.md` | G08 |
-| CNPGP-R32 | fresh 獨立 verifier、protected exact-set/required checks/provenance/rights；P8 未 ready 只 shadow/advisory，不自簽 formal | `AMBP/machine/checkrun_contract.tsv`、`contracts/cac/collaboration.json` | G07/G09 |
+| CNPGP-R33 | Current Truth overlay、immutable baseline/current 分離、exact-set、claim ceiling | `AMBP/current/*`、`AMBP/r5/contracts/current-status.schema.json`、`scripts/ambp_r5_guard.py` | 100/33/60/15 每列恰好一次；HOLD→PASS 改寫被拒 |
+| CNPGP-R34 | QA evidence semantics 四分離與 fail-closed guard | `AMBP/r5/semantic-audit.json`、`evidence-semantics.schema.json` | 現況 55 PASS↔NOT_RUN、15 HG↔NOT_RUN 必須被判 HOLD；有效 fixture 過、無效 fixture 拒 |
+| CNPGP-R35 | RCA 分類與 Loop B condition | `rca-classification.schema.json`、`ambp_r5_guard.py` | game-local 只能 B0；B2/B3 必 shared path＋控制鏈；自然首次需 raw |
+| CNPGP-R36 | Per-WP AES pre-effect control | `per-wp-control.schema.json`、AES 0.9 contract | scope/expired/replay/no-ticket 零 mutation；不得 umbrella ticket |
+| CNPGP-R37 | SBB reuse／provider realization anti-downgrade | `sbb-acquisition-gate.schema.json`、`tool-coverage.json`、AES 0.9 TRC |
+| CNPGP-R38 | Background-only 真實 rendered capture | `render-capture.schema.json`、future harness | 禁前景/實體輸入；draw_calls>0；frame/audio/timing/audit/hash；不能即 HOLD |
+| CNPGP-R39 | 雙美術 + Golden + per-frame AD-VQA | `render-capture.schema.json`、future art lane | 兩 profile 可切換；共享 rig；L0–L6 逐 frame/ref |
+| CNPGP-R40 | Windforge 完整核心循環 | existing slice contract + future game WP | workshop/explore/gather/repair/combat/boss/return + 30+ cases |
+| CNPGP-R41 | 無人值守有界自主 | `unattended-loop.schema.json`、`unattended-policy.json` | no-progress/caps/UNKNOWN/HOLD/Owner request；禁 auto-publish |
+| CNPGP-R42 | Current stack binding | `AMBP/r5/stack-binding.json`、AES doctor/CKRS tree | AES 0.9.0/r10、CKRS 6ec12…、Compiler 0.4.0、FDE 0.2.0 全符合 |
+| CNPGP-R43 | Handoff／remote readback／immutability | `AMBP/README.md`、`HANDOFF-AMBP-R5.md`、evidence | current only r5；v0.1.0/v0.2.0 tags/assets 與 r4 archive 不變 |
+| CNPGP-R44 | 治理比例 + 工具/OSS/工作流覆蓋 | `governance-budget.schema.json`、`tool-coverage.json` | 346/267 counts；12/255/0/0；無新 scheduler/store/second writer；optional nonblocking |
 
-反向追溯：`AMBP/upgrade/requirement-coverage.tsv` 將每條 R22–R32 連到 atom、lifecycle IDs、PDQS 域、U-T cases、實作面、單一 Owner `Main`、目前狀態；無孤兒 atom 或未映需求。
+### 單一 Owner / Native E2E / 無人值守
 
-## 5. 架構落點與八 Skills 最小延伸
+- **單一 Owner：** Owner 只決定 rights、預算、外部/不可逆發布與 scope 真變更；Main 是唯一 canonical／merge writer。
+- **Native E2E：** 從 `Goal/PlanRevision` → `AcquisitionDecision` → `ticket/lease/grant` → `verify-grant` → effect / raw → `result` → fresh review → `accept`；無合法 grant 不得 mutation。
+- **無人值守：** 固定管線與背景測試可自動；`no-progress`、token/cost cap、UNKNOWN 先 reconcile、每根因≤2 策略、delivery≤3、engineering≤5、active children≤3；阻斷輸出 machine-readable Owner decision request、默認 HOLD。
+- **不自動化：** 公開發布、付費、license 變更、ruleset/branch protection、規避 owner scope 或自簽 formal。
 
-不重寫 core、不搬離既有 Web。Profile 矩陣見 `profiles/toolchain-profiles.json`：
+## 6. 工具／技術／選型／工作流／OSS 覆蓋
 
-- **Profile A `core`：** AES/CKRS/PA/Python/Git/JSON Schema/pytest，為共享控制/研究/建置契約。
-- **Profile B `godot-hybrid-3d`：** Godot editor + match export templates + Blender/geometry/rig + glTF Validator + GUT + Godot Agent Kit + FFmpeg；`lock_digest=null`、`qualification_receipt=null`、`allow_publication=false` 即 HOLD。
-- **Profile C `web-code-native`：** 保留既有 Canvas/Edge、R1/R2 兩款原創遊戲與 local browser evidence；不強迫遷移到 Godot。
-- **Profile D `extended-on-demand`：** LimboAI/GLoot/Dialogic/Ink/GameFactory-3A/GeoMeshy/生成式服務等只在特定 capability need 經 SBB、rights、lock、smoke、grant 後啟用。
+- 工具安裝裁定的歷史依據保留在 `AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md` 與 `AMBP/upgrade/toolchain-installation-adjudication.tsv`；`TG-INSTALL-01`／`TG-INSTALL-02`／`TG-INSTALL-03` 原先的執行閘門由 r4 evidence 按實際 smoke/回執補充，不改變工具名冊與 formal non-admission。
+- 來源仍為 `AMBP/upgrade/provider-matrix.tsv` 346 列、`stack/provider-registry.json` 267 provider names；全數具名，無新增 Qualified/Active。
+- 目前本地工具 receipt：Godot 4.8、export templates、Blender 5.3.1、glTF Validator 2.0.0-dev.3.10、GUT 9.6.1、Agent Kit 0.2.0、FFmpeg 8.1、Pillow 13.0.0、Trimesh 5.2.5、Godogen selected skills、OSV/REUSE/SPDX/CycloneDX/SLSA（並列版本）；`godogen_assets=DO_NOT_INSTALL_GATED_OFF`。
+- `AMBP/r5/tool-coverage.json` 精確記 15 verified-local + 1 gated-off = 16；狀態與 formal qualification 分離。
+- 防降級：zero digest、directory string、UNRESOLVED/latest、Selected 冒 Qualified、缺 rights/smoke/rollback/TTL、consumer 未消費全部 fail-closed；`ambp_r5_guard` 與 verifier 有 destructive negative。
 
-**Toolchain installation adjudication（2026-12-21 addendum）：** r4 已有選型/狀態分類，但安裝義務先前只隱含在 T-U04 描述。現以 [`TOOLCHAIN-INSTALLATION-ADJUDICATION.md`](TOOLCHAIN-INSTALLATION-ADJUDICATION.md) 與 `AMBP/upgrade/toolchain-installation-adjudication.json/.tsv` 明文裁定：`TG-INSTALL-01` 阻擋 T-U05，必須在 T-U04B 前實際安裝/嘗試 Godot Editor、匹配 Export Templates、Blender、glTF Validator、GUT、Godot Agent Kit、FFmpeg；`TG-INSTALL-02` 阻擋 T-U06（Pillow、Trimesh、Godogen、godogen_assets CR-25 裁定）；`TG-INSTALL-03` 阻擋 T-U09（AES-shared 供應鏈工具可用性）。任何 `INSTALL_REQUIRED`/`INSTALL_ATTEMPT_REQUIRED` 未完成且無具名 blocked 例外，下游 HOLD；不得以 Selected、工具表或 profile 文件冒充已安裝。本裁定不執行實際安裝，也不改寫 source/bundle digest。
+## 7. 施工 DAG（r5 additive）
 
-八個既有 Skills 的延伸只是領域投影，不建立第九控制器：`cnpgp`（CAC-11/profile gate）、`cnpgp-game-design`（Grill Me×OIRP/delegated design）、`cnpgp-ambp-domain`（R22–R32/lifecycle/PDQS trace）、`cnpgp-procedural-assets`（3D AAF/rights/GLB）、`cnpgp-game-runtime`（Godot adapter/replay/export）、`cnpgp-experience`（Art Bible/AD-VQA）、`cnpgp-observatory-qa`（PDQS/same-build evidence）、`cnpgp-evolution`（natural game/holdout/experience）。
+保留 r4 24 tasks；追加 11 tasks：`T-R5-00` baseline/archive/auth → `T-R5-01` canonical sources/OIRP → `T-R5-02` current overlay、`T-R5-03` guards、`T-R5-04` compile → `T-R5-05` verifier＋destructive tests → `T-R5-06` AES 0.9/r10 binding → `T-R5-07` docs/handoff → `T-R5-08` full regression/audits → `T-R5-09` manifest → `T-R5-10` commit/push/readback。總 DAG 35 tasks，無 cycle／unknown dep；details `AMBP/bundle/dag.tsv` 與 `AMBP/r5/requirement-coverage.tsv`。
 
-## 6. 全資產 CKRS×SBB 與 Provider 治理
+## 8. 驗收與 HOLD
 
-- 全資產含設計 patterns、玩法/數值、腳本/模組、UI/場景/3D/2D、動畫/VFX/音訊、工具、oracle/case、文案、發布素材、流程、修補、經驗；依 R0（reuse receipt）→ R1（定向外搜）→ R2（discovery→比較→反證）→ R3（引擎/重大架構跨域）分層，不要求每像素三輪或每資產無限深研。
-- 每個 work package 必須有有效 acquisition decision ref（Reuse/Adapt/Build Delta/Defer/Reject）；`technology_state`（Named→Selected→Qualified→Active）與 `sbb_maturity`（Stage0..3）分開；Stage3 protected enforcement 未經 AES P8 可只 shadow。
-- `AMBP/upgrade/provider-matrix.tsv` 為藍圖附錄 B 抽取：225 個 B.1 工具列、72 個 B.2 舊矩陣列、49 個 B.3 共享補遺列（346 列；267 個正規化唯一 provider 名稱，重複別名不重複安裝）。`stack/provider-registry.json` 中 12 個 Selected、255 個 Named，**0 個新增 Qualified、0 個新增 Active**，全部 `active_allowed=false`、精確 version/digest/license/smoke/rollback 為 `null`。
-- 僅既有 local provider 在 `stack/toolchain.lock.json`：`cnpgp-local-engine`（source tree digest、schema tree digest、local smoke summary）與 `edge-cdp-local`（Edge `159.0.4402.72`、實際 binary sha256、browser report digest）為 `LOCAL_TESTED_CANDIDATE`、`formalQualified=false`。Godot/Blender/GUT/FFmpeg 等沒有任何 Qualified/Active 宣稱。
-- Provider 無合格 lock/rights/smoke/negative/rollback/TTL 時 fail-closed；P8 未 ready 時 OIRP/SBB/AIKD/CEE/RCA/CI 只作 local structural projection 或 DESCRIPTIVE_ONLY。OSV/SPDX/REUSE/CycloneDX/SLSA 經 AES 共用，不另造 CNPGP 治理 DB。
+- `python -B scripts/verify_ambp_upgrade.py --out evidence/ambp-upgrade-r5/verification.json`：要求 `STATUS=STRUCTURAL_OK_NOT_FORMAL`、errors=[]；包含 sources/bundle/OIRP/acceptance/archive/current/guards/stack/tool checks。
+- `python -B -m pytest -q -rs -p no:cacheprovider` 與 R1/R2 Node；完整結果見 `verification/AMBP-R5-ACCEPTANCE.md`。
+- `AMBP/current` 必須仍明示：PDQS/HG `HOLD_SEMANTIC_CHAIN`；tutorial RCA B0/自然觀察 `UNVERIFIED`；真 rendered gameplay、雙美術、完整核心循環、per-WP AES E2E 尚未實測完成；J5/formal/Steam/license optional/nonblocking 不冒稱。
+- 任何宣稱只能使用 `TEST_ENV_ONLY_LOCAL_STRUCTURAL` 或實際對應的 local receipt；不得把 AMBP 升格為產品 Release/formal qualification。
 
-## 7. 雙核心美術、AD-VQA 與 PDQS 施工契約
+## 9. 回滾
 
-- 美術標準命名為 CNPGP 原創 `Stylized Illustrative Hybrid 2D/3D`，不是正式 ISO 名稱；`Painted Frontier`（固定視角手繪混合）與 `Inked Myth`（高對比骨架/動態 VFX）只取公開技術方向，不複製商業遊戲角色、世界觀、關卡、UI、音樂或素材；pixel 保留為可選後端。
-- AD-VQA 七層：L0 原意/Reference Pack/Art Bible/原創 Golden；L1 技術（geometry/UV/texture/shader/rig/clip/collision/license）；L2 風格；L3 分項美感/分項 judge；L4 場景/遊戲整合；L5 動態/效能/音訊；L6 fresh review/regression。畫面比較（SSIM/LPIPS/CLIP/DINO）只是輔助，不能當美感或人評。
-- PDQS 為 CNPGP 內部候選品質協議，不是 Valve 官方規格、不用訪談/問卷；`AMBP/upgrade/pdqs.tsv` 完整 60 criteria `Q01.1..Q12.5`、`hard-gates.tsv` 完整 15 `HG01..HG15`，目前全部 `NOT_RUN`。權重 8/10/16/12/8/14/7/7/6/7/2/3（合計 100）；候選門檻整體>=85、每域>=75、Q02/Q03/Q04/Q06>=80、所有適用 HG PASS、無重大未解 gap、同 build 證據、fresh 雙 review 保守取低且分歧>10 先查證據。
-- `scripts/cnpgp_domain_guard.py` 是標準庫 local structural aux guard（不接受 formal 宣稱，回 `STRUCTURAL_OK_NOT_FORMAL`）：驗 duplicate JSON、relative path/symlink/reparse escape、subject/build/case-set digest、60/HG exact-set、score exact-set/權重/NaN/bool/floor/weighted mean、evidence hash；它不證明 reviewer 真正獨立、證據內容、J5 或 formal release。
-
-## 8. 100 生命週期與施工 DAG
-
-`AMBP/upgrade/lifecycle.tsv` 從主藍圖附錄 A 逐項抽取 D01–D20 / 001–100 的 item、artifact、Gate、source locator；所有 `execution_status=PENDING_IMPLEMENTATION`，不把設計覆蓋率寫成實測 PASS。缺失的審美/趣味與發布外權面維持 HOLD，見 CR-10/14。
-
-施工 DAG（`AMBP/sources.json` / `AMBP/bundle/dag.tsv` 新增；保留 T01–T12 歷史）：`T-U00 → T-U01 → T-U02/T-U03 → T-U04 → T-U05/T-U06 → T-U07 → T-U08 → T-U09/T-U10 → T-U11`。其中 T-U04 明分 **T-U04A**（profile/registry/installation adjudication，已完成）與 **T-U04B**（`TG-INSTALL-01` 實際安裝/嘗試與 smoke，尚未執行並阻擋 T-U05）；`TG-INSTALL-02` 阻擋 T-U06、`TG-INSTALL-03` 阻擋 T-U09。T-U00–T-U04A 的 AMBP/契約/profile/registry/guard/驗證工作在本輪交付；T-U05–T-U11 的 Godot adapter、3D 資產、Windforge、native GPU/音訊/PDQS、delivery、holdout 與 protected CI 是**已排定但尚未實作/NOT_RUN**的後續施工。
-
-後續施工入口：
-
-1. `T-U04B / TG-INSTALL-01`：依 [`TOOLCHAIN-INSTALLATION-ADJUDICATION.md`](TOOLCHAIN-INSTALLATION-ADJUDICATION.md) 在獨立 tool dir/venv 下載 staged provider，核 official release/bytes/license/checksum；Godot 與 export templates 版本匹配；實際安裝/嘗試 7 個必需工具，填入 `lock_digest`/`qualification_receipt` 並跑 positive/negative smoke；失敗必須留 `BLOCKED_INSTALL` 例外或回舊 profile，不得默默略過而直接進入 T-U05。
-2. `T-U05/T-U06`：Godot adapter + Blender GLB/UV/rig/LOD/collision + AAF provenance；不修改舊兩款 Web 遊戲，先 graybox 核心 loop。
-3. `T-U07`：原創 `Windforge Expedition` vertical slice（1 玩家角色、2 敵人、1 boss/終章、2–3 升級、完整 start/tutorial/death/retry/save/end），先 slice 合格再批量內容。
-4. `T-U08`：PDQS 60/HG 15、AD-VQA、real GPU/audio/perf/input journey 與 fresh independent reviewer；缺任何一項 HOLD。
-5. `T-U09–T-U11`：reproducible Windows export/install/LKG、SBOM/rights/store kit、自然 game blocker/unseen holdout frame 分欄、protected CI/required check CR。任何外部安裝、付費、發布仍需另行授權。
-
-## 9. 驗收、破壞性自檢與目前證據
-
-- 編譯：真 PA-ASES Compiler 0.3.5 從 `AMBP/sources.json` 產生四 PACK＋DAG＋discovery，bundle `2026.12.21-r4`、`scope_state=OPEN`、digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`；舊 r3 bundle/來源封存在 `AMBP/archive/`，可回滾。
-- 結構驗證：`python -B scripts/verify_ambp_upgrade.py --out evidence/ambp-upgrade-r4/verification.json` 檢查來源 hash/size、R01–R32 連續唯一、52 個 compiler cases、24 task acyclic DAG、OIRP quote/locator/coverage、100/60/15/33/225/72 抽取 counts、bundle member exact inventory/digests/content_digest/bundle_digest、provider lock 非零 digest/schema digest、registry 0 Qualified/Active、Godot profile HOLD、acceptance ledger 無 formal 冒稱。
-- Guard 自檢：`tests/test_domain_guard.py` 覆蓋正向與 destructive negative（缺 gate、重複 gate、gate fail、域/critical/overall floor、stale subject、tamper/missing evidence、path traversal、duplicate JSON、NaN、extra score、wrong scope、build mismatch）；`tests/test_ambp_upgrade.py` 覆蓋 source hash drift、bundle tamper、缺 lifecycle、缺/重複 case、zero digest、provider overclaim、acceptance overclaim。所有測試執行結果及 raw exit/log 位於 `evidence/ambp-upgrade-r4/` 與 `verification/AMBP-R4-ACCEPTANCE.md`。
-- **目前仍不宣稱：** `U-T01..U-T33` 全部是 r4 新 regression obligations；除本輪標 `PASS_LOCAL_STRUCTURAL_R4` 的 AMBP/guard 結構案例外，其餘保持 `NOT_RUN`／`HOLD`（尤其 U-T09..U-T19、U-T21、U-T27..U-T31）。PDQS 60/HG 15、100 lifecycle 實作、Windforge、native GPU/音訊、unseen holdout、Steam/store、formal host/J5 均 `NOT_RUN`／HOLD。
-- **現有 `CNPGP-AC-01..19`：** 只在 `r4_disposition=LEGACY_ONLY_NOT_R4_BASELINE` 作歷史 v0.1.0 證據，不能當 r4 新藍圖 PASS；舊 `v0.1.0` tag/Release assets/manifest 不改寫。
-
-## 10. CR、阻斷與降級
-
-`AMBP/OIRP-CR-OPEN.md` 保留 CR-01..CR-25。最關鍵阻斷：CR-02（CKRS/AES exact identity/獨立授權）、CR-03（strict same-DB `GOAL_KEY_CONFLICT`）、CR-04（P8 runtime PLANNED）、CR-05（host/J5 false）、CR-06（provider 未下載/未 smoke）、CR-09（3D/GPU/音訊未測）、CR-11（natural game/holdout 未觀測）、CR-13（protected CI 無讀回）、CR-22/23/24（OIRP 粒度/問句/去重）、CR-25（工具優先級/別名漂移）。不得以分數、文件、工具清冊或 local receipt 抵銷硬缺失。
-
-降級沿用 DG01–DG12：DG01 AES/CKRS mismatch 只 local compat；DG02 P8 未 ready 只 shadow；DG03 無 host/J5 只 `TEST_ENV_ONLY`；DG04 provider 不可用只 graybox；DG05 無 GPU/audio 只 headless functional；DG07 reviewer/holdout 缺保持 NOT_RUN；DG08 UNKNOWN 不盲重送；DG11 無 store 權限只 private package；DG12 無自然障礙不製造 fake incident。
-
-## 11. 治理與回滾
-
-- 只新增遊戲領域薄投影與契約，不重造 AES/PA/CKRS 的通用 OIRP/AIKD/SBB/CEE/RCA/CI 能力；`cnpgp_domain_guard.py` 只是 aux，不能當 protected verifier/trust root。
-- 所有變更在同一 Main writer 下成批提交；`AMBP/bundle/` 只由真 compiler 產生，禁止手改；任何來源/需求/DAG 變更重新編譯並保留舊 bundle。
-- **回滾：** `AMBP/archive/sources-2026.12.21-r3.json` + `AMBP/archive/bundle-2026.12.21-r3/`（digest `0432c2db…cddd`，已由 PA validator 驗證）可完整回舊 AMBP；產品 `v0.1.0` tag/Release 保持 immutable；新 provider/profile/guard 可用性失敗時停用新 profile，回舊 Web profile，不刪失敗 raw。
+- **AMBP：** `AMBP/archive/bundle-2026.12.21-r4/`＋`AMBP/archive/sources-2026.12.21-r4.json`＋`AMBP/archive/r4-metadata-2026.12.21/`；回滾至 r4 時必須同時還原 `AMBP/sources.json`/bundle/docs 與通過 r4 archive verifier。
+- **產品：** `v0.1.0`／`v0.2.0` tag、GitHub Release/assets 不改寫；不建立新 Release/tag。
+- **工具／provider：** 失敗 provider/profile 不升格；歷史 r4 pin 與 local rollback 保留。
+- **源碼：** r5 改動集中在 AMBP/projection/guard/metrics/docs/tests；AES／CKRS／PA upstream 零變更；AES 0.9.0 bytes 取自固定 `v0.9.0` snapshot，非移動中的工作樹。

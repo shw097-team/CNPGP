@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_AMBP_R5_STRUCTURAL_VERIFICATION",
+  "status": "STRUCTURAL_OK_NOT_FORMAL",
+  "ok": true,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "errors": [],
+  "checks": {
+    "sources_revision": "2026.12.21-r5",
+    "requirements": 44,
+    "cases_in_compiler_input": 64,
+    "dag_tasks": 35,
+    "bundle_digest": "5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018",
+    "content_digest": "9cc489d5b9dd9075fa4e3d46125492559378bb1ad59875c1c8bf07cb2333bcaa",
+    "bundle_revision": "2026.12.21-r5",
+    "r4_archive_bundle_digest": "e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e",
+    "r4_archive_legacy_tsv_immutable": true,
+    "oirp_atoms": 18,
+    "r5_acceptance_rows": 64,
+    "current_truth": {
+      "lifecycle_rows": 100,
+      "upgrade_case_rows": 33,
+      "pdqs_rows": 60,
+      "hard_gate_rows": 15,
+      "pdqs_pass_mismatches": 55,
+      "claim_ceiling": "TEST_ENV_ONLY_LOCAL_STRUCTURAL"
+    },
+    "qa_semantic_hold": {
+      "ok": true,
+      "status": "HOLD_SEMANTIC_CHAIN_CONFIRMED",
+      "pass_mismatch_count": 55,
+      "gate_mismatch_count": 15,
+      "semantic_error_count": 70
+    },
+    "tool_coverage": {
+      "matrix_rows": 346,
+      "normalized_provider_names": 267,
+      "registry": {
+        "unique_provider_names": 267,
+        "qualified": 0,
+        "active_new": 0,
+        "selected": 12,
+        "named": 255
+      },
+      "local_tools": 16,
+      "local_tools_verified": 15,
+      "local_tools_gated_off": 1
+    },
+    "r5_machine_contracts": 9,
+    "required_r5_files": 27,
+    "git_tags": {
+      "checked": true,
+      "v0.1.0^{commit}": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+      "v0.2.0^{commit}": "c1011d9db434d4f435d05bf7bdd2951c48d6bf39"
+    }
+  },
+  "limitations": [
+    "Local structural verification only; not host attestation, PA-ASES J5, formal qualification, or human preference evidence.",
+    "Target Godot/Windforge/PDQS/render/core-loop outcomes remain NOT_RUN/HOLD where no coherent execution evidence exists.",
+    "r5 current overlay and guards detect contradictions; they do not make underlying target QA/test artifacts valid."
+  ]
+}

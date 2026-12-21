@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "kind": "AMBP_R4_SOURCE_MANIFEST",
+  "authorized_corpus": [
+    {
+      "path": "source/AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+      "bytes": 84959,
+      "sha256": "315efff62bdaf2e81d0ae0ab9334ba7ea2a7857f2326c87fdcd0935e78913fb9",
+      "role": "authorized_source_bytes"
+    },
+    {
+      "path": "source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+      "bytes": 77013,
+      "sha256": "c7d18dc027989b517c1ca4de90771d677e139b79712f28f2742e148c2654c23d",
+      "role": "authorized_source_bytes"
+    },
+    {
+      "path": "source/CNPGP x AES_全域升級藍圖.md",
+      "bytes": 177259,
+      "sha256": "d89dc70643898de5837fd3d785fcdf3bf482bff61b09e40244504bb36195f837",
+      "role": "authorized_source_bytes"
+    },
+    {
+      "path": "source/CNPGP 藍圖外部工具整合_討論.md",
+      "bytes": 107381,
+      "sha256": "c0fa98f7403a6aa01629cf548e3e5b657a1de90c81af5a70eb8ef67cd055a28c",
+      "role": "authorized_source_bytes"
+    },
+    {
+      "path": "source/CNPGP_升級_討論.md",
+      "bytes": 501868,
+      "sha256": "70fa2f527cb7676d61145dce0a0c33b6a2232b8a85846c8c76e11812e9719189",
+      "role": "authorized_source_bytes"
+    },
+    {
+      "path": "source/CNPGP_藍圖.md",
+      "bytes": 106148,
+      "sha256": "2aca7e7e0d0d8afeb7d23bc61e4f217f0883905c64c0cd7561f190c247729ca0",
+      "role": "authorized_source_bytes"
+    },
+    {
+      "path": "source/CNPGP_討論.md",
+      "bytes": 322046,
+      "sha256": "42394dd946917f61d8bc3610444f743c9b5b8c7899a0a8f2a6f733ed5a5389c4",
+      "role": "authorized_source_bytes"
+    }
+  ],
+  "primary_references": [
+    {
+      "path": "source/CNPGP x AES_全域升級藍圖.md",
+      "sha256": "d89dc70643898de5837fd3d785fcdf3bf482bff61b09e40244504bb36195f837",
+      "role": "primary_upgrade_blueprint"
+    },
+    {
+      "path": "source/CNPGP_升級_討論.md",
+      "sha256": "70fa2f527cb7676d61145dce0a0c33b6a2232b8a85846c8c76e11812e9719189",
+      "role": "owner_prompt_and_research_corpus"
+    },
+    {
+      "path": "source/CNPGP 藍圖外部工具整合_討論.md",
+      "sha256": "c0fa98f7403a6aa01629cf548e3e5b657a1de90c81af5a70eb8ef67cd055a28c",
+      "role": "legacy_tool_matrix_support"
+    }
+  ],
+  "missing_original_bytes": [
+    "M1 original CNPGP hand-written blueprint",
+    "M2 prior SRC-MAIN/SRC-TALK/SRC-DISCUSS original bytes",
+    "M3 N3-N5 historical ZIP/raw receipts"
+  ],
+  "truth": "Missing sources remain MISSING; no inferred content is substituted."
+}

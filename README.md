@@ -22,7 +22,9 @@ CNPGP 把授權的原創遊戲構想接成可施工、可驗證、可回滾的�
 
 `0.2.0` 不是重寫通用 core，而是把前序 full-stack LOOP 已落地的能力正式收入主用版本：
 
-- **AMBP r4 施工基線**：`2026.12.21-r4`、`scope_state=OPEN`；真 Compiler 0.3.5 編譯 bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`，歷史 r3 封存於 `AMBP/archive/`，bundle 未改寫。
+> **版本註：** 以下為 v0.2.0 發布時的歷史摘要；目前可執行施工基線已是 **AMBP r5**（見下方「目前狀態向量」與 `AMBP/current/`）。r4 bundle 封存在 `AMBP/archive/`，不可改寫；v0.2.0 發布時記錄的 PDQS/QA 數字在 r5 current 中因 evidence semantics 矛盾而列 `HOLD_SEMANTIC_CHAIN`。
+
+- **AMBP 施工基線**：目前為 r5 `2026.12.21-r5`（Compiler 0.4.0，bundle digest `5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018`）；v0.2.0 發布歷史為 r4 `2026.12.21-r4`（Compiler 0.3.5，bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`），已完整封存 `AMBP/archive/`。
 - **隔離工具鏈與供應鏈**：Godot 4.8 + matching templates、Blender 5.3.1、glTF Validator 2.0.0-dev.3.10、GUT 9.6.1、Godot Agent Kit 0.2.0、FFmpeg 8.1、Pillow 13.0.0、Trimesh 5.2.5 + NumPy 2.4.6、Godogen selected skills，以及 OSV-Scanner 2.8.0、REUSE 6.3.0、spdx-tools 0.8.5、cyclonedx-bom 9.0.2、SLSA verifier 2.7.1。工具只在 ignored `.toolchain/`，不隨 repo 散布；`godogen_assets=DO_NOT_INSTALL_GATED_OFF`。
 - **原創 3D 資產管線**：`windforge_scout`、`cinder_hound`、`slag_sentry`、`mire_colossus`、`aether_crystal`、`forge_gate` 共 6 資產 × 2 LOD = 12 GLB；glTF Validator 0 error、malformed reject、canonical rebuild 10/12 並以 frozen SHA-256 manifest 約束。
 - **Windforge Expedition**：Godot 4.8 原創 3D vertical slice；GUT 8/8（115 asserts）；headless Agent Kit loopback 真 `InputEventKey` 旅程涵蓋 title→tutorial→stage cycles→boss→3 upgrades→END、死亡 retry、死亡 F5 禁止覆寫、F9 還原、壞存檔拒絕、設定持久化與還原。
@@ -48,10 +50,10 @@ CNPGP 把授權的原創遊戲構想接成可施工、可驗證、可回滾的�
 |---|---|
 | package release | `MAIN_PRIMARY_RELEASED_V0_2_0`（main / tag `v0.2.0` / GitHub Release；wheel + plugin ZIP + full ZIP） |
 | 前版發布 | `v0.1.0` immutable 歷史 tag／Release／assets；本版不覆寫 |
-| AMBP construction baseline | `2026.12.21-r4 / MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`；bundle digest `e7494047…814e`；歷史 r3 archive 可回滾 |
+| AMBP construction baseline | `2026.12.21-r5 / MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`；bundle digest `5869006a…3018`；current stack AES 0.9.0/r10 + CKRS 0.6.0 tree `6ec12a4d…`；r4 archive 可回滾 |
 | 全棧本地驗證 | `FULLSTACK_LOCAL_VERIFIED_COMPLETE`（`completion=true`；L00–L10；`pending_or_hold_nodes=[]`） |
 | engine／測試 | Python 95 passed；GUT 8/8（115 asserts）；R1 Node 5/5；R2 Node 7/7；fullstack／AMBP／adjudication verifiers PASS |
-| QA | PDQS 60（55 PASS + 5 prereg N/A）、HG15 PASS、AD-VQA 6/6 PASS；local review conservative weighted 85.27；`STRUCTURAL_OK_NOT_FORMAL` |
+| QA（current r5） | **`HOLD_SEMANTIC_CHAIN`**：r4 執行收據 60 criteria/15 gates 仍 `NOT_RUN`，與 receipt 的 55 PASS+5 N/A/HG15 PASS 矛盾；85.27 僅 local review arithmetic；AD-VQA 只稱 `STRUCTURAL_RECEIPTS_ONLY` |
 | private delivery | `PRIVATE_WINDOWS_DELIVERY_VERIFIED_TEST_ENV_ONLY`；sealed-cache reproducible EXE/PCK；distinct LKG rollback PASS |
 | dogfood／holdout | natural tutorial-input defect RCA PASS；R1/R2 regression PASS；Frost Lantern 5/5 holdout PASS |
 | control／research | AES M1 真實收據（B5 local seam 保留）；CKRS JIT O0–O8 `COMPLETE`；report-audit ok（16 locators、coverage 0.7143） |
@@ -77,7 +79,7 @@ Plugin manifest：根目錄 `plugin.json`、`.codex-plugin/plugin.json`；可安
 
 ## 核心功能
 
-- `python -B -m cnpgp version`：讀回 `0.2.0`、`MAIN_PRIMARY_RELEASED_V0_2_0`、AMBP r4 與 evidence ceiling。
+- `python -B -m cnpgp version`：讀回 `0.2.0`、`MAIN_PRIMARY_RELEASED_V0_2_0`、AMBP r5 與 evidence ceiling。
 - `preflight`：formal 模式 fail-closed；`--local-candidate` 才允許明示 `TEST_ENV_ONLY` 本地候選。
 - `assets build|verify`：seed 決定性生成 SVG glyph，recipe/cache digest、tamper 拒絕、staging 驗證、`--repair`；3D AAF 另有 `scripts/build_aaf3d.py`、`generators/blender/`、GLB manifest。
 - `triage classify|signature|record`：B0–B6 路由與正規化 failure signature。
@@ -176,10 +178,10 @@ python -B scripts\install_private.py rollback --dest .tmp\private\cnpgp
 
 ## AMBP、工具鏈與權威版本
 
-- CNPGP 主藍圖仍為 **AMBP r4**：`2026.12.21-r4`、`scope_state=OPEN`、bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`；編譯時使用真 PA-ASES Blueprint Compiler 0.3.5。入口：[`AMBP/MASTER-BLUEPRINT.md`](AMBP/MASTER-BLUEPRINT.md)、[`AMBP/HANDOFF-AMBP-R4.md`](AMBP/HANDOFF-AMBP-R4.md)、[`verification/AMBP-R4-ACCEPTANCE.md`](verification/AMBP-R4-ACCEPTANCE.md)。
-- **本次 v0.2.0 升格／驗證的當前執行權威**：AES `0.7.0`（AMBP `2026.12.21-r8`）、AES-CKRS `0.6.0`、PA-ASES Blueprint Compiler `0.4.0`、PA-ASES FDE Stack `0.2.0`；AES release lock 記錄於 `C:\Projects\Agent_Workspace\AES_Workspace\AES\core\AES.lock.json`，本次不修改 AES upstream。
-- `stack/toolchain.lock.json` 保留 r4 施工期 compatibility pin（AES 0.6.0/r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1）作為歷史 provenance；`cnpgp-local-engine` 已更新為 `0.2.0` 的實際 source-tree digest。歷史 `evidence/toolchain-install/result.json` 與工具 smoke 原始結果不改寫；`evidence/toolchain-install/lock-profile-update.json` 以 `version_rebind` 明確綁定 v0.1.0 安裝收據與 v0.2.0 source tree。
-- 歷史 r4 文件／`AMBP/bundle/` 不得手改。`godogen_assets` 維持 `DO_NOT_INSTALL_GATED_OFF`；工具 binaries 不進 repo。
+- CNPGP 主藍圖目前為 **AMBP r5**：`2026.12.21-r5`、`scope_state=OPEN`、bundle digest `5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018`；真 PA-ASES Blueprint Compiler `0.4.0` 編譯。入口：[`AMBP/MASTER-BLUEPRINT.md`](AMBP/MASTER-BLUEPRINT.md)、[`AMBP/HANDOFF-AMBP-R5.md`](AMBP/HANDOFF-AMBP-R5.md)、[`verification/AMBP-R5-ACCEPTANCE.md`](verification/AMBP-R5-ACCEPTANCE.md)、[`AMBP/current/current-status.json`](AMBP/current/current-status.json)。歷史 r4 文件與 archive 只作 provenance。
+- **r5 current stack binding**：AES `0.9.0`（AMBP `2026.12.21-r10`）、AES-CKRS `0.6.0` tree `6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1`、PA-ASES Blueprint Compiler `0.4.0`、PA-ASES FDE Stack `0.2.0`；doctor readback 在 `evidence/ambp-upgrade-r5/aes-v090-doctor.json`。
+- `stack/toolchain.lock.json` current compatibility 已綁 AES 0.9.0/r10、Compiler 0.4.0、FDE 0.2.0、CKRS 0.6.0/tree；r4 pin（AES 0.6.0/r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1）保留在 `compatibility.historicalR4Pin` 及 archive，不冒充 current；中途 0.7.0/r8、0.8.0/r9 同樣只作歷史。
+- `cnpgp-local-engine` 已更新為 r5 實際 source-tree/schema-tree digest；歷史 `evidence/toolchain-install/result.json` 與工具 smoke 原始結果不改寫；`evidence/toolchain-install/lock-profile-update.json` 以 `version_rebind` 綁定原始 v0.1.0 receipt 與 current r5 source tree。歷史 `v0.1.0`／`v0.2.0` 文件、tag/Release/assets 與 r4 archive 不得手改。`godogen_assets` 維持 `DO_NOT_INSTALL_GATED_OFF`；工具 binaries 不進 repo。
 
 ## 目錄
 
@@ -191,7 +193,7 @@ profiles/              production + per-game profiles + active-local tool profil
 stack/                 provider lock / registry / toolchain profiles
 generators/            SVG + original 3D AAF (Blender recipes) + audio
 games/                 spectrum-harbor, neon-tactics, windforge-expedition, frost-lantern
-AMBP/                  real compiled blueprint package (r4) + archive
+AMBP/                  real compiled blueprint package (r5 current) + current/r5 + immutable archive
 verification/          acceptance matrices + fullstack/holdout verification
 evidence/              toolchain, 3D assets, Windforge, QA, delivery, dogfood, holdout, release
 aes-dogfood/           exported AES control receipts

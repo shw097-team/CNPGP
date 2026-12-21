@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "checks": {
+    "profile": {
+      "ok": true,
+      "profile": "aes-joint",
+      "version": "0.9.0"
+    },
+    "ambp_bundle": {
+      "ok": true,
+      "bundle_digest": "8679e17e9f2d5b06cef5793648b2e4d083fde3905b82a45eff11cbdbbff1a730",
+      "revision": "2026.12.21-r10",
+      "files_verified": 6
+    },
+    "ckrs_live_binding": {
+      "ok": true,
+      "status": "VERIFIED_READBACK",
+      "tree_variant": null,
+      "obs_version": "0.6.0",
+      "obs_plugin_tree_sha256": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
+      "expected_version": "0.6.0",
+      "expected_plugin_tree_sha256": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
+      "runtime_dependency_on_pa_ases": false,
+      "basis": "CLI_VERSION_AND_TREE_READBACK_NOT_ATTESTATION"
+    },
+    "version": {
+      "ok": true,
+      "version": "0.9.0",
+      "ambp_revision": "2026.12.21-r10"
+    }
+  },
+  "limitations": [
+    "doctor is read-only and structural; no host attestation or formal qualification"
+  ]
+}

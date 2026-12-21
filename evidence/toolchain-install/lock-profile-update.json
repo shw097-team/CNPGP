@@ -1,16 +1,11 @@
 {
-  "schema_version": 1,
-  "kind": "CNPGP_TOOLCHAIN_LOCK_PROFILE_UPDATE",
-  "status": "LOCAL_TOOL_SMOKE_VERIFIED_NOT_FORMAL",
-  "lock_sha256": "70ba4f9df703de198191024815a0b1402d64f727f46f2a58880bc3a2159d088b",
   "active_profile": "profiles/production/godot-hybrid-3d-active.json",
-  "active_profile_sha256": "96b987bdec29aa1b7a25979901ad24d863565d88a4fd026a9c8da71fa2b53a1e",
-  "r4_base_profile_preserved": "profiles/production/godot-hybrid-3d.json",
-  "r4_base_profile_sha256": "6a803acd074e0c0e95528270afbd62dcb2987556f61e5d460440a8af962cfc2f",
+  "active_profile_sha256": "03d4d13ddc2abdba4085955a6e2037d8827571f9f098d0497f026267c7f925d6",
   "adjudication_sha256": "e4698aa4ccea9590aa9e01182cae340e3e9895eb9498474740e1d820ae28c293",
-  "receipt_sha256": "1acbdd99a4f93e731324bcb7298e7958d34c85b76c50461aa6fbc79bf096fd72",
   "formalAdmission": false,
   "host_authenticity_verified": false,
+  "kind": "CNPGP_TOOLCHAIN_LOCK_PROFILE_UPDATE",
+  "lock_sha256": "bf6f5328274b8a40214c9ea01a023b426ed3aeceb54a26c08f0a9f2cd3519618",
   "providers_added": [
     "godot-editor",
     "godot-export-templates",
@@ -28,11 +23,16 @@
     "cyclonedx-bom",
     "slsa-verifier"
   ],
+  "r4_base_profile_preserved": "profiles/production/godot-hybrid-3d.json",
+  "r4_base_profile_sha256": "6a803acd074e0c0e95528270afbd62dcb2987556f61e5d460440a8af962cfc2f",
+  "receipt_sha256": "1acbdd99a4f93e731324bcb7298e7958d34c85b76c50461aa6fbc79bf096fd72",
+  "schema_version": 1,
+  "status": "LOCAL_TOOL_SMOKE_VERIFIED_NOT_FORMAL",
   "version_rebind": {
+    "basis": "Release identity (0.2.0) and current AMBP source r5 preserve historical 0.1.0 toolchain receipt; source-tree digest explicitly rebound to current r5 source without rewriting historical raw.",
+    "current_src_tree_digest": "6b32e3c97342f61fcfd5ee29cae1bce301cbb7c7a0fe4ee8db3bfa1bde4828d7",
     "from_version": "0.1.0",
-    "to_version": "0.2.0",
     "historical_src_tree_digest": "e5190a849ada5cd45efbfeb70f6d43b63a7a0dfdcc2cbc6afc6c51f5d22141ba",
-    "current_src_tree_digest": "1952684bd5373cbd499310831cc779158c07fb1b67970819ee6fa603350f3482",
-    "basis": "Release identity update only (package version and release status); historical toolchain-install receipt and tool smoke results preserved unchanged."
+    "to_version": "0.2.0"
   }
 }

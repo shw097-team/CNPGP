@@ -1,0 +1,1423 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_TOOLCHAIN_INSTALLATION_ADJUDICATION",
+  "revision": "2026.12.21-r4-install-addendum-1",
+  "status": "INITIAL_RULING_ACTIVE_FOR_T-U04B",
+  "authority": {
+    "controller": "AES",
+    "canonical_writer": "Main",
+    "owner": "Main",
+    "approval_basis": "current user directive 2026-12-21: confirm toolchain selection/installation and preliminary adjudication to avoid silent omission",
+    "actual_install_performed_this_turn": false,
+    "installation_authorization": "This is a preliminary adjudication/gate definition; actual download/install is performed only in T-U04B under explicit execution grant and receipts."
+  },
+  "finding": {
+    "r4_selection_adjudicated": true,
+    "r4_install_obligation_explicit": false,
+    "r4_gap": "r4 r4 provider-registry/profile/checkrun had Named/Selected states and a future T-U04 description, but no per-tool installation obligation, deadline gate, or anti-omission check. Selected tools could remain uninstalled indefinitely while T-U05 looked ready.",
+    "initial_ruling": "INSTALLATION_OBLIGATION_NOW_EXPLICIT: mandatory groups must be installed/attempted and evidenced at TG-INSTALL-01/02/03 before T-U05/T-U06/T-U09; Selected/Named status is not installation."
+  },
+  "install_gates": [
+    {
+      "gate_id": "TG-INSTALL-01",
+      "name": "Godot Hybrid mandatory external toolchain install/attempt",
+      "owner": "Main",
+      "status": "NOT_RUN",
+      "blocked_task": "T-U05",
+      "insertion_point": "Between T-U04A (profile/registry/adjudication) and T-U05 (adapter/graybox); T-U04A does not satisfy this gate.",
+      "required_tools": [
+        "CN-TL-GODOT-EDITOR",
+        "CN-TL-GODOT-EXPORT-TEMPLATES",
+        "CN-TL-BLENDER",
+        "CN-TL-GLTF-VALIDATOR",
+        "CN-TL-GUT",
+        "CN-TL-GODOT-AGENT-KIT",
+        "CN-TL-FFMPEG"
+      ],
+      "pass_definition": [
+        "each required tool has actual install/attempt receipt with exact version/checksum/license/rights",
+        "each required tool has positive smoke and negative control receipts",
+        "Godot editor and matching export templates pass real render/export smoke",
+        "GUT is the only selected test framework (GdUnit4 absent)",
+        "Godot Agent Kit loopback/input smoke passes OR an explicit BLOCKED_INSTALL CR with owner-approved CLI/native fallback is attached",
+        "toolchain.lock.json and godot-hybrid-3d profile updated with actual digests and qualification receipt",
+        "rollback/uninstall receipt and previous profile readback verified"
+      ],
+      "failure_disposition": "HOLD T-U05; no adapter/graybox/production claim; no silent skip.",
+      "raw_evidence_required": [
+        "install receipt per tool",
+        "positive/negative smoke logs",
+        "binary/archive sha256",
+        "license/rights record",
+        "lock/profile readback",
+        "rollback receipt"
+      ]
+    },
+    {
+      "gate_id": "TG-INSTALL-02",
+      "name": "3D asset/image/mesh toolchain adjudication and install",
+      "owner": "Main",
+      "status": "NOT_RUN",
+      "blocked_task": "T-U06",
+      "insertion_point": "Between T-U05 and T-U06 for asset factory work.",
+      "required_tools": [
+        "CN-TL-PILLOW",
+        "CN-TL-TRIMESH",
+        "CN-TL-GODOGEN",
+        "CN-TL-GODOGEN-ASSETS"
+      ],
+      "pass_definition": [
+        "Pillow and Trimesh installed in isolated asset environment with smoke/negative",
+        "Godogen selected Skills pinned/attempted with license/scope proof (no full workflow/scheduler)",
+        "CR-25 explicitly resolved for godogen_assets: pin/install with consent OR DO_NOT_INSTALL_GATED_OFF with owner record",
+        "no generated asset used without provenance/rights"
+      ],
+      "failure_disposition": "HOLD T-U06 3D asset work; original procedural route only if recorded and authorized."
+    },
+    {
+      "gate_id": "TG-INSTALL-03",
+      "name": "Shared supply-chain tool availability verification",
+      "owner": "Main",
+      "status": "NOT_RUN",
+      "blocked_task": "T-U09",
+      "insertion_point": "Before T-U09 delivery/SBOM/store-kit work.",
+      "required_tools": [
+        "CN-TL-OSV-SCANNER",
+        "CN-TL-REUSE-TOOL",
+        "CN-TL-SPDX",
+        "CN-TL-CYCLONEDX",
+        "CN-TL-SLSA"
+      ],
+      "pass_definition": [
+        "actual availability/use receipt from AES-shared tooling for each required supply tool",
+        "missing/unavailable tool gets explicit BLOCKED record, not silent omission",
+        "protected CI/signing remains separate authority; no self-sign"
+      ],
+      "failure_disposition": "HOLD T-U09 supply-chain/delivery claims."
+    }
+  ],
+  "rules": {
+    "selected_is_not_installed": true,
+    "named_is_not_installed": true,
+    "profile_artifact_is_not_install": true,
+    "no_silent_skip": true,
+    "missing_required_tool": "BLOCKED_INSTALL -> HOLD downstream task",
+    "attempt_required_means": "must attempt install+smoke or attach explicit BLOCKED_INSTALL exception/fallback CR before gate deadline",
+    "install_requires_isolated_root": true,
+    "install_requires_checksum_signature_license_rights": true,
+    "install_requires_positive_and_negative_smoke": true,
+    "install_requires_lock_profile_update_and_rollback": true,
+    "installed_during_this_turn": false,
+    "gate_status": "NOT_RUN for TG-INSTALL-01/02/03; T-U05/T-U06/T-U09 are blocked until their gate passes."
+  },
+  "selected_registry_coverage": {
+    "selected_provider_ids": [
+      "blender-cli",
+      "blender-org",
+      "blender-python",
+      "ffmpeg",
+      "gltf-glb",
+      "gltf-validator",
+      "godogen",
+      "godogen-assets",
+      "godot",
+      "godot-agent-kit",
+      "godot-export-templates",
+      "gut"
+    ],
+    "selected_provider_count": 12,
+    "covered_selected_provider_ids": [
+      "blender-cli",
+      "blender-org",
+      "blender-python",
+      "ffmpeg",
+      "gltf-glb",
+      "gltf-validator",
+      "godogen",
+      "godogen-assets",
+      "godot",
+      "godot-agent-kit",
+      "godot-export-templates",
+      "gut"
+    ],
+    "uncovered_selected_provider_ids": []
+  },
+  "summary": {
+    "tools_total": 46,
+    "required_or_attempt_before_T_U04B": 7,
+    "required_or_attempt_before_T_U06": 4,
+    "verify_shared_before_T_U09": 5,
+    "format_standard_only": 1,
+    "conditional_on_trigger": 7,
+    "do_not_install": 14,
+    "existing_reuse": 8,
+    "actual_install_performed_this_turn": false
+  },
+  "tools": [
+    {
+      "tool_id": "CN-TL-GODOT-EDITOR",
+      "display_name": "Godot Editor (pinned Windows x86_64; includes CLI)",
+      "group": "A_U04B_MANDATORY",
+      "registry_provider_ids": [
+        "godot"
+      ],
+      "profile_refs": [
+        "godot-editor"
+      ],
+      "install_decision": "INSTALL_REQUIRED",
+      "install_required_before": "T-U04B",
+      "install_attempt_required": true,
+      "install_gate": "TG-INSTALL-01",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": "isolated-toolchains/cn-tl-godot-editor/<pinned-version>/",
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "godot --version exact",
+        "headless import",
+        "actual render/launch",
+        "fresh Windows export",
+        "wrong-version/export-template mismatch reject"
+      ],
+      "evidence_required": [
+        "official-source-url-and-version/commit",
+        "checksum-or-signature-and-binary/archive-sha256",
+        "license-and-rights-record",
+        "license-compatible-use-decision",
+        "actual-install-path-and-installed-digest",
+        "positive-smoke-receipt",
+        "negative-control-receipt",
+        "lock/profile-update-with-digest-and-schema-digest",
+        "rollback/uninstall-receipt",
+        "headless-import-log",
+        "actual-render-log",
+        "fresh-windows-export-receipt"
+      ],
+      "fallback_if_unavailable": null,
+      "notes": "Selected P1 Godot Hybrid runtime; Godot CLI is delivered by the editor installation and must be verified, not separately forgotten."
+    },
+    {
+      "tool_id": "CN-TL-GODOT-EXPORT-TEMPLATES",
+      "display_name": "Godot Export Templates (exact match to editor version)",
+      "group": "A_U04B_MANDATORY",
+      "registry_provider_ids": [
+        "godot-export-templates"
+      ],
+      "profile_refs": [
+        "godot-export-templates"
+      ],
+      "install_decision": "INSTALL_REQUIRED",
+      "install_required_before": "T-U04B",
+      "install_attempt_required": true,
+      "install_gate": "TG-INSTALL-01",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": "isolated-toolchains/cn-tl-godot-export-templates/<pinned-version>/",
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "exact editor/export-template version match",
+        "clean Windows export",
+        "wrong template/version reject"
+      ],
+      "evidence_required": [
+        "official-source-url-and-version/commit",
+        "checksum-or-signature-and-binary/archive-sha256",
+        "license-and-rights-record",
+        "license-compatible-use-decision",
+        "actual-install-path-and-installed-digest",
+        "positive-smoke-receipt",
+        "negative-control-receipt",
+        "lock/profile-update-with-digest-and-schema-digest",
+        "rollback/uninstall-receipt",
+        "fresh-windows-export-receipt"
+      ],
+      "fallback_if_unavailable": null,
+      "notes": "Blueprint §5.6 requires single-version content pin for both runtime and export templates."
+    },
+    {
+      "tool_id": "CN-TL-BLENDER",
+      "display_name": "Blender (pinned official release; includes Blender CLI/API)",
+      "group": "A_U04B_MANDATORY",
+      "registry_provider_ids": [
+        "blender-org",
+        "blender-cli",
+        "blender-python"
+      ],
+      "profile_refs": [
+        "blender"
+      ],
+      "install_decision": "INSTALL_REQUIRED",
+      "install_required_before": "T-U04B",
+      "install_attempt_required": true,
+      "install_gate": "TG-INSTALL-01",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": "isolated-toolchains/cn-tl-blender/<pinned-version>/",
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "blender --version exact",
+        "headless Python geometry node",
+        "GLB export/import smoke",
+        "malformed/headless failure negative",
+        "rebuild determinism or frozen output hash"
+      ],
+      "evidence_required": [
+        "official-source-url-and-version/commit",
+        "checksum-or-signature-and-binary/archive-sha256",
+        "license-and-rights-record",
+        "license-compatible-use-decision",
+        "actual-install-path-and-installed-digest",
+        "positive-smoke-receipt",
+        "negative-control-receipt",
+        "lock/profile-update-with-digest-and-schema-digest",
+        "rollback/uninstall-receipt",
+        "blender-geometry-smoke-log",
+        "glb-export-import-receipt"
+      ],
+      "fallback_if_unavailable": null,
+      "notes": "One Blender provider covers blender.org, CLI and built-in Python API; do not double-install the API as a separate package."
+    },
+    {
+      "tool_id": "CN-TL-GLTF-FORMAT",
+      "display_name": "glTF/GLB format standard",
+      "group": "A_FORMAT_ONLY",
+      "registry_provider_ids": [
+        "gltf-glb"
+      ],
+      "profile_refs": [],
+      "install_decision": "NO_INSTALL_FORMAT_STANDARD",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "FORMAT_STANDARD_NOT_AN_INSTALL",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": "glTF/GLB is an exchange format; installation obligation is fulfilled by glTF Validator and Blender/Godot smoke, not by installing a format."
+    },
+    {
+      "tool_id": "CN-TL-GLTF-VALIDATOR",
+      "display_name": "Khronos glTF Validator (pinned CLI/npm package)",
+      "group": "A_U04B_MANDATORY",
+      "registry_provider_ids": [
+        "gltf-validator"
+      ],
+      "profile_refs": [
+        "gltf-validator"
+      ],
+      "install_decision": "INSTALL_REQUIRED",
+      "install_required_before": "T-U04B",
+      "install_attempt_required": true,
+      "install_gate": "TG-INSTALL-01",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": "isolated-toolchains/cn-tl-gltf-validator/<pinned-version>/",
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "valid GLB accepted",
+        "broken GLB rejected",
+        "wrong UV/rig/chunk negative rejected"
+      ],
+      "evidence_required": [
+        "official-source-url-and-version/commit",
+        "checksum-or-signature-and-binary/archive-sha256",
+        "license-and-rights-record",
+        "license-compatible-use-decision",
+        "actual-install-path-and-installed-digest",
+        "positive-smoke-receipt",
+        "negative-control-receipt",
+        "lock/profile-update-with-digest-and-schema-digest",
+        "rollback/uninstall-receipt",
+        "glb-valid-negative-smoke"
+      ],
+      "fallback_if_unavailable": null,
+      "notes": "Must be content-pinned; Node/npm foundation may be existing local tooling but the validator package itself is required."
+    },
+    {
+      "tool_id": "CN-TL-GUT",
+      "display_name": "GUT (single selected Godot test runner)",
+      "group": "A_U04B_MANDATORY",
+      "registry_provider_ids": [
+        "gut"
+      ],
+      "profile_refs": [
+        "gut"
+      ],
+      "install_decision": "INSTALL_REQUIRED",
+      "install_required_before": "T-U04B",
+      "install_attempt_required": true,
+      "install_gate": "TG-INSTALL-01",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": "isolated-toolchains/cn-tl-gut/<pinned-version>/",
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "GUT GDScript pass+fail smoke",
+        "JUnit/exact-case output",
+        "GdUnit4 not installed alongside"
+      ],
+      "evidence_required": [
+        "official-source-url-and-version/commit",
+        "checksum-or-signature-and-binary/archive-sha256",
+        "license-and-rights-record",
+        "license-compatible-use-decision",
+        "actual-install-path-and-installed-digest",
+        "positive-smoke-receipt",
+        "negative-control-receipt",
+        "lock/profile-update-with-digest-and-schema-digest",
+        "rollback/uninstall-receipt",
+        "gut-pass-fail-smoke"
+      ],
+      "fallback_if_unavailable": null,
+      "notes": "GUT is the single selected framework; GdUnit4 remains HOLD/DO_NOT_INSTALL_ALTERNATIVE (no double install)."
+    },
+    {
+      "tool_id": "CN-TL-GODOT-AGENT-KIT",
+      "display_name": "Godot Agent Kit adapter (localhost-only)",
+      "group": "A_U04B_MANDATORY",
+      "registry_provider_ids": [
+        "godot-agent-kit"
+      ],
+      "profile_refs": [
+        "godot-agent-kit"
+      ],
+      "install_decision": "INSTALL_ATTEMPT_REQUIRED",
+      "install_required_before": "T-U04B",
+      "install_attempt_required": true,
+      "install_gate": "TG-INSTALL-01",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": "isolated-toolchains/cn-tl-godot-agent-kit/<pinned-version>/",
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "localhost-only bind/no outbound port",
+        "real input/state/screenshot smoke",
+        "wrong build/timeout reject",
+        "CLI/native fallback readback"
+      ],
+      "evidence_required": [
+        "official-source-url-and-version/commit",
+        "checksum-or-signature-and-binary/archive-sha256",
+        "license-and-rights-record",
+        "license-compatible-use-decision",
+        "actual-install-path-and-installed-digest",
+        "positive-smoke-receipt",
+        "negative-control-receipt",
+        "lock/profile-update-with-digest-and-schema-digest",
+        "rollback/uninstall-receipt",
+        "bridge-loopback-smoke",
+        "real-input-journey-smoke"
+      ],
+      "fallback_if_unavailable": "If install/smoke fails, record BLOCKED_INSTALL with exact reason and owner-approved CLI/native-input fallback before T-U05; never silently skip.",
+      "notes": "Selected P1 adapter; attempt/qualify is mandatory. A failed attempt must produce a fail-closed exception/CR, not disappearance."
+    },
+    {
+      "tool_id": "CN-TL-FFMPEG",
+      "display_name": "FFmpeg (pinned official/local build; evidence/audio processing)",
+      "group": "A_U04B_MANDATORY",
+      "registry_provider_ids": [
+        "ffmpeg"
+      ],
+      "profile_refs": [
+        "ffmpeg"
+      ],
+      "install_decision": "INSTALL_REQUIRED",
+      "install_required_before": "T-U04B",
+      "install_attempt_required": true,
+      "install_gate": "TG-INSTALL-01",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": "isolated-toolchains/cn-tl-ffmpeg/<pinned-version>/",
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "ffmpeg -version/ffprobe exact",
+        "capture encode/decode",
+        "audio stream sync smoke",
+        "no runtime dependency introduced"
+      ],
+      "evidence_required": [
+        "official-source-url-and-version/commit",
+        "checksum-or-signature-and-binary/archive-sha256",
+        "license-and-rights-record",
+        "license-compatible-use-decision",
+        "actual-install-path-and-installed-digest",
+        "positive-smoke-receipt",
+        "negative-control-receipt",
+        "lock/profile-update-with-digest-and-schema-digest",
+        "rollback/uninstall-receipt",
+        "encode-decode-audio-sync-smoke"
+      ],
+      "fallback_if_unavailable": null,
+      "notes": "Evidence/audio tool only; game runtime must not depend on FFmpeg. Blueprint P1 selection overrides extraction's extended-on-demand hint for this profile."
+    },
+    {
+      "tool_id": "CN-TL-PILLOW",
+      "display_name": "Pillow (pinned Python image inspection package)",
+      "group": "B_U06_ASSET_TOOLCHAIN",
+      "registry_provider_ids": [
+        "pillow"
+      ],
+      "profile_refs": [],
+      "install_decision": "INSTALL_REQUIRED",
+      "install_required_before": "T-U06",
+      "install_attempt_required": true,
+      "install_gate": "TG-INSTALL-02",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": "isolated-toolchains/cn-tl-pillow/<pinned-version>/",
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "malformed image reject",
+        "palette/alpha/silhouette check smoke"
+      ],
+      "evidence_required": [
+        "official-source-url-and-version/commit",
+        "checksum-or-signature-and-binary/archive-sha256",
+        "license-and-rights-record",
+        "license-compatible-use-decision",
+        "actual-install-path-and-installed-digest",
+        "positive-smoke-receipt",
+        "negative-control-receipt",
+        "lock/profile-update-with-digest-and-schema-digest",
+        "rollback/uninstall-receipt",
+        "image-guard-negative-smoke"
+      ],
+      "fallback_if_unavailable": null,
+      "notes": "Needed for 3D/2D asset/contact-sheet checks in the isolated asset environment."
+    },
+    {
+      "tool_id": "CN-TL-TRIMESH",
+      "display_name": "Trimesh (pinned Python mesh inspection package)",
+      "group": "B_U06_ASSET_TOOLCHAIN",
+      "registry_provider_ids": [
+        "trimesh"
+      ],
+      "profile_refs": [],
+      "install_decision": "INSTALL_REQUIRED",
+      "install_required_before": "T-U06",
+      "install_attempt_required": true,
+      "install_gate": "TG-INSTALL-02",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": "isolated-toolchains/cn-tl-trimesh/<pinned-version>/",
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "malformed mesh reject",
+        "bounds/units/pivot smoke"
+      ],
+      "evidence_required": [
+        "official-source-url-and-version/commit",
+        "checksum-or-signature-and-binary/archive-sha256",
+        "license-and-rights-record",
+        "license-compatible-use-decision",
+        "actual-install-path-and-installed-digest",
+        "positive-smoke-receipt",
+        "negative-control-receipt",
+        "lock/profile-update-with-digest-and-schema-digest",
+        "rollback/uninstall-receipt",
+        "mesh-guard-negative-smoke"
+      ],
+      "fallback_if_unavailable": null,
+      "notes": "Needed for GLB/mesh metrics and malformed-mesh rejection."
+    },
+    {
+      "tool_id": "CN-TL-GODOGEN",
+      "display_name": "Godogen selected Skills only (engine-guide/asset-gen; no workflow/scheduler)",
+      "group": "B_U06_ASSET_TOOLCHAIN",
+      "registry_provider_ids": [
+        "godogen"
+      ],
+      "profile_refs": [],
+      "install_decision": "INSTALL_ATTEMPT_REQUIRED",
+      "install_required_before": "T-U06",
+      "install_attempt_required": true,
+      "install_gate": "TG-INSTALL-02",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": "isolated-toolchains/cn-tl-godogen/<pinned-version>/",
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "license/pin",
+        "original sample asset export",
+        "no scheduler/hook takeover"
+      ],
+      "evidence_required": [
+        "official-source-url-and-version/commit",
+        "checksum-or-signature-and-binary/archive-sha256",
+        "license-and-rights-record",
+        "license-compatible-use-decision",
+        "actual-install-path-and-installed-digest",
+        "positive-smoke-receipt",
+        "negative-control-receipt",
+        "lock/profile-update-with-digest-and-schema-digest",
+        "rollback/uninstall-receipt",
+        "selected-skills-scope-proof"
+      ],
+      "fallback_if_unavailable": "If pin/license/smoke fails, record BLOCKED_INSTALL and use original procedural route; do not vendor unpinned workflow.",
+      "notes": "Adapt selected engine-guide/asset-gen skills only, not the whole workflow."
+    },
+    {
+      "tool_id": "CN-TL-GODOGEN-ASSETS",
+      "display_name": "godogen_assets (gated local GPU asset generator)",
+      "group": "B_U06_ASSET_TOOLCHAIN",
+      "registry_provider_ids": [
+        "godogen-assets"
+      ],
+      "profile_refs": [],
+      "install_decision": "HOLD_CR25_DECIDE_BEFORE_GATE",
+      "install_required_before": "T-U06",
+      "install_attempt_required": false,
+      "install_gate": "TG-INSTALL-02",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "CR-25 disposition",
+        "GPU/license/data consent if enabled"
+      ],
+      "evidence_required": [
+        "cr25-decision",
+        "consent/license-or-do-not-install-record"
+      ],
+      "fallback_if_unavailable": "Resolve CR-25 before T-U06: either pin/install with explicit GPU/data/license consent or record DO_NOT_INSTALL_GATED_OFF; silent pending is forbidden.",
+      "notes": "Blueprint §5.6 treats it as gated service; appendix B marks SELECT/VERIFY. This conflict must be decided, not forgotten."
+    },
+    {
+      "tool_id": "CN-TL-OSV-SCANNER",
+      "display_name": "OSV-Scanner (AES-shared supply scan)",
+      "group": "C_U09_SHARED_SUPPLY",
+      "registry_provider_ids": [
+        "osv-scanner"
+      ],
+      "profile_refs": [],
+      "install_decision": "VERIFY_SHARED_AVAILABILITY",
+      "install_required_before": "T-U09",
+      "install_attempt_required": false,
+      "install_gate": "TG-INSTALL-03",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "availability receipt via AES/shared tooling or explicit BLOCKED"
+      ],
+      "evidence_required": [
+        "shared-tool-availability-receipt-or-blocked-record"
+      ],
+      "fallback_if_unavailable": "If unavailable, record BLOCKED with owner CR; do not claim supply scan.",
+      "notes": "Reuse via AES shared toolchain; CNPGP does not duplicate governance."
+    },
+    {
+      "tool_id": "CN-TL-REUSE-TOOL",
+      "display_name": "REUSE Tool (AES-shared license metadata)",
+      "group": "C_U09_SHARED_SUPPLY",
+      "registry_provider_ids": [
+        "reuse-tool"
+      ],
+      "profile_refs": [],
+      "install_decision": "VERIFY_SHARED_AVAILABILITY",
+      "install_required_before": "T-U09",
+      "install_attempt_required": false,
+      "install_gate": "TG-INSTALL-03",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "availability receipt via AES/shared tooling or explicit BLOCKED"
+      ],
+      "evidence_required": [
+        "shared-tool-availability-receipt-or-blocked-record"
+      ],
+      "fallback_if_unavailable": "If unavailable, record BLOCKED with owner CR; do not claim license clearance.",
+      "notes": "Shared supply-chain obligation."
+    },
+    {
+      "tool_id": "CN-TL-SPDX",
+      "display_name": "SPDX (AES-shared license/SBOM vocabulary/tool)",
+      "group": "C_U09_SHARED_SUPPLY",
+      "registry_provider_ids": [
+        "spdx"
+      ],
+      "profile_refs": [],
+      "install_decision": "VERIFY_SHARED_AVAILABILITY",
+      "install_required_before": "T-U09",
+      "install_attempt_required": false,
+      "install_gate": "TG-INSTALL-03",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "availability receipt via AES/shared tooling or explicit BLOCKED"
+      ],
+      "evidence_required": [
+        "shared-tool-availability-receipt-or-blocked-record"
+      ],
+      "fallback_if_unavailable": "If unavailable, record BLOCKED with owner CR.",
+      "notes": "Shared supply-chain obligation."
+    },
+    {
+      "tool_id": "CN-TL-CYCLONEDX",
+      "display_name": "CycloneDX (AES-shared SBOM)",
+      "group": "C_U09_SHARED_SUPPLY",
+      "registry_provider_ids": [
+        "cyclonedx"
+      ],
+      "profile_refs": [],
+      "install_decision": "VERIFY_SHARED_AVAILABILITY",
+      "install_required_before": "T-U09",
+      "install_attempt_required": false,
+      "install_gate": "TG-INSTALL-03",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "availability receipt via AES/shared tooling or explicit BLOCKED"
+      ],
+      "evidence_required": [
+        "shared-tool-availability-receipt-or-blocked-record"
+      ],
+      "fallback_if_unavailable": "If unavailable, record BLOCKED with owner CR.",
+      "notes": "Shared supply-chain obligation."
+    },
+    {
+      "tool_id": "CN-TL-SLSA",
+      "display_name": "SLSA / attestation tooling (AES-shared; protected CI separately authorized)",
+      "group": "C_U09_SHARED_SUPPLY",
+      "registry_provider_ids": [
+        "slsa"
+      ],
+      "profile_refs": [],
+      "install_decision": "VERIFY_SHARED_AVAILABILITY",
+      "install_required_before": "T-U09",
+      "install_attempt_required": false,
+      "install_gate": "TG-INSTALL-03",
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [
+        "availability receipt via AES/shared tooling or explicit BLOCKED",
+        "protected CI authorization separate"
+      ],
+      "evidence_required": [
+        "shared-tool-availability-receipt-or-blocked-record"
+      ],
+      "fallback_if_unavailable": "If unavailable/unauthorized, record BLOCKED; never self-sign formal provenance.",
+      "notes": "No CNPGP self-signing; protected CI/signing remains separate authority."
+    },
+    {
+      "tool_id": "CN-TL-LIMBOAI",
+      "display_name": "LimboAI (behavior tree/HSM/blackboard)",
+      "group": "D_CONDITIONAL_ON_DEMAND",
+      "registry_provider_ids": [
+        "limboai"
+      ],
+      "profile_refs": [],
+      "install_decision": "CONDITIONAL_INSTALL_ON_TRIGGER",
+      "install_required_before": "TRIGGER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": "T-U05/T-U06 capability need: behavior tree, HSM or blackboard explicitly required",
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": "Evaluate SBB/license/compatibility at trigger; no bulk install."
+    },
+    {
+      "tool_id": "CN-TL-GLOOT",
+      "display_name": "GLoot (inventory/items)",
+      "group": "D_CONDITIONAL_ON_DEMAND",
+      "registry_provider_ids": [
+        "gloot"
+      ],
+      "profile_refs": [],
+      "install_decision": "CONDITIONAL_INSTALL_ON_TRIGGER",
+      "install_required_before": "TRIGGER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": "T-U05/T-U07 capability need: inventory/item system explicitly required",
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-DIALOGIC",
+      "display_name": "Dialogic (branching dialogue)",
+      "group": "D_CONDITIONAL_ON_DEMAND",
+      "registry_provider_ids": [
+        "dialogic"
+      ],
+      "profile_refs": [],
+      "install_decision": "CONDITIONAL_INSTALL_ON_TRIGGER",
+      "install_required_before": "TRIGGER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": "T-U07 capability need: branching dialogue UI explicitly required",
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-INK",
+      "display_name": "Ink (branching narrative scripts)",
+      "group": "D_CONDITIONAL_ON_DEMAND",
+      "registry_provider_ids": [
+        "ink"
+      ],
+      "profile_refs": [],
+      "install_decision": "CONDITIONAL_INSTALL_ON_TRIGGER",
+      "install_required_before": "TRIGGER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": "T-U07 capability need: branch narrative script format explicitly required",
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-GAMEFACTORY-3A",
+      "display_name": "GameFactory-3A (conditional asset/rig/motion/audio/VFX pipeline)",
+      "group": "D_CONDITIONAL_ON_DEMAND",
+      "registry_provider_ids": [
+        "gamefactory-3a"
+      ],
+      "profile_refs": [],
+      "install_decision": "CONDITIONAL_INSTALL_ON_TRIGGER",
+      "install_required_before": "TRIGGER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": "T-U06 capability gap: rig/motion/VFX/audio asset gap cannot be met by Blender/Godot/original route",
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": "Never install whole workflow by default; no LLM/API/provider use without separate consent."
+    },
+    {
+      "tool_id": "CN-TL-GEOMESHY",
+      "display_name": "GeoMeshy (conditional models-as-code geometry)",
+      "group": "D_CONDITIONAL_ON_DEMAND",
+      "registry_provider_ids": [
+        "geomeshy"
+      ],
+      "profile_refs": [],
+      "install_decision": "CONDITIONAL_INSTALL_ON_TRIGGER",
+      "install_required_before": "TRIGGER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": "T-U06 capability gap: programmatic static geometry cannot be met by Blender/manifold",
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-GODOT-AI-MCP",
+      "display_name": "Godot AI MCP / satellite Godot MCP (secondary bridge only)",
+      "group": "D_CONDITIONAL_ON_DEMAND",
+      "registry_provider_ids": [
+        "godot-ai-mcp",
+        "godot-mcp"
+      ],
+      "profile_refs": [],
+      "install_decision": "CONDITIONAL_INSTALL_ON_TRIGGER",
+      "install_required_before": "TRIGGER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": "TG-INSTALL-01 Godot Agent Kit attempt fails or lacks required state/input capability",
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": "Only if primary adapter fails; localhost-only, no secrets; fallback receipt mandatory."
+    },
+    {
+      "tool_id": "CN-TL-GDUNIT4",
+      "display_name": "GdUnit4 (HOLD alternative test framework)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "gdunit4"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_ALTERNATIVE_HOLD",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": "Do not double-install; GUT is the single selected framework."
+    },
+    {
+      "tool_id": "CN-TL-COMFYUI",
+      "display_name": "ComfyUI (local generative workflow, gated)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "comfyui"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_GATED_OFF",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": "separate Owner spending/data/model/license consent and offline provenance approval only",
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-MESHY",
+      "display_name": "Meshy (external 3D generation service, gated)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "meshy"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_GATED_OFF",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": "separate Owner spending/data/license consent only",
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-TRIPO",
+      "display_name": "Tripo (external 3D generation service, gated)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "tripo"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_GATED_OFF",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": "separate Owner spending/data/license consent only",
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-REPLICATE",
+      "display_name": "Replicate (external model service, gated)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "replicate"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_GATED_OFF",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": "separate Owner spending/data/license consent only",
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-ELEVENLABS",
+      "display_name": "ElevenLabs (voice/audio service, gated)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "elevenlabs"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_GATED_OFF",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": "separate Owner spending/data/voice consent only",
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-MIXAMO",
+      "display_name": "Mixamo (character rig/animation service, gated)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "mixamo"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_GATED_OFF",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": "separate Owner account/data/license consent only",
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-UNITY-UNREAL",
+      "display_name": "Unity / Unreal Engine (reference only)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "unity-unreal-engine"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_REFERENCE_ONLY",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-BABYLON",
+      "display_name": "Babylon.js (reference only)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "babylon-js"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_REFERENCE_ONLY",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-BEVY",
+      "display_name": "Bevy (reference only)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "bevy"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_REFERENCE_ONLY",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-WASD",
+      "display_name": "WASD Engine (reference only; no competing controller)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "wasd-engine"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_REFERENCE_ONLY",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-DRAUM",
+      "display_name": "Draum (reference only)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "draum"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_REFERENCE_ONLY",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-THREEDOG",
+      "display_name": "ThreeDog.js (reference only)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "threedog-js"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_REFERENCE_ONLY",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-THREENATIVE",
+      "display_name": "ThreeNative (reference only)",
+      "group": "E_DO_NOT_INSTALL",
+      "registry_provider_ids": [
+        "threenative"
+      ],
+      "profile_refs": [],
+      "install_decision": "DO_NOT_INSTALL_REFERENCE_ONLY",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "NOT_INSTALLED",
+      "installed_in_r4": false,
+      "installed_verified": false,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-AES",
+      "display_name": "AES 0.6.0 control plane",
+      "group": "F_EXISTING_REUSE",
+      "registry_provider_ids": [
+        "aes"
+      ],
+      "profile_refs": [],
+      "install_decision": "EXISTING_REUSE_VERIFIED",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "EXISTING_LOCAL_VERIFIED_AT_R4",
+      "installed_in_r4": false,
+      "installed_verified": true,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": "Existing local control plane at r4; not a new CNPGP installation."
+    },
+    {
+      "tool_id": "CN-TL-CKRS",
+      "display_name": "AES-CKRS 0.5.1 research plugin",
+      "group": "F_EXISTING_REUSE",
+      "registry_provider_ids": [
+        "ckrs"
+      ],
+      "profile_refs": [],
+      "install_decision": "EXISTING_REUSE_VERIFIED",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "EXISTING_LOCAL_VERIFIED_AT_R4",
+      "installed_in_r4": false,
+      "installed_verified": true,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": "Existing local research plugin; exact tree readback in r4 evidence."
+    },
+    {
+      "tool_id": "CN-TL-PA-ASES",
+      "display_name": "PA-ASES Compiler 0.3.5 / FDE 0.1.1",
+      "group": "F_EXISTING_REUSE",
+      "registry_provider_ids": [
+        "aes-pa-ases"
+      ],
+      "profile_refs": [],
+      "install_decision": "EXISTING_REUSE_VERIFIED",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "EXISTING_LOCAL_VERIFIED_AT_R4",
+      "installed_in_r4": false,
+      "installed_verified": true,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": "Existing local compiler/FDE; no new install."
+    },
+    {
+      "tool_id": "CN-TL-PYTHON",
+      "display_name": "Python 3.11.9",
+      "group": "F_EXISTING_REUSE",
+      "registry_provider_ids": [
+        "python"
+      ],
+      "profile_refs": [],
+      "install_decision": "EXISTING_REUSE_VERIFIED",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "EXISTING_LOCAL_VERIFIED_AT_R4",
+      "installed_in_r4": false,
+      "installed_verified": true,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-GIT",
+      "display_name": "Git 2.53.0 Windows",
+      "group": "F_EXISTING_REUSE",
+      "registry_provider_ids": [
+        "git"
+      ],
+      "profile_refs": [],
+      "install_decision": "EXISTING_REUSE_VERIFIED",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "EXISTING_LOCAL_VERIFIED_AT_R4",
+      "installed_in_r4": false,
+      "installed_verified": true,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    },
+    {
+      "tool_id": "CN-TL-NODE",
+      "display_name": "Node.js / npm",
+      "group": "F_EXISTING_REUSE",
+      "registry_provider_ids": [
+        "node-js-npm"
+      ],
+      "profile_refs": [],
+      "install_decision": "EXISTING_REUSE_VERIFIED",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "EXISTING_LOCAL_VERIFIED_AT_R4",
+      "installed_in_r4": false,
+      "installed_verified": true,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": "Node/npm used by r4 tests; exact version/hash should be locked in the next provider receipt."
+    },
+    {
+      "tool_id": "CN-TL-EDGE",
+      "display_name": "Microsoft Edge 159.0.4402.72 CDP",
+      "group": "F_EXISTING_REUSE",
+      "registry_provider_ids": [
+        "chromium-edge"
+      ],
+      "profile_refs": [],
+      "install_decision": "EXISTING_REUSE_VERIFIED",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "EXISTING_LOCAL_VERIFIED_AT_R4",
+      "installed_in_r4": false,
+      "installed_verified": true,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": "Existing local host browser; Edge binary digest/smoke evidence already in r4 lock/evidence."
+    },
+    {
+      "tool_id": "CN-TL-PYTEST",
+      "display_name": "pytest",
+      "group": "F_EXISTING_REUSE",
+      "registry_provider_ids": [
+        "pytest"
+      ],
+      "profile_refs": [],
+      "install_decision": "EXISTING_REUSE_VERIFIED",
+      "install_required_before": "NEVER",
+      "install_attempt_required": false,
+      "install_gate": null,
+      "owner": "Main",
+      "trigger": null,
+      "isolated_install_root": null,
+      "current_install_state": "EXISTING_LOCAL_VERIFIED_AT_R4",
+      "installed_in_r4": false,
+      "installed_verified": true,
+      "verification_required": [],
+      "evidence_required": [],
+      "fallback_if_unavailable": null,
+      "notes": ""
+    }
+  ],
+  "limitations": [
+    "This is preliminary adjudication only; no Godot/Blender/GUT/FFmpeg/glTF/Godogen/Pillow/Trimesh installation has been performed in this turn.",
+    "All tools still require actual approved release/checksum/license/rights/smoke/rollback evidence before T-U05/T-U06/T-U09.",
+    "No claim of formal qualification, host attestation, PA-ASES J5, public release, or human quality preference."
+  ]
+}

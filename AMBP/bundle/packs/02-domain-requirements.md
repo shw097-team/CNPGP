@@ -34,6 +34,18 @@
 - CNPGP-R30 — 原創 E2E 施工樣本 Windforge Expedition 需有原生 vertical slice 與真 journey、3D camera/GPU/frame time/input latency/audio sync/performance/store kit 證據；headless 只證功能，未取得 GPU/音訊/目標硬體/獨立驗收即 HOLD/NOT_RUN。
 - CNPGP-R31 — 本條為 R06/R08/R18/R21 的整合延伸，不新增重複 gate/oracle/scheduler：LOOP B 僅接受可重現 B2/B3 並以排他 RCA、protected Oracle、exact regression、獨立 unseen-game holdout、journal/CAS/fresh-grant 續跑與 rollback；自然 game incident、fixture、自硬化分欄，未觀察記 NOT_OBSERVED，GLOBAL 缺 holdout 必拒。
 - CNPGP-R32 — 正式 gate 需 fresh 獨立 verifier、protected exact-set、受保護 required check 與 provenance/rights；AES P8 OIRP/AIKD/SBB/CEE/RCA/CI runtime 未落地前僅 Stage0/1 advisory/shadow；AES B5/P8/CI/rights/release 由原權面，CNPGP 不製造第二控制面或自簽 formal。
+- CNPGP-R33 — Current Truth：建立由不可變歷史 baseline 與現行 receipts 機械推導的 current overlay；current-status 與 100 lifecycle/33 U-T/60 PDQS/15 HG 對照必須 exact-set、逐列有 evidence ref、claim ceiling、supersedes/歷史標記；禁止以新增文件未回填造成同一 ID 現行狀態矛盾。
+- CNPGP-R34 — QA 證據語義：PDQS/AD-VQA 必須分離 preregistration、execution receipt、reviewer verdict、aggregate disposition；fail-closed guard 必須拒 PASS↔NOT_RUN、缺 execution status、硬編碼 PASS、stale/tampered guard；未滿足者只能是 HOLD/SEMANTIC_CHAIN_INVALID，不能稱 LOCAL_QA_VERIFIED 或 formal quality。
+- CNPGP-R35 — RCA/Loop B 分類：依 changed paths 與控制鏈證據區分 B0 game-local、B2/B3 可重用核心或共用 adapter；B2/B3 必須有可重現缺陷、排他因果、candidate/admission/activation/journal/resume；自然首次觀察需有不可變 raw，自硬化或事後 replay 不得冒充自然遊戲生產 incident；game-local 修補不得稱 engine evolution。
+- CNPGP-R36 — Per-WP AES 控制：每個實質 work package 的所有副作用前必須有對應 AES ticket/lane lease/grant，執行 verify-grant ALLOW（task、scope、lane、TTL、role）；scope/過期/replay/錯 lane 即 DENY 零 mutation；不得以單一 umbrella L01 票涵蓋其他工作包；M1/M2/M3 與 portable fallback 必須明記 claim ceiling。
+- CNPGP-R37 — SBB 與工具實現：每個 WP 先有 CKRS research handoff 與 AcquisitionDecision（Reuse/Adapt/Build Delta/Defer/Reject，R0–R3）；provider 必須精確 version/digest/origin/license/schema/smoke/rollback/TTL；Selected≠Installed≠Qualified≠Active，缺 decision/資格/rights 或 zero hash/UNRESOLVED/latest 必 HOLD；不得另造第二 SBB 或工具治理 DB。
+- CNPGP-R38 — 背景-only 真實 rendered capture：在禁前景視窗與實體鍵鼠邊界內，建立可不開前景窗的離屏 GPU render/capture harness；要求同 build 的實際 frame/audio/frame-time/draw calls（draw_calls>0）、process/window audit 與 evidence hash；若環境不能離屏則 BLOCKED/HOLD，不得用 headless dummy、draw_calls=0 或靜態Blender PNG 冒充真實遊戲畫面。
+- CNPGP-R39 — 雙核心美術：Painted Frontier 與 Inked Myth 兩個可切換 profile；共享 mesh/UV/rig/animation 標準，分離材質/相機/outline/palette/VFX preset；建立原創 Reference Pack、Golden Art Library、anti-reference 與逐資產、逐層 AD-VQA；每層以實際 rendered frames 與 fresh reviewer refs 驗收，禁止複製商業素材。
+- CNPGP-R40 — Windforge 完整核心循環：把現有競技場 slice 擴為可駕駛行動工坊、探索、資源採集、設備修理、戰鬥、Boss、撤返/失敗重試的完整垂直切片；更新 slice contract、30+ 預註冊 gameplay/negative cases、真實输入 journey、save/load 與 rendered QA 均綁同 build；局部 slice 不得稱完整 DuneCrawl 類型遊戲。
+- CNPGP-R41 — 無人值守有界自主：建立 no-progress/livelock detector、相同 failure signature 最多 2 策略、delivery 3 回合、工程迭代 5、active children<=3、UNKNOWN effect 先 reconcile 不盲重送；缺授權/預算/rights/scope 或不可逆發布時自動 HOLD 並輸出 machine-readable Owner decision request；不得無限重試、自簽或自行發布。
+- CNPGP-R42 — Current stack binding：AMBP r5 現行 construction stack 綁 AES 0.9.0/AMBP 2026.12.21-r10、CKRS 0.6.0 tree 6ec12a4d...、PA Blueprint Compiler 0.4.0、FDE Stack 0.2.0；doctor/version/tree/tree-pin 必須可重放且 ok；舊 AES 0.6.0/r7 與 0.7.0/r8 readback 只作歷史，不得冒充 current.
+- CNPGP-R43 — Handoff/remote/immutability：所有 current 入口指向 r5；舊 r4 closeout/handoff 標 histórico/superseded；保持 v0.1.0/v0.2.0 tags/Release/assets 與 r4 archive 不變；推送後保存 remote main readback 與 tag check；Protected CI 未經 Owner 新授權只可明列 NOT_ADOPTED，不改 ruleset/required checks。
+- CNPGP-R44 — 治理比例與完整覆蓋：保留 346 個工具矩陣列、267 個正規化 provider 名稱、12 Selected/255 Named/0 新增 Qualified/0 新增 Active 與所有具名工具/技術/工作流/OSS 防降級規則；增補 current local tool realization 不得改變上述名冊；不新增第四 plugin、第二 scheduler/task store/DB 或重複控制面；optional/store/external/J5/license 維持非阻斷，只有 scope 真變更才要求 Owner 決策。
 
 ## 領域概念
 
@@ -51,3 +63,9 @@
 - **Inked Myth**：CNPGP 原創高對比/動態骨架與 VFX 美術 profile；只取 Hades 類風格語法，不複製其表達。
 - **Windforge Expedition**：候選《風爐遠征》原創 E2E 施工樣本；本輪只完成 profile/藍圖/契約，不宣稱遊戲已實作或驗收。
 - **Provider Qualification**：實際 version/commit/digest/origin/license/schemaDigest/smoke/rollback/expiry/TTL 證據通過後方可 Qualified/Active。
+- **Current Truth**：由不可變歷史 baseline 加現行 receipts 推導的唯一現況 overlay；不改寫歷史 bytes，不把 NOT_RUN 偷改 PASS。
+- **Grant-gated effect**：任何檔案/外部/交付副作用前先以 ticket+grant verify-grant ALLOW；scope、lane、TTL、role 任一不符即零 mutation。
+- **Bounded autonomy**：可在授權範圍內無人值守執行可逆工作；缺權、UNKNOWN、no-progress、越界時自動 HOLD，不自行發布或無限重試。
+- **Background offscreen render**：不開前景窗、不送實體鍵鼠，但由背景 GPU/離屏 renderer 產生非 dummy 的實際遊戲 frame/audio/timing。
+- **Claim ceiling**：證據能支持的最高聲明層；local structural、rendered game、formal qualification、public release 互不代用。
+- **Stack binding**：把 current AMBP 綁到精確 AES/CKRS/Compiler/FDE 版本、tree 與 doctor receipt；歷史 pin 保留但不冒充 current。

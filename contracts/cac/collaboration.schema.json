@@ -1,7 +1,135 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "CNPGP AES Collaboration CAC r4",
-  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "amBp": {
+      "properties": {
+        "releaseSeparate": {
+          "const": true
+        },
+        "revision": {
+          "const": "2026.12.21-r5"
+        },
+        "scopeState": {
+          "const": "OPEN"
+        },
+        "status": {
+          "const": "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION"
+        }
+      },
+      "required": [
+        "revision",
+        "status",
+        "scopeState",
+        "releaseSeparate"
+      ],
+      "type": "object"
+    },
+    "authority": {
+      "properties": {
+        "canonicalWriter": {
+          "const": "main"
+        },
+        "duplicateScheduler": {
+          "const": false
+        },
+        "singleAccountableOwner": {
+          "const": "main"
+        }
+      },
+      "required": [
+        "canonicalWriter",
+        "singleAccountableOwner",
+        "duplicateScheduler"
+      ],
+      "type": "object"
+    },
+    "claimCeiling": {
+      "properties": {
+        "formalQualification": {
+          "const": false
+        },
+        "hostAttestation": {
+          "const": false
+        },
+        "localOnly": {
+          "const": "TEST_ENV_ONLY"
+        },
+        "paJ5": {
+          "const": false
+        },
+        "pdqsIsNotValveOfficial": {
+          "const": true
+        }
+      },
+      "required": [
+        "localOnly",
+        "hostAttestation",
+        "paJ5",
+        "formalQualification",
+        "pdqsIsNotValveOfficial"
+      ],
+      "type": "object"
+    },
+    "controller": {
+      "properties": {
+        "ambpRevision": {
+          "const": "2026.12.21-r10"
+        },
+        "candidateAdmittedVersion": {
+          "const": "0.9.0"
+        },
+        "hostAttestationVerified": {
+          "const": false
+        },
+        "provider": {
+          "const": "AES"
+        },
+        "required": {
+          "const": true
+        }
+      },
+      "required": [
+        "required",
+        "provider",
+        "candidateAdmittedVersion",
+        "ambpRevision"
+      ],
+      "type": "object"
+    },
+    "kind": {
+      "const": "CNPGP_AES_COLLABORATION"
+    },
+    "providerQualification": {
+      "properties": {
+        "requireNonZeroDigest": {
+          "const": true
+        },
+        "selectedIsNotQualified": {
+          "const": true
+        },
+        "zeroHashAllowedForNewQualification": {
+          "const": false
+        }
+      },
+      "required": [
+        "selectedIsNotQualified",
+        "requireNonZeroDigest",
+        "zeroHashAllowedForNewQualification"
+      ],
+      "type": "object"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "state": {
+      "pattern": "AMBP_APPROVED_FOR_CONSTRUCTION.*",
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    }
+  },
   "required": [
     "kind",
     "schemaVersion",
@@ -14,71 +142,6 @@
     "claimCeiling",
     "state"
   ],
-  "properties": {
-    "kind": {"const": "CNPGP_AES_COLLABORATION"},
-    "schemaVersion": {"const": 1},
-    "version": {"type": "string"},
-    "controller": {
-      "type": "object",
-      "required": ["required", "provider", "candidateAdmittedVersion", "ambpRevision"],
-      "properties": {
-        "required": {"const": true},
-        "provider": {"const": "AES"},
-        "candidateAdmittedVersion": {"const": "0.6.0"},
-        "ambpRevision": {"const": "2026.12.21-r7"},
-        "hostAttestationVerified": {"const": false}
-      }
-    },
-    "authority": {
-      "type": "object",
-      "required": ["canonicalWriter", "singleAccountableOwner", "duplicateScheduler"],
-      "properties": {
-        "canonicalWriter": {"const": "main"},
-        "singleAccountableOwner": {"const": "main"},
-        "duplicateScheduler": {"const": false}
-      }
-    },
-    "amBp": {
-      "type": "object",
-      "required": ["revision", "status", "scopeState", "releaseSeparate"],
-      "properties": {
-        "revision": {"const": "2026.12.21-r4"},
-        "status": {"const": "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION"},
-        "scopeState": {"const": "OPEN"},
-        "releaseSeparate": {"const": true}
-      }
-    },
-    "providerQualification": {
-      "type": "object",
-      "required": [
-        "selectedIsNotQualified",
-        "requireNonZeroDigest",
-        "zeroHashAllowedForNewQualification"
-      ],
-      "properties": {
-        "selectedIsNotQualified": {"const": true},
-        "requireNonZeroDigest": {"const": true},
-        "zeroHashAllowedForNewQualification": {"const": false}
-      }
-    },
-    "claimCeiling": {
-      "type": "object",
-      "required": [
-        "localOnly",
-        "hostAttestation",
-        "paJ5",
-        "formalQualification",
-        "pdqsIsNotValveOfficial"
-      ],
-      "properties": {
-        "localOnly": {"const": "TEST_ENV_ONLY"},
-        "hostAttestation": {"const": false},
-        "paJ5": {"const": false},
-        "formalQualification": {"const": false},
-        "pdqsIsNotValveOfficial": {"const": true}
-      }
-    },
-    "state": {"type": "string", "pattern": "AMBP_APPROVED_FOR_CONSTRUCTION.*"}
-  },
-  "additionalProperties": true
+  "title": "CNPGP AES Collaboration CAC r5",
+  "type": "object"
 }

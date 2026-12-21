@@ -1,5 +1,7 @@
 # CNPGP × AES 工程 Goal
 
+> **Current AMBP（2026-12-21）：** `2026.12.21-r5` / `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION` / `scope_state=OPEN`；Compiler 0.4.0 bundle digest `5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018`；current stack AES 0.9.0/r10、CKRS 0.6.0 tree `6ec12a4d…`、Compiler 0.4.0、FDE 0.2.0。r4 已封存為歷史；現行狀態見 `AMBP/current/current-status.json`。以下 v0.2.0 release 段為歷史保存，不代表 AMBP current。
+
 > 狀態：`MAIN_PRIMARY_RELEASED_V0_2_0`（Owner 2026-12-21 授權將全棧版本升格、發布並併入 main）  
 > 目標版本：`CNPGP 0.2.0`  
 > 證據等級：`TEST_ENV_ONLY`；不是宿主認證、不是 J5、不是 formal qualification。

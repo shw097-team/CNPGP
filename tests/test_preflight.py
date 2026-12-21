@@ -99,14 +99,14 @@ def test_preflight_rejects_missing_controller_ref(tmp_path: Path):
     assert exc.value.code == "PROFILE_CONTROLLER_MISSING"
 
 
-def test_version_exposes_r4_ambp_status_without_changing_release_version():
+def test_version_exposes_r5_ambp_status_without_changing_release_version():
     from cnpgp.cli import _parser, run
 
     args = _parser().parse_args(["version"])
     result = run(args)
     assert result["version"] == "0.2.0"
     assert result["releaseStatus"] == "MAIN_PRIMARY_RELEASED_V0_2_0"
-    assert result["ambpRevision"] == "2026.12.21-r4"
+    assert result["ambpRevision"] == "2026.12.21-r5"
     assert result["ambpStatus"] == "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION"
     assert result["formalQualification"] is False
 

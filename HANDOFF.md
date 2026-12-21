@@ -5,6 +5,14 @@
 > **歷史 immutable：** `v0.1.0` tag／Release／assets（tag object `8905ccc6fa647c8ae6bdb734a821bc99b037fe51`，commit `6b82f2c0a42a95af2a143a286971e9954dca887c`）不改寫；`AMBP` r4 bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e` 不改寫。  
 > **證據上限：** 全部本地結果 `TEST_ENV_ONLY_LOCAL_STRUCTURAL`；`host_authenticity_verified=false`、`formal_qualification=false`。
 
+## 0. 最新 AMBP r5 current（2026-12-21；new session 請先讀）
+
+- **AMBP current：** `2026.12.21-r5`／`MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`／`scope_state=OPEN`；Compiler `0.4.0` bundle digest `5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018`。
+- **Current stack：** AES `0.9.0` / AMBP `2026.12.21-r10`；CKRS `0.6.0` tree `6ec12a4d…`；Compiler `0.4.0`；FDE `0.2.0`。
+- **先讀：** `AMBP/MASTER-BLUEPRINT.md` → `AMBP/current/current-status.json` → `AMBP/r5/semantic-audit.json` → `AMBP/HANDOFF-AMBP-R5.md` → `verification/AMBP-R5-ACCEPTANCE.md` → `evidence/ambp-upgrade-r5/`。
+- **現況：** 100 lifecycle current overlay 已建立（未全完成）；33 U-T 分列（非 33 PASS）；PDQS/HG 因 55 PASS↔NOT_RUN、15 HG↔NOT_RUN 矛盾列 `HOLD_SEMANTIC_CHAIN`；tutorial bug 為 B0 game-local、自然首次觀察 `UNVERIFIED`；rendered/雙美術/完整 core loop 仍為 target NOT_RUN。
+- **歷史：** v0.1.0／v0.2.0 tags/assets 不改；r4 bundle/sources/metadata 完整封存在 `AMBP/archive/`，不是 current。
+
 ## 1. 已完成、已升格、已上推
 
 - Product identity：`CNPGP 0.2.0`、`MAIN_PRIMARY_RELEASED_V0_2_0`、`MAIN_PRIMARY_RELEASED_V0_2_0_TEST_ENV_ONLY`。
@@ -35,8 +43,8 @@
 
 ## 4. 權威、Owner ruling 與回滾
 
-- 當輪 Owner 明示授權 > 實際掛載 AES 0.7.0（AMBP `2026.12.21-r8`）／CKRS 0.6.0／Blueprint Compiler 0.4.0／FDE Stack 0.2.0 release lock 與 repo contract > CNPGP AMBP r4 construction baseline > 一般 docs。
-- CNPGP 自身主藍圖仍是 **AMBP r4**（`2026.12.21-r4`、`scope_state=OPEN`、bundle digest `e7494047…814e`）；它由真 Compiler 0.3.5 編譯，歷史 construction compatibility 仍保留（AES 0.6.0/r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1）。不要把 v0.2.0 直稱 r8 AMBP，也不要手改 `AMBP/bundle/`。
+- 當輪 Owner 明示授權（`AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md`）> AES 0.9.0（AMBP `2026.12.21-r10`）／CKRS 0.6.0 matching tree／Compiler 0.4.0／FDE Stack 0.2.0 > CNPGP AMBP r5 current baseline > 歷史 r4 與一般 docs。
+- CNPGP 主藍圖目前是 **AMBP r5**（`2026.12.21-r5`、`scope_state=OPEN`、bundle digest `5869006a…3018`）；由真 Compiler 0.4.0 編譯。r4（AES 0.6.0/r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1）封存在 `AMBP/archive/`，只作歷史，不得冒充 current；`AMBP/bundle/` 不手改。
 - 作品授權維持現狀（全部權利保留、`LicenseRef-CNPGP-Proprietary-Pending`）；外部獨立評測不使用；J5／宿主簽章維持可選待簽；store／Steam 不在 local scope；以上皆非阻斷、無須重複提醒。`godogen_assets=DO_NOT_INSTALL_GATED_OFF`。
 - 回滾入口：產品歷史 tag／Release `v0.1.0`；AMBP r3 `AMBP/archive/sources-2026.12.21-r3.json` + `AMBP/archive/bundle-2026.12.21-r3/`；工具鏈 `evidence/toolchain-install/ROLLBACK.md`；private delivery `evidence/release-v0.2.0/lkg-rollback.json`；release artifacts 用 `dist/ARTIFACTS.json` + `dist/SHA256SUMS.txt` 驗證。
 

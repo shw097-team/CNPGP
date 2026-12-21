@@ -1,5 +1,7 @@
 # CNPGP Task List
 
+> **Current AMBP r5（2026-12-21）：** 追加 `T-R5-00..T-R5-10`（sources/current truth/guards/Compiler 0.4.0/AES 0.9.0/r10 binding/docs/regression/manifest/push）；正式雙向追蹤在 `AMBP/r5/requirement-coverage.tsv` 與 `AMBP/bundle/dag.tsv`。以下 T01.. 及 AMBP r4 段為歷史保存；舊 `e749…` 是 r4 archive，不是 current。
+
 狀態用語：`READY`、`RUNNING`、`VERIFIED_LOCAL`、`FAILED`、`OPTIONAL_NONBLOCKING`。本表由 Main 更新。
 
 | ID | 狀態 | 證據 |

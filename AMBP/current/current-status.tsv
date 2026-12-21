@@ -1,0 +1,6 @@
+dataset	baseline_rows	current_rows	disposition	evidence_ref
+lifecycle	100	100	PARTIAL_CURRENT_OVERLAY_NOT_ALL_COMPLETE	AMBP/current/lifecycle.tsv
+upgrade_cases	33	33	SPLIT_LOCAL_DISPOSITIONS_NOT_33_PASS	AMBP/current/upgrade-cases.tsv
+pdqs	60	60	HOLD_SEMANTIC_CHAIN	AMBP/r5/semantic-audit.json
+hard_gates	15	15	HOLD_SEMANTIC_CHAIN	AMBP/r5/semantic-audit.json
+tools	346_rows/267_names	16	NAMED_AND_LOCAL_REALIZATION_COVERED	AMBP/r5/tool-coverage.json

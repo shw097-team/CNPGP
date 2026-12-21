@@ -23,3 +23,14 @@ T-U08	T-U07	verification,evidence	PDQS 60+15HG/GPU/audio/fresh review exact set 
 T-U09	T-U08	dist,evidence,scripts	reproducible export/install/rollback/SBOM/store kit (future implementation)
 T-U10	T-U07,T-U08	evidence/loops,contracts	natural B2/B3 separation + unseen holdout + old games regression
 T-U11	T-U09,T-U10	.github,docs,verification	protected required checks CR + final owner decision; never self-sign formal
+T-R5-00		AMBP/archive,AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md	r4 archive preserved; owner authority recorded; no missing baseline
+T-R5-01	T-R5-00	AMBP/sources.json,AMBP/OIRP-*	R01-R44 + R33-R44 turns/contracts/cases/DAG; OIRP no orphan
+T-R5-02	T-R5-00	contracts/domain/current-status.schema.json,AMBP/current,scripts/ambp_r5_guard.py	Current Truth exact-set 100/60/15/33 + explicit baseline/current/claim layers
+T-R5-03	T-R5-00	contracts/domain/*r5*.json,scripts/ambp_r5_guard.py,tests/test_ambp_r5_guard.py	semantic/RCA/control/SBB/render/art/unattended/governance destructive guards
+T-R5-04	T-R5-01	AMBP/bundle	true Compiler 0.4.0 compile; four PACK + DAG + discovery + digest; scope_state OPEN
+T-R5-05	T-R5-01,T-R5-02,T-R5-03,T-R5-04	scripts/verify_ambp_upgrade.py,tests	r5 verifier + r4 archive validation + failing negative mutation tests
+T-R5-06	T-R5-04,T-R5-05	contracts/cac,stack,profiles,evidence/ambp-upgrade-r5,src/cnpgp/__init__.py	AES 0.9.0/r10 doctor + CKRS tree + compiler/FDE binding; source version r5; lock/profile hash consistent
+T-R5-07	T-R5-04,T-R5-05	AMBP/MASTER-BLUEPRINT.md,AMBP/README.md,AMBP/HANDOFF-AMBP-R5.md,docs	current docs consistent; old handoffs marked historical; current pointer single
+T-R5-08	T-R5-06,T-R5-07	evidence/ambp-upgrade-r5,tests	full pytest/Node/verifiers/drift/semantic/coverage audit pass local structural
+T-R5-09	T-R5-08	DELIVERY-MANIFEST.json,AMBP/r5/manifests	delivery manifest self-consistent; v0.1.0/v0.2.0 release artifacts unchanged
+T-R5-10	T-R5-09	.git,evidence/ambp-upgrade-r5	Main commit, safe credential-helper push, remote main readback equals HEAD; tags unchanged

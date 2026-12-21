@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_AMBP_R5_GUARD",
+  "status": "STRUCTURAL_PASS_ONLY",
+  "ok": true,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "errors": [],
+  "sections": {
+    "current_truth": [],
+    "qa_semantic_hold": [],
+    "rca_classification": [],
+    "tool_coverage": [],
+    "AMBP/r5/unattended-policy.json": [],
+    "AMBP/r5/governance-budget.json": [],
+    "stack_binding": []
+  }
+}

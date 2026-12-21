@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "kind": "AMBP_UPGRADE_EXTRACTION",
+  "source": "source/CNPGP x AES_全域升級藍圖.md",
+  "source_sha256": "d89dc70643898de5837fd3d785fcdf3bf482bff61b09e40244504bb36195f837",
+  "counts": {
+    "lifecycle": 100,
+    "pdqs": 60,
+    "hard_gates": 15,
+    "upgrade_cases": 33,
+    "provider_b1": 225,
+    "provider_b2_legacy": 72,
+    "provider_b3_supplement": 49,
+    "provider_total": 346
+  },
+  "truth": {
+    "all_new_rows_not_run": true,
+    "tool_list_is_not_install_evidence": true,
+    "selected_is_not_qualified": true,
+    "pdqs_is_internal_proposal_not_valve_spec": true,
+    "human_preference_not_claimed": true
+  }
+}
