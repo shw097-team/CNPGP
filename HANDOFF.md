@@ -1,4 +1,14 @@
-# CNPGP — HANDOFF FOR NEW SESSION（Full-Stack LOOP Complete 2026-12-21）
+# CNPGP — HANDOFF FOR NEW SESSION（v0.2.0 Main Primary Release 2026-12-21）
+
+> **最新版本：** `CNPGP 0.2.0` / `MAIN_PRIMARY_RELEASED_V0_2_0`；tag / GitHub Release `v0.2.0`；Release notes `RELEASE-v0.2.0.md`。  
+> **歷史 immutable：** `v0.1.0` tag／Release／assets 不改寫；`AMBP/bundle/` r4 digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e` 不改寫。  
+> **Release 證據：** `evidence/release-v0.2.0/`（plan、build、tests、verifiers、install/rollback、secret scan、remote readback）。  
+> **當前工具鏈權威：** 本次升格使用 AES 0.7.0（AMBP r8）、CKRS 0.6.0、Compiler 0.4.0、FDE 0.2.0；歷史 r4 施工 compatibility pin 保留。  
+> **首頁：** `README.md` 與 `AGENTS.md` 已按 v0.2.0 全棧狀態重構。
+
+---
+
+# 歷史 HANDOFF — Full-Stack LOOP Complete 2026-12-21
 
 > 先讀 `verification/FULLSTACK-2026-12-21.md`、`evidence/loops/2026-12-21-fullstack/verification.json`、`TASKS.md`、`research/fullstack-2026-12-21/research-report.md`。  
 > **狀態：** `FULLSTACK_LOCAL_VERIFIED_COMPLETE`（`completion=true`；L00–L10 全部本地驗證完成；`pending_or_hold_nodes=[]`）。  

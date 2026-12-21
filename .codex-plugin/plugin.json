@@ -9,7 +9,7 @@
     "defaultPrompt": "Use CNPGP to plan, generate, run, observe, test, and improve an original game through its game-neutral contracts."
   },
   "name": "cnpgp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "CNPGP — generic code-native AI-agent game production engine.",
   "author": { "name": "CNPGP Engineering Candidate" },
   "keywords": ["games", "code-native", "procedural", "aes"],

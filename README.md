@@ -1,47 +1,63 @@
 # CNPGP — Code-Native Procedural Game Production
 
-**泛用版 AI Agent 全自動化遊戲製作引擎（Main Primary Release `v0.1.0`）**
+**泛用 AI Agent 原創遊戲生產引擎 · Main Primary Release `v0.2.0`**
 
-CNPGP 把任何經授權的原創遊戲構想，接成「意圖 → GDD → 真 PA-ASES AMBP → AAF-CN 資產 recipe → playable runtime → 真瀏覽器/玩家旅程 → Multi-Oracle 證據 → 受管 LOOP B 演化」的工程管線。
+CNPGP 把授權的原創遊戲構想接成可施工、可驗證、可回滾的工程管線：
+**意圖 → GDD → PA-ASES AMBP → AAF-CN 資產 → playable runtime → 真旅程／玩家觀測 → Multi-Oracle／PDQS 證據 → 受管 LOOP B 演化與 LKG 交付**。
 
-GitHub（Owner 2026-12-21 明示授權公開、升格主用並發布 `v0.1.0`）：<https://github.com/shw097-team/CNPGP>  
-Release notes：[`RELEASE-v0.1.0.md`](RELEASE-v0.1.0.md)｜GitHub Release：<https://github.com/shw097-team/CNPGP/releases/tag/v0.1.0>
+- Repo：<https://github.com/shw097-team/CNPGP>
+- 本版 Release notes：[`RELEASE-v0.2.0.md`](RELEASE-v0.2.0.md)
+- 本版 GitHub Release：<https://github.com/shw097-team/CNPGP/releases/tag/v0.2.0>
+- 歷史 immutable Release：`v0.1.0`（tag、Release、assets 不改寫）
+- 全棧驗收入口：[`verification/FULLSTACK-2026-12-21.md`](verification/FULLSTACK-2026-12-21.md)、[`evidence/release-v0.2.0/`](evidence/release-v0.2.0/)、[`HANDOFF.md`](HANDOFF.md)
 
-Session closeout：[`CLOSEOUT.md`](CLOSEOUT.md)｜[`HANDOFF.md`](HANDOFF.md)｜[`docs/SESSION-AUDIT-2026-12-21.md`](docs/SESSION-AUDIT-2026-12-21.md)
+> **版本／證據邊界**
+> - Product status：`MAIN_PRIMARY_RELEASED_V0_2_0`；`0.2.0` 是把已本地驗證的全棧能力升格為主用產品版本，並保留歷史 `v0.1.0` 發布不變。
+> - 證據範圍：`TEST_ENV_ONLY_LOCAL_STRUCTURAL`；`host_authenticity_verified=false`、`formal_qualification=false`。本地證據不是宿主認證、PA-ASES J5 或正式 provider qualification。
+> - 作品授權：`LicenseRef-CNPGP-Proprietary-Pending`（全部權利保留）；本次升格不選定 OSS license。
+> - Owner ruling：自動測試不改 repo 規則／branch protection／required checks；外部獨立評測不使用；J5／宿主簽章、作品授權與 store 上架屬可選非阻斷待辦，不阻斷本地完整使用。
 
-> **重要邊界：** 本 repo 已由 Owner 授權升格 `MAIN_PRIMARY_RELEASED_V0_1_0` 並發布。技術證據仍為 `TEST_ENV_ONLY_LOCAL_STRUCTURAL`，不是 host attestation、不是 PA-ASES J5、不是 formal qualification；授權來源為 `LicenseRef-CNPGP-Proprietary-Pending`，未選定 OSS license。
+## v0.2.0 的重點
 
-> **2026-12-21 AMBP r4 additive update：** 新版 AMBP `2026.12.21-r4` 已由本次用戶授權升格為 `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`，真 Compiler 0.3.5 bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`；此為可施工藍圖基線，**不是**新產品版本/Release，`v0.1.0` tag/assets 不改寫。入口：[`AMBP/MASTER-BLUEPRINT.md`](AMBP/MASTER-BLUEPRINT.md)、[`AMBP/HANDOFF-AMBP-R4.md`](AMBP/HANDOFF-AMBP-R4.md)、[`verification/AMBP-R4-ACCEPTANCE.md`](verification/AMBP-R4-ACCEPTANCE.md)、[`docs/AMBP-R4-UPGRADE-NOTES.md`](docs/AMBP-R4-UPGRADE-NOTES.md)。
+`0.2.0` 不是重寫通用 core，而是把前序 full-stack LOOP 已落地的能力正式收入主用版本：
 
-> **2026-12-21 Full-Stack LOOP additive update（COMPLETE）：** 隔離安裝/smoke TG-INSTALL-01/02/03 全數通過（含 OSV-Scanner 2.8.0、REUSE 6.3.0、spdx-tools 0.8.5、cyclonedx-bom 9.0.2、SLSA verifier 2.7.1）；12 個原創 GLB（6 資產 × 2 LOD）、原創 `Windforge Expedition` Godot 4.8 vertical slice（GUT 8/8 115 asserts、動畫/VFX/音效/設定/存檔守門/平衡）、headless Agent Kit 完整 journey、PDQS 60/HG15 本地 QA（weighted 85.27、min domain 80）、AD-VQA 6 資產 L0–L6 PASS、private Windows sealed-cache 重現＋distinct LKG rollback、自然 defect RCA、舊 games 回歸、Frost Lantern 第三原創 holdout 5/5、CycloneDX/SPDX/OSV/REUSE/SLSA 證據齊備。背景-only：所有新測試 `--headless`，未開前景視窗或送實體鍵鼠。入口：[`verification/FULLSTACK-2026-12-21.md`](verification/FULLSTACK-2026-12-21.md)、[`HANDOFF.md`](HANDOFF.md)、[`docs/FULLSTACK-2026-12-21.md`](docs/FULLSTACK-2026-12-21.md)、[`research/fullstack-2026-12-21/research-report.md`](research/fullstack-2026-12-21/research-report.md)。
+- **AMBP r4 施工基線**：`2026.12.21-r4`、`scope_state=OPEN`；真 Compiler 0.3.5 編譯 bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`，歷史 r3 封存於 `AMBP/archive/`，bundle 未改寫。
+- **隔離工具鏈與供應鏈**：Godot 4.8 + matching templates、Blender 5.3.1、glTF Validator 2.0.0-dev.3.10、GUT 9.6.1、Godot Agent Kit 0.2.0、FFmpeg 8.1、Pillow 13.0.0、Trimesh 5.2.5 + NumPy 2.4.6、Godogen selected skills，以及 OSV-Scanner 2.8.0、REUSE 6.3.0、spdx-tools 0.8.5、cyclonedx-bom 9.0.2、SLSA verifier 2.7.1。工具只在 ignored `.toolchain/`，不隨 repo 散布；`godogen_assets=DO_NOT_INSTALL_GATED_OFF`。
+- **原創 3D 資產管線**：`windforge_scout`、`cinder_hound`、`slag_sentry`、`mire_colossus`、`aether_crystal`、`forge_gate` 共 6 資產 × 2 LOD = 12 GLB；glTF Validator 0 error、malformed reject、canonical rebuild 10/12 並以 frozen SHA-256 manifest 約束。
+- **Windforge Expedition**：Godot 4.8 原創 3D vertical slice；GUT 8/8（115 asserts）；headless Agent Kit loopback 真 `InputEventKey` 旅程涵蓋 title→tutorial→stage cycles→boss→3 upgrades→END、死亡 retry、死亡 F5 禁止覆寫、F9 還原、壞存檔拒絕、設定持久化與還原。
+- **本地 QA**：PDQS 60（55 PASS + Q11.1–Q11.5 preregistered N/A）、HG15 PASS、兩位 fresh local review arms 保守加權 **85.27**（min domain 80）、AD-VQA 6/6 資產 L0–L6 PASS；guard 固定 `STRUCTURAL_OK_NOT_FORMAL`。
+- **Private Windows delivery**：sealed import-cache 下候選／重現 EXE、PCK byte-identical；distinct `lkg-baseline`／`candidate-r1` 私人安裝、headless launch、LKG rollback 與 inventory 綁定；本機 binaries 留在 ignored `.toolchain/delivery/`。
+- **Dogfood／Holdout／回歸**：自然 tutorial-input defect 單變因 RCA；舊 R1/R2 Web 遊戲回歸 PASS；第三原創 Frost Lantern 5/5 sealed holdout + manifest verify；AES M1 真實收據與 CKRS research audit 保留。
+- **供應鏈證據**：CycloneDX / SPDX / OSV / REUSE / SLSA 工具正負 smoke 與本地 SBOM 證據在 `evidence/supply-chain/`；不是自簽 formal provenance。
 
 ## 為何是泛用引擎，而不是單一遊戲工具
 
-- **Game-neutral core**：`src/cnpgp` 不含任何遊戲的規則、角色、關卡、世界觀或品牌；只有身分/前綴、AMBP、契約、程序化資產、blocker/RCA、checkpoint/evolution、experience、evidence。
-- **Game profiles 隔離**：遊戲規格住在 `games/<game>/` 與 `profiles/games/<game>.json`；新增遊戲不需修改 core。
-- **兩個異質 reference games** 只用來證明泛用性：
-  1. `games/spectrum-harbor`：原創 2D 燈謎（五關、教學、undo/reset、勝負、重試、進度、設定、合成音效）。
-  2. `games/neon-tactics`：原創 2.5D 風格戰術自動戰鬥（三小隊、三區段、五種決策、震盪指令、升級、確定性 seed 戰鬥、存檔）。
-- CNPGP **不檢視、不依賴「口牙爭霸」或任何特定遊戲資料**；見 `docs/SCOPE-GENERIC.md`。
+- **Game-neutral core**：`src/cnpgp/` 只承擔身分、AMBP、契約、程序化資產、triage／RCA、checkpoint／evolution、experience、evidence、preflight；不寫入特定遊戲規則、角色、關卡或品牌。
+- **Game profiles 隔離**：遊戲規則住在 `games/<game>/` 與 `profiles/games/<game>.json`；新增遊戲不修改 core。
+- **三個原創遊戲 + 一個 holdout 證明異質性**：
+  1. `games/spectrum-harbor` — 2D 光譜燈謎（R1，5 Node tests）；
+  2. `games/neon-tactics` — 2.5D 戰術自動戰鬥（R2，7 Node tests）；
+  3. `games/windforge-expedition` — 3D Godot vertical slice（headless Engine Input journey、GUT 8/8）；
+  4. `games/frost-lantern` + `verification/holdout/frost-lantern/` — 第三原創 sealed holdout（5/5 PASS）。
+- CNPGP 不檢視、不依賴「口牙爭霸」或任何特定遊戲資料；見 [`docs/SCOPE-GENERIC.md`](docs/SCOPE-GENERIC.md)。
 
 ## 目前狀態向量
 
 | 維度 | 狀態 |
 |---|---|
-| package release | `MAIN_PRIMARY_RELEASED_V0_1_0`（owner-authorized main integration / tag `v0.1.0` / GitHub Release；wheel / plugin ZIP / full ZIP） |
-| host authenticity | `NOT_VERIFIED`（`host_authenticity_verified=false`） |
-| AES native E2E | `LOCAL_M1_TEST_ENV_ONLY`（真 AES CLI 收據；B5 seam 保留） |
-| cnpgp engine | `LOCAL_IMPLEMENTED_COMPLETE`（95 Python tests + GUT 8/8 115 asserts + R1 5/R2 7 Node tests + PDQS/AD-VQA + private delivery） |
-| AMBP construction baseline | `2026.12.21-r4 / MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`（scope OPEN；r3 legacy archive；不是新 product release） |
-| full-stack local extension | `FULLSTACK_LOCAL_VERIFIED_COMPLETE`（completion=true；L00–L10 verified；TG-INSTALL-01/02/03 pass；Windforge/QA/delivery/RCA/Frost Lantern holdout all pass） |
-| game R1 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
-| game R2 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
-| nested DOGFOOD | `CNPGP_NATURAL_RCA_LOCAL + OLD GAMES REGRESSION + FROST LANTERN HOLDOUT PASS` |
-| global promotion | `MAIN_PRIMARY_RELEASED_V0_1_0`（Owner-authorized release；technical global evidence remains LIMITED） |
-| qualification | `NOT_ACHIEVED`（PA-ASES J5 / formal provider lock pending） |
-| public release | `PUBLISHED_BY_OWNER_2026_12_21`（GitHub Release `v0.1.0`） |
+| package release | `MAIN_PRIMARY_RELEASED_V0_2_0`（main / tag `v0.2.0` / GitHub Release；wheel + plugin ZIP + full ZIP） |
+| 前版發布 | `v0.1.0` immutable 歷史 tag／Release／assets；本版不覆寫 |
+| AMBP construction baseline | `2026.12.21-r4 / MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`；bundle digest `e7494047…814e`；歷史 r3 archive 可回滾 |
+| 全棧本地驗證 | `FULLSTACK_LOCAL_VERIFIED_COMPLETE`（`completion=true`；L00–L10；`pending_or_hold_nodes=[]`） |
+| engine／測試 | Python 95 passed；GUT 8/8（115 asserts）；R1 Node 5/5；R2 Node 7/7；fullstack／AMBP／adjudication verifiers PASS |
+| QA | PDQS 60（55 PASS + 5 prereg N/A）、HG15 PASS、AD-VQA 6/6 PASS；local review conservative weighted 85.27；`STRUCTURAL_OK_NOT_FORMAL` |
+| private delivery | `PRIVATE_WINDOWS_DELIVERY_VERIFIED_TEST_ENV_ONLY`；sealed-cache reproducible EXE/PCK；distinct LKG rollback PASS |
+| dogfood／holdout | natural tutorial-input defect RCA PASS；R1/R2 regression PASS；Frost Lantern 5/5 holdout PASS |
+| control／research | AES M1 真實收據（B5 local seam 保留）；CKRS JIT O0–O8 `COMPLETE`；report-audit ok（16 locators、coverage 0.7143） |
+| host authenticity／qualification | `NOT_VERIFIED` / `NOT_ACHIEVED`（非阻斷 optional） |
+| license | `LicenseRef-CNPGP-Proprietary-Pending`（全部權利保留） |
 
-完整 Gate/NL/F 矩陣見 [`verification/ACCEPTANCE.md`](verification/ACCEPTANCE.md)。
+歷史 v0.1.0-only 的 Gate／NL／F 矩陣仍在 [`verification/ACCEPTANCE.md`](verification/ACCEPTANCE.md)；全棧新增證據以 [`verification/FULLSTACK-2026-12-21.md`](verification/FULLSTACK-2026-12-21.md) 為準。
 
 ## 八項能力導向 Skills
 
@@ -49,118 +65,147 @@ Session closeout：[`CLOSEOUT.md`](CLOSEOUT.md)｜[`HANDOFF.md`](HANDOFF.md)｜[
 |---|---|
 | [`cnpgp`](skills/cnpgp/SKILL.md) | 入口、CAC admission、host/tool 發現、fail-closed 路由 |
 | [`cnpgp-game-design`](skills/cnpgp-game-design/SKILL.md) | 授權意圖→GDD、設計缺口、D0–D4 權限 |
-| [`cnpgp-ambp-domain`](skills/cnpgp-ambp-domain/SKILL.md) | A00–A15→真 PA compiler 四 PACK AMBP |
-| [`cnpgp-procedural-assets`](skills/cnpgp-procedural-assets/SKILL.md) | AAF-CN recipe/seed/license/cache/atomic rebuild |
-| [`cnpgp-game-runtime`](skills/cnpgp-game-runtime/SKILL.md) | 規則/狀態機/replay/save/重試/打包 |
-| [`cnpgp-experience`](skills/cnpgp-experience/SKILL.md) | 原創視覺/音訊/UX/可及性/回饋 |
-| [`cnpgp-observatory-qa`](skills/cnpgp-observatory-qa/SKILL.md) | 真輸入、觀測、exact-set、tamper/stale 拒絕 |
+| [`cnpgp-ambp-domain`](skills/cnpgp-ambp-domain/SKILL.md) | A00–A15→PA-ASES 四 PACK AMBP |
+| [`cnpgp-procedural-assets`](skills/cnpgp-procedural-assets/SKILL.md) | AAF-CN recipe／seed／license／cache／atomic rebuild（含 3D GLB/LOD） |
+| [`cnpgp-game-runtime`](skills/cnpgp-game-runtime/SKILL.md) | 規則／狀態機／replay／save／重試／打包（含 headless Godot） |
+| [`cnpgp-experience`](skills/cnpgp-experience/SKILL.md) | 原創視覺／音訊／UX／可及性／回饋 |
+| [`cnpgp-observatory-qa`](skills/cnpgp-observatory-qa/SKILL.md) | 真輸入、觀測、exact-set、PDQS／HG／AD-VQA、tamper／stale 拒絕 |
 | [`cnpgp-evolution`](skills/cnpgp-evolution/SKILL.md) | B0–B6、checkpoint、RCA、candidate、admission、切換、resume、rollback |
 
-Plugin manifest：根目錄 `plugin.json`、`.codex-plugin/plugin.json`；可安裝 ZIP 在 `dist/`。
+Plugin manifest：根目錄 `plugin.json`、`.codex-plugin/plugin.json`；可安裝 plugin tree 在 `plugin-dist/cnpgp/`，產物在 `dist/`。
 
 ## 核心功能
 
-- `python -B -m cnpgp preflight`：formal 模式 fail-closed；`--local-candidate` 只給明示的 `TEST_ENV_ONLY` 工程候選。
-- `assets build|verify`：seed 決定性生成原創 SVG glyph，recipe digest 綁 cache，tamper 拒絕、staging 驗證、`--repair` 重建。
-- `triage classify|signature|record`：B0–B6 路由；failure signature 由 oracle/subsystem/invariant/input/class 正規化，改名不改 signature。
+- `python -B -m cnpgp version`：讀回 `0.2.0`、`MAIN_PRIMARY_RELEASED_V0_2_0`、AMBP r4 與 evidence ceiling。
+- `preflight`：formal 模式 fail-closed；`--local-candidate` 才允許明示 `TEST_ENV_ONLY` 本地候選。
+- `assets build|verify`：seed 決定性生成 SVG glyph，recipe/cache digest、tamper 拒絕、staging 驗證、`--repair`；3D AAF 另有 `scripts/build_aaf3d.py`、`generators/blender/`、GLB manifest。
+- `triage classify|signature|record`：B0–B6 路由與正規化 failure signature。
 - `checkpoint seal|verify|restore`：不可變 checkpoint；`unknown_count>0` 禁止 resume。
-- `evolve rca|candidate|admit|verify-admission`：排他因果、protected path 拒絕、獨立 verifier/signer、exact testset、scope/TTL。
-- `switch stage|activate|reconcile|resume|rollback`：whole-bundle digest、PREPARED journal、pointer CAS、crash 對帳、fresh grant、同 goal resume、LKG rollback。
+- `evolve rca|holdout|candidate|admit|verify-admission`：排他因果、protected path 拒絕、獨立 verifier、exact testset、scope/TTL。
+- `switch stage|verify-bundle|pointer-init|activate|reconcile|resume|rollback`：whole-bundle digest、PREPARED journal、pointer CAS、crash 對帳、fresh grant、同 goal resume、LKG rollback。
 - `experience register|advance|query`：只有 `AUTHORIZED/PINNED`、未撤銷且 scope/version 適用才可重用。
-- `evidence exact-set|manifest-build|manifest-verify`：相對 POSIX 路徑、SHA-256/bytes、缺/多/重複/stale/foreign/tamper 拒絕；本地結果只能是 `STRUCTURAL_OK_NOT_FORMAL`。
+- `evidence exact-set|manifest-build|manifest-verify`：相對 POSIX 路徑、SHA-256/bytes、缺／多／重複／stale／foreign／tamper 拒絕；本地結果只能是 `STRUCTURAL_OK_NOT_FORMAL`。
 
 ## 快速開始
 
 ```powershell
 $env:PYTHONDONTWRITEBYTECODE = "1"
 $env:PYTHONPATH = "$PWD\src"
-python -B -m cnpgp version
-python -B -m pytest -q -p no:cacheprovider
 
-# 正式模式應 fail-closed；本地候選需明示 flag
+python -B -m cnpgp version
+
+# Formal preflight 應 fail-closed；本地候選需明示 flag
 python -B -m cnpgp preflight --profile profiles/games/spectrum-harbor.json --lock stack/toolchain.lock.json
 python -B -m cnpgp preflight --profile profiles/games/spectrum-harbor.json --lock stack/toolchain.lock.json --local-candidate
 
-# 遊戲（任一靜態 HTTP server；不要用 file://）
+# Web reference games（靜態 HTTP server；不要用 file://）
 python -m http.server 8080
 # http://127.0.0.1:8080/games/spectrum-harbor/
 # http://127.0.0.1:8080/games/neon-tactics/
 ```
 
-### 測試
+`Windforge Expedition` 是 Godot 專案；不啟動前景視窗，使用已隔離安裝的工具鏈跑背景旅程：
 
 ```powershell
-$env:PYTHONPATH = "$PWD\src"
-python -B -m pytest -q -p no:cacheprovider
-Push-Location games\spectrum-harbor; node --test tests/*.test.mjs; Pop-Location
-Push-Location games\neon-tactics;   node --test tests/*.test.mjs; Pop-Location
-node .\scripts\browser-e2e.mjs --out evidence/browser
-python -B .\scripts\secret_scan.py --root .
+# 需先有 ignored .toolchain/installed/ 的 pinned Godot/Agent Kit；不提交 binaries
+python -B scripts\run_windforge_journey.py
+python -B scripts\deliver_windforge.py
 ```
 
-Edge CDP E2E 使用真實 `Input.dispatchMouseEvent`，不是 `element.click()` 或遊戲 debug hook；結果在 `evidence/browser/browser-report.json`，15 張截圖在 `evidence/browser/screenshots/`。
-
-## 安裝
+## 安裝 v0.2.0
 
 ```powershell
-# Wheel（乾淨 venv 已實測）
+# 乾淨 venv 安裝 wheel
 python -m venv .venv
-.venv\Scripts\python.exe -m pip install --no-index --no-deps dist\wheel\cnpgp-0.1.0-py3-none-any.whl
+.venv\Scripts\python.exe -m pip install --no-index --no-deps dist\wheel\cnpgp-0.2.0-py3-none-any.whl
 .venv\Scripts\python.exe -m cnpgp version
 
-# 解壓 plugin ZIP 後直接跑 bundled CLI
-Expand-Archive dist\cnpgp-0.1.0-plugin.zip -DestinationPath .\plugin-install
+# 解壓 plugin ZIP 後跑 bundled CLI
+Expand-Archive dist\cnpgp-0.2.0-plugin.zip -DestinationPath .\plugin-install
 python -B .\plugin-install\cnpgp\scripts\cnpgp_cli.py version
+
+# 直接跑 repo 的 plugin tree
+python -B .\plugin-dist\cnpgp\scripts\cnpgp_cli.py version
 ```
 
-Plugin 安裝、private install 與 rollback 詳見 [`docs/PLUGIN-INSTALL.md`](docs/PLUGIN-INSTALL.md)。
+Plugin 安裝、private install、LKG rollback 與完整說明見 [`docs/PLUGIN-INSTALL.md`](docs/PLUGIN-INSTALL.md)。
 
-## AMBP 與真編譯
+## 背景驗證
 
-`AMBP/sources.json` 由真正的 PA-ASES Blueprint Compiler 0.3.4 編譯：
+所有新測試維持背景／headless；不開啟前景 Godot 視窗、不使用實體鍵鼠：
 
 ```powershell
-$env:PYTHONPATH = "C:\Projects\Agent_Workspace\AES_Workspace\AES-PA-ASES\src"
-python -B -m pa_ases compile --sources AMBP\sources.json --out AMBP\bundle
+$env:PYTHONDONTWRITEBYTECODE = "1"
+$env:PYTHONPATH = "$PWD\src"
+
+python -B -m pytest -q -rs -p no:cacheprovider
+node --test games\spectrum-harbor\tests\logic.test.mjs
+node --test games\neon-tactics\tests\sim.test.mjs
+
+python -B scripts\verify_fullstack.py --out evidence\release-v0.2.0\fullstack-verification.json
+python -B scripts\verify_ambp_upgrade.py --out evidence\release-v0.2.0\ambp-verification.json
+python -B scripts\verify_toolchain_install_adjudication.py --out evidence\release-v0.2.0\toolchain-adjudication-verification.json
+python -B scripts\verify_release.py --out evidence\release-v0.2.0\release-verification.json
+python -B scripts\secret_scan.py --root . --out evidence\release-v0.2.0\secret-scan.json
+
+# 第三原創 holdout
+python -B verification\holdout\frost-lantern\run_holdout.py
 ```
 
-目前 bundle：`2026.12.21-r4`、`scope_state=OPEN`、digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`；r3 digest `0432c2db…cddd` 已封存於 `AMBP/archive/` 可回滾。不得手改 `AMBP/bundle/`。
+最新一次 release 的實際命令、exit code、stdout/stderr、hash 與 readback 在 [`evidence/release-v0.2.0/`](evidence/release-v0.2.0/)。
 
-## AES DOGFOOD 與雙 LOOP
+## 建置與交付
 
-- **LOOP A**：遊戲生產、真輸入、結果/重試/存檔、觀測證據。
-- **LOOP B**：B2/B3 blocker → checkpoint → RCA → candidate → exact regression → admission → whole-bundle switch → fresh-grant resume → rollback；B0 只修遊戲、B5 只提案不碰 AES。
-- **Iteration 04 的 CNPGP self-hardening / RCA（不是完整 game-production DOGFOOD）**：新 Oracle 在 hardening 任務中發現 resume 接受不屬於 switch journal 的 checkpoint；兩個過早修補被 fresh verifier lanes 拒絕並回滾；最終版鎖定 full `checkpoint_digest`/`old_bundle`/`checkpoint_ref`、canonical `checkpoint_id`、負 counter 與安全 `resume_id`，且 rollback 在 pointer mutation 前 fail closed。Fresh verifier `Carver` 判 `VERIFIED_LOCAL`；同 Goal fresh grant resume、canary-fail rollback、被拒候選、experience 與 holdout regression gate 見 `evidence/dogfood/iter04/`。依 CKRS 最終 audit，嚴格來源定義的 `NATURAL_GAME_DOGFOOD_NOT_OBSERVED` 仍成立；詳見 [`docs/SESSION-AUDIT-2026-12-21.md`](docs/SESSION-AUDIT-2026-12-21.md)。
-- 真 AES v0.5.0/r6 CLI 收據（M1）與原始 logs 在 `C:\Projects\Agent_Workspace\AES_Workspace\cnpgp-dogfood\`；repo 匯出摘要見 [`aes-dogfood/README.md`](aes-dogfood/README.md)。
-- 實際觀察到 AES `plan import-native` 與 `RoundGuard.init` 在同一 state DB 的 goal_bindings seam 有 `GOAL_KEY_CONFLICT`；本輪不改 AES，分 DB workaround 並以 B5 / CR-16 保留 HOLD，詳見 `aes-dogfood/AES-SEAM-FINDING.md`。
-- 自然 B3 發生於實際 CNPGP hardening 任務（非人工植入）；它證明可重用引擎能力修補與 same-goal 續跑，但不是玩家端 incident。另保留 F04/AES UNKNOWN 作明確故障注入，兩者不混稱。
+```powershell
+python -B scripts\build_dist.py
+python -B scripts\build_delivery_manifest.py
+python -B scripts\verify_release.py
+
+# Private candidate 安裝、驗證與 LKG rollback
+python -B scripts\install_private.py install --src plugin-dist\cnpgp --dest .tmp\private\cnpgp
+python -B scripts\install_private.py verify --dest .tmp\private\cnpgp
+python -B scripts\install_private.py rollback --dest .tmp\private\cnpgp
+```
+
+- `dist/wheel/cnpgp-0.2.0-py3-none-any.whl`
+- `dist/cnpgp-0.2.0-plugin.zip`（archive root = `cnpgp/`）
+- `dist/cnpgp-0.2.0-full.zip`（排除 `.git`、`.toolchain`、`.tmp`、`.godot`、`dist`、`plugin-dist`、caches/build 等）
+- `dist/SHA256SUMS.txt`、`dist/ARTIFACTS.json`
+- `DELIVERY-MANIFEST.json`（當前 release payload 清單，含 dist/plugin-dist；tag `v0.2.0` 綁定其 release commit）
+
+## AMBP、工具鏈與權威版本
+
+- CNPGP 主藍圖仍為 **AMBP r4**：`2026.12.21-r4`、`scope_state=OPEN`、bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`；編譯時使用真 PA-ASES Blueprint Compiler 0.3.5。入口：[`AMBP/MASTER-BLUEPRINT.md`](AMBP/MASTER-BLUEPRINT.md)、[`AMBP/HANDOFF-AMBP-R4.md`](AMBP/HANDOFF-AMBP-R4.md)、[`verification/AMBP-R4-ACCEPTANCE.md`](verification/AMBP-R4-ACCEPTANCE.md)。
+- **本次 v0.2.0 升格／驗證的當前執行權威**：AES `0.7.0`（AMBP `2026.12.21-r8`）、AES-CKRS `0.6.0`、PA-ASES Blueprint Compiler `0.4.0`、PA-ASES FDE Stack `0.2.0`；AES release lock 記錄於 `C:\Projects\Agent_Workspace\AES_Workspace\AES\core\AES.lock.json`，本次不修改 AES upstream。
+- `stack/toolchain.lock.json` 保留 r4 施工期 compatibility pin（AES 0.6.0/r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1）作為歷史 provenance；`cnpgp-local-engine` 已更新為 `0.2.0` 的實際 source-tree digest。歷史 `evidence/toolchain-install/result.json` 與工具 smoke 原始結果不改寫；`evidence/toolchain-install/lock-profile-update.json` 以 `version_rebind` 明確綁定 v0.1.0 安裝收據與 v0.2.0 source tree。
+- 歷史 r4 文件／`AMBP/bundle/` 不得手改。`godogen_assets` 維持 `DO_NOT_INSTALL_GATED_OFF`；工具 binaries 不進 repo。
 
 ## 目錄
 
 ```text
-src/cnpgp/             game-neutral engine
+src/cnpgp/             game-neutral engine core
 skills/                8 capability skills
 contracts/             CAC + domain JSON schemas
-profiles/              production + per-game profiles
-stack/                 local candidate toolchain lock
-generators/            original AAF-CN generator contract
-games/                 2 heterogeneous original reference games + tests + evidence
-AMBP/                  real compiled blueprint package
-verification/          gate/quality/genericity/acceptance matrices
-evidence/              tests, browser screenshots, delivery, loops
-aes-dogfood/           exported AES dogfood summary & references
-research/cnpgp-e2e/    sealed CKRS research run (JIT, audit, manifest)
-scripts/               browser E2E, packaging, install, secret scan
-dist/                  wheel + plugin ZIP + full source ZIP + hashes
+profiles/              production + per-game profiles + active-local tool profile
+stack/                 provider lock / registry / toolchain profiles
+generators/            SVG + original 3D AAF (Blender recipes) + audio
+games/                 spectrum-harbor, neon-tactics, windforge-expedition, frost-lantern
+AMBP/                  real compiled blueprint package (r4) + archive
+verification/          acceptance matrices + fullstack/holdout verification
+evidence/              toolchain, 3D assets, Windforge, QA, delivery, dogfood, holdout, release
+aes-dogfood/           exported AES control receipts
+research/              CKRS research / audit artifacts
+scripts/               CLI, E2E, build, delivery, verifiers, secret scan
+plugin-dist/           built canonical plugin tree
+dist/                  wheel + plugin ZIP + full ZIP + hashes
 ```
 
 ## Scope Notes
 
-- 全部結果為 `TEST_ENV_ONLY_LOCAL_STRUCTURAL`；Owner ruling 已記錄作品權利維持現狀、自動測試/新功能不改規則且不影響 v0.1.0、外部獨立評測不使用、J5/宿主簽章維持待簽但不阻斷日常使用（`evidence/windforge/owner-ruling-nonblocking.md`）。
-- Godot 4.8 / Blender 5.3.1 / glTF Validator / GUT / Agent Kit / FFmpeg / Pillow / Trimesh / Godogen 與 TG-INSTALL-03 的五個供應鏈工具皆在 ignored `.toolchain/` 隔離安裝並附本地 smoke receipts。
-- Full-stack 驗證、PDQS/AD-VQA、private Windows delivery、RCA、Frost Lantern holdout 與回滾證據見 `verification/FULLSTACK-2026-12-21.md`。
+- 全部本地結果為 `TEST_ENV_ONLY_LOCAL_STRUCTURAL`；不是 host attestation、PA-ASES J5、formal qualification、人類喜好或 Steam/store ready。
+- Full-stack 本地結果綁定本 workspace 的隔離工具鏈快照；空 import cache 的 Godot byte-reproducibility 限制與 sealed-cache digest 見 `evidence/delivery-fullstack/report.json`。
+- 依 Owner ruling，作品授權先維持現狀、自動測試不改規則、外部獨立評測不使用、J5／宿主簽章待簽且不阻斷日常使用；這些可選項目不需重複提醒。記錄見 [`evidence/windforge/owner-ruling-nonblocking.md`](evidence/windforge/owner-ruling-nonblocking.md)。
 
 ## License
 
-`LicenseRef-CNPGP-Proprietary-Pending` — 見 [`LICENSE-PENDING.md`](LICENSE-PENDING.md)。Owner 已授權 public GitHub source 與 `v0.1.0` main-primary release；仍未選定 OSS 或授予商業再授權，權利狀態保持 PENDING。
-
+`LicenseRef-CNPGP-Proprietary-Pending` — 見 [`LICENSE-PENDING.md`](LICENSE-PENDING.md)。Owner 已授權 public GitHub source 與 `v0.1.0`、`v0.2.0` main-primary release；未選定 OSS license，亦未授予超出授權的商業再授權或散布權利。

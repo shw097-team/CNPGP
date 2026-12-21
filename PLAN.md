@@ -62,3 +62,19 @@
 
 LOOP 上限：本 additive 迴圈最多 5 次工程迭代；同一根因最多 2 策略。UNKNOWN effect 先 reconcile；任何 gate 未過不得越級宣稱下游 PASS。
 
+## v0.2.0 Release Promotion DAG（2026-12-21）
+
+Goal：將已本地驗證的全棧版本升格為 CNPGP `0.2.0`、併入 main、發布 `v0.2.0` 與上傳證據，並完成 README/AGENTS 重構；`v0.1.0` 歷史 immutable。詳細 JSON：`evidence/release-v0.2.0/plan.json`。
+
+| Node | Depends | Lane / scope | 退出條件 |
+|---|---|---|---|
+| R00 | — | main / `evidence/release-v0.2.0/`、`AMBP/OWNER-AUTHORIZATION...` | Owner 授權、goal、plan、DAG 建立 |
+| R01 | R00 | main / `src/cnpgp/`、`pyproject.toml`、manifests、`stack/`、`profiles/` | 版本／release status bump；lock/profile/receipt 一致；history 不改寫 |
+| R02 | R01 | main / `scripts/build_dist.py`、`dist/`、`plugin-dist/` | `build_dist.py` 通過；wheel/plugin/full zip 與 hashes 產生；zip 無 ignored binaries |
+| R03 | R02 | main / `.tmp/`（ignored）、`evidence/release-v0.2.0/` | clean venv wheel readback、plugin CLI readback、v0.1.0→v0.2.0→v0.1.0 private LKG rollback |
+| R04 | R02 | main / `evidence/release-v0.2.0/` | pytest、R1/R2 Node、holdout、fullstack/AMBP/adjudication verifiers 全 PASS |
+| R05 | R01 | main / `README.md`、`AGENTS.md`、`RELEASE-v0.2.0.md`、docs | 首頁與 agent entry 完整重構；v0.2.0 狀態、全棧、權威、邊界、命令一致 |
+| R06 | R03,R04,R05 | main / `DELIVERY-MANIFEST.json`、`evidence/release-v0.2.0/` | delivery manifest、release verifier、secret scan PASS |
+| R07 | R06 | main / git、GitHub | commit、push main、tag `v0.2.0`、GitHub Release＋assets 上傳 |
+| R08 | R07 | main / `evidence/release-v0.2.0/remote-readback.json` | main/tag/Release/assets 遠端讀回並上推證據 |
+

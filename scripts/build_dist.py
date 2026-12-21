@@ -21,8 +21,8 @@ sys.path.insert(0, str(SRC))
 from cnpgp.canon import object_digest, safe_relpath, sha256_file  # noqa: E402
 from cnpgp.identity import core_manifest  # noqa: E402
 
-VERSION = "0.1.0"
-RELEASE_STATUS = "MAIN_PRIMARY_RELEASED_V0_1_0"
+VERSION = "0.2.0"
+RELEASE_STATUS = "MAIN_PRIMARY_RELEASED_V0_2_0"
 EVIDENCE_SCOPE = "TEST_ENV_ONLY_LOCAL_STRUCTURAL"
 DIST = ROOT / "dist"
 PLUGIN_DIST = ROOT / "plugin-dist" / "cnpgp"
@@ -56,6 +56,20 @@ def ensure_inside(path: Path, base: Path) -> None:
         raise RuntimeError(f"refusing path outside {rb}: {rp}")
 
 
+EXCLUDED_ZIP_PARTS = {
+    ".git",
+    ".godot",
+    ".pytest_cache",
+    ".tmp",
+    ".toolchain",
+    ".venv",
+    "__pycache__",
+    "build",
+    "chrome-profile",
+    "node_modules",
+}
+
+
 def make_zip(zip_path: Path, root: Path, arc_prefix: str, exclude: set[str] | None = None) -> None:
     exclude = exclude or set()
     files: list[Path] = []
@@ -63,9 +77,12 @@ def make_zip(zip_path: Path, root: Path, arc_prefix: str, exclude: set[str] | No
         if not p.is_file():
             continue
         rel = p.relative_to(root).as_posix()
+        parts = p.relative_to(root).parts
         if any(rel == ex or rel.startswith(ex.rstrip("/") + "/") for ex in exclude):
             continue
-        if "/__pycache__/" in f"/{rel}" or rel.endswith(".pyc"):
+        if any(part in EXCLUDED_ZIP_PARTS or part.endswith(".egg-info") for part in parts):
+            continue
+        if rel.endswith((".pyc", ".pyo")):
             continue
         files.append(p)
     zip_path.parent.mkdir(parents=True, exist_ok=True)
@@ -158,10 +175,14 @@ def main() -> int:
         exclude={
             ".git",
             ".tmp",
+            ".venv",
             "dist",
             "plugin-dist",
             "build",
             "chrome-profile",
+            "node_modules",
+            "DELIVERY-MANIFEST.json",
+            "evidence/release-v0.2.0",
             "src/cnpgp.egg-info",
         },
     )

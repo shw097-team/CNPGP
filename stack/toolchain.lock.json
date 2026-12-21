@@ -67,8 +67,8 @@
         "evidence",
         "preflight"
       ],
-      "version": "0.1.0",
-      "digest": "cd79e97411de8327d0a400734fac239cfd7f38d1ecbe044728b9e7f488c89a50",
+      "version": "0.2.0",
+      "digest": "be9b67c4b43f3af6ac92832fa2181893c42398be52d5b59c41b3e82b94973971",
       "digestBasis": "sha256(canonical_json(sorted src/cnpgp/*.py path/sha256/bytes))",
       "origin": "code-generated in this repository",
       "license": "LicenseRef-CNPGP-Proprietary-Pending",

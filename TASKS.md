@@ -50,3 +50,17 @@
 | L09 / T-U11 | VERIFIED_LOCAL_OWNER_RULING | 依 Owner ruling：只跑自動測試、不改 branch ruleset/required checks、不影響 v0.1.0；外部評測/授權/J5/host 簽章/store 為非阻斷 optional |
 | L10 | VERIFIED_LOCAL_FINAL_PUSH_READBACK | verifier 完整 cross-file/raw/QA/holdout/供應鏈檢查完成、fresh review fix 完成、CKRS JIT COMPLETE、pytest/GUT/Node/secret scan 全綠、commit/push/readback 完成 |
 
+## v0.2.0 Release Promotion（2026-12-21；Main 唯一 writer）
+
+| ID | 狀態 | 證據／邊界 |
+|---|---|---|
+| R00 Owner authorization / goal / plan | VERIFIED_LOCAL | `AMBP/OWNER-AUTHORIZATION-2026-12-21-RELEASE-v0.2.0.md`、`evidence/release-v0.2.0/plan.json`、`GOAL.md`、`PLAN.md` |
+| R01 Version/status bump + metadata rebind | VERIFIED_LOCAL | `src/cnpgp/__init__.py`、`pyproject.toml`、plugin manifests、lock/profile/receipt |
+| R02 Rebuild artifacts | VERIFIED_LOCAL | `dist/wheel/cnpgp-0.2.0-py3-none-any.whl`、plugin/full ZIP、hashes |
+| R03 Clean install／plugin readback／LKG rollback | VERIFIED_LOCAL | `evidence/release-v0.2.0/` receipts |
+| R04 Background tests／verifiers | VERIFIED_LOCAL | pytest 95 passed、R1/R2 Node、holdout 5/5、fullstack/AMBP/adjudication verifiers |
+| R05 README／AGENTS／release docs | VERIFIED_LOCAL | `README.md`、`AGENTS.md`、`RELEASE-v0.2.0.md`、`docs/PLUGIN-INSTALL.md` |
+| R06 Delivery manifest／release verifier／secret scan | PENDING | `DELIVERY-MANIFEST.json`、`evidence/release-v0.2.0/` |
+| R07 main commit／tag `v0.2.0`／GitHub Release | PENDING | remote push + Release assets |
+| R08 Remote readback／evidence push | PENDING | `evidence/release-v0.2.0/remote-readback.json` |
+

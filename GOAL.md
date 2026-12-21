@@ -1,8 +1,17 @@
 # CNPGP × AES 工程 Goal
 
-> 狀態：`MAIN_PRIMARY_RELEASED_V0_1_0`（Owner 2026-12-21 授權升格、發布並併入 main）  
-> 目標版本：`CNPGP 0.1.0`  
+> 狀態：`MAIN_PRIMARY_RELEASED_V0_2_0`（Owner 2026-12-21 授權將全棧版本升格、發布並併入 main）  
+> 目標版本：`CNPGP 0.2.0`  
 > 證據等級：`TEST_ENV_ONLY`；不是宿主認證、不是 J5、不是 formal qualification。
+
+## Latest Additive Release — v0.2.0 Promotion
+
+- Owner 授權：以既有憑證把升級新版升格為主用、發布 `v0.2.0`、併入 `main`，連帶把相關測試證據上推；重構首頁 `README.md` 與 `AGENTS.md`。
+- 目前狀態：`MAIN_PRIMARY_RELEASED_V0_2_0`；tag / GitHub Release `v0.2.0`；歷史 `v0.1.0` immutable。
+- 內容：AMBP r4 基線、隔離工具鏈／供應鏈、3D AAF、Windforge Expedition、PDQS／HG／AD-VQA、private Windows delivery／LKG、自然 RCA、舊遊戲回歸、Frost Lantern holdout、AES／CKRS receipts。
+- 權威版本：本次升格使用 AES `0.7.0`／AMBP `2026.12.21-r8`、CKRS `0.6.0`、Blueprint Compiler `0.4.0`、FDE Stack `0.2.0`；CNPGP AMBP r4 bundle 保持不變。
+- Release 證據：`evidence/release-v0.2.0/`、`RELEASE-v0.2.0.md`、`AMBP/OWNER-AUTHORIZATION-2026-12-21-RELEASE-v0.2.0.md`。
+- 邊界：`TEST_ENV_ONLY_LOCAL_STRUCTURAL`；Owner ruling 的授權／外部評測／J5／store 項目維持非阻斷。
 
 ## Latest Additive LOOP — AMBP r4（Main-Primary Construction Baseline）
 

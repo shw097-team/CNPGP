@@ -165,8 +165,20 @@ def check_toolchain(root: Path, errors: list[str]) -> None:
         if not is_sha(download_hashes.get(key)):
             errors.append(f"toolchain: missing/nonzero download hash {key}")
     refs = result.get("reference_hashes") or {}
-    if refs.get("src/cnpgp") != tree_digest(root, root / "src/cnpgp", "*.py"):
-        errors.append("toolchain: src/cnpgp reference hash mismatch")
+    current_src_tree = tree_digest(root, root / "src/cnpgp", "*.py")
+    recorded_install_src_tree = refs.get("src/cnpgp")
+    if recorded_install_src_tree != current_src_tree:
+        # Release-only version identity changes preserve the historical 0.1.0
+        # installation receipt and bind it explicitly to the current source tree.
+        rebind = update.get("version_rebind") if isinstance(update, dict) else None
+        if not (
+            isinstance(rebind, dict)
+            and rebind.get("from_version") == "0.1.0"
+            and rebind.get("to_version") == "0.2.0"
+            and rebind.get("historical_src_tree_digest") == recorded_install_src_tree
+            and rebind.get("current_src_tree_digest") == current_src_tree
+        ):
+            errors.append("toolchain: src/cnpgp reference hash mismatch")
     if refs.get("contracts/domain") != tree_digest(root, root / "contracts/domain", "*.json"):
         errors.append("toolchain: contracts/domain reference hash mismatch")
     if refs.get("scripts/toolchain_smoke.py") != sha256(root / "scripts/toolchain_smoke.py"):

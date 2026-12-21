@@ -194,7 +194,7 @@ def run(args: argparse.Namespace) -> Any:
             "ok": True,
             "name": "cnpgp",
             "version": __version__,
-            "status": "MAIN_PRIMARY_RELEASED_V0_1_0_TEST_ENV_ONLY",
+            "status": f"{RELEASE_STATUS}_TEST_ENV_ONLY",
             "releaseStatus": RELEASE_STATUS,
             "ambpRevision": AMBP_REVISION,
             "ambpStatus": AMBP_STATUS,

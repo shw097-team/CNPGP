@@ -23,7 +23,7 @@
     "requires_protected_assure": true,
     "allow_publication": false
   },
-  "lock_digest": "d5779b2f0e1afef57b959b895d0415f08a4f47a6aa44b994679fd83d2a26efab",
+  "lock_digest": "70ba4f9df703de198191024815a0b1402d64f727f46f2a58880bc3a2159d088b",
   "qualification_receipt": "evidence/toolchain-install/result.json",
   "install_gate_ref": "AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md#tg-install-01",
   "install_gate": "TG-INSTALL-01",

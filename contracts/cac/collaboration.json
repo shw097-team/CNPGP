@@ -50,8 +50,11 @@
     "scopeState": "OPEN",
     "releaseSeparate": true,
     "historicalProductRelease": "v0.1.0",
-    "newProductReleaseAuthorized": false,
-    "constructionApprovalAuthority": "current user directive 2026-12-21"
+    "currentProductRelease": "v0.2.0",
+    "currentProductReleaseStatus": "MAIN_PRIMARY_RELEASED_V0_2_0",
+    "newProductReleaseAuthorized": true,
+    "constructionApprovalAuthority": "current user directive 2026-12-21",
+    "releasePromotionAuthority": "AMBP/OWNER-AUTHORIZATION-2026-12-21-RELEASE-v0.2.0.md"
   },
   "activation": {
     "autoDiscover": true,
@@ -118,5 +121,5 @@
   "localConservativeCaps": {"parallel": 3, "deliveryRounds": 3, "strategiesPerRoot": 2},
   "state": "AMBP_APPROVED_FOR_CONSTRUCTION__RUNTIME_LOCAL_CANDIDATE_ONLY_FORMAL_HOLD",
   "release": "separate-owner-approval",
-  "publicReleaseAuthorized": false
+  "publicReleaseAuthorized": true
 }
