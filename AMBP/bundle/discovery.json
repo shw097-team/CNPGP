@@ -69,6 +69,146 @@
         "evidence/dogfood/iter04/summary.json",
         "verification/DOGFOOD-ITER04.md"
       ]
+    },
+    {
+      "turn": "OWNER-AMBP-R4-DIRECTIVE",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "完成「AES全棧」LOOP：以《CNPGP x AES_全域升級藍圖》為主藍圖並整合《CNPGP_升級_討論》，對 CNPGP 現版 AMBP 進行研究、比對、升級、施工、自檢、破壞性缺漏測試、回歸與驗收，產出可直接進入實作施工的新版定案 AMBP，並依授權將過程證據、產物與交付物推送至目標 REPO；修補升級新版 AMBP 升格為主用＋可執行施工。",
+      "refs": [
+        "current user message 2026-12-21"
+      ]
+    },
+    {
+      "turn": "OWNER-PROMPT-01",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "Owner 提出研究問題（非該回合的直接產品裁決）：以 CKRS 重新鑑定 AI CODE NATIVE 與 2.5D 像素/DuneCrawl 式 2D 手繪投影+3D 場景混合的技術適配，不得預設立場；r4 以本次明示委託與主藍圖作成施工投影。",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L9-L25"
+      ]
+    },
+    {
+      "turn": "OWNER-PROMPT-02",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "Owner 明確要求研究可學習的 DuneCrawl 類畫面遊戲與近兩個月高熱度開源工具/技術/方法論，避免重造輪子並支援 Agent E2E 原創可玩 DEMO（工具清單非安裝授權）。",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L856-L878"
+      ]
+    },
+    {
+      "turn": "OWNER-PROMPT-03",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "Owner 提出美術命名、是否重構及雙核心混合美術的評估問題（非已選定答案），並明確要求建立真正的 AI Code-Native 美術/美感檢查能力與專業級審查方向；r4 以本次委託採納主藍圖的 additive profile 路線。",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L2270-L2292"
+      ]
+    },
+    {
+      "turn": "OWNER-PROMPT-04",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "Owner 明確要求 CNPGP 與 AES/CKRS/PA-ASES 以薄契約最大化複用、不重造控制面，並用 FDE-SBB 在美術資產製作前做研究/資源複用裁定；原句『每次資產多輪』與主藍圖 family/R0–R3 的粒度差保留為 CR-22。",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L3923-L3946"
+      ]
+    },
+    {
+      "turn": "OWNER-PROMPT-05",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "Owner 提出研究問題（非該回合的採納裁決）：reuse-first 是否應擴展到全遊戲生命週期玩法、設計、開發與製作資產，並要求評估落地性與價值；r4 以本次明示委託採納主藍圖的 R0–R3 分層投影。",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L5086-L5110"
+      ]
+    },
+    {
+      "turn": "OWNER-PROMPT-06",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "Owner 明確要求整理新版完整工具鏈總表並重評舊版工具價值/必要性；此為研究清單，不構成安裝、Qualified 或 Active 授權。",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L6629-L6649"
+      ]
+    },
+    {
+      "turn": "OWNER-PROMPT-07",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "Owner 明確目標是從一句話構想到完整可發布試玩級 DEMO 的全 AI 全自動生命週期，並提出覆蓋/可行性問題；8 階段/20 域/100 項/7 gate 與 Windforge 是主藍圖方法投影，non-goal 不得當成 Owner 指定固定 steps。",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L7941-L7967"
+      ]
+    },
+    {
+      "turn": "OWNER-PROMPT-08",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "Owner 明確要求採用 Grill Me/非專業用戶前提與 AI 自行補足設計缺口，並建立排除訪談的專業 DEMO 品質 SPEC；是否導入其他方法論仍為開放問題，PDQS 60/15HG/分數是主藍圖提案而非 Valve 官方或 Owner 字面數字。",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L9289-L9310"
+      ]
+    },
+    {
+      "turn": "CONFLICT-AES-PIN-R4",
+      "speaker": "Main",
+      "role": "conflict",
+      "text": "r3 與舊 CAC 綁 AES 0.5.0/r6、Compiler 0.3.4；本輪實際掛載為 AES 0.6.0/AMBP r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1。r4 以實際 pin 編譯並保留 0.5.0/r6 僅作 local legacy cohort，strict same-DB 正向/跨 mission 負向/restart 仍為 CR-03 HOLD。",
+      "refs": [
+        "actual aes_cli.py version/doctor 0.6.0/r7",
+        "actual PA plugin manifest 0.3.5 / FDE 0.1.1",
+        "actual CKRS version tree dd09fa9781ac95799029e62146067bb0e8102e2dee8d8f1c565732ac5446c204",
+        "source/CNPGP x AES_全域升級藍圖.md:L8,L48-L50,L73-L84"
+      ],
+      "supersedes": [
+        "contracts/cac/collaboration.json@0.1.0-candidate AES 0.5.0/r6",
+        "AMBP r3 host pin AES 0.5.0/r6 / Compiler 0.3.4"
+      ]
+    },
+    {
+      "turn": "OWNER-UPGRADE-REJECTIONS",
+      "speaker": "Owner",
+      "role": "rejected",
+      "text": "拒絕：把工具清冊或 Selected 當成已安裝/Qualified/Active；把 PDQS 冒稱 Valve 官方規格或人類偏好證明；新增第二 scheduler/task store 或 CNPGP 替代 SBB/OIRP/RCA；修改 AES upstream 或自簽 formal/host attestation；擷取商業遊戲資產或逆向重作關卡；將 AMBP r4 升格偷渡為新產品 release/tag；未經授權安裝 Godot/Blender、付費或發布。",
+      "refs": [
+        "source/CNPGP x AES_全域升級藍圖.md:L16-L18,L73-L90,L131-L146,L274-L300,L640-L666",
+        "current user safety and acceptance boundaries"
+      ]
+    },
+    {
+      "turn": "CONFLICT-SBB-GRANULARITY",
+      "speaker": "Main",
+      "role": "conflict",
+      "text": "歷史 Owner 要求每次美術資產先做數輪研究；主藍圖 §5.3 改為 asset family/variant 共享 decision 並按 R0–R3 分層。r4 依本次明示委託採主藍圖作為施工投影，但該粒度差保留 CR-22，SBB 正式 enforcement 前需 Owner 確認。",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L3932",
+        "source/CNPGP x AES_全域升級藍圖.md:L203-L207"
+      ],
+      "supersedes": []
+    },
+    {
+      "turn": "CONFLICT-PROMPT-QUESTION-ADOPTION",
+      "speaker": "Main",
+      "role": "conflict",
+      "text": "8 個歷史 Owner 段落含研究問句，不能被主藍圖 AI Response 偷升為該回合 Owner 決策。r4 採納 R22–R32 的權威是本次用戶明示委託與主藍圖主參考；歷史問句保留 OPEN 並列 CR-23。",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L9-L25,L2270-L2292,L5086-L5110,L7941-L7967,L9289-L9310",
+        "current user message 2026-12-21"
+      ],
+      "supersedes": []
+    },
+    {
+      "turn": "DELEGATION-WORKER-LANES-READONLY",
+      "speaker": "Main",
+      "role": "delegation",
+      "text": "Main 為唯一 canonical writer；3 條子代理僅唯讀研究/審查 lane；CKRS 0.5.1 使用 brief/JIT/search/report-audit 動態研究；AES 0.6.0 M1/E1 或明確 local-limited control receipts；PA Compiler 0.3.5 真編譯；所有結果限 TEST_ENV_ONLY。",
+      "refs": [
+        "native multi_agent_v1 read-only subagents this session",
+        "research/ambp-upgrade-r4/jit-state.json",
+        "aes-dogfood/ambp-r4/summary.json"
+      ]
     }
   ],
   "missing": [],
@@ -84,6 +224,44 @@
       "supersedes": [
         "source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:107-123 的 fcff6fd metadata-only pin"
       ]
+    },
+    {
+      "turn": "CONFLICT-AES-PIN-R4",
+      "speaker": "Main",
+      "role": "conflict",
+      "text": "r3 與舊 CAC 綁 AES 0.5.0/r6、Compiler 0.3.4；本輪實際掛載為 AES 0.6.0/AMBP r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1。r4 以實際 pin 編譯並保留 0.5.0/r6 僅作 local legacy cohort，strict same-DB 正向/跨 mission 負向/restart 仍為 CR-03 HOLD。",
+      "refs": [
+        "actual aes_cli.py version/doctor 0.6.0/r7",
+        "actual PA plugin manifest 0.3.5 / FDE 0.1.1",
+        "actual CKRS version tree dd09fa9781ac95799029e62146067bb0e8102e2dee8d8f1c565732ac5446c204",
+        "source/CNPGP x AES_全域升級藍圖.md:L8,L48-L50,L73-L84"
+      ],
+      "supersedes": [
+        "contracts/cac/collaboration.json@0.1.0-candidate AES 0.5.0/r6",
+        "AMBP r3 host pin AES 0.5.0/r6 / Compiler 0.3.4"
+      ]
+    },
+    {
+      "turn": "CONFLICT-SBB-GRANULARITY",
+      "speaker": "Main",
+      "role": "conflict",
+      "text": "歷史 Owner 要求每次美術資產先做數輪研究；主藍圖 §5.3 改為 asset family/variant 共享 decision 並按 R0–R3 分層。r4 依本次明示委託採主藍圖作為施工投影，但該粒度差保留 CR-22，SBB 正式 enforcement 前需 Owner 確認。",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L3932",
+        "source/CNPGP x AES_全域升級藍圖.md:L203-L207"
+      ],
+      "supersedes": []
+    },
+    {
+      "turn": "CONFLICT-PROMPT-QUESTION-ADOPTION",
+      "speaker": "Main",
+      "role": "conflict",
+      "text": "8 個歷史 Owner 段落含研究問句，不能被主藍圖 AI Response 偷升為該回合 Owner 決策。r4 採納 R22–R32 的權威是本次用戶明示委託與主藍圖主參考；歷史問句保留 OPEN 並列 CR-23。",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L9-L25,L2270-L2292,L5086-L5110,L7941-L7967,L9289-L9310",
+        "current user message 2026-12-21"
+      ],
+      "supersedes": []
     }
   ],
   "rejected": [
@@ -95,6 +273,16 @@
       "refs": [
         "source/CNPGP_藍圖.md:333-391",
         "source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:661-691"
+      ]
+    },
+    {
+      "turn": "OWNER-UPGRADE-REJECTIONS",
+      "speaker": "Owner",
+      "role": "rejected",
+      "text": "拒絕：把工具清冊或 Selected 當成已安裝/Qualified/Active；把 PDQS 冒稱 Valve 官方規格或人類偏好證明；新增第二 scheduler/task store 或 CNPGP 替代 SBB/OIRP/RCA；修改 AES upstream 或自簽 formal/host attestation；擷取商業遊戲資產或逆向重作關卡；將 AMBP r4 升格偷渡為新產品 release/tag；未經授權安裝 Godot/Blender、付費或發布。",
+      "refs": [
+        "source/CNPGP x AES_全域升級藍圖.md:L16-L18,L73-L90,L131-L146,L274-L300,L640-L666",
+        "current user safety and acceptance boundaries"
       ]
     }
   ],

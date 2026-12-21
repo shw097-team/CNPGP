@@ -2,12 +2,14 @@
 
 > 狀態用語：`PASS_LOCAL` 只在列出的本地 scope 成立；`PARTIAL_LOCAL` 只完成部分證據；`BLOCKED_FORMAL` 是正式權面不足；`NOT_RUN`/`NOT_OBSERVED` 不計 PASS。所有本地輸出均為 `TEST_ENV_ONLY`、`host_authenticity_verified=false`。
 
+> **AMBP r4 addendum（2026-12-21）：** 本檔下方保留 v0.1.0 歷史 scope 證據；不可把舊 `CNPGP-AC-01..19` 或舊 G01 的 r2 digest 當 r4 新藍圖通過。r4 新目標 obligation 的實際 disposition、R22–R32/OIRP/PDQS/U-T 與 HOLD 清單，以 [`AMBP-R4-ACCEPTANCE.md`](AMBP-R4-ACCEPTANCE.md) 及 `AMBP/acceptance/cases.tsv` 的 `r4_disposition=LEGACY_ONLY_NOT_R4_BASELINE` 為準。AMBP r4 主用施工 bundle digest：`e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`；產品 `v0.1.0` tag/Release 保持不變。
+
 ## 1. 十道 Engine Gate（作用域：cnpgp-engine）
 
 | Gate | 狀態 | 實際證據 / 邊界 |
 |---|---|---|
 | G00 admission | `BLOCKED_FORMAL` / local discriminator pass | formal preflight fail-closed；local candidate explicit flag；AES M1 真 CLI receipts；缺 protected host attestation/J5/formal provider lock |
-| G01 intent/AMBP | `PASS_LOCAL_LIMITED` | PA compiler r2 bundle `354addad…5da06` scope OPEN；4 sources、A00–A15 trace、rejected/conflict preserved；無獨立語義逐句 audit |
+| G01 intent/AMBP | `LEGACY_PASS_R3 / r4 STRUCTURAL_LOCAL_LIMITED` | 歷史 r2 `354addad…` 不再作 canonical；r3 `0432c2db…` 封存，r4 真 Compiler 0.3.5 bundle `e7494047…814e` scope OPEN；R22–R32/OIRP/100/60/15/33 trace 見 `verification/AMBP-R4-ACCEPTANCE.md`；仍無獨立語義逐句 audit |
 | G02 AAF | `PASS_LOCAL_LIMITED` | 2 recipes、11 SVG、同 seed deterministic、manifest/cache verify、tamper/unsafe/seed/palette/CN-0 deny；不覆蓋 3D rig/LOD |
 | G03 observation | `PASS_LOCAL_BROWSER` | 真 Edge build、15 screenshots + SHA、DOM/HUD/state 對齊；無 camera/tick GPU sync 全面覆蓋 |
 | G04 gameplay/runtime | `PASS_LOCAL_SCOPE` | R1 5 關可解/undo/retry；R2 deterministic sim、三小隊、loss branch、save/corrupt recovery；無所有可能遊戲類型 |

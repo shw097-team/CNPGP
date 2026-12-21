@@ -11,3 +11,15 @@ T09	T06,T07,T08	aes-dogfood,evidence	real AES controls + reconcile
 T10	T07,T08	evidence/browser	real input/screenshot/console raw
 T11	T06,T09,T10	verification,evidence/loops	F/NL/G dispositions + regression
 T12	T11	dist,docs,.github	generic manifest + GitHub remote readback
+T-U00		README.md,AMBP/archive,evidence/ambp-upgrade-r4	baseline commit/tree/scans + r3 archive + source hashes; no missing HOLD
+T-U01	T-U00	contracts/cac,stack	AES 0.6.0 versioned compatibility + provider registry hard gates
+T-U02	T-U01	AMBP,research/ambp-upgrade-r4	R22-R32 + OIRP + real compiler bundle + CKRS audit
+T-U03	T-U01,T-U02	contracts/domain,stack	SBB/acquisition/provider/PDQS schemas + deny-unqualified cases
+T-U04	T-U03	profiles/production,scripts	Godot hybrid selected-not-qualified profile; no install/production claim
+T-U05	T-U04	src/cnpgp,games/original-demo	Godot adapter + input/state/replay + graybox (future implementation)
+T-U06	T-U04,T-U05	generators,profiles	3D AAF recipe/normals/rig/LOD/golden AD-VQA (future implementation)
+T-U07	T-U05,T-U06	games/original-demo	Windforge vertical slice + content + save/tutorial/UX (future implementation)
+T-U08	T-U07	verification,evidence	PDQS 60+15HG/GPU/audio/fresh review exact set (future implementation)
+T-U09	T-U08	dist,evidence,scripts	reproducible export/install/rollback/SBOM/store kit (future implementation)
+T-U10	T-U07,T-U08	evidence/loops,contracts	natural B2/B3 separation + unseen holdout + old games regression
+T-U11	T-U09,T-U10	.github,docs,verification	protected required checks CR + final owner decision; never self-sign formal

@@ -11,6 +11,8 @@ Session closeout：[`CLOSEOUT.md`](CLOSEOUT.md)｜[`HANDOFF.md`](HANDOFF.md)｜[
 
 > **重要邊界：** 本 repo 已由 Owner 授權升格 `MAIN_PRIMARY_RELEASED_V0_1_0` 並發布。技術證據仍為 `TEST_ENV_ONLY_LOCAL_STRUCTURAL`，不是 host attestation、不是 PA-ASES J5、不是 formal qualification；授權來源為 `LicenseRef-CNPGP-Proprietary-Pending`，未選定 OSS license。
 
+> **2026-12-21 AMBP r4 additive update：** 新版 AMBP `2026.12.21-r4` 已由本次用戶授權升格為 `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`，真 Compiler 0.3.5 bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`；此為可施工藍圖基線，**不是**新產品版本/Release，`v0.1.0` tag/assets 不改寫。入口：[`AMBP/MASTER-BLUEPRINT.md`](AMBP/MASTER-BLUEPRINT.md)、[`AMBP/HANDOFF-AMBP-R4.md`](AMBP/HANDOFF-AMBP-R4.md)、[`verification/AMBP-R4-ACCEPTANCE.md`](verification/AMBP-R4-ACCEPTANCE.md)、[`docs/AMBP-R4-UPGRADE-NOTES.md`](docs/AMBP-R4-UPGRADE-NOTES.md)。
+
 ## 為何是泛用引擎，而不是單一遊戲工具
 
 - **Game-neutral core**：`src/cnpgp` 不含任何遊戲的規則、角色、關卡、世界觀或品牌；只有身分/前綴、AMBP、契約、程序化資產、blocker/RCA、checkpoint/evolution、experience、evidence。
@@ -27,7 +29,8 @@ Session closeout：[`CLOSEOUT.md`](CLOSEOUT.md)｜[`HANDOFF.md`](HANDOFF.md)｜[
 | package release | `MAIN_PRIMARY_RELEASED_V0_1_0`（owner-authorized main integration / tag `v0.1.0` / GitHub Release；wheel / plugin ZIP / full ZIP） |
 | host authenticity | `NOT_VERIFIED`（`host_authenticity_verified=false`） |
 | AES native E2E | `LOCAL_M1_TEST_ENV_ONLY`（真 AES CLI 收據；M3 strict/J5 HOLD） |
-| cnpgp engine | `LOCAL_CANDIDATE_IMPLEMENTED_TESTED`（54 Python tests + 12 Node tests + Edge CDP E2E） |
+| cnpgp engine | `LOCAL_CANDIDATE_IMPLEMENTED_TESTED`（77 Python tests + 12 Node tests + Edge CDP E2E） |
+| AMBP construction baseline | `2026.12.21-r4 / MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`（scope OPEN；r3 legacy archive；不是新 product release） |
 | game R1 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
 | game R2 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
 | nested DOGFOOD | `CNPGP_SELF_HARDENING_RCA_LOCAL / NATURAL_GAME_DOGFOOD_NOT_OBSERVED / GLOBAL_HOLD` |
@@ -118,7 +121,7 @@ $env:PYTHONPATH = "C:\Projects\Agent_Workspace\AES_Workspace\AES-PA-ASES\src"
 python -B -m pa_ases compile --sources AMBP\sources.json --out AMBP\bundle
 ```
 
-目前 bundle：`2026.12.21-r3`、`scope_state=OPEN`、digest `0432c2dbf1f8e30d9cfcf75d1792d04257a5c2e3fcd40f61dfc861e8fa66cddd`。不得手改 `AMBP/bundle/`。
+目前 bundle：`2026.12.21-r4`、`scope_state=OPEN`、digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`；r3 digest `0432c2db…cddd` 已封存於 `AMBP/archive/` 可回滾。不得手改 `AMBP/bundle/`。
 
 ## AES DOGFOOD 與雙 LOOP
 

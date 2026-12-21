@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "status": "PASS",
+  "report": "evidence/browser-r4/browser-report.json",
+  "games": [
+    {
+      "id": "spectrum-harbor",
+      "ok": true,
+      "screenshots": 7
+    },
+    {
+      "id": "neon-tactics",
+      "ok": true,
+      "screenshots": 8
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CNPGP AD-VQA Review Receipt",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "kind",
+    "claim_scope",
+    "subject_digest",
+    "build_digest",
+    "asset_id",
+    "reference_id",
+    "license_ref",
+    "reviewer_ref",
+    "reviewer_model_version",
+    "rubric_digest",
+    "blind_seed",
+    "layers",
+    "hard_failures",
+    "verdict"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "kind": {"const": "CNPGP_AD_VQA_REVIEW"},
+    "claim_scope": {"const": "TEST_ENV_ONLY"},
+    "subject_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "build_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "asset_id": {"type": "string", "minLength": 1},
+    "reference_id": {"type": "string", "minLength": 1},
+    "license_ref": {"type": "string", "minLength": 1},
+    "reviewer_ref": {"type": "string", "minLength": 1},
+    "reviewer_model_version": {"type": "string", "minLength": 1},
+    "rubric_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "blind_seed": {"type": "string", "minLength": 1},
+    "layers": {
+      "type": "object",
+      "required": ["L0", "L1", "L2", "L3", "L4", "L5", "L6"],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^L[0-6]$": {
+          "type": "object",
+          "required": ["disposition", "evidence_refs"],
+          "properties": {
+            "disposition": {"enum": ["PASS", "HOLD", "FAIL", "NOT_RUN"]},
+            "evidence_refs": {
+              "type": "array",
+              "items": {"type": "string", "minLength": 1}
+            },
+            "notes": {"type": "string"}
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "hard_failures": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "verdict": {"enum": ["PASS", "HOLD", "FAIL"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"verdict": {"const": "PASS"}}},
+      "then": {
+        "properties": {
+          "hard_failures": {"maxItems": 0},
+          "layers": {
+            "patternProperties": {
+              "^L[0-6]$": {
+                "properties": {
+                  "disposition": {"const": "PASS"},
+                  "evidence_refs": {"minItems": 1}
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "additionalProperties": false
+}

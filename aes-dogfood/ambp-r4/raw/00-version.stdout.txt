@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "product": "AES",
+  "version": "0.6.0",
+  "ambp_revision": "2026.12.21-r7",
+  "profile": "aes-joint",
+  "python": "3.11.9"
+}

@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-21T07:22:09.642557+00:00",
+  "scope_id": "cnpgp-authorized-source-corpus",
+  "query": "SBB",
+  "roots": [
+    {
+      "root_id": "cnpgp-source",
+      "family": "knowledge",
+      "owner": "user-authorized-workspace",
+      "scope": "C:/Projects/Agent_Workspace/CNPGP_Workspace/source read-only corpus",
+      "evidence_ref": "user-turn-2026-12-21",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "SBB",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 347,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_藍圖.md",
+          "line": 29,
+          "column": 75
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_藍圖.md",
+          "line": 63,
+          "column": 111
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_藍圖.md",
+          "line": 187,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_藍圖.md",
+          "line": 350,
+          "column": 12
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_藍圖.md",
+          "line": 388,
+          "column": 406
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_藍圖.md",
+          "line": 426,
+          "column": 19
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_藍圖.md",
+          "line": 793,
+          "column": 102
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_藍圖.md",
+          "line": 823,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_藍圖.md",
+          "line": 874,
+          "column": 11
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_藍圖.md",
+          "line": 921,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP 藍圖外部工具整合_討論.md",
+          "line": 1546,
+          "column": 9
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_討論.md",
+          "line": 6098,
+          "column": 69
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_討論.md",
+          "line": 6218,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_討論.md",
+          "line": 6222,
+          "column": 21
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_討論.md",
+          "line": 6621,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_討論.md",
+          "line": 6629,
+          "column": 1
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_討論.md",
+          "line": 6794,
+          "column": 9
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_討論.md",
+          "line": 6800,
+          "column": 9
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_討論.md",
+          "line": 6817,
+          "column": 1
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_討論.md",
+          "line": 7493,
+          "column": 29
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 347,
+      "locators_truncated": true
+    }
+  ]
+}

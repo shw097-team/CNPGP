@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "kind": "AES_TASK_RESULT_V1",
+  "task_id": "T-U00",
+  "producer": "main",
+  "claim_scope": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "formal_qualification": false,
+  "status": "APPLIED_LOCAL",
+  "summary": "r3 archive validated; baseline source/tests/Node/Edge captured.",
+  "evidence_refs": {
+    "archive_bundle": "AMBP/archive/bundle-2026.12.21-r3/bundle.json",
+    "baseline_summary": "evidence/ambp-upgrade-r4/baseline-summary.json",
+    "browser": "evidence/browser-r4/browser-report.json",
+    "verifier": "evidence/ambp-upgrade-r4/verification.json"
+  },
+  "evidence_hashes": {
+    "browser_report": "1d222077d9180bc19c3709122da47e73c349ad69c69c022215d212248ed3276a",
+    "verifier": "4d85d9e42eb0eb5aed954e4367f4d48d18587935b49b86929701b4f5e2335fb9"
+  }
+}

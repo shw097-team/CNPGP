@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "AMBP_R4_BASELINE_EVIDENCE_SUMMARY",
+  "claim_scope": "TEST_ENV_ONLY",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "observed_on": "2026-12-21",
+  "python": {
+    "command": "python -B -m pytest -q -rs -p no:cacheprovider",
+    "collected": 76,
+    "result_log": "evidence/ambp-upgrade-r4/pytest.txt",
+    "scope": "existing engine tests + preflight hardening + domain guard + AMBP r4 verifier destructive tests"
+  },
+  "node_r1": {
+    "command": "node --test tests/*.test.mjs (games/spectrum-harbor)",
+    "passed": 5,
+    "failed": 0,
+    "log": "evidence/ambp-upgrade-r4/node-r1.txt",
+    "log_sha256": "79c5b79fb1072a9f1bbb4c063248efd1f715e9793ddde3be0c6cc4364ab19aec"
+  },
+  "node_r2": {
+    "command": "node --test tests/*.test.mjs (games/neon-tactics)",
+    "passed": 7,
+    "failed": 0,
+    "log": "evidence/ambp-upgrade-r4/node-r2.txt",
+    "log_sha256": "67e95caf1c14c434f92e5ce5310511fcbcdfc2a173d1c8e8238b68bae5326c05"
+  },
+  "edge_cdp": {
+    "command": "node scripts/browser-e2e.mjs --out evidence/browser-r4",
+    "status": "PASS",
+    "games": [
+      {"id": "spectrum-harbor", "ok": true, "screenshots": 7},
+      {"id": "neon-tactics", "ok": true, "screenshots": 8}
+    ],
+    "screenshots_total": 15,
+    "report": "evidence/browser-r4/browser-report.json",
+    "report_sha256": "1d222077d9180bc19c3709122da47e73c349ad69c69c022215d212248ed3276a",
+    "log": "evidence/ambp-upgrade-r4/browser-e2e.txt",
+    "limitations": "Local Edge CDP page/state/screenshot evidence for existing Web games only; not native 3D, GPU, audio sync, human review, PDQS or formal qualification."
+  },
+  "preflight": {
+    "strict_command": "python -B -m cnpgp preflight --profile profiles/games/spectrum-harbor.json --lock stack/toolchain.lock.json",
+    "strict_exit": 2,
+    "strict_expected": "FORMAL_LOCK_NOT_ADMITTED fail-closed",
+    "local_command": "python -B -m cnpgp preflight --profile profiles/games/spectrum-harbor.json --lock stack/toolchain.lock.json --local-candidate",
+    "local_exit": 0,
+    "local_status": "LOCAL_CANDIDATE_ONLY / TEST_ENV_ONLY",
+    "log": "evidence/ambp-upgrade-r4/version-preflight.txt",
+    "log_sha256": "f1fb189ea017f9abe8c2571027d56868932fb9d1d18c806dbb67b79a38f4c0ea"
+  },
+  "limitations": [
+    "All results are local structural TEST_ENV_ONLY evidence.",
+    "No host attestation, PA-ASES J5, formal qualification, new product release, tool installation or human preference claim is made.",
+    "Target Godot/Blender/Windforge/PDQS/native GPU/audio/unseen-holdout/store cases remain NOT_RUN or HOLD."
+  ]
+}

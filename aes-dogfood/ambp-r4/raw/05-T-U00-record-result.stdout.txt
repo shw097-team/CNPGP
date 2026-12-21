@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "AES_RESULT_RECEIPT",
+  "ok": true,
+  "mission_id": "CNPGP-AMBP-R4-UPGRADE",
+  "task_id": "T-U00",
+  "ticket_id": "tkt-3eb0bfe7fa57ec20",
+  "grant_id": "grant-dde3bd6f30ef1bca",
+  "result_digest": "6424651375e8f7fcfb23f64913079f6129a1f8a4eef79286d4f447264150bc98",
+  "raw_result_ref": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\aes-dogfood\\ambp-r4\\results\\T-U00.json",
+  "reused": false,
+  "recorded_by": "main",
+  "recorded_at": "2026-12-21T07:55:35Z",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "digest": "b6c93d1fd92f2983664cbff3157ca3eca7a1c0ff59977a6cca124bcd6b494c22"
+}

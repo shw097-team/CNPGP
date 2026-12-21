@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "done": false,
+  "waiting": true,
+  "ticket": null,
+  "mission_id": "CNPGP-AMBP-R4-UPGRADE"
+}

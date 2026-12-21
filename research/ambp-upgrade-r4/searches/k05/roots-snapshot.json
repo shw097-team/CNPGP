@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-21T07:22:11.075331+00:00",
+  "scope_id": "cnpgp-authorized-source-corpus",
+  "query": "R22",
+  "roots": [
+    {
+      "root_id": "cnpgp-source",
+      "family": "knowledge",
+      "owner": "user-authorized-workspace",
+      "scope": "C:/Projects/Agent_Workspace/CNPGP_Workspace/source read-only corpus",
+      "evidence_ref": "user-turn-2026-12-21",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "R22",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 6,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_藍圖.md",
+          "line": 195,
+          "column": 176
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP_討論.md",
+          "line": 5124,
+          "column": 91
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 169,
+          "column": 651
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 173,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 352,
+          "column": 75
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 869,
+          "column": 26
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 6,
+      "locators_truncated": false
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "kind": "AES_CNPGP_AMBP_R4_DOGFOOD_SUMMARY",
+  "status": "LOCAL_TEST_ENV_ONLY_COMPLETE_FOR_EXECUTED_SLICES",
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "host_authenticity_verified": false,
+  "formal_qualification": false,
+  "aes": {
+    "version": "0.6.0",
+    "ambp_revision": "2026.12.21-r7",
+    "doctor_ok": true
+  },
+  "host_probe": {
+    "status": "AVAILABLE",
+    "missing": [],
+    "plan_available": false,
+    "plan_mode": "portable_execplan_fallback",
+    "portable_plan_fallback": "PORTABLE_EXECPLAN_FALLBACK_REQUIRED",
+    "why_m1": "Caller-supplied host tool surface exposes goal/subagent groups, but no native Plan tool (plan_available=false, portable fallback) and no protected host attestation; multi-lane worktree isolation was not used. Honest M1 single-lane local control receipts are recorded instead of an M2/M3 strict claim."
+  },
+  "mission_id": "CNPGP-AMBP-R4-UPGRADE",
+  "mode": "M1",
+  "goal_binding_digest": "fce8c2bbd095907cd8e67c018f1e1ccf4c48516b9f02c5b0bd4200e57b955c95",
+  "goal_key": "028142e20ebad895a8a99de442692bb8c9b846fd5bb1b9a8764c31c6adf6e336",
+  "plan_id": "plan-cnpgp-ambp-r4-r1",
+  "plan_revision": 1,
+  "plan_digest": "6fdb99762210534318f7dc3ac86deb638d6347cc224ea52bc3209c10a4d36633",
+  "activation_id": "act2-8258f802b1427b3f",
+  "activation_digest": "d2f4defd15c49a4b33ec4d40e74bbe590e1717e4b8e3ce3e92f57e8990414046",
+  "executed_tasks": {
+    "T-U00": {
+      "ticket": "ticket-T-U00.json",
+      "grant": "grant-T-U00.json",
+      "verify_allow": "raw/verify-grant-T-U00-allow.json",
+      "verify_deny": "raw/verify-grant-T-U00-deny.json",
+      "result": "results/T-U00.json",
+      "result_receipt": "result-receipt-T-U00.json",
+      "result_digest": "6424651375e8f7fcfb23f64913079f6129a1f8a4eef79286d4f447264150bc98"
+    }
+  },
+  "workspace_slices_without_second_aes_ticket": [
+    "T-U01",
+    "T-U02",
+    "T-U03",
+    "T-U04"
+  ],
+  "not_run_tasks": [
+    "T-U05",
+    "T-U06",
+    "T-U07",
+    "T-U08",
+    "T-U09",
+    "T-U10",
+    "T-U11"
+  ],
+  "control_plane_finding": {
+    "classification": "B5_AES_LOCAL_SEAM",
+    "code": "M1_RESULT_RECORDED_NON_TERMINAL_WAITING",
+    "observed": "After T-U00 record-result, orchestrate next returned ok=true, waiting=true, ticket=null. task_results.status=RESULT_RECORDED is not in terminal {APPLIED,MERGED,ACCEPTED}; the M1 path has no host-event delegation/merge transition available.",
+    "action": "AES upstream was not modified. T-U00 receipt is preserved; workspace slices T-U01..T-U04 are verified by local tests/verifier but are not claimed as AES task tickets. Handoff to AES authority for seam examination.",
+    "raw": "raw/06-post-result-next.json"
+  },
+  "ambp": {
+    "revision": "2026.12.21-r4",
+    "scope_state": "OPEN",
+    "bundle_digest": "e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e"
+  },
+  "limitations": [
+    "AES CLI receipts are local structural control evidence, not independent host attestation, PA-ASES J5, or formal qualification.",
+    "M1 single-lane was used because no native Plan tool/protected host attestation was available; three read-only native subagents are documented separately and are not claimed as AES-attested worktrees.",
+    "Only T-U00 has an AES task receipt; T-U01..T-U04 are implemented and locally verified in the workspace but are not represented by separate AES tickets because of the observed M1 RESULT_RECORDED waiting seam; T-U05..T-U11 remain future NOT_RUN construction obligations.",
+    "The wrong-scope DENY drill is a local negative verification, not an external incident."
+  ],
+  "evidence_hashes": {
+    "version": "075662da76db0b831ba2b3bf5400077c13236ef09daf940e89ee0333465b1afa",
+    "doctor": "96c3da94d51e1fac567266f70c33ad6836aac854a9ea8f798fe35bb06d8d2292",
+    "host_probe": "893d1d4601bcb05e0c74c692ec28bf6d553797d6fbed6e62e487d5aa538c4b03",
+    "activation": "e3900304480d7e1e315a22a6412bcc7ea4368d8f9f98f1d1869c8f6d93a5bfeb",
+    "verifier": "4d85d9e42eb0eb5aed954e4367f4d48d18587935b49b86929701b4f5e2335fb9",
+    "browser_report": "1d222077d9180bc19c3709122da47e73c349ad69c69c022215d212248ed3276a"
+  }
+}

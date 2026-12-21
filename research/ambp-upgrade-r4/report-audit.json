@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "kind": "ReportAudit",
+  "at": "2026-12-21T07:54:38.480908+00:00",
+  "report_ref": "research-report.md",
+  "report_sha256": "1cdb44056382c36df6c82bff9f4a4d8ae4ccdee2f6f5a776d6eb72c1e336b45f",
+  "report_bytes": 9398,
+  "report_lines": 64,
+  "non_whitespace_chars": 6243,
+  "requested_dimensions": [
+    "requirements",
+    "counterevidence",
+    "evidence",
+    "limitations"
+  ],
+  "covered_dimensions": [
+    "requirements",
+    "counterevidence",
+    "evidence",
+    "limitations"
+  ],
+  "missing_dimensions": [],
+  "locator_count": 23,
+  "distinct_locator_count": 22,
+  "locator_pattern_counts": {
+    "file_ref": 10,
+    "bracket_ref": 0,
+    "L_ref": 0,
+    "line_cn": 0,
+    "filename_line": 13
+  },
+  "distinct_locator_sample": [
+    "AES_全域升級藍圖.md:1-18",
+    "AES_全域升級藍圖.md:1121-1520",
+    "AES_全域升級藍圖.md:133-185",
+    "AES_全域升級藍圖.md:1522-1666",
+    "AES_全域升級藍圖.md:257-273",
+    "AES_全域升級藍圖.md:274-300",
+    "AES_全域升級藍圖.md:302-337",
+    "AES_全域升級藍圖.md:53-71",
+    "AES_全域升級藍圖.md:640-666",
+    "AES_全域升級藍圖.md:73-90",
+    "AES_全域升級藍圖.md:916-1666",
+    "AES_全域升級藍圖.md:92-130",
+    "file:CNPGP_升級_討論.md:2270-2292",
+    "file:CNPGP_升級_討論.md:3923-3946",
+    "file:CNPGP_升級_討論.md:5086-5110",
+    "file:CNPGP_升級_討論.md:6629-6649",
+    "file:CNPGP_升級_討論.md:7941-7967",
+    "file:CNPGP_升級_討論.md:856-878",
+    "file:CNPGP_升級_討論.md:9-25",
+    "file:CNPGP_升級_討論.md:9289-9310",
+    "file:CNPGP_藍圖.md:134-192",
+    "file:CNPGP_討論.md:5476-5512"
+  ],
+  "explicit_file_locators": {
+    "checked": 10,
+    "valid": 10,
+    "invalid": [],
+    "unresolved": [
+      {
+        "ref": "AES_全域升級藍圖.md:1-18",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "AES_全域升級藍圖.md:53-71",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "AES_全域升級藍圖.md:73-90",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "AES_全域升級藍圖.md:133-185",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "AES_全域升級藍圖.md:916-1666",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "AES_全域升級藍圖.md:92-130",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "AES_全域升級藍圖.md:73-90",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "AES_全域升級藍圖.md:302-337",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "AES_全域升級藍圖.md:274-300",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "AES_全域升級藍圖.md:1121-1520",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "AES_全域升級藍圖.md:257-273",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "AES_全域升級藍圖.md:1522-1666",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      },
+      {
+        "ref": "AES_全域升級藍圖.md:640-666",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_SOURCE"
+      }
+    ]
+  },
+  "source_inventory": {
+    "source_root_basename": "source",
+    "inventory_file_count": 7,
+    "referenced_source_files": 7,
+    "source_coverage_ratio": 1.0,
+    "referenced_sample": [
+      "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
+      "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
+      "CNPGP x AES_全域升級藍圖.md",
+      "CNPGP 藍圖外部工具整合_討論.md",
+      "CNPGP_升級_討論.md",
+      "CNPGP_藍圖.md",
+      "CNPGP_討論.md"
+    ],
+    "unreferenced_sample": [],
+    "scan_errors": []
+  },
+  "thresholds": {
+    "min_locators": 12,
+    "min_distinct_source_files": 3,
+    "min_source_coverage_ratio": 0.25,
+    "strict_coverage": true
+  },
+  "errors": [],
+  "warnings": [],
+  "ok": true,
+  "limitations": [
+    "Deterministic coverage audit only; it does not prove semantic truth or completeness of every cited passage.",
+    "Source coverage detects filename mentions, not necessarily substantive reading."
+  ]
+}

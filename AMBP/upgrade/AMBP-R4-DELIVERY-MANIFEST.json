@@ -1,0 +1,610 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_AMBP_R4_DELIVERY_MANIFEST",
+  "revision": "2026.12.21-r4",
+  "claim_scope": "TEST_ENV_ONLY",
+  "bundle_digest": "e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e",
+  "file_count": 119,
+  "files": [
+    {
+      "path": "AMBP/HANDOFF-AMBP-R4.md",
+      "bytes": 5641,
+      "sha256": "db9a8956e770fd5a3b38cafecdd92df02072ba7b99917cd903b2fe2a07fe2aa3"
+    },
+    {
+      "path": "AMBP/MASTER-BLUEPRINT.md",
+      "bytes": 17563,
+      "sha256": "d2cb15e2c00fe98fe3874218cc9ac7863e0c5cf405a23520af99c8778b185bac"
+    },
+    {
+      "path": "AMBP/OIRP-ATOMS.jsonl",
+      "bytes": 6474,
+      "sha256": "8e5ae1eb24196dceccec561a5546b848557d0149350873733538c7995f566e08"
+    },
+    {
+      "path": "AMBP/OIRP-COVERAGE.json",
+      "bytes": 3160,
+      "sha256": "c4cc158606eee6345efba607ec0c5cd4346ad7b379acad1c17ff03fa8692931c"
+    },
+    {
+      "path": "AMBP/OIRP-CR-OPEN.md",
+      "bytes": 3573,
+      "sha256": "0623569655e0eb79dc2df6f593d2f6d234dc8f759419a14c258452a48c277711"
+    },
+    {
+      "path": "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R4.md",
+      "bytes": 1834,
+      "sha256": "7928fec5599350cf5ef3dcfa6b762d59c3da7cd7a99dc61708a270128424c788"
+    },
+    {
+      "path": "AMBP/README.md",
+      "bytes": 4028,
+      "sha256": "3b35cdc0db9ee8836923a95d86a1b72fa874ac52f3673bdebc1f5a41d09cc8f0"
+    },
+    {
+      "path": "AMBP/acceptance/cases.tsv",
+      "bytes": 7157,
+      "sha256": "1e5cb73aab6f6c73234c23f5257d4e787c8715d484e8001379a18f39b7885412"
+    },
+    {
+      "path": "AMBP/bundle/bundle.json",
+      "bytes": 3208,
+      "sha256": "57209d3b29833810f63fd580c87e270579e7a9a9b09b4b6b7ab08ebd49d6c98c"
+    },
+    {
+      "path": "AMBP/bundle/dag.tsv",
+      "bytes": 2121,
+      "sha256": "4a758438e31c6ed38ba68fe29e47671042f93e538eb77b1af02391be68ddda74"
+    },
+    {
+      "path": "AMBP/bundle/discovery.json",
+      "bytes": 14431,
+      "sha256": "36d3e114b4a64aeae04e1c46ed612e32c1a3934ea81c2c19129814d59955d7e6"
+    },
+    {
+      "path": "AMBP/bundle/packs/01-intent-outcomes.md",
+      "bytes": 8989,
+      "sha256": "d157329fc1c78f9a45c0a68d93022d3d237134dacc1f0affcd8af202f1ff4038"
+    },
+    {
+      "path": "AMBP/bundle/packs/02-domain-requirements.md",
+      "bytes": 7979,
+      "sha256": "ef27245a34221bbc8c93f7fe6c9b710d9ebbf8e34e65e0c1354cb287990c616a"
+    },
+    {
+      "path": "AMBP/bundle/packs/03-architecture-contracts.md",
+      "bytes": 5071,
+      "sha256": "dc17fb0f94e6ddb56f4999013a951feda276f8e012e398d7d3c391465a1befce"
+    },
+    {
+      "path": "AMBP/bundle/packs/04-implementation-verification.md",
+      "bytes": 8236,
+      "sha256": "165d4c90f5053e02358677615a3e8536fd8cb2ef59dc50a58752c108cfaf77f9"
+    },
+    {
+      "path": "AMBP/machine/change_plan.tsv",
+      "bytes": 2216,
+      "sha256": "af1f173ab4dba84329153d63cdec2c0460c60a6fda77d2f64d4d0105d1b31ce6"
+    },
+    {
+      "path": "AMBP/machine/checkrun_contract.tsv",
+      "bytes": 1199,
+      "sha256": "0ec50273062a6c4ae8b5395821da48dfa100a88b070304aa99119caacdc67498"
+    },
+    {
+      "path": "AMBP/machine/machine_summary.json",
+      "bytes": 4656,
+      "sha256": "fe6fc941f25e66d53469e8d0c609aab08742815455b4a01d4741d4e4a5155e98"
+    },
+    {
+      "path": "AMBP/sources.json",
+      "bytes": 43265,
+      "sha256": "e1156ddd9a19a7ae467ebad0e52e6d753f981d3e5f57712d2f83f58b4b9580a1"
+    },
+    {
+      "path": "AMBP/upgrade/extraction-summary.json",
+      "bytes": 657,
+      "sha256": "6b32c00c9a35cd0e94dc59245e9c7a49bf82913defbfebe3ceb494b165d95817"
+    },
+    {
+      "path": "AMBP/upgrade/hard-gates.tsv",
+      "bytes": 1159,
+      "sha256": "961b8ef84fdaa1e73508001f0f787dc5b9b8d1354eafbf5e9c16fbe776986f58"
+    },
+    {
+      "path": "AMBP/upgrade/lifecycle.tsv",
+      "bytes": 12476,
+      "sha256": "16f34b864126f12bf07fe1342160ef37c95bca9a5772eb39455a41e6bff4d667"
+    },
+    {
+      "path": "AMBP/upgrade/pdqs.tsv",
+      "bytes": 5092,
+      "sha256": "5ba14198ccae2e2e52fd70065b4118042861d58848a039125b0fb53123827e43"
+    },
+    {
+      "path": "AMBP/upgrade/provider-matrix.tsv",
+      "bytes": 55009,
+      "sha256": "0fd576a9650ac8a3b852f749281611a769d327f6a5cff7174ee48a5f7ae4f87a"
+    },
+    {
+      "path": "AMBP/upgrade/requirement-coverage.tsv",
+      "bytes": 2867,
+      "sha256": "cff439d6d592dc01669d8ea9562bf1e3ebaf418afd6f9620f5d8e895fd1ae4bb"
+    },
+    {
+      "path": "AMBP/upgrade/source-manifest.json",
+      "bytes": 2512,
+      "sha256": "14905e88acfbe4758ab2a0fe8023f2c582d844b889f9eb7a3ed8208ba50a90ff"
+    },
+    {
+      "path": "AMBP/upgrade/upgrade-cases.tsv",
+      "bytes": 5000,
+      "sha256": "e5ea5956021a42b36f51468f827483421d099362c61602b2fd5e0ae3ce2f1d41"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/activation.json",
+      "bytes": 1871,
+      "sha256": "e3900304480d7e1e315a22a6412bcc7ea4368d8f9f98f1d1869c8f6d93a5bfeb"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/goal-binding.json",
+      "bytes": 675,
+      "sha256": "d635b44cccc1906c93673f9dd7392c0fa45cfb98f64da5fedea39e5f5c0dea60"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/grant-T-U00.json",
+      "bytes": 1343,
+      "sha256": "3be66d365b2750173d2a371e7996b389c17ac200610528ae9fea2e1d22b193d0"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/inputs/goal-card.json",
+      "bytes": 1558,
+      "sha256": "8ca83b7e441c1538d1dfc9e48839f2e9bbb0b945bef33636636b3de4f78e0252"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/inputs/host-tools.json",
+      "bytes": 202,
+      "sha256": "fede59edba01614d91e0eaf823cff416cf7a2b1f674fe3b67fa037db460a18fd"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/inputs/lanes.json",
+      "bytes": 766,
+      "sha256": "989dbd4dd11b4c9af7c6799dde89bd32ce3b18e90a6e5a790226fa8d7b94838d"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/inputs/plan.json",
+      "bytes": 5531,
+      "sha256": "0b7bee50e25aae3f55efd0ac3801907e54e7ffe66dda40e808108b98ca8dbebc"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/plan-revision-1.json",
+      "bytes": 6606,
+      "sha256": "661af75febc8b0d7b441d655aab441ba194522ed018fc4de0ef42db8c444b121"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/00-version.json",
+      "bytes": 151,
+      "sha256": "075662da76db0b831ba2b3bf5400077c13236ef09daf940e89ee0333465b1afa"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/01-doctor.json",
+      "bytes": 757,
+      "sha256": "96c3da94d51e1fac567266f70c33ad6836aac854a9ea8f798fe35bb06d8d2292"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/02-host-probe.json",
+      "bytes": 1105,
+      "sha256": "893d1d4601bcb05e0c74c692ec28bf6d553797d6fbed6e62e487d5aa538c4b03"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/03-plan-import-native.json",
+      "bytes": 7792,
+      "sha256": "bc81849886b893b931d29a74dbe0aaeec6d60d1adbbcc78822fea7e1ba12d234"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/04-activate.json",
+      "bytes": 2032,
+      "sha256": "6b1b155dc65804697ba34e1d4accd63e6ec39d1e4e86b49ca9f3447b6e12d17b"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/05-T-U00-grant.json",
+      "bytes": 2051,
+      "sha256": "9a251c459ca5a505af8095b572ce55f14a332587379788f77e7adebd26672ae4"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/05-T-U00-next.json",
+      "bytes": 1061,
+      "sha256": "6c286574ea105eda3a29df615f1a92b0eb61ec89e3848a98c2a844e2ca6da006"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/05-T-U00-record-result.json",
+      "bytes": 687,
+      "sha256": "40fdb50d1b290d3ce2d484da54e80d6ce50669b078bb2079f9cd89110f2ad4e7"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/05-T-U00-verify-grant-allow.json",
+      "bytes": 883,
+      "sha256": "307302a358057569eabe63365026ea5d57c01ad445fbfc142114eea6aec10ab1"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/05-T-U00-verify-grant-deny.json",
+      "bytes": 882,
+      "sha256": "9526a81b763690facd7d748e6b2178afdedb03ce31bb35d9b067997ca216d8dc"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/06-post-result-next.json",
+      "bytes": 119,
+      "sha256": "548ef31fc6d25a36e4d9d106f366e57360b7d22f7e25a7779ee30d01de9f0057"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/host-probe.json",
+      "bytes": 1105,
+      "sha256": "893d1d4601bcb05e0c74c692ec28bf6d553797d6fbed6e62e487d5aa538c4b03"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/plan-import.json",
+      "bytes": 7792,
+      "sha256": "bc81849886b893b931d29a74dbe0aaeec6d60d1adbbcc78822fea7e1ba12d234"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/verify-grant-T-U00-allow.json",
+      "bytes": 883,
+      "sha256": "307302a358057569eabe63365026ea5d57c01ad445fbfc142114eea6aec10ab1"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/raw/verify-grant-T-U00-deny.json",
+      "bytes": 882,
+      "sha256": "9526a81b763690facd7d748e6b2178afdedb03ce31bb35d9b067997ca216d8dc"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/result-receipt-T-U00.json",
+      "bytes": 687,
+      "sha256": "40fdb50d1b290d3ce2d484da54e80d6ce50669b078bb2079f9cd89110f2ad4e7"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/results/T-U00.json",
+      "bytes": 829,
+      "sha256": "6424651375e8f7fcfb23f64913079f6129a1f8a4eef79286d4f447264150bc98"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/summary.json",
+      "bytes": 4226,
+      "sha256": "7f830f75909d3fc956138993c458a647f80daf5eb8c230a811aed314e1190b61"
+    },
+    {
+      "path": "aes-dogfood/ambp-r4/ticket-T-U00.json",
+      "bytes": 958,
+      "sha256": "3a6a5b78ba87b06ff9d4f998800122a4a5421764593f4cf77d72a67f3f2d85d0"
+    },
+    {
+      "path": "contracts/cac/collaboration.json",
+      "bytes": 3861,
+      "sha256": "15aaa47e62e1113cd2e2fb6afb9dedd9f1715282353352e070455b38198de2b1"
+    },
+    {
+      "path": "contracts/cac/collaboration.schema.json",
+      "bytes": 2512,
+      "sha256": "a3756064bbb30db1f30391f5d1d4fdd7a3b9e1e1cc8698d7e28d0162442c613a"
+    },
+    {
+      "path": "contracts/domain/acquisition-decision.schema.json",
+      "bytes": 2404,
+      "sha256": "bd157127c15b7f10e1938776bf5f72e5f0a4cbe9db39d636353ab545bbdb95a4"
+    },
+    {
+      "path": "contracts/domain/ad-vqa-review.schema.json",
+      "bytes": 2405,
+      "sha256": "f3e97ab500f9da269561e36940ea73539db032334082649c030377dfed49f4d7"
+    },
+    {
+      "path": "contracts/domain/admission.schema.json",
+      "bytes": 1278,
+      "sha256": "bcbdebbae9f9dbb18053ca0d5c6c77f6c330f896a094a25cf336cee895bea52a"
+    },
+    {
+      "path": "contracts/domain/asset.schema.json",
+      "bytes": 1320,
+      "sha256": "9c271386f2a2e24add9b347a33ad81bbf1090edb1062edf3e792a88d506d65e6"
+    },
+    {
+      "path": "contracts/domain/blocker.schema.json",
+      "bytes": 1703,
+      "sha256": "8abd7b7c990dde849f1829fbf46fd01227d8d8ec8ec2f180d569c57b7d9ce836"
+    },
+    {
+      "path": "contracts/domain/candidate.schema.json",
+      "bytes": 1207,
+      "sha256": "2a04eae4d61c01519c57baf7e0b1a766389feac364484aaa61ae9a7c3a693edd"
+    },
+    {
+      "path": "contracts/domain/checkpoint.schema.json",
+      "bytes": 1742,
+      "sha256": "f35fc267a5604f9cca0d26da8d422a135083a69be2896a5d2a519ccc4842e28c"
+    },
+    {
+      "path": "contracts/domain/evolution-records.schema.json",
+      "bytes": 1408,
+      "sha256": "2436180723df4a8e399b805a39df716db65838b4b8512af94a2e1864c0ce77fe"
+    },
+    {
+      "path": "contracts/domain/pdqs-receipt.schema.json",
+      "bytes": 4349,
+      "sha256": "cb61356a7be9224ec0c390e8f31f497915ce8fec3d9a165a8cb2671c6efea19e"
+    },
+    {
+      "path": "contracts/domain/provider.schema.json",
+      "bytes": 2528,
+      "sha256": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd"
+    },
+    {
+      "path": "contracts/domain/rca.schema.json",
+      "bytes": 583,
+      "sha256": "23d1ec23f096b67769ba9a8ab0392cc549988ac09908576952873a8f0472e31f"
+    },
+    {
+      "path": "contracts/domain/work-package.schema.json",
+      "bytes": 2762,
+      "sha256": "cadaecaf3a283867bc23a66fb09b943d814f1e032f004b1a7ecaf63068cbcbd6"
+    },
+    {
+      "path": "docs/AMBP-R4-UPGRADE-NOTES.md",
+      "bytes": 6504,
+      "sha256": "033a8638fb9c2e58ae4324820c469ef7b5811740e84050c500e6d16fa061680c"
+    },
+    {
+      "path": "evidence/ambp-upgrade-r4/baseline-summary.json",
+      "bytes": 2615,
+      "sha256": "c83533fe3dc712b8de540b49cc02739600505da32fb2ce0944a3790d411f142b"
+    },
+    {
+      "path": "evidence/ambp-upgrade-r4/browser-e2e.txt",
+      "bytes": 293,
+      "sha256": "9e40607e941d548e0fa53c10024c2739012c9edfcb2eb89a03648cc67eaa54f9"
+    },
+    {
+      "path": "evidence/ambp-upgrade-r4/node-r1.txt",
+      "bytes": 510,
+      "sha256": "79c5b79fb1072a9f1bbb4c063248efd1f715e9793ddde3be0c6cc4364ab19aec"
+    },
+    {
+      "path": "evidence/ambp-upgrade-r4/node-r2.txt",
+      "bytes": 670,
+      "sha256": "67e95caf1c14c434f92e5ce5310511fcbcdfc2a173d1c8e8238b68bae5326c05"
+    },
+    {
+      "path": "evidence/ambp-upgrade-r4/pytest-domain-guard.txt",
+      "bytes": 81,
+      "sha256": "3a7595f1ed0b8ce91ff11c8a9ea43bcec9d3221574c06e918523636cb091325a"
+    },
+    {
+      "path": "evidence/ambp-upgrade-r4/pytest.txt",
+      "bytes": 162,
+      "sha256": "d5c6fbf7085851d1acbaf72b3aeef616c4106645cc8424f27e6a9e3605e59489"
+    },
+    {
+      "path": "evidence/ambp-upgrade-r4/verification.json",
+      "bytes": 986,
+      "sha256": "4d85d9e42eb0eb5aed954e4367f4d48d18587935b49b86929701b4f5e2335fb9"
+    },
+    {
+      "path": "evidence/ambp-upgrade-r4/verifier.txt",
+      "bytes": 901,
+      "sha256": "bfb3a240aaa7290a7538944123961039dabc07739d617232efeba3bf3cbde2d2"
+    },
+    {
+      "path": "evidence/ambp-upgrade-r4/version-preflight.txt",
+      "bytes": 1147,
+      "sha256": "f1fb189ea017f9abe8c2571027d56868932fb9d1d18c806dbb67b79a38f4c0ea"
+    },
+    {
+      "path": "evidence/browser-r4/browser-report.json",
+      "bytes": 8334,
+      "sha256": "1d222077d9180bc19c3709122da47e73c349ad69c69c022215d212248ed3276a"
+    },
+    {
+      "path": "profiles/production/godot-hybrid-3d.json",
+      "bytes": 1223,
+      "sha256": "7e2346ca7b74984bcbfb46d2f037dce03204becf7654907feff57dc42087983f"
+    },
+    {
+      "path": "profiles/toolchain-profiles.json",
+      "bytes": 1647,
+      "sha256": "9ba069dc0d172e322157ca32455fe30906b507cb457860aee68f6b7ce71b0078"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/brief.json",
+      "bytes": 11564,
+      "sha256": "3dff44e7c4fbd4fa779c26c8289ce7b2a5ea8cd8a17145f6c50d0f2b335696f7"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/delivery-manifest.json",
+      "bytes": 5179,
+      "sha256": "febb73cceeec44a07b5182f2616bd87ce18f358b5d431ceac5c663f5858d9e4b"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/jit-state.json",
+      "bytes": 12891,
+      "sha256": "12876cf8a3886898f207310608880b29f886b238b81ab28f86772c6f631ec919"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/query-summary.json",
+      "bytes": 4280,
+      "sha256": "45941948e04a7d7c53675d63c6847b6b7d5abcd984b144c654dbe83308736e3e"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/report-audit.json",
+      "bytes": 4294,
+      "sha256": "4c60eaaeb5e007cd50e87a4906f7bb1650cdcff16c0bea62ecc90baec394b645"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/research-report.md",
+      "bytes": 9398,
+      "sha256": "1cdb44056382c36df6c82bff9f4a4d8ae4ccdee2f6f5a776d6eb72c1e336b45f"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/k01/query-ledger.json",
+      "bytes": 17235,
+      "sha256": "2c43540512b8a742118cd0f83d695dd38be9b0564bad93682c54bec0373600e5"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/k01/roots-snapshot.json",
+      "bytes": 5272,
+      "sha256": "52c1819d1a70f964d9b5a2477deeeab1ca3cc2e10c92793484eabf6502637c5d"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/k02/query-ledger.json",
+      "bytes": 16257,
+      "sha256": "34364f81cd21fc682e2689603b58e7c87da40c69e2970da1eab94cb5032b8f51"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/k02/roots-snapshot.json",
+      "bytes": 4944,
+      "sha256": "8a961800f0078d79348d2f5912ff93aad04b499956c68508020f4b1a9a5f5aae"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/k03/query-ledger.json",
+      "bytes": 5321,
+      "sha256": "6fa8a6f509de21177392bf208e71ff9fae745ff28d0af4bbf60581247ecbc73d"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/k03/roots-snapshot.json",
+      "bytes": 1484,
+      "sha256": "afd8669990e68e51ac3a7088d74d7ae31fa430730295458849e16fbf4c51eab8"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/k04/query-ledger.json",
+      "bytes": 6777,
+      "sha256": "53ca0012477dde7933fcae1f01be16943c079cdc0370c685092145bf3b39f2a3"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/k04/roots-snapshot.json",
+      "bytes": 1960,
+      "sha256": "9bed1fda3361667bb73dfe507291bfddc1ad83d85fcf01774414f7cb68c4cb76"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/k05/query-ledger.json",
+      "bytes": 7319,
+      "sha256": "0e1054b41b7a31438cf73e6a1323585fbdc9bc57125ce2dc52e0d7446f81a3d4"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/k05/roots-snapshot.json",
+      "bytes": 2116,
+      "sha256": "6e8786594f88ea77424fe5dfc8474e7bb363b854dce3d2c60a2e484a014eaf51"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/q01/query-ledger.json",
+      "bytes": 3091,
+      "sha256": "21e35f5a40ca31f2eedee36af27f8e4cfb6d2896c9474ffb7ce0d0526051fab7"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/q01/roots-snapshot.json",
+      "bytes": 861,
+      "sha256": "0cfbef52d74c11fc37debc85789bf7d20cc5fdf5be05db071ea12d81e7c7615e"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/q02/query-ledger.json",
+      "bytes": 3157,
+      "sha256": "330bdf9339d3063aedde481ea5e83f2aeb99853f98410bb24a17b7f140debafe"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/q02/roots-snapshot.json",
+      "bytes": 905,
+      "sha256": "0fe4000ebc10d1c2b31b9da58adda39cb9945f4fc11a108b50c2827e57039baa"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/q03/query-ledger.json",
+      "bytes": 3118,
+      "sha256": "7925fde7a189495f1947ad0c228318656ded6855fa449c000d444be445dbd1a0"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/q03/roots-snapshot.json",
+      "bytes": 879,
+      "sha256": "cb6cdfe383e87a371d0fccb3d8aa3b92f380190e8471d257d041fd69845ee1bb"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/q04/query-ledger.json",
+      "bytes": 3112,
+      "sha256": "54f03f97367f34daa33256778f62bbeaf3f7bed689dfce3e3900b0b086517b17"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/q04/roots-snapshot.json",
+      "bytes": 875,
+      "sha256": "7e56b8c5f47c6145d0b02502a12f41a7fff5da1d3afda2ed2d79a202a32233cf"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/q05/query-ledger.json",
+      "bytes": 3136,
+      "sha256": "2e4c9baeb1a079087c85c615aa90994f3719b30b186f6733babe52df6e991626"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/searches/q05/roots-snapshot.json",
+      "bytes": 891,
+      "sha256": "15a27dbbe2e959fe2ba0bb433a6e80d8334d0c1cf3fdb117ea6496bd95f5dd0d"
+    },
+    {
+      "path": "research/ambp-upgrade-r4/subagent-review-summary.md",
+      "bytes": 4963,
+      "sha256": "4036c945b92b5853356694ef6cd8e2fb6562b308ee71a5b9ca6c8ca75197a56e"
+    },
+    {
+      "path": "scripts/build_ambp_r4.py",
+      "bytes": 63091,
+      "sha256": "5f8a06e9ae67cbb3ec08880912e655a859569d8d1f8d758489d2e2bdf4ce2ef0"
+    },
+    {
+      "path": "scripts/cnpgp_domain_guard.py",
+      "bytes": 12191,
+      "sha256": "2ff060680d6b7deb91a83530e096b355b9885b0ec6d252f7856d6dee6808b532"
+    },
+    {
+      "path": "scripts/extract_upgrade_contracts.py",
+      "bytes": 13705,
+      "sha256": "39bb805de4962cf12a29c7df66d6fdd17c89b5262e46c76acc1bea2df0cfaadd"
+    },
+    {
+      "path": "scripts/run_ambp_r4_aes_dogfood.py",
+      "bytes": 18853,
+      "sha256": "f56d1a2be35ec4fa9b661e8f95d88d179e8fdc40a9e50eded92c3e2ed42ada33"
+    },
+    {
+      "path": "scripts/verify_ambp_upgrade.py",
+      "bytes": 44587,
+      "sha256": "d44cda02f2678bc10587a4a51fd2fd66913fabd546a465e7fe246b92a192ab5f"
+    },
+    {
+      "path": "stack/provider-registry.json",
+      "bytes": 181363,
+      "sha256": "71116ca94fba8d3351718d904be7bec0dac35945ea0c047fe7e685516bb02874"
+    },
+    {
+      "path": "stack/toolchain.lock.json",
+      "bytes": 4138,
+      "sha256": "45248112f48bd1ca811b275d3a8a916211e1ba4c16d3bab6630917f41e1327b4"
+    },
+    {
+      "path": "tests/test_ambp_upgrade.py",
+      "bytes": 11147,
+      "sha256": "adb3324c9470c1252476dc8be65cc7703b87c140acf682482f5906cf9ce22c6d"
+    },
+    {
+      "path": "tests/test_domain_guard.py",
+      "bytes": 13996,
+      "sha256": "1811313f9aeaf914e95c48c2905bdc23ce77c9a842ab7ded82c890aa4bf5b4db"
+    },
+    {
+      "path": "tests/test_preflight.py",
+      "bytes": 4414,
+      "sha256": "19505d7cc76fb77a631a6b15cd0d034c824153076e98607a32e45779a2f88495"
+    },
+    {
+      "path": "verification/AMBP-R4-ACCEPTANCE.md",
+      "bytes": 10202,
+      "sha256": "a9a1b6eedc9eb581818cea713e1c4d2468507b17960ff63599c74753348834d3"
+    }
+  ],
+  "limitations": [
+    "Manifest covers AMBP r4 upgrade artifacts and local evidence; not a new product release manifest.",
+    "Top-level DELIVERY-MANIFEST.json remains the historical v0.1.0 release manifest.",
+    "No target Godot/Windforge/native/GPU/audio/PDQS/Steam/formal claim."
+  ]
+}

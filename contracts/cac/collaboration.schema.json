@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CNPGP AES Collaboration CAC r4",
+  "type": "object",
+  "required": [
+    "kind",
+    "schemaVersion",
+    "version",
+    "controller",
+    "authority",
+    "amBp",
+    "capabilities",
+    "providerQualification",
+    "claimCeiling",
+    "state"
+  ],
+  "properties": {
+    "kind": {"const": "CNPGP_AES_COLLABORATION"},
+    "schemaVersion": {"const": 1},
+    "version": {"type": "string"},
+    "controller": {
+      "type": "object",
+      "required": ["required", "provider", "candidateAdmittedVersion", "ambpRevision"],
+      "properties": {
+        "required": {"const": true},
+        "provider": {"const": "AES"},
+        "candidateAdmittedVersion": {"const": "0.6.0"},
+        "ambpRevision": {"const": "2026.12.21-r7"},
+        "hostAttestationVerified": {"const": false}
+      }
+    },
+    "authority": {
+      "type": "object",
+      "required": ["canonicalWriter", "singleAccountableOwner", "duplicateScheduler"],
+      "properties": {
+        "canonicalWriter": {"const": "main"},
+        "singleAccountableOwner": {"const": "main"},
+        "duplicateScheduler": {"const": false}
+      }
+    },
+    "amBp": {
+      "type": "object",
+      "required": ["revision", "status", "scopeState", "releaseSeparate"],
+      "properties": {
+        "revision": {"const": "2026.12.21-r4"},
+        "status": {"const": "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION"},
+        "scopeState": {"const": "OPEN"},
+        "releaseSeparate": {"const": true}
+      }
+    },
+    "providerQualification": {
+      "type": "object",
+      "required": [
+        "selectedIsNotQualified",
+        "requireNonZeroDigest",
+        "zeroHashAllowedForNewQualification"
+      ],
+      "properties": {
+        "selectedIsNotQualified": {"const": true},
+        "requireNonZeroDigest": {"const": true},
+        "zeroHashAllowedForNewQualification": {"const": false}
+      }
+    },
+    "claimCeiling": {
+      "type": "object",
+      "required": [
+        "localOnly",
+        "hostAttestation",
+        "paJ5",
+        "formalQualification",
+        "pdqsIsNotValveOfficial"
+      ],
+      "properties": {
+        "localOnly": {"const": "TEST_ENV_ONLY"},
+        "hostAttestation": {"const": false},
+        "paJ5": {"const": false},
+        "formalQualification": {"const": false},
+        "pdqsIsNotValveOfficial": {"const": true}
+      }
+    },
+    "state": {"type": "string", "pattern": "AMBP_APPROVED_FOR_CONSTRUCTION.*"}
+  },
+  "additionalProperties": true
+}

@@ -4,6 +4,16 @@
 > 目標版本：`CNPGP 0.1.0`  
 > 證據等級：`TEST_ENV_ONLY`；不是宿主認證、不是 J5、不是 formal qualification。
 
+## Latest Additive LOOP — AMBP r4（Main-Primary Construction Baseline）
+
+> 本次用戶明示授權：以《CNPGP x AES_全域升級藍圖》為主參考、整合《CNPGP_升級_討論》，對 AMBP 做研究/比對/升級/施工/自檢/破壞性測試/回歸/驗收，將新版 AMBP 升格為主用＋可執行施工。
+
+- AMBP：`2026.12.21-r4`、`scope_state=OPEN`、`MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`。
+- Bundle：真 PA-ASES Compiler 0.3.5，digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`；r3 存档於 `AMBP/archive/`。
+- 成果：R22–R32、15 OIRP atoms、100 lifecycle、60 PDQS、15 HG、33 U-T、346 provider matrix rows（267 unique）、CAC r4、provider lock/registry、Godot Hybrid HOLD profile、domain guard、verifier、destructive tests、CKRS strict audit、AES M1 receipts。
+- 限制：Godot/Blender/Windforge/native 3D/GPU/音頻/PDQS 目標遊戲、unseen holdout、Steam、protected CI、host/J5、PKI/formal 仍 NOT_RUN／HOLD；舊 `v0.1.0` tag/Release 不改寫。
+- 入口：`AMBP/MASTER-BLUEPRINT.md`、`AMBP/HANDOFF-AMBP-R4.md`、`verification/AMBP-R4-ACCEPTANCE.md`。
+
 ## Objective
 
 把四份授權來源文件收斂成可施工、可驗收、可重複交付的 CNPGP 工程候選：

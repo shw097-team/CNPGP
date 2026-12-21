@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "kind": "EXECUTION_GRANT",
+  "activation_id": "act2-8258f802b1427b3f",
+  "activation_digest": "d2f4defd15c49a4b33ec4d40e74bbe590e1717e4b8e3ce3e92f57e8990414046",
+  "mission_id": "CNPGP-AMBP-R4-UPGRADE",
+  "goal_digest": "028142e20ebad895a8a99de442692bb8c9b846fd5bb1b9a8764c31c6adf6e336",
+  "plan_id": "plan-cnpgp-ambp-r4-r1",
+  "plan_revision": 1,
+  "plan_digest": "6fdb99762210534318f7dc3ac86deb638d6347cc224ea52bc3209c10a4d36633",
+  "task_id": "T-U00",
+  "lane_id": "lane-main",
+  "role": "implementer",
+  "write_scope": [
+    "ambp/archive",
+    "evidence/ambp-upgrade-r4"
+  ],
+  "profile": "aes-joint",
+  "mode": "M1",
+  "ticket_id": "tkt-3eb0bfe7fa57ec20",
+  "attempt_id": "92f7613a0043972f3dea85090bc35f17c328ef87a0f1cde8ad409ca4a4c2cb15",
+  "issuer": "aes-local-test-env",
+  "lease_id": "lease-6f522322703928da",
+  "fencing_token": "4dfc2fe8f3fd592be1bd041b1e7690af",
+  "aes_state_db": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\aes-dogfood\\ambp-r4\\state.db",
+  "issued_at": "2026-12-21T07:55:34Z",
+  "expires_at": 1797840034.5522356,
+  "state": "ACTIVE",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "grant_id": "grant-dde3bd6f30ef1bca",
+  "digest": "35a549b722842bcb198c817551a50f5af7fd897783baaa89a29761bbfc4dc21e"
+}

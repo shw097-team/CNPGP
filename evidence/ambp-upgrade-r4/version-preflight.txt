@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "name": "cnpgp",
+  "version": "0.1.0",
+  "status": "MAIN_PRIMARY_RELEASED_V0_1_0_TEST_ENV_ONLY",
+  "releaseStatus": "MAIN_PRIMARY_RELEASED_V0_1_0",
+  "ambpRevision": "2026.12.21-r4",
+  "ambpStatus": "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION",
+  "evidenceScope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "publicReleaseAuthorized": true,
+  "formalQualification": false,
+  "hostAuthenticityVerified": false
+}
+{
+  "ok": false,
+  "error": {
+    "code": "FORMAL_LOCK_NOT_ADMITTED",
+    "message": "formal provider lock is not admitted"
+  }
+}
+{
+  "ok": true,
+  "status": "LOCAL_CANDIDATE_ONLY",
+  "scope": "TEST_ENV_ONLY",
+  "profileId": "game-spectrum-harbor",
+  "gameId": "spectrum-harbor",
+  "providerIds": [
+    "cnpgp-local-engine",
+    "edge-cdp-local"
+  ],
+  "formalAdmission": false,
+  "hostAuthenticityVerified": false,
+  "blockersRemain": [
+    "AES_HOST_ATTESTATION_NOT_PROVIDED",
+    "PA_ASES_J5_PENDING",
+    "PROVIDER_FORMAL_ADMISSION_PENDING"
+  ],
+  "limitations": [
+    "Not host attestation, not PA-ASES J5, not formal qualification.",
+    "Not a public release authorization."
+  ]
+}

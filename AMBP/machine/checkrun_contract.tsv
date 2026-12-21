@@ -1,0 +1,13 @@
+required_check	report_owner	current_status	degrade_strategy
+cnpgp-g00-admission	AES protected verifier	BLOCKED_FORMAL	local explicitly TEST_ENV_ONLY
+cnpgp-g01-intent-ambp	PA compiler + independent Assure	LOCAL_STRUCTURAL_ONLY	HOLD missing source/formal independent closure
+cnpgp-g02-assets-provider	CNPGP evidence + Assure	NOT_RUN	graybox only; no production
+cnpgp-g03-observatory	native runtime telemetry + Assure	NOT_RUN	headless only LIMITED
+cnpgp-g04-runtime	game runtime tests + Assure	PRESERVED_LOCAL_REFERENCE	fix game then rerun
+cnpgp-g05-ad-vqa-pdqs	fresh domain reviewer + Assure	NOT_RUN	HOLD visual/perf
+cnpgp-g06-player-journey	independent physical-input driver + Assure	PRESERVED_LOCAL_WEB_ONLY	no journey no pass
+cnpgp-g07-exact-assure	PA Assure + AES	BLOCKED_FORMAL	structural only
+cnpgp-g08-evolution	CNPGP RCA + independent holdout + AES	LOCAL_SELF_HARDENING_ONLY	MISSION_LOCAL/NOT_OBSERVED
+cnpgp-g09-delivery	PA Deliver + protected signer + Owner	BLOCKED_FORMAL	private/local package only
+cnpgp-candidate-local	GitHub read-only candidate workflow	NOT_RUN	candidate only not required
+cnpgp-formal-readiness	protected checks aggregate + Owner	BLOCKED_FORMAL	deliberately fail closed

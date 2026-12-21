@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "kind": "AES_ACTIVATION_RECEIPT_V2",
+  "ok": true,
+  "status": "LOCAL_TEST_ENV_ONLY",
+  "activation_id": "act2-8258f802b1427b3f",
+  "profile": "aes-joint",
+  "mission_id": "CNPGP-AMBP-R4-UPGRADE",
+  "mode": "M1",
+  "goal_binding_digest": "fce8c2bbd095907cd8e67c018f1e1ccf4c48516b9f02c5b0bd4200e57b955c95",
+  "goal_digest": "028142e20ebad895a8a99de442692bb8c9b846fd5bb1b9a8764c31c6adf6e336",
+  "plan_id": "plan-cnpgp-ambp-r4-r1",
+  "plan_revision": 1,
+  "plan_digest": "6fdb99762210534318f7dc3ac86deb638d6347cc224ea52bc3209c10a4d36633",
+  "lane_matrix_digest": "13fd32d1ef5400028983ff2710388203ef37a5901f5f56fa68932eeb35d4bcb7",
+  "host_capability_digest": null,
+  "ckrs_binding_digest": null,
+  "lanes": [
+    {
+      "lane_id": "lane-main",
+      "role": "implementer",
+      "write_scope": [
+        "AMBP",
+        "research",
+        "contracts",
+        "stack",
+        "profiles",
+        "scripts",
+        "src",
+        "games",
+        "generators",
+        "verification",
+        "evidence",
+        "dist",
+        ".github",
+        "docs"
+      ],
+      "read_only": false,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+      "base_commit": "ed220f340103bcf0e58a49ad83526976735fcf35",
+      "single_lane_reason": "M1 local-limited control receipts: Main is the sole canonical writer; three native subagents are read-only research lanes and are recorded separately in CKRS/subagent evidence; no host-attested worktree delegation is claimed."
+    }
+  ],
+  "lane_waves": [
+    1
+  ],
+  "authorized_by": "main",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "created_at": "2026-12-21T07:55:34Z",
+  "digest": "d2f4defd15c49a4b33ec4d40e74bbe590e1717e4b8e3ce3e92f57e8990414046"
+}

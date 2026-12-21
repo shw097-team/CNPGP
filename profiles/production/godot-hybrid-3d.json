@@ -1,0 +1,36 @@
+{
+  "kind": "CNPGP_HYBRID_PROFILE_CANDIDATE",
+  "schema_version": 1,
+  "profile_id": "godot-hybrid-3d",
+  "isAesActiveProfile": false,
+  "state": "SELECTED_NOT_QUALIFIED",
+  "base_profile": "core",
+  "target_platform": "windows-x86_64",
+  "provider_refs": [
+    "godot-editor",
+    "godot-export-templates",
+    "blender",
+    "gltf-validator",
+    "gut",
+    "godot-agent-kit",
+    "ffmpeg"
+  ],
+  "rights_policy": "reuse-first-no-unknown-rights",
+  "art_profile": "painted-frontier-original",
+  "release": {
+    "network_runtime": false,
+    "pdqs_profile": "professional-demo-v1-candidate",
+    "requires_protected_assure": true,
+    "allow_publication": false
+  },
+  "lock_digest": null,
+  "qualification_receipt": null,
+  "install_state": "NOT_INSTALLED_IN_THIS_WORK_PACKAGE",
+  "quality_claim": "NOT_RUN",
+  "publicRelease": false,
+  "limitations": [
+    "Null lock and qualification receipt are intentional HOLD inputs, not placeholders for a successful install.",
+    "Godot/Blender/GUT/FFmpeg versions, bytes, licenses, smoke and rollback must be pinned in a separately authorized acquisition work package.",
+    "This profile does not replace the two existing Web reference games or the game-neutral core."
+  ]
+}

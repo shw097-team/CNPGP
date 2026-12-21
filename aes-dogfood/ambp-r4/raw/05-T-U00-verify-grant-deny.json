@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "kind": "GRANT_VERIFICATION_RECEIPT",
+  "verification_id": "gv-e93268a7fa7e7b69",
+  "grant_id": "grant-dde3bd6f30ef1bca",
+  "mission_id": "CNPGP-AMBP-R4-UPGRADE",
+  "lease_id": "lease-6f522322703928da",
+  "attempt_id": "92f7613a0043972f3dea85090bc35f17c328ef87a0f1cde8ad409ca4a4c2cb15",
+  "role": "implementer",
+  "verified_at": "2026-12-21T07:55:35Z",
+  "state_revision": 5,
+  "inputs_digest": "bc0794e12c3ebff2b13f13e6c06ae040f7b9ddc17db8162592bb1773cac8c12e",
+  "decision": "DENY",
+  "reasons": [
+    "WRONG_WRITE_SCOPE"
+  ],
+  "task_id": "T-U00",
+  "lane_id": "lane-main",
+  "write_scope": [
+    "forbidden/scope"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "host_authenticity_verified": false,
+  "digest": "9e564b745753ef6ef2d0d5a5092c996e048a061082ffdfb9ef85601c353c12bf",
+  "ok": false,
+  "exit_code": 2
+}

@@ -16,6 +16,18 @@
 | T10 | T07,T08 | real input/screenshot/console raw |
 | T11 | T06,T09,T10 | F/NL/G dispositions + regression |
 | T12 | T11 | generic manifest + GitHub remote readback |
+| T-U00 |  | baseline commit/tree/scans + r3 archive + source hashes; no missing HOLD |
+| T-U01 | T-U00 | AES 0.6.0 versioned compatibility + provider registry hard gates |
+| T-U02 | T-U01 | R22-R32 + OIRP + real compiler bundle + CKRS audit |
+| T-U03 | T-U01,T-U02 | SBB/acquisition/provider/PDQS schemas + deny-unqualified cases |
+| T-U04 | T-U03 | Godot hybrid selected-not-qualified profile; no install/production claim |
+| T-U05 | T-U04 | Godot adapter + input/state/replay + graybox (future implementation) |
+| T-U06 | T-U04,T-U05 | 3D AAF recipe/normals/rig/LOD/golden AD-VQA (future implementation) |
+| T-U07 | T-U05,T-U06 | Windforge vertical slice + content + save/tutorial/UX (future implementation) |
+| T-U08 | T-U07 | PDQS 60+15HG/GPU/audio/fresh review exact set (future implementation) |
+| T-U09 | T-U08 | reproducible export/install/rollback/SBOM/store kit (future implementation) |
+| T-U10 | T-U07,T-U08 | natural B2/B3 separation + unseen holdout + old games regression |
+| T-U11 | T-U09,T-U10 | protected required checks CR + final owner decision; never self-sign formal |
 
 ## 驗收
 
@@ -38,3 +50,36 @@
 - `CNPGP-AC-17`：installable wheel/zip + clean install/readback + rollback
 - `CNPGP-AC-18`：secret scan 0、GitHub remote readback、不是 public release
 - `CNPGP-AC-19`：B3 resume 綁定 DOGFOOD：old fail/new pass、第一策略被 verifier 拒絕並回滾、第二策略 applied/resumed、holdout regression 拒 GLOBAL
+- `U-T01`：actual repo baseline current version, 54 Python / 12 Node / Edge E2E — same locked core no regressions; count exact baseline cases (not merely count green)
+- `U-T02`：strict preflight missing host/J5, local candidate flag — strict DENY, explicit local ceiling; both raw exits
+- `U-T03`：CKRS same SemVer different hash, provider hash zero, wrong AES revision — BLOCK; raw version/doctor and expected lock
+- `U-T04`：actual same DB import-native→round init→effect, repeated idempotent import — no GOAL_KEY_CONFLICT same mission; different mission same key DENY; restart state readback
+- `U-T05`：scope overlap/lease expiry/old PlanRevision/grant replay — DENY no mutation; real disjoint git worktree receipts
+- `U-T06`：missing source/retired Owner atom/canonical mismatch; valid OIRP/AMBP — reject missing; true compiler exact four PACK & case map
+- `U-T07`：reuse stale license/expired decision / selected but inactive / valid cached R0 — first three HOLD, valid decision readback, no duplicate search/install
+- `U-T08`：R2 research 3 rounds; contradictory sources/internal no match — uncertainty & explicit candidate exclusion; no false Verified
+- `U-T09`：Godot/Blender/GLB good & malformed; wrong export templates — good import/export, invalid reject; actual logs, signed origin
+- `U-T10`：GLB units/pivot/UV/rig/clip/collision/LOD and dependency — invalid asset rejected, deterministic rebuild or frozen output hash
+- `U-T11`：generator same recipe/seed and changed seed/inputs — stable output within declared deterministic constraints, cache invalidation; stale digest reject
+- `U-T12`：graybox player movement/interact/core loop, win/loss/retry — true inputs and event stream, not test cheat
+- `U-T13`：native camera/scene render screenshots/depth & VFX/animation audio sync — real build-bound captures, wrong view/build negative
+- `U-T14`：independent AD-VQA with approved original golden/anti-reference — technical/semantic rubric and raw; swapped/ambiguous order hold; hard fail despite high score
+- `U-T15`：UI FTUE/menu/pause/settings/keyboard/resize/controller as claimed — no overflow/unreadable, focus navigation, input map correct
+- `U-T16`：difficulty/economy/property tests across seed sets — no negative balance/softlock/unfair unavoidable hit; replays
+- `U-T17`：save/corrupt save/old schema/restart/retry — backup/recovery/migration proof; malformed reject
+- `U-T18`：target machine CPU/GPU/VRAM/frames/loading/audio capture — actual budgets, no headless substitution; raw traces
+- `U-T19`：end-to-end clean export Windows full journey — install from exact artifact, stdout/errors/screens/video, exit gracefully
+- `U-T20`：PDQS exact 60 + HG15; score 90 but HG failure, domain < floor — deny despite mean; omitted/duplicate/stale/NA unapproved deny
+- `U-T21`：fresh independent reviewer/no-repair vs maker or same context — deny self/nonfresh/protected diff; raw verifier receipt
+- `U-T22`：tamper/missing/extra/duplicate evidence, wrong subject/oracle, path traverse/symlink — fail closed manifest & local guard
+- `U-T23`：B0/B1 vs B2/B3; failure injection and real blocked task classification — only eligible routed evolution; NATURAL status correct
+- `U-T24`：controlled RCA two hypotheses with both/no interventions, exactly one cause — ambiguous deny, exclusive repair candidate only
+- `U-T25`：crash at prepare/CAS before ack/after readback; UNKNOWN retries — reconcile, no duplicate effect, no mixed pointer, exact rollback
+- `U-T26`：checkpoint_digest/ref/old bundle mismatch, rehashed forged ID/bad resume path/negative counter — deny before mutation; fresh grant same goal resumes only
+- `U-T27`：frozen unseen game holdout/protected oracle tamper/regression — GLOBAL deny no holdout or leak/regression; old games unchanged
+- `U-T28`：supply-chain scan/license/binary tamper/SBOM/external provenance — deny unknown vulnerabilities/rights/manifest mismatch per policy
+- `U-T29`：Steam demo page metadata/store survey/content match, package hash — release-ready private only until account/app/review authority
+- `U-T30`：workflow fork PR least privilege/no secrets/required-check wrong app or SHA/merge_group — protected readback actual trusted check, nonzero on missing; release disabled
+- `U-T31`：delivery manifest/clean install/LKG rollback and no new provider — old release preserved, raw extraction/install/version/readback
+- `U-T32`：experience candidate unauthorized/revoked/foreign vs authorized compatible — deny/valid scoped retrieval; record rejected candidates
+- `U-T33`：cost/effectiveness measured with no host token telemetry — null NOT_MEASURED; CEE DESCRIPTIVE_ONLY, no claim superiority

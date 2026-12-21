@@ -1,0 +1,28 @@
+{
+  "goal_id": "goal-cnpgp-ambp-r4",
+  "mission_id": "CNPGP-AMBP-R4-UPGRADE",
+  "objective": "以 AES 0.6.0/r7 控制面記錄 CNPGP AMBP r4 升級施工的 Goal、PlanRevision、Grant、Result 與證據；完成來源反向追蹤、R22-R32、OIRP、SBB/provider、PDQS guard、破壞性測試、真 PA 編譯與自檢後升格為主用施工基線。",
+  "constraints": [
+    "AES upstream remains read-only",
+    "Main is single canonical writer and single accountable owner",
+    "CNPGP core remains game-neutral; old R1/R2 Web games preserved",
+    "All control receipts are TEST_ENV_ONLY; no host attestation, PA-ASES J5, formal qualification or new product release claim",
+    "No secrets in repo/log/argv/artifact; no tool install/purchase/publication in this work package"
+  ],
+  "verification": [
+    "real PA-ASES Compiler 0.3.5 bundle 2026.12.21-r4 scope_state OPEN with exact digest and reverse trace",
+    "scripts/verify_ambp_upgrade.py returns STRUCTURAL_OK_NOT_FORMAL",
+    "Python tests, R1/R2 Node tests and fresh Edge CDP baseline pass; secret scan limited scope reports zero findings",
+    "target Godot/Windforge/PDQS/native/GPU/unseen-holdout/delivery remain NOT_RUN/HOLD"
+  ],
+  "stop_conditions": [
+    "max 3 delivery rounds",
+    "max 2 strategies per root cause",
+    "max 5 engineering loop iterations",
+    "UNKNOWN effect blocks dispatch until reconcile",
+    "owner stop or exhausted budget"
+  ],
+  "acceptance_ref": "AMBP/acceptance/cases.tsv",
+  "scope_ref": "scope:cnpgp-ambp-r4-construction",
+  "source": "PORTABLE_GOAL"
+}

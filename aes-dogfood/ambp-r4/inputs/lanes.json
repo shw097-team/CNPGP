@@ -1,0 +1,27 @@
+[
+  {
+    "lane_id": "lane-main",
+    "role": "implementer",
+    "write_scope": [
+      "AMBP",
+      "research",
+      "contracts",
+      "stack",
+      "profiles",
+      "scripts",
+      "src",
+      "games",
+      "generators",
+      "verification",
+      "evidence",
+      "dist",
+      ".github",
+      "docs"
+    ],
+    "read_only": false,
+    "canonical_writer": false,
+    "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+    "base_commit": "ed220f340103bcf0e58a49ad83526976735fcf35",
+    "single_lane_reason": "M1 local-limited control receipts: Main is the sole canonical writer; three native subagents are read-only research lanes and are recorded separately in CKRS/subagent evidence; no host-attested worktree delegation is claimed."
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "kind": "GOAL_BINDING",
+  "mission_id": "CNPGP-AMBP-R4-UPGRADE",
+  "goal_key": "028142e20ebad895a8a99de442692bb8c9b846fd5bb1b9a8764c31c6adf6e336",
+  "goal_id": "goal-cnpgp-ambp-r4",
+  "goal_digest": "028142e20ebad895a8a99de442692bb8c9b846fd5bb1b9a8764c31c6adf6e336",
+  "objective_digest": "5b2a3bcf2947926e33ad42d1e8373a8f6dcc26fa509a23ea37081b1e483d5ddf",
+  "native_goal_ref": null,
+  "source": "PORTABLE_GOAL",
+  "bound_at": "2026-12-21T07:55:33Z",
+  "host_receipt_id": null,
+  "host_authenticity_verified": false,
+  "digest": "fce8c2bbd095907cd8e67c018f1e1ccf4c48516b9f02c5b0bd4200e57b955c95",
+  "reused": false
+}

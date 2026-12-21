@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-21T07:22:08.944370+00:00",
+  "scope_id": "cnpgp-authorized-source-corpus",
+  "query": "PDQS",
+  "roots": [
+    {
+      "root_id": "cnpgp-source",
+      "family": "knowledge",
+      "owner": "user-authorized-workspace",
+      "scope": "C:/Projects/Agent_Workspace/CNPGP_Workspace/source read-only corpus",
+      "evidence_ref": "user-turn-2026-12-21",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "PDQS",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 61,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 24,
+          "column": 227
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 84,
+          "column": 164
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 123,
+          "column": 13
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 147,
+          "column": 46
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 162,
+          "column": 68
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 166,
+          "column": 91
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 169,
+          "column": 306
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 179,
+          "column": 9
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 194,
+          "column": 55
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 198,
+          "column": 51
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 257,
+          "column": 50
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 270,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 327,
+          "column": 97
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 358,
+          "column": 67
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 511,
+          "column": 517
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 525,
+          "column": 6
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 596,
+          "column": 9
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 623,
+          "column": 11
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 653,
+          "column": 11
+        },
+        {
+          "kind": "directory",
+          "root_id": "cnpgp-source",
+          "family": "knowledge",
+          "path": "CNPGP x AES_全域升級藍圖.md",
+          "line": 818,
+          "column": 6
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 61,
+      "locators_truncated": true
+    }
+  ]
+}

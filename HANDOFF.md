@@ -2,6 +2,10 @@
 
 > 這份 HANDOFF 是 2026-12-21 session 結案後的最新入口。先讀本檔，再讀 `CLOSEOUT.md`。
 
+## 0. AMBP r4 additive handoff（最新）
+
+AMBP 已升版至 `2026.12.21-r4 / MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`（真 Compiler 0.3.5 bundle digest `e7494047…814e`）；施工入口、剩餘 HOLD、AES M1 seam 與後續 T-U04–T-U11 佇列見 [`AMBP/HANDOFF-AMBP-R4.md`](AMBP/HANDOFF-AMBP-R4.md)、[`verification/AMBP-R4-ACCEPTANCE.md`](verification/AMBP-R4-ACCEPTANCE.md)。產品 `v0.1.0` tag/Release 保持 immutable，沒有新 product release。
+
 ## 1. 一眼看懂目前狀態
 
 - **Repo（public）**：<https://github.com/shw097-team/CNPGP>
