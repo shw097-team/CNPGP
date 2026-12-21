@@ -1,0 +1,15 @@
+{
+  "evidence_refs": [
+    "evidence/windforge/journey-receipt.json",
+    "games/windforge-expedition/contracts/slice.json"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/journey-receipt.json": "29b3574b6a292caef2c9ab23f5b628de7d45f3e0ac1e20de359230a51fdef5f4",
+    "games/windforge-expedition/contracts/slice.json": "f2a9251eeef88fe7012d295135ee7622398bb4a0febb7a18c8f347d5ad07e8a6"
+  },
+  "gate_id": "HG07",
+  "local_scope": "TEST_ENV_ONLY; owner ruling external stamps/store optional/non-blocking",
+  "rule": "DEMO具有完整開始及結束",
+  "source_ref": "N1 L10141",
+  "verdict": "PASS"
+}

@@ -1,0 +1,60 @@
+{
+  "criteria": [
+    {
+      "case_id": "Q04.1",
+      "criterion": "操作反應符合遊戲類型及設計目標",
+      "domain": "Q04",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9842",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q04.2",
+      "criterion": "玩家角色、攝影機及輸入行為一致",
+      "domain": "Q04",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9843",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q04.3",
+      "criterion": "重要行為具有清楚的視覺或音訊回饋",
+      "domain": "Q04",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9844",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q04.4",
+      "criterion": "動畫、碰撞及遊戲事件時間一致",
+      "domain": "Q04",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9845",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q04.5",
+      "criterion": "不存在嚴重影響操作體驗的僵硬、卡頓或誤觸問題",
+      "domain": "Q04",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9846",
+      "source_status": "NOT_RUN"
+    }
+  ],
+  "criteria_source": "AMBP/upgrade/pdqs.tsv",
+  "domain": "Q04",
+  "evidence_refs": [
+    "evidence/windforge/raw/journey-bridge.jsonl",
+    "evidence/windforge/settings-persistence.json",
+    "games/windforge-expedition/scripts/main.gd",
+    "evidence/toolchain-install/raw/ffmpeg-probe/stdout.txt"
+  ],
+  "evidence_sha256": {
+    "evidence/toolchain-install/raw/ffmpeg-probe/stdout.txt": "98d527e226b5e098ecaac03af967df17e0ff170d239057a53dbe52f23932747b",
+    "evidence/windforge/raw/journey-bridge.jsonl": "6e3cfff0db91a13bd87583b0296d0b6fe94d990205b64e74545c1d1efdfdb6b6",
+    "evidence/windforge/settings-persistence.json": "f36f57b8b02a80e68f13f7c661f760ac60be91f67531c4a4273b1d7bf54d4c7e",
+    "games/windforge-expedition/scripts/main.gd": "d69048c026918eddadfcf5af152a1ae313144289b0a29a57b7813890a80da03b"
+  },
+  "subject_artifact": "evidence/windforge/qa/pdqs-subject.json",
+  "subject_sha256": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+}

@@ -1,0 +1,5 @@
+Verified signature against tlog entry index 253498023 at URL: https://rekor.sigstore.dev/api/v1/log/entries/108e9186e8c5677a018ead0f3eeb39cd950f291f27b474c5eb398533dddd50f527d6084e7ed3ceab
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/builder_go_slsa3.yml@refs/tags/v2.0.0" at commit ea584f4502babc6f60d9bc799dbbb13c1caa9ee6
+Verifying artifact C:\Projects\Agent_Workspace\CNPGP_Workspace\.toolchain\installed\cn-tl-slsa-verifier\2.7.1\slsa-verifier.exe: PASSED
+
+PASSED: SLSA verification passed

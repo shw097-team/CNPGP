@@ -1,7 +1,17 @@
 {
   "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
   "download_hashes": {
+    "arrow-1.4.0-py3-none-any.whl": "749f0769958ebdc79c173ff0b0670d59051a535fa26e8eba02953dc19eb43205",
+    "attrs-26.1.0-py3-none-any.whl": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+    "beartype-0.23.1-py3-none-any.whl": "4461b4dc57e3fdd6c8a8464b22cf118002eea107c33e9fef651c69068ab3cce3",
     "blender-win64.zip": "7545c1e6e505297e8ba63d2cd6939daeba6c90c91946a8f6b7ef741e334b8005",
+    "boolean_py-5.0-py3-none-any.whl": "ef28a70bd43115208441b53a045d1549e2f0ec6e3d08a9d142cbc41c1938e8d9",
+    "chardet-7.7.0-cp311-cp311-win_amd64.whl": "6f70dbc2dd14145d9b4011bce5a207f7ecc26e6bea49b5e87f6cac3b84261089",
+    "click-8.5.1-py3-none-any.whl": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+    "cyclonedx_bom-9.0.2-py3-none-any.whl": "80db0bba11a2dcfdabd7383e374ad3b0aab9d359bb107ff12dd0e8da85bd2398",
+    "cyclonedx_python_lib-11.14.0-py3-none-any.whl": "c0ead422aba6888b749fa167e05fb08914d08eca54e68790099efd68637263f6",
+    "defusedxml-0.7.1-py2.py3-none-any.whl": "a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61",
+    "fqdn-1.6.0-py3-none-any.whl": "6c793c312ccfa29981e1135b3ef5e1277ebe639731a6b0f7350d90e96e63f0b4",
     "gltf-validator-2.0.0-dev.3.10.tgz": "4e03dbdc3bc0d1342afd5d2d7ae341a7e3474502ccb872b02dbbaddaee0fdec6",
     "gltf-validator-npm-pack.json": "78ad6e07f8f9e58a6fa52ad62d45629db93191d02ef52af0cd9c5ba06557f31b",
     "godogen-pinned.zip": "42d824344d61e773b44c03f7f5166ad84dc111b89cfc57eb96bf805828967165",
@@ -9,9 +19,52 @@
     "godot-templates.tpz": "b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78",
     "godot-win64.zip": "a7e86c1dcbf8a1846f5f26c3d35a2bdd222459b5fc74c52f13f4422941e38001",
     "gut-v9.6.1.zip": "3901c72603b7573d7772cad2462f50a0f50ba8748e38f8727599344ce3aadfef",
+    "idna-3.22-py3-none-any.whl": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+    "isoduration-20.11.0-py3-none-any.whl": "b2904c2a4228c3d44f409c8ae8e2370eb21a26f7ac2ec5446df141dde3452042",
+    "jinja2-3.1.6-py3-none-any.whl": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+    "jsonpointer-3.12-py3-none-any.whl": "89f391335ee2719ae72149e1bf30a4d4c7c5d92f15a3f53faa8d20cc7c6c7f19",
+    "jsonschema-4.26.0-py3-none-any.whl": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+    "jsonschema_specifications-2025.9.1-py3-none-any.whl": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+    "lark-1.3.1-py3-none-any.whl": "c629b661023a014c37da873b4ff58a817398d12635d3bbb2c5a03be7fe5d1e12",
+    "license_expression-30.4.4-py3-none-any.whl": "421788fdcadb41f049d2dc934ce666626265aeccefddd25e162a26f23bcbf8a4",
+    "lxml-6.2.1-cp311-cp311-win_amd64.whl": "6e602ff0a6e619f8e39f9aee9f8b4b8dd88d28e3c650dafe62299f30b69b10f0",
+    "markupsafe-3.0.4-cp311-cp311-win_amd64.whl": "fdb4ca07ab75ffadab4a8b135ad59cdbb3156b99310f3d565370da74a15d6bd3",
     "numpy-2.4.6-cp311-cp311-win_amd64.whl": "1e254a00cdf42b1e4d5b3d68d33af63268d41340d8885df2ab6470f2e1500147",
+    "osv-scanner-v2.8.0-windows-amd64.exe": "ab2fb619a98d3288f99d275e4076054abf70d0acdc79b27a88c083533d2aed47",
+    "packageurl_python-0.17.6-py3-none-any.whl": "31a85c2717bc41dd818f3c62908685ff9eebcb68588213745b14a6ee9e7df7c9",
+    "packaging-26.4-py3-none-any.whl": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
     "pillow-13.0.0-cp311-cp311-win_amd64.whl": "d7710eb676e9bb68965cb045be0d333b4c0d7f9dfbaa7fbf121385b1588683d3",
-    "trimesh-5.2.5-py3-none-any.whl": "4e0bc8cfa393a2367d3a08a442f9f41e2de36537cb9f258ce7d7cba2d523f503"
+    "pip_requirements_parser-32.0.1-py3-none-any.whl": "4659bc2a667783e7a15d190f6fccf8b2486685b6dba4c19c3876314769c57526",
+    "ply-3.11-py2.py3-none-any.whl": "096f9b8350b65ebd2fd1346b12452efe5b9607f7482813ffca50c22722a807ce",
+    "py_serializable-2.2.0-py3-none-any.whl": "2cce775abc5aac12115f9ff572a145c7276d04a770090334bd4e51ed9c782415",
+    "pyparsing-3.3.4-py3-none-any.whl": "908d480b884e4c8418067f47abf4c4a90ac920b2b4e9436d6ca18080337b2dac",
+    "python_dateutil-4.0.0-py3-none-any.whl": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+    "python_debian-1.1.1-py3-none-any.whl": "f98ae013e8e5310e49041cc3860a7105df73af73d4ff1d8afb474770d328a6ad",
+    "python_magic-0.4.27-py2.py3-none-any.whl": "c212960ad306f700aa0d01e5d7a325d20548ff97eb9920dcd29513174f0294d3",
+    "pyyaml-6.0.5-cp311-cp311-win_amd64.whl": "7a96540ef91a14000deb0c261d0cd4e4c8c68615bcee32fbfbcdf3a61cee7b89",
+    "rdflib-7.6.0-py3-none-any.whl": "30c0a3ebf4c0e09215f066be7246794b6492e054e782d7ac2a34c9f70a15e0dd",
+    "referencing-0.37.0-py3-none-any.whl": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+    "reuse-6.3.0-py3-none-any.whl": "be6b598aa6d5cdf44af0da265572a72f0adcd30033857af874fd8607188259c1",
+    "rfc3339_validator-0.1.4-py2.py3-none-any.whl": "24f6ec1eda14ef823da9e36ec7113124b39c04d50a4d3d3a3c2859577e7791fa",
+    "rfc3986_validator-0.1.1-py2.py3-none-any.whl": "2f235c432ef459970b4306369336b9d5dbdda31b510ca1e327636e01f528bfa9",
+    "rfc3987_syntax-1.1.0-py3-none-any.whl": "6c3d97604e4c5ce9f714898e05401a0445a641cfa276432b0a648c80856f6a3f",
+    "rpds_py-2026.9.1-cp311-cp311-win_amd64.whl": "ce4d4f52e2a4324396caddbd45a97d8d7be5f42edd25d2355282a9c34f9b2f7f",
+    "semantic_version-2.10.0-py2.py3-none-any.whl": "de78a3b8e0feda74cabc54aab2da702113e33ac9d9eb9d2389bcf1f58b7d9177",
+    "six-1.17.0-py2.py3-none-any.whl": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+    "slsa-verifier-v2.7.1-windows-amd64.exe": "1d8f61ad747ecc3d375d2a563cebf2991748b7da1a9bda9a500804c3c499e3c0",
+    "slsa-verifier-v2.7.1-windows-amd64.exe.intoto.jsonl": "a2f03a246790787f0f2a2ce793fda17077f0e51b4ff06ed37964fe18a89a346f",
+    "sortedcontainers-2.4.0-py2.py3-none-any.whl": "a163dcaede0f1c021485e957a39245190e74249897e2ae4b2aa38595db237ee0",
+    "spdx-sbom-generator-v0.0.15-windows-amd64.zip": "81805a6624b7fa29d24c3fd127f0476eabc4ff314e54403036f8d649d4723226",
+    "spdx-sbom-generator-v0.0.15-windows-amd64.zip.md5": "b8937ede285b463b747d3ee11c7549cfc133c62747f5ff49e9abd9c6ffce4004",
+    "spdx_tools-0.8.5-py3-none-any.whl": "7c2d5865941be9d2e898f5b084e8d5422dd298dc5a29320ddb198fec304f59c4",
+    "tomlkit-0.15.3-py3-none-any.whl": "a83ce6de3b648e68dd9b50aabadad749ba823eb58b1d026f3c0a283c4767a9c1",
+    "trimesh-5.2.5-py3-none-any.whl": "4e0bc8cfa393a2367d3a08a442f9f41e2de36537cb9f258ce7d7cba2d523f503",
+    "typing_extensions-4.16.0-py3-none-any.whl": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "tzdata-2026.6-py2.py3-none-any.whl": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+    "uri_template-1.3.0-py3-none-any.whl": "a44a133ea12d44a0c0f06d7d42a52d71282e77e2f937d8abd5655b8d56fc1363",
+    "uritools-7.0.3-py3-none-any.whl": "d65981a3fd2e18972a67324834d7e8a013d5998835210b9d06355d6f987f58ce",
+    "webcolors-25.10.0-py3-none-any.whl": "032c727334856fc0b968f63daa252a1ac93d33db2f5267756623c210e57a4f1d",
+    "xmltodict-1.1.1-py3-none-any.whl": "6bf5d7f787c3faa3d6925421162bc403bc8bc8294a915cbf710b23f3b7beed96"
   },
   "errors": [],
   "formal_qualification": false,
@@ -28,280 +81,217 @@
       "status": "PASS_LOCAL_TOOL_SMOKE_WITH_CR25_OFF"
     },
     "TG-INSTALL-03": {
-      "blocks_formal_supply_claim": true,
+      "blocks_formal_supply_claim": false,
       "blocks_task_until_pass_or_named_block": "T-U09",
-      "claim_scope": "TEST_ENV_ONLY_NAMED_BLOCKED",
+      "claim_scope": "TEST_ENV_ONLY_LOCAL_SUPPLY_TOOLS",
       "private_delivery_allowed_with_named_block": true,
       "raw_where_logs": {
         "CN-TL-CYCLONEDX": {
-          "cyclonedx": {
-            "command": [
-              "where.exe",
-              "cyclonedx"
-            ],
-            "exit": 1,
-            "stderr": "evidence/toolchain-install/raw/supply-availability-cyclonedx-where/stderr.txt",
-            "stdout": "evidence/toolchain-install/raw/supply-availability-cyclonedx-where/stdout.txt",
-            "which_path": null
-          },
-          "cyclonedx-cli": {
-            "command": [
-              "where.exe",
-              "cyclonedx-cli"
-            ],
-            "exit": 1,
-            "stderr": "evidence/toolchain-install/raw/supply-availability-cyclonedx-cli-where/stderr.txt",
-            "stdout": "evidence/toolchain-install/raw/supply-availability-cyclonedx-cli-where/stdout.txt",
-            "which_path": null
-          },
-          "cyclonedx-py": {
-            "command": [
-              "where.exe",
-              "cyclonedx-py"
-            ],
-            "exit": 1,
-            "stderr": "evidence/toolchain-install/raw/supply-availability-cyclonedx-py-where/stderr.txt",
-            "stdout": "evidence/toolchain-install/raw/supply-availability-cyclonedx-py-where/stdout.txt",
-            "which_path": null
-          }
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/supply-cyclonedx-positive/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-cyclonedx-positive/stdout.txt"
         },
         "CN-TL-OSV-SCANNER": {
-          "osv-scanner": {
-            "command": [
-              "where.exe",
-              "osv-scanner"
-            ],
-            "exit": 1,
-            "stderr": "evidence/toolchain-install/raw/supply-availability-osv-scanner-where/stderr.txt",
-            "stdout": "evidence/toolchain-install/raw/supply-availability-osv-scanner-where/stdout.txt",
-            "which_path": null
-          },
-          "osv_scanner": {
-            "command": [
-              "where.exe",
-              "osv_scanner"
-            ],
-            "exit": 1,
-            "stderr": "evidence/toolchain-install/raw/supply-availability-osv_scanner-where/stderr.txt",
-            "stdout": "evidence/toolchain-install/raw/supply-availability-osv_scanner-where/stdout.txt",
-            "which_path": null
-          }
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/supply-osv-version/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-osv-version/stdout.txt"
         },
         "CN-TL-REUSE-TOOL": {
-          "reuse": {
-            "command": [
-              "where.exe",
-              "reuse"
-            ],
-            "exit": 1,
-            "stderr": "evidence/toolchain-install/raw/supply-availability-reuse-where/stderr.txt",
-            "stdout": "evidence/toolchain-install/raw/supply-availability-reuse-where/stdout.txt",
-            "which_path": null
-          }
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/supply-reuse-positive/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-reuse-positive/stdout.txt"
         },
         "CN-TL-SLSA": {
-          "attestation": {
-            "command": [
-              "where.exe",
-              "attestation"
-            ],
-            "exit": 1,
-            "stderr": "evidence/toolchain-install/raw/supply-availability-attestation-where/stderr.txt",
-            "stdout": "evidence/toolchain-install/raw/supply-availability-attestation-where/stdout.txt",
-            "which_path": null
-          },
-          "slsa-verifier": {
-            "command": [
-              "where.exe",
-              "slsa-verifier"
-            ],
-            "exit": 1,
-            "stderr": "evidence/toolchain-install/raw/supply-availability-slsa-verifier-where/stderr.txt",
-            "stdout": "evidence/toolchain-install/raw/supply-availability-slsa-verifier-where/stdout.txt",
-            "which_path": null
-          }
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/supply-slsa-positive/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-slsa-positive/stdout.txt"
         },
         "CN-TL-SPDX": {
-          "spdx": {
-            "command": [
-              "where.exe",
-              "spdx"
-            ],
-            "exit": 1,
-            "stderr": "evidence/toolchain-install/raw/supply-availability-spdx-where/stderr.txt",
-            "stdout": "evidence/toolchain-install/raw/supply-availability-spdx-where/stdout.txt",
-            "which_path": null
-          },
-          "spdx-sbom-generator": {
-            "command": [
-              "where.exe",
-              "spdx-sbom-generator"
-            ],
-            "exit": 1,
-            "stderr": "evidence/toolchain-install/raw/supply-availability-spdx-sbom-generator-where/stderr.txt",
-            "stdout": "evidence/toolchain-install/raw/supply-availability-spdx-sbom-generator-where/stdout.txt",
-            "which_path": null
-          }
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/supply-spdx-positive/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-spdx-positive/stdout.txt"
         }
       },
-      "status": "BLOCKED_SHARED_AVAILABILITY",
+      "status": "PASS_LOCAL_SUPPLY_TOOLS",
       "tools": {
         "CN-TL-CYCLONEDX": {
-          "commands_checked": [
-            "cyclonedx",
-            "cyclonedx-cli",
-            "cyclonedx-py"
-          ],
-          "found": [],
-          "note": "Shared AES supply-chain CLI availability check only; CNPGP does not self-install or self-sign formal provenance.",
-          "python_library_present": true,
-          "python_library_version": "11.12.0",
-          "raw_where_logs": {
-            "cyclonedx": {
-              "command": [
-                "where.exe",
-                "cyclonedx"
-              ],
-              "exit": 1,
-              "stderr": "evidence/toolchain-install/raw/supply-availability-cyclonedx-where/stderr.txt",
-              "stdout": "evidence/toolchain-install/raw/supply-availability-cyclonedx-where/stdout.txt",
-              "which_path": null
+          "digest_basis": "sha256(canonical_json(cyclonedx isolated tree relative path and sha256))",
+          "install_root": ".toolchain/installed/cn-tl-cyclonedx/9.0.2",
+          "installed": true,
+          "license": "Apache-2.0",
+          "origin": "https://pypi.org/project/cyclonedx-bom/9.0.2/",
+          "rollback_ref": "Remove .toolchain/installed/cn-tl-cyclonedx/9.0.2; no runtime dependency.",
+          "smoke": {
+            "negative_schema": {
+              "exit": 0,
+              "schema_smoke_ok": true,
+              "stderr": "evidence/toolchain-install/raw/supply-cyclonedx-schema-positive-negative/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-cyclonedx-schema-positive-negative/stdout.txt"
             },
-            "cyclonedx-cli": {
-              "command": [
-                "where.exe",
-                "cyclonedx-cli"
-              ],
-              "exit": 1,
-              "stderr": "evidence/toolchain-install/raw/supply-availability-cyclonedx-cli-where/stderr.txt",
-              "stdout": "evidence/toolchain-install/raw/supply-availability-cyclonedx-cli-where/stdout.txt",
-              "which_path": null
-            },
-            "cyclonedx-py": {
-              "command": [
-                "where.exe",
-                "cyclonedx-py"
-              ],
-              "exit": 1,
-              "stderr": "evidence/toolchain-install/raw/supply-availability-cyclonedx-py-where/stderr.txt",
-              "stdout": "evidence/toolchain-install/raw/supply-availability-cyclonedx-py-where/stdout.txt",
-              "which_path": null
+            "positive": {
+              "exit": 0,
+              "ok": true,
+              "output": "evidence/supply-chain/cyclonedx-cnpgp.cdx.json",
+              "stderr": "evidence/toolchain-install/raw/supply-cyclonedx-positive/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-cyclonedx-positive/stdout.txt"
             }
           },
-          "status": "BLOCKED_SHARED_CLI_ABSENT"
+          "status": "VERIFIED_LOCAL",
+          "tool_id": "CN-TL-CYCLONEDX",
+          "tree_sha256": "011940bf3a5c542728f5bed3ab4914e985fe50485877a7f1523b7b2739aa6176",
+          "version": "cyclonedx-bom 9.0.2 / cyclonedx-python-lib 11.14.0"
         },
         "CN-TL-OSV-SCANNER": {
-          "commands_checked": [
-            "osv-scanner",
-            "osv_scanner"
-          ],
-          "found": [],
-          "note": "Shared AES supply-chain CLI availability check only; CNPGP does not self-install or self-sign formal provenance.",
-          "raw_where_logs": {
-            "osv-scanner": {
-              "command": [
-                "where.exe",
-                "osv-scanner"
-              ],
-              "exit": 1,
-              "stderr": "evidence/toolchain-install/raw/supply-availability-osv-scanner-where/stderr.txt",
-              "stdout": "evidence/toolchain-install/raw/supply-availability-osv-scanner-where/stdout.txt",
-              "which_path": null
+          "archive_sha256": "ab2fb619a98d3288f99d275e4076054abf70d0acdc79b27a88c083533d2aed47",
+          "binary_sha256": "ab2fb619a98d3288f99d275e4076054abf70d0acdc79b27a88c083533d2aed47",
+          "digest_basis": "sha256(osv-scanner.exe)",
+          "install_root": ".toolchain/installed/cn-tl-osv-scanner/2.8.0",
+          "installed": true,
+          "license": "Apache-2.0",
+          "official_sha256": "ab2fb619a98d3288f99d275e4076054abf70d0acdc79b27a88c083533d2aed47",
+          "origin": "https://github.com/google/osv-scanner/releases/tag/v2.8.0",
+          "rollback_ref": "Remove .toolchain/installed/cn-tl-osv-scanner/2.8.0; no runtime dependency.",
+          "smoke": {
+            "cnpgp_empty_runtime_scan": {
+              "exit": 128,
+              "exit_expected_128_no_package_sources": true,
+              "note": "CNPGP runtime requirements contain no external packages; empty lockfile scan exits 128 by OSV design and is recorded, while tool positive/negative smokes prove scanner functionality.",
+              "stderr": "evidence/toolchain-install/raw/supply-osv-project-empty-runtime/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-osv-project-empty-runtime/stdout.txt"
             },
-            "osv_scanner": {
-              "command": [
-                "where.exe",
-                "osv_scanner"
-              ],
+            "negative_safe_fixture": {
+              "exit": 0,
+              "expected": "zero_findings",
+              "expected_behavior_ok": true,
+              "output": "evidence/supply-chain/osv-safe.json",
+              "stderr": "evidence/toolchain-install/raw/supply-osv-safe/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-osv-safe/stdout.txt",
+              "vulnerability_count": 0
+            },
+            "positive_vulnerable_fixture": {
               "exit": 1,
-              "stderr": "evidence/toolchain-install/raw/supply-availability-osv_scanner-where/stderr.txt",
-              "stdout": "evidence/toolchain-install/raw/supply-availability-osv_scanner-where/stdout.txt",
-              "which_path": null
+              "expected": "findings_nonzero",
+              "expected_behavior_ok": true,
+              "output": "evidence/supply-chain/osv-vulnerable.json",
+              "stderr": "evidence/toolchain-install/raw/supply-osv-vulnerable/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-osv-vulnerable/stdout.txt",
+              "vulnerability_count": 32
+            },
+            "version": {
+              "exit": 0,
+              "stderr": "evidence/toolchain-install/raw/supply-osv-version/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-osv-version/stdout.txt"
             }
           },
-          "status": "BLOCKED_SHARED_CLI_ABSENT"
+          "status": "VERIFIED_LOCAL",
+          "tool_id": "CN-TL-OSV-SCANNER",
+          "version": "2.8.0"
         },
         "CN-TL-REUSE-TOOL": {
-          "commands_checked": [
-            "reuse"
-          ],
-          "found": [],
-          "note": "Shared AES supply-chain CLI availability check only; CNPGP does not self-install or self-sign formal provenance.",
-          "raw_where_logs": {
-            "reuse": {
-              "command": [
-                "where.exe",
-                "reuse"
-              ],
+          "digest_basis": "sha256(canonical_json(reuse isolated tree relative path and sha256))",
+          "install_root": ".toolchain/installed/cn-tl-reuse/6.3.0",
+          "installed": true,
+          "license": "GPL-3.0-or-later",
+          "origin": "https://pypi.org/project/reuse/6.3.0/",
+          "rollback_ref": "Remove .toolchain/installed/cn-tl-reuse/6.3.0; no runtime dependency.",
+          "smoke": {
+            "negative_untagged": {
               "exit": 1,
-              "stderr": "evidence/toolchain-install/raw/supply-availability-reuse-where/stderr.txt",
-              "stdout": "evidence/toolchain-install/raw/supply-availability-reuse-where/stdout.txt",
-              "which_path": null
+              "rejected": true,
+              "stderr": "evidence/toolchain-install/raw/supply-reuse-negative/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-reuse-negative/stdout.txt"
+            },
+            "positive": {
+              "exit": 0,
+              "ok": true,
+              "stderr": "evidence/toolchain-install/raw/supply-reuse-positive/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-reuse-positive/stdout.txt"
+            },
+            "spdx_tag_value": {
+              "exit": 0,
+              "output": "evidence/supply-chain/reuse-positive.spdx",
+              "stderr": "evidence/toolchain-install/raw/supply-reuse-spdx/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-reuse-spdx/stdout.txt"
+            },
+            "version": {
+              "exit": 0,
+              "stderr": "evidence/toolchain-install/raw/supply-reuse-version/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-reuse-version/stdout.txt"
             }
           },
-          "status": "BLOCKED_SHARED_CLI_ABSENT"
+          "status": "VERIFIED_LOCAL",
+          "tool_id": "CN-TL-REUSE-TOOL",
+          "tree_sha256": "2c22e5cb0c7656f06b5286eb7a4f4f3fb767e307ddf7f998938b66b2a71f0182",
+          "version": "6.3.0"
         },
         "CN-TL-SLSA": {
-          "commands_checked": [
-            "slsa-verifier",
-            "attestation"
-          ],
-          "found": [],
-          "note": "Shared AES supply-chain CLI availability check only; CNPGP does not self-install or self-sign formal provenance.",
-          "raw_where_logs": {
-            "attestation": {
-              "command": [
-                "where.exe",
-                "attestation"
-              ],
+          "archive_sha256": "1d8f61ad747ecc3d375d2a563cebf2991748b7da1a9bda9a500804c3c499e3c0",
+          "binary_sha256": "1d8f61ad747ecc3d375d2a563cebf2991748b7da1a9bda9a500804c3c499e3c0",
+          "digest_basis": "sha256(slsa-verifier.exe)",
+          "install_root": ".toolchain/installed/cn-tl-slsa-verifier/2.7.1",
+          "installed": true,
+          "license": "Apache-2.0",
+          "origin": "https://github.com/slsa-framework/slsa-verifier/releases/tag/v2.7.1",
+          "rollback_ref": "Remove .toolchain/installed/cn-tl-slsa-verifier/2.7.1; no runtime dependency.",
+          "smoke": {
+            "cnpgp_attestation_claim": "NOT_SELF_SIGNED; external attestation authority is optional per owner ruling and does not block local use",
+            "negative_cnpgp_no_matching_provenance": {
               "exit": 1,
-              "stderr": "evidence/toolchain-install/raw/supply-availability-attestation-where/stderr.txt",
-              "stdout": "evidence/toolchain-install/raw/supply-availability-attestation-where/stdout.txt",
-              "which_path": null
+              "rejected": true,
+              "stderr": "evidence/toolchain-install/raw/supply-slsa-negative-cnpgp-candidate/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-slsa-negative-cnpgp-candidate/stdout.txt"
             },
-            "slsa-verifier": {
-              "command": [
-                "where.exe",
-                "slsa-verifier"
-              ],
-              "exit": 1,
-              "stderr": "evidence/toolchain-install/raw/supply-availability-slsa-verifier-where/stderr.txt",
-              "stdout": "evidence/toolchain-install/raw/supply-availability-slsa-verifier-where/stdout.txt",
-              "which_path": null
+            "positive_official_provenance_and_rekor": {
+              "exit": 0,
+              "ok": true,
+              "stderr": "evidence/toolchain-install/raw/supply-slsa-positive/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-slsa-positive/stdout.txt"
+            },
+            "version": {
+              "exit": 0,
+              "stderr": "evidence/toolchain-install/raw/supply-slsa-version/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-slsa-version/stdout.txt"
             }
           },
-          "status": "BLOCKED_SHARED_CLI_ABSENT"
+          "status": "VERIFIED_LOCAL",
+          "tool_id": "CN-TL-SLSA",
+          "version": "2.7.1"
         },
         "CN-TL-SPDX": {
-          "commands_checked": [
-            "spdx",
-            "spdx-sbom-generator"
-          ],
-          "found": [],
-          "note": "Shared AES supply-chain CLI availability check only; CNPGP does not self-install or self-sign formal provenance.",
-          "raw_where_logs": {
-            "spdx": {
-              "command": [
-                "where.exe",
-                "spdx"
-              ],
+          "digest_basis": "sha256(canonical_json(spdx-tools isolated tree relative path and sha256))",
+          "install_root": ".toolchain/installed/cn-tl-spdx/0.8.5",
+          "installed": true,
+          "license": "Apache-2.0",
+          "origin": "https://pypi.org/project/spdx-tools/0.8.5/",
+          "rollback_ref": "Remove .toolchain/installed/cn-tl-spdx/0.8.5; no runtime dependency.",
+          "smoke": {
+            "legacy_spdx_sbom_generator_attempt": "installed .toolchain/installed/cn-tl-spdx/0.0.15; Python/npm fixture generator crashed in upstream 0.0.15 runtime; not relied on for gate proof",
+            "negative_malformed": {
               "exit": 1,
-              "stderr": "evidence/toolchain-install/raw/supply-availability-spdx-where/stderr.txt",
-              "stdout": "evidence/toolchain-install/raw/supply-availability-spdx-where/stdout.txt",
-              "which_path": null
+              "rejected": true,
+              "stderr": "evidence/toolchain-install/raw/supply-spdx-negative/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-spdx-negative/stdout.txt"
             },
-            "spdx-sbom-generator": {
-              "command": [
-                "where.exe",
-                "spdx-sbom-generator"
-              ],
-              "exit": 1,
-              "stderr": "evidence/toolchain-install/raw/supply-availability-spdx-sbom-generator-where/stderr.txt",
-              "stdout": "evidence/toolchain-install/raw/supply-availability-spdx-sbom-generator-where/stdout.txt",
-              "which_path": null
+            "positive_convert": {
+              "exit": 0,
+              "ok": true,
+              "output": "evidence/supply-chain/spdx-positive.json",
+              "source": "evidence/supply-chain/cnpgp-spdx-2.3.spdx",
+              "stderr": "evidence/toolchain-install/raw/supply-spdx-positive/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-spdx-positive/stdout.txt"
+            },
+            "reuse_spdx_2_1_observed": {
+              "exit": 0,
+              "note": "REUSE 6.3.0 emits SPDX-2.1; spdx-tools validates SPDX-2.2/2.3, so the CNPGP local SPDX-2.3 fixture is converted for positive smoke.",
+              "output": "evidence/supply-chain/reuse-positive.spdx",
+              "stderr": "evidence/toolchain-install/raw/supply-reuse-spdx/stderr.txt",
+              "stdout": "evidence/toolchain-install/raw/supply-reuse-spdx/stdout.txt"
             }
           },
-          "status": "BLOCKED_SHARED_CLI_ABSENT"
+          "status": "VERIFIED_LOCAL",
+          "tool_id": "CN-TL-SPDX",
+          "tree_sha256": "546146fcd74ad74d670f8e15bba2d911b86aa54e3f699f52599f2c4ca752eb8f",
+          "version": "spdx-tools 0.8.5"
         }
       }
     }
@@ -312,7 +302,7 @@
   "ok": true,
   "reference_hashes": {
     "contracts/domain": "402aede78db90c8eabd4616fe093361f1b4cfb04df986ca437567a9886ef00f8",
-    "scripts/toolchain_smoke.py": "220105a86c80f0cee7defa5de52253df3cc46e3c3e24174a9e6a429490774a2d",
+    "scripts/toolchain_smoke.py": "db89ed11cfc12fe2453f07689ac55a8ebf77e3755aa410fd4c28bd7c92875c59",
     "src/cnpgp": "e5190a849ada5cd45efbfeb70f6d43b63a7a0dfdcc2cbc6afc6c51f5d22141ba"
   },
   "revision": "2026.12.21-fullstack-1",
@@ -360,6 +350,33 @@
       "status": "VERIFIED_LOCAL",
       "tool_id": "CN-TL-BLENDER",
       "version": "5.3.1"
+    },
+    "CN-TL-CYCLONEDX": {
+      "digest_basis": "sha256(canonical_json(cyclonedx isolated tree relative path and sha256))",
+      "install_root": ".toolchain/installed/cn-tl-cyclonedx/9.0.2",
+      "installed": true,
+      "license": "Apache-2.0",
+      "origin": "https://pypi.org/project/cyclonedx-bom/9.0.2/",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-cyclonedx/9.0.2; no runtime dependency.",
+      "smoke": {
+        "negative_schema": {
+          "exit": 0,
+          "schema_smoke_ok": true,
+          "stderr": "evidence/toolchain-install/raw/supply-cyclonedx-schema-positive-negative/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-cyclonedx-schema-positive-negative/stdout.txt"
+        },
+        "positive": {
+          "exit": 0,
+          "ok": true,
+          "output": "evidence/supply-chain/cyclonedx-cnpgp.cdx.json",
+          "stderr": "evidence/toolchain-install/raw/supply-cyclonedx-positive/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-cyclonedx-positive/stdout.txt"
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-CYCLONEDX",
+      "tree_sha256": "011940bf3a5c542728f5bed3ab4914e985fe50485877a7f1523b7b2739aa6176",
+      "version": "cyclonedx-bom 9.0.2 / cyclonedx-python-lib 11.14.0"
     },
     "CN-TL-FFMPEG": {
       "binary_sha256": "d1e2a156261ecc675081943197a85f08f2868784a0af499171ede89353edad31",
@@ -578,7 +595,7 @@
         "windows_export": {
           "exe_sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
           "exit": 0,
-          "pck_sha256": "06ed0818f237a40d0da1b6b73dec178210639da4ec922e3395526b3fecfbdaa5",
+          "pck_sha256": "3527a10375ef8ca0121b8ad7a6ffde8a12077e671b2f9769d6d1e26826317102",
           "stderr": "evidence/toolchain-install/raw/godot-windows-export/stderr.txt",
           "stdout": "evidence/toolchain-install/raw/godot-windows-export/stdout.txt"
         }
@@ -661,7 +678,7 @@
         "pass": {
           "exit": 0,
           "ok": true,
-          "ratio": "7/7 passed",
+          "ratio": "8/8 passed",
           "stderr": "evidence/toolchain-install/raw/gut-positive/stderr.txt",
           "stdout": "evidence/toolchain-install/raw/gut-positive/stdout.txt"
         }
@@ -670,6 +687,52 @@
       "tool_id": "CN-TL-GUT",
       "tree_sha256": "85359030b571c60b456284cb004158f423b4215327b65b569988113bfeffe92d",
       "version": "9.6.1"
+    },
+    "CN-TL-OSV-SCANNER": {
+      "archive_sha256": "ab2fb619a98d3288f99d275e4076054abf70d0acdc79b27a88c083533d2aed47",
+      "binary_sha256": "ab2fb619a98d3288f99d275e4076054abf70d0acdc79b27a88c083533d2aed47",
+      "digest_basis": "sha256(osv-scanner.exe)",
+      "install_root": ".toolchain/installed/cn-tl-osv-scanner/2.8.0",
+      "installed": true,
+      "license": "Apache-2.0",
+      "official_sha256": "ab2fb619a98d3288f99d275e4076054abf70d0acdc79b27a88c083533d2aed47",
+      "origin": "https://github.com/google/osv-scanner/releases/tag/v2.8.0",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-osv-scanner/2.8.0; no runtime dependency.",
+      "smoke": {
+        "cnpgp_empty_runtime_scan": {
+          "exit": 128,
+          "exit_expected_128_no_package_sources": true,
+          "note": "CNPGP runtime requirements contain no external packages; empty lockfile scan exits 128 by OSV design and is recorded, while tool positive/negative smokes prove scanner functionality.",
+          "stderr": "evidence/toolchain-install/raw/supply-osv-project-empty-runtime/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-osv-project-empty-runtime/stdout.txt"
+        },
+        "negative_safe_fixture": {
+          "exit": 0,
+          "expected": "zero_findings",
+          "expected_behavior_ok": true,
+          "output": "evidence/supply-chain/osv-safe.json",
+          "stderr": "evidence/toolchain-install/raw/supply-osv-safe/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-osv-safe/stdout.txt",
+          "vulnerability_count": 0
+        },
+        "positive_vulnerable_fixture": {
+          "exit": 1,
+          "expected": "findings_nonzero",
+          "expected_behavior_ok": true,
+          "output": "evidence/supply-chain/osv-vulnerable.json",
+          "stderr": "evidence/toolchain-install/raw/supply-osv-vulnerable/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-osv-vulnerable/stdout.txt",
+          "vulnerability_count": 32
+        },
+        "version": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/supply-osv-version/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-osv-version/stdout.txt"
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-OSV-SCANNER",
+      "version": "2.8.0"
     },
     "CN-TL-PILLOW": {
       "digest_basis": "sha256(canonical_json(PIL package relative path and sha256))",
@@ -691,6 +754,112 @@
       "version": "13.0.0",
       "wheel": "pillow-13.0.0-cp311-cp311-win_amd64.whl",
       "wheel_sha256": "d7710eb676e9bb68965cb045be0d333b4c0d7f9dfbaa7fbf121385b1588683d3"
+    },
+    "CN-TL-REUSE-TOOL": {
+      "digest_basis": "sha256(canonical_json(reuse isolated tree relative path and sha256))",
+      "install_root": ".toolchain/installed/cn-tl-reuse/6.3.0",
+      "installed": true,
+      "license": "GPL-3.0-or-later",
+      "origin": "https://pypi.org/project/reuse/6.3.0/",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-reuse/6.3.0; no runtime dependency.",
+      "smoke": {
+        "negative_untagged": {
+          "exit": 1,
+          "rejected": true,
+          "stderr": "evidence/toolchain-install/raw/supply-reuse-negative/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-reuse-negative/stdout.txt"
+        },
+        "positive": {
+          "exit": 0,
+          "ok": true,
+          "stderr": "evidence/toolchain-install/raw/supply-reuse-positive/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-reuse-positive/stdout.txt"
+        },
+        "spdx_tag_value": {
+          "exit": 0,
+          "output": "evidence/supply-chain/reuse-positive.spdx",
+          "stderr": "evidence/toolchain-install/raw/supply-reuse-spdx/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-reuse-spdx/stdout.txt"
+        },
+        "version": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/supply-reuse-version/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-reuse-version/stdout.txt"
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-REUSE-TOOL",
+      "tree_sha256": "2c22e5cb0c7656f06b5286eb7a4f4f3fb767e307ddf7f998938b66b2a71f0182",
+      "version": "6.3.0"
+    },
+    "CN-TL-SLSA": {
+      "archive_sha256": "1d8f61ad747ecc3d375d2a563cebf2991748b7da1a9bda9a500804c3c499e3c0",
+      "binary_sha256": "1d8f61ad747ecc3d375d2a563cebf2991748b7da1a9bda9a500804c3c499e3c0",
+      "digest_basis": "sha256(slsa-verifier.exe)",
+      "install_root": ".toolchain/installed/cn-tl-slsa-verifier/2.7.1",
+      "installed": true,
+      "license": "Apache-2.0",
+      "origin": "https://github.com/slsa-framework/slsa-verifier/releases/tag/v2.7.1",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-slsa-verifier/2.7.1; no runtime dependency.",
+      "smoke": {
+        "cnpgp_attestation_claim": "NOT_SELF_SIGNED; external attestation authority is optional per owner ruling and does not block local use",
+        "negative_cnpgp_no_matching_provenance": {
+          "exit": 1,
+          "rejected": true,
+          "stderr": "evidence/toolchain-install/raw/supply-slsa-negative-cnpgp-candidate/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-slsa-negative-cnpgp-candidate/stdout.txt"
+        },
+        "positive_official_provenance_and_rekor": {
+          "exit": 0,
+          "ok": true,
+          "stderr": "evidence/toolchain-install/raw/supply-slsa-positive/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-slsa-positive/stdout.txt"
+        },
+        "version": {
+          "exit": 0,
+          "stderr": "evidence/toolchain-install/raw/supply-slsa-version/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-slsa-version/stdout.txt"
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-SLSA",
+      "version": "2.7.1"
+    },
+    "CN-TL-SPDX": {
+      "digest_basis": "sha256(canonical_json(spdx-tools isolated tree relative path and sha256))",
+      "install_root": ".toolchain/installed/cn-tl-spdx/0.8.5",
+      "installed": true,
+      "license": "Apache-2.0",
+      "origin": "https://pypi.org/project/spdx-tools/0.8.5/",
+      "rollback_ref": "Remove .toolchain/installed/cn-tl-spdx/0.8.5; no runtime dependency.",
+      "smoke": {
+        "legacy_spdx_sbom_generator_attempt": "installed .toolchain/installed/cn-tl-spdx/0.0.15; Python/npm fixture generator crashed in upstream 0.0.15 runtime; not relied on for gate proof",
+        "negative_malformed": {
+          "exit": 1,
+          "rejected": true,
+          "stderr": "evidence/toolchain-install/raw/supply-spdx-negative/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-spdx-negative/stdout.txt"
+        },
+        "positive_convert": {
+          "exit": 0,
+          "ok": true,
+          "output": "evidence/supply-chain/spdx-positive.json",
+          "source": "evidence/supply-chain/cnpgp-spdx-2.3.spdx",
+          "stderr": "evidence/toolchain-install/raw/supply-spdx-positive/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-spdx-positive/stdout.txt"
+        },
+        "reuse_spdx_2_1_observed": {
+          "exit": 0,
+          "note": "REUSE 6.3.0 emits SPDX-2.1; spdx-tools validates SPDX-2.2/2.3, so the CNPGP local SPDX-2.3 fixture is converted for positive smoke.",
+          "output": "evidence/supply-chain/reuse-positive.spdx",
+          "stderr": "evidence/toolchain-install/raw/supply-reuse-spdx/stderr.txt",
+          "stdout": "evidence/toolchain-install/raw/supply-reuse-spdx/stdout.txt"
+        }
+      },
+      "status": "VERIFIED_LOCAL",
+      "tool_id": "CN-TL-SPDX",
+      "tree_sha256": "546146fcd74ad74d670f8e15bba2d911b86aa54e3f699f52599f2c4ca752eb8f",
+      "version": "spdx-tools 0.8.5"
     },
     "CN-TL-TRIMESH": {
       "dependency": {

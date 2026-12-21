@@ -115,7 +115,7 @@ func test_save_roundtrip_and_malformed_or_old_schema_rejection() -> void:
 	assert_eq(restored.phase, restored.Phase.PLAYING)
 	assert_eq(restored.stage, 1)
 	assert_eq(restored.upgrades, ["Ember Heart"])
-	assert_eq(restored.player_max_hp, 125.0)
+	assert_eq(restored.player_max_hp, 130.0)
 	assert_eq(restored.enemies.size(), 2)
 	assert_true(restored.journey_events.has("save_loaded:1"))
 
@@ -125,6 +125,9 @@ func test_save_roundtrip_and_malformed_or_old_schema_rejection() -> void:
 	var bad_hp: Dictionary = payload.duplicate(true)
 	bad_hp["player_hp"] = 9999
 	assert_false(restored.load_save(bad_hp))
+	var dead_hp: Dictionary = payload.duplicate(true)
+	dead_hp["player_hp"] = 0.0
+	assert_false(restored.load_save(dead_hp))
 	var missing: Dictionary = payload.duplicate(true)
 	missing.erase("upgrades")
 	assert_false(restored.load_save(missing))
@@ -141,7 +144,22 @@ func test_upgrade_math_and_stage_bounds_are_consistent() -> void:
 		ticks += 1
 		s.step(Vector2.ZERO, true, 0.1)
 	assert_true(s.choose_upgrade(2))
-	assert_almost_eq(s.move_speed, 5.7, 0.001)
+	assert_almost_eq(s.move_speed, 5.8, 0.001)
+	assert_almost_eq(s.attack_cd, 0.3192, 0.001)
 	assert_eq(s.player_max_hp, 100.0)
 	assert_eq(s.attack_damage, 34.0)
 	assert_true(s.choose_upgrade(99) == false)
+
+
+func test_multiple_seeds_remain_winnable_while_idle_is_lethal() -> void:
+	for seed_value in [1, 2, 42, 71041, 99991]:
+		var active = _start_playing(seed_value)
+		_drive_to_end(active)
+		assert_eq(active.phase, active.Phase.END, "seed should be winnable: %d" % seed_value)
+		var idle = _start_playing(seed_value)
+		var ticks := 0
+		while idle.phase != idle.Phase.DEAD and ticks < 2000:
+			ticks += 1
+			idle.step(Vector2.ZERO, false, 0.1)
+		assert_eq(idle.phase, idle.Phase.DEAD, "idle player should be defeated: %d" % seed_value)
+		assert_true(idle.kills == 0)

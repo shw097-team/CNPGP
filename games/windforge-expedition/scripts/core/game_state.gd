@@ -25,6 +25,7 @@ var attack_cd: float = 0.38
 var attack_timer: float = 0.0
 var attack_serial: int = 0
 var damage_serial: int = 0
+var hit_serial: int = 0
 var kills: int = 0
 var enemies: Array = []
 var upgrades: Array[String] = []
@@ -54,6 +55,8 @@ func reset_title() -> void:
 	attack_damage = 34.0
 	attack_range = 2.9
 	move_speed = 4.6
+	attack_cd = 0.38
+	hit_serial = 0
 	attack_timer = 0.0
 	kills = 0
 	enemies = []
@@ -69,7 +72,7 @@ func reset_title() -> void:
 func start_run() -> void:
 	reset_title()
 	phase = Phase.TUTORIAL
-	message = "Tutorial: WASD move • SPACE strike • reach the forge gate"
+	message = "Tutorial: WASD move • SPACE strike • enter the Cinder Patrol"
 	journey_events.append("run_started")
 
 
@@ -84,9 +87,9 @@ func _spawn_enemy(kind: String, pos: Vector2) -> void:
 		"kind": kind,
 		"pos": pos,
 		"hp": 44.0,
-		"max_hp": 44.0,
-		"speed": 1.55,
-		"damage": 8.0,
+		"max_hp": 48.0,
+		"speed": 1.85,
+		"damage": 11.0,
 		"range": 1.15,
 		"cooldown": 0.65,
 		"attack_timer": 0.42 + _rand01() * 0.25,
@@ -94,19 +97,19 @@ func _spawn_enemy(kind: String, pos: Vector2) -> void:
 	}
 	_next_enemy_id += 1
 	if kind == "slag_sentry":
-		data["hp"] = 56.0
-		data["max_hp"] = 56.0
-		data["speed"] = 1.05
-		data["damage"] = 10.0
-		data["range"] = 1.35
+		data["hp"] = 64.0
+		data["max_hp"] = 64.0
+		data["speed"] = 1.35
+		data["damage"] = 13.0
+		data["range"] = 1.4
 		data["cooldown"] = 0.85
 	elif kind == "mire_colossus":
-		data["hp"] = 210.0
-		data["max_hp"] = 210.0
-		data["speed"] = 0.70
-		data["damage"] = 12.0
-		data["range"] = 1.8
-		data["cooldown"] = 1.15
+		data["hp"] = 260.0
+		data["max_hp"] = 260.0
+		data["speed"] = 1.15
+		data["damage"] = 22.0
+		data["range"] = 2.2
+		data["cooldown"] = 0.9
 		data["boss"] = true
 	if stage > 0 and kind != "mire_colossus":
 		var mult := 1.0 + 0.25 * float(stage)
@@ -119,15 +122,15 @@ func _spawn_enemy(kind: String, pos: Vector2) -> void:
 
 func _spawn_stage(index: int) -> void:
 	if index == 0:
-		_spawn_enemy("cinder_hound", Vector2(-4.2, -3.6))
-		_spawn_enemy("slag_sentry", Vector2(4.2, -3.6))
+		_spawn_enemy("cinder_hound", Vector2(-3.4, -1.6))
+		_spawn_enemy("slag_sentry", Vector2(3.4, -1.6))
 		message = "Stage I — break the Cinder Patrol"
 	elif index == 1:
-		_spawn_enemy("cinder_hound", Vector2(-5.0, 3.6))
-		_spawn_enemy("slag_sentry", Vector2(5.0, 3.6))
+		_spawn_enemy("cinder_hound", Vector2(-3.8, 2.2))
+		_spawn_enemy("slag_sentry", Vector2(3.8, 2.2))
 		message = "Stage II — the slag wardens answer"
 	elif index == 2:
-		_spawn_enemy("mire_colossus", Vector2(0.0, -5.5))
+		_spawn_enemy("mire_colossus", player_pos + Vector2(0.0, -2.8))
 		boss_spawned = true
 		message = "Final forge — Mire Colossus awakens"
 
@@ -136,10 +139,12 @@ func _attack() -> void:
 	attack_serial += 1
 	attack_timer = attack_cd
 	var remaining: Array = []
+	var hit_any := false
 	for enemy in enemies:
 		var e: Dictionary = enemy
 		if Vector2(e["pos"]).distance_to(player_pos) <= attack_range:
 			e["hp"] = float(e["hp"]) - attack_damage
+			hit_any = true
 			if float(e["hp"]) <= 0.0:
 				kills += 1
 				journey_events.append("defeat:" + str(e["kind"]))
@@ -148,6 +153,8 @@ func _attack() -> void:
 		else:
 			remaining.append(e)
 	enemies = remaining
+	if hit_any:
+		hit_serial += 1
 	if enemies.is_empty() and phase == Phase.PLAYING:
 		_enter_upgrade()
 
@@ -171,13 +178,14 @@ func choose_upgrade(choice: int) -> bool:
 	upgrades.append(selected)
 	journey_events.append("upgrade:" + selected)
 	if selected == "Storm Edge":
-		attack_damage += 9.0
-		attack_range += 0.25
+		attack_damage += 7.0
+		attack_range += 0.15
 	elif selected == "Ember Heart":
-		player_max_hp += 25.0
-		player_hp = minf(player_max_hp, player_hp + 40.0)
+		player_max_hp += 30.0
+		player_hp = minf(player_max_hp, player_hp + 50.0)
 	else:
-		move_speed += 1.1
+		move_speed += 1.2
+		attack_cd = maxf(0.22, attack_cd * 0.84)
 	if stage < 2:
 		stage += 1
 		phase = Phase.PLAYING
@@ -244,6 +252,21 @@ func step(input: Vector2, action: bool, dt: float) -> void:
 			_damage_player(float(e["damage"]))
 			if phase == Phase.DEAD:
 				return
+	var min_dist := 0.85
+	for i in range(enemies.size()):
+		var p := Vector2(enemies[i]["pos"])
+		var d_player := p - player_pos
+		if d_player.length() < min_dist:
+			var n := d_player.normalized() if d_player.length() > 0.001 else Vector2.RIGHT
+			p = player_pos + n * min_dist
+		for j in range(i):
+			var other := Vector2(enemies[j]["pos"])
+			var d_other := p - other
+			if d_other.length() < min_dist:
+				var n2 := d_other.normalized() if d_other.length() > 0.001 else Vector2.RIGHT
+				p = other + n2 * min_dist
+				enemies[j]["pos"] = other - n2 * min_dist * 0.35
+		enemies[i]["pos"] = Vector2(clampf(p.x, -ARENA_LIMIT, ARENA_LIMIT), clampf(p.y, -ARENA_LIMIT, ARENA_LIMIT))
 
 
 func _damage_player(amount: float) -> void:
@@ -265,6 +288,7 @@ func save_dict() -> Dictionary:
 		"attack_damage": attack_damage,
 		"attack_range": attack_range,
 		"move_speed": move_speed,
+		"attack_cd": attack_cd,
 		"kills": kills,
 		"upgrades": upgrades.duplicate(),
 		"boss_spawned": boss_spawned,
@@ -278,7 +302,7 @@ func load_save(payload: Variant) -> bool:
 	var data: Dictionary = payload
 	if not data.has("schema_version") or int(data["schema_version"]) != SAVE_VERSION:
 		return false
-	for key in ["stage", "player_hp", "player_max_hp", "attack_damage", "attack_range", "move_speed", "kills", "upgrades"]:
+	for key in ["stage", "player_hp", "player_max_hp", "attack_damage", "attack_range", "move_speed", "attack_cd", "kills", "upgrades"]:
 		if not data.has(key):
 			return false
 	if not (data["upgrades"] is Array):
@@ -297,20 +321,23 @@ func load_save(payload: Variant) -> bool:
 	var new_damage := float(data["attack_damage"])
 	var new_range := float(data["attack_range"])
 	var new_speed := float(data["move_speed"])
+	var new_cd := float(data["attack_cd"])
 	var new_kills := int(data["kills"])
 	if new_max_hp < 80.0 or new_max_hp > 500.0 or new_hp <= 0.0 or new_hp > new_max_hp:
 		return false
 	if new_damage < 20.0 or new_damage > 150.0 or new_range < 1.5 or new_range > 8.0:
 		return false
-	if new_speed < 2.0 or new_speed > 12.0 or new_kills < 0 or new_kills > 100:
+	if new_speed < 2.0 or new_speed > 12.0 or new_cd < 0.2 or new_cd > 1.0 or new_kills < 0 or new_kills > 100:
 		return false
-	if not is_equal_approx(new_max_hp, 100.0 + 25.0 * saved_upgrades.count("Ember Heart")):
+	if not is_equal_approx(new_max_hp, 100.0 + 30.0 * saved_upgrades.count("Ember Heart")):
 		return false
-	if not is_equal_approx(new_damage, 34.0 + 9.0 * saved_upgrades.count("Storm Edge")):
+	if not is_equal_approx(new_damage, 34.0 + 7.0 * saved_upgrades.count("Storm Edge")):
 		return false
-	if not is_equal_approx(new_speed, 4.6 + 1.1 * saved_upgrades.count("Gale Step")):
+	if not is_equal_approx(new_speed, 4.6 + 1.2 * saved_upgrades.count("Gale Step")):
 		return false
-	if not is_equal_approx(new_range, 2.9 + 0.25 * saved_upgrades.count("Storm Edge")):
+	if not is_equal_approx(new_range, 2.9 + 0.15 * saved_upgrades.count("Storm Edge")):
+		return false
+	if not is_equal_approx(new_cd, 0.38 * pow(0.84, saved_upgrades.count("Gale Step"))):
 		return false
 	if saved_upgrades.size() != new_stage:
 		return false
@@ -326,6 +353,7 @@ func load_save(payload: Variant) -> bool:
 	attack_damage = new_damage
 	attack_range = new_range
 	move_speed = new_speed
+	attack_cd = new_cd
 	kills = new_kills
 	upgrades.clear()
 	for item in saved_upgrades:

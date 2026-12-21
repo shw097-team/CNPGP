@@ -1,0 +1,38 @@
+{
+  "all_pass": true,
+  "claim_scope": "TEST_ENV_ONLY",
+  "files": [
+    {
+      "asset_id": "windforge_scout",
+      "path": "evidence/windforge/ad-vqa/windforge_scout.json",
+      "sha256": "a8144950a1d77a3b11fbf707a56c5ce0aa0dcb235ce2fd8ad683d96678ffd4c9"
+    },
+    {
+      "asset_id": "cinder_hound",
+      "path": "evidence/windforge/ad-vqa/cinder_hound.json",
+      "sha256": "2f41a40998a953644c2c6847b37821d008d75cb7663fcf3bca0e1ff9844cd7c2"
+    },
+    {
+      "asset_id": "slag_sentry",
+      "path": "evidence/windforge/ad-vqa/slag_sentry.json",
+      "sha256": "9933d18c64b316689370723cc42dde91ebffc69b001153f6d631a155a4c94bce"
+    },
+    {
+      "asset_id": "mire_colossus",
+      "path": "evidence/windforge/ad-vqa/mire_colossus.json",
+      "sha256": "1c1fa9a48743060f6853093d6cd144ee4daa97e06e6242b1ded67856d97375e9"
+    },
+    {
+      "asset_id": "aether_crystal",
+      "path": "evidence/windforge/ad-vqa/aether_crystal.json",
+      "sha256": "f404742e31acdd45b28e8f94c04b24bc91e27fab7edb7fcc46ad805d7baa8f13"
+    },
+    {
+      "asset_id": "forge_gate",
+      "path": "evidence/windforge/ad-vqa/forge_gate.json",
+      "sha256": "b1db71d735bf2f1c0ca4210f29c027abfc157e61584d6d16557bc6a2dd377cb5"
+    }
+  ],
+  "kind": "CNPGP_AD_VQA_SUMMARY",
+  "schema_version": 1
+}

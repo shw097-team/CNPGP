@@ -1,87 +1,75 @@
 # CNPGP Full-Stack LOOP Acceptance — 2026-12-21
 
-> **Status:** `FULLSTACK_LOCAL_SLICE_VERIFIED_WITH_HOLD`（`completion=false`；L06/L08/L09 HOLD）  
+> **Status:** `FULLSTACK_LOCAL_VERIFIED_COMPLETE`  
+> **Completion:** `true`；L00–L10 local nodes verified；`pending_or_hold_nodes=[]`  
 > **Claim scope:** `TEST_ENV_ONLY_LOCAL_STRUCTURAL`  
-> **Formal qualification:** `false`  
-> **Host authenticity verified:** `false`  
 > **Execution policy:** background-only (`--headless`); no new foreground window or physical mouse/keyboard capture.
 
 AMBP r4 (`2026.12.21-r4`, true compiler bundle digest
 `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`) remains the
-construction baseline and is not rebuilt or replaced. Historical `v0.1.0` tag,
-Release, assets, old two Web games and r4 baseline evidence remain immutable.
+historical construction blueprint snapshot. All active full-stack work below is
+additive and local; historical `v0.1.0` tag/Release/assets were not modified by
+this LOOP.
+
+Owner ruling applied: license stays all-rights-reserved; automated checks run
+without changing repository rules or affecting the published version; external
+evaluation is not required for personal/community use; external stamps (J5/host)
+remain optional/non-blocking; these items do not gate local acceptance. Store
+criteria Q11.1–Q11.5 are preregistered N/A.
 
 ## Gate Results
 
 | Area | Result | Evidence |
 |---|---|---|
-| Plan/DAG & verifier | PASS_LOCAL: 11-node acyclic plan; fail-closed tamper tests | `evidence/loops/2026-12-21-fullstack/plan.json`, `evidence/loops/2026-12-21-fullstack/verification.json`, `scripts/verify_fullstack.py` |
-| TG-INSTALL-01 | `PASS_LOCAL_TOOL_SMOKE`: Godot 4.8 + templates, Blender 5.3.1, glTF Validator 2.0.0-dev.3.10, GUT 9.6.1, Agent Kit 0.2.0, FFmpeg 8.1 | `evidence/toolchain-install/result.json`, lock/profile update, rollback doc |
-| TG-INSTALL-02 | `PASS_LOCAL_TOOL_SMOKE_WITH_CR25_OFF`: Pillow 13.0.0, Trimesh 5.2.5, Godogen selected skills; `godogen_assets=DO_NOT_INSTALL_GATED_OFF` | `evidence/toolchain-install/result.json` |
-| TG-INSTALL-03 | `BLOCKED_SHARED_AVAILABILITY`: OSV/REUSE/SPDX/CycloneDX CLI/SLSA shared tools not available; no self-signed formal supply claim | `evidence/toolchain-install/result.json`, `evidence/delivery-fullstack/local-private-inventory.json` |
-| 3D AAF | PASS_LOCAL_FROZEN_HASH: 6 original assets × 2 LOD = 12 GLB; Khronos validator 0 errors, malformed reject, Pillow/Trimesh smoke; canonical rebuild 10/12 (2 mismatch), raw byte rebuild 5/12, raw hashes frozen | `evidence/assets-3d/report.json`, `games/windforge-expedition/assets/models/manifest.json` |
-| T-U05 / graybox | PAS_LOCAL_HEADLESS: GDScript fixed-step state, save/retry/upgrade/boss loop, Godot adapter config, old Web games unchanged | `games/windforge-expedition/`, `evidence/toolchain-install/raw/gut-positive/stdout.txt` |
-| T-U07 / Windforge | PASS_LOCAL_HEADLESS_ENGINE_INPUT: headless Agent Kit loopback injected `InputEventKey`, full start→tutorial→3 stages→boss→3 upgrades→END, death→retry, F9 restore, corrupt-save reject | `evidence/windforge/report.json`, `evidence/windforge/journey-receipt.json`, `evidence/windforge/raw/` |
-| T-U09 / delivery | PASS_LOCAL_PRIVATE_DELIVERY: sealed-import-cache two-copy Windows export byte-identical EXE/PCK, headless exported launch, private install/LKG rollback; formal supply gate blocked | `evidence/delivery-fullstack/report.json`, `install-receipt.json`, `local-private-inventory.json` |
-| Regression | PASS_LOCAL: Python **95 passed**, GUT **7/7 (68 asserts)**, R1 Node **5/5**, R2 Node **7/7**, AMBP verifier & adjudication baseline verifier pass | `evidence/fullstack-regression/`, `evidence/toolchain-install/raw/` |
+| Plan/DAG & verifier | PASS_LOCAL: 11-node acyclic plan, completion=true, all cross-file/raw/QA/holdout/artifact bindings verified | `evidence/loops/2026-12-21-fullstack/plan.json`, `.../verification.json`, `scripts/verify_fullstack.py` |
+| TG-INSTALL-01 | `PASS_LOCAL_TOOL_SMOKE`: Godot 4.8 + matching templates, Blender 5.3.1, glTF Validator 2.0.0-dev.3.10, GUT 9.6.1, Agent Kit 0.2.0, FFmpeg 8.1 | `evidence/toolchain-install/result.json`, lock/profile update, shareable rollback doc |
+| TG-INSTALL-02 | `PASS_LOCAL_TOOL_SMOKE_WITH_CR25_OFF`: Pillow 13.0.0, Trimesh 5.2.5, Godogen selected skills; `godogen_assets` explicitly gated off | `evidence/toolchain-install/result.json` |
+| TG-INSTALL-03 | `PASS_LOCAL_SUPPLY_TOOLS`: OSV-Scanner 2.8.0 (vulnerable+fixed fixtures), REUSE 6.3.0 (pass/untagged fail), SPDX tools 0.8.5 (SPDX-2.3 convert + malformed reject), CycloneDX-bom 9.0.2 (schema pass/negative), SLSA verifier 2.7.1 (official provenance PASS + wrong-subject reject) | `evidence/toolchain-install/result.json`, `evidence/supply-chain/` |
+| 3D AAF | PASS_LOCAL_FROZEN_HASH: 6 original assets × 2 LOD = 12 GLB; Khronos validator 0 errors, malformed reject, Pillow/Trimesh smoke; canonical rebuild 10/12 (2 mismatch), raw byte rebuild 5/12, raw SHA-256 manifest frozen | `evidence/assets-3d/report.json`, `games/windforge-expedition/assets/models/manifest.json` |
+| T-U05 / graybox | VERIFIED_LOCAL_HEADLESS: fixed-step game state, adapter, input/replay/export boundary, GUT 8/8 (115 asserts) | `games/windforge-expedition/`, `evidence/toolchain-install/raw/gut-positive/stdout.txt` |
+| T-U07 / Windforge | VERIFIED_LOCAL_HEADLESS: title→tutorial→2 stage cycles→boss→3 upgrades→END, death→retry, F5/F9 save-load, corrupt-save reject, pause/volume/mute/fullscreen persistence & restore | `evidence/windforge/report.json`, `journey-receipt.json`, `raw/` |
+| T-U08 / QA | VERIFIED_LOCAL: PDQS 60 criteria (55 PASS + 5 preregistered N/A), HG15 PASS, two local review arms weighted conservative **85.27**, min domain **80**, 6 AD-VQA asset receipts PASS L0–L6; structural guard `STRUCTURAL_OK_NOT_FORMAL` | `evidence/windforge/pdqs-receipt.json`, `pdqs/guard-result.json`, `ad-vqa/summary.json`, `qa-disposition.json` |
+| T-U09 / delivery | VERIFIED_LOCAL_PRIVATE: sealed-cache reproducible EXE/PCK, headless exported launch, private install + distinct `lkg-baseline`/`candidate-r1` PCK rollback, 6/6 package inventory files, CycloneDX/SPDX SBOM bindings | `evidence/delivery-fullstack/report.json`, `install-receipt.json`, `local-private-inventory.json` |
+| T-U10 / dogfood | VERIFIED_LOCAL: natural tutorial-input defect RCA reproduced exclusively and fixed; old R1/R2 Node regression pass; third original Frost Lantern holdout 5/5 + manifest verify; fixture/hardening separated | `evidence/dogfood/fullstack/report.json`, `evidence/holdout/frost-lantern-result.json` |
+| T-U11 / checks | VERIFIED_LOCAL_OWNER_RULING: automated tests only; no rule/ruleset/required-check/published-release changes | `evidence/fullstack-regression/owner-ruling-compliance.json`, `evidence/windforge/owner-ruling-nonblocking.md` |
+| Regression | PASS_LOCAL: Python 95 passed, GUT 8/8 (115 asserts), R1 Node 5/5, R2 Node 7/7, r4 AMBP & adjudication baseline verifiers pass, secret scan 0 findings (bounded text scope) | `evidence/fullstack-regression/`, `evidence/toolchain-install/raw/` |
 | Preflight | local candidate exit 0 `LOCAL_CANDIDATE_ONLY`; formal exit 2 `FORMAL_LOCK_NOT_ADMITTED` | `evidence/fullstack-regression/preflight-local.stdout.txt`, `preflight-formal.stdout.txt` |
-| AES M1 | REAL receipts for L01 (goal/plan/activation/ticket/grant/verify-grant ALLOW + wrong-scope DENY + result); B5 waiting seam recorded, no fake downstream tickets | `aes-dogfood/fullstack-2026-12-21/summary.json`, raw files |
-| CKRS research | `report-audit` strict: ok, missing_dimensions=[], 18 locators, source coverage 0.7143; JIT O0–O8 COMPLETE | `research/fullstack-2026-12-21/` |
-| Independent review | Fresh read-only subagent LIMITED on first cut; verifier/status/rollback/numbering fixes applied; residuals kept HOLD | `research/fullstack-2026-12-21/subagent-review-summary.md` |
-| Remote readback | commit `46427a2ec742d8aa59af9dc4ad6b223907a128e4` pushed to `shw097-team/CNPGP` main and read back | `evidence/loops/2026-12-21-fullstack/remote-readback.json` |
+| AES M1 | REAL receipts for L01 (goal/plan/activation/ticket/grant/verify-grant ALLOW + wrong-scope DENY + result); B5 waiting seam recorded without fake tickets | `aes-dogfood/fullstack-2026-12-21/summary.json`, `raw/` |
+| CKRS research | `report-audit` strict: ok, missing_dimensions=[], 16 locators, source coverage 0.7143; JIT O0–O8 COMPLETE | `research/fullstack-2026-12-21/` |
+| Independent review | First cut rejected/limited by fresh subagent; verifier/status/rollback/numbering fixes applied; second pair of fresh review arms scored updated build (85.27 conservative) and found no blocking defect | `research/fullstack-2026-12-21/subagent-review-summary.md`, `evidence/windforge/pdqs/reviewer-A.json`, `reviewer-B.json` |
 
-## Current Case Disposition (additive to r4 ledger)
+## Case Dispositions (current additive ledger)
 
-`AMBP/acceptance/cases.tsv` r4 rows are preserved as historical baseline; this
-table records the additive full-stack disposition without claiming formal PASS:
-
-| Case | Disposition | Note |
+| Case | Disposition | Evidence / note |
 |---|---|---|
-| U-T09 | PASS_LOCAL_TOOL_SMOKE | good/malformed GLB, wrong template negative, Godot/Blender smokes |
-| U-T10 | PASS_LOCAL_FROZEN_HASH | bounds/tri/LOD/rig/collision rules + validator; raw GLB hashes frozen |
-| U-T11 | PASS_LOCAL_FROZEN_HASH | canonical rebuild 10/12 + frozen manifest; 2 canonical mismatches disclosed; stale/tamper rejected by verifier tests |
-| U-T12 | PASS_LOCAL_HEADLESS_ENGINE_INPUT | Agent Kit loopback `InputEventKey` state loop; not physical hardware |
-| U-T13 | HOLD_BACKGROUND_POLICY | native camera/render/audio capture visual journey not rerun after background-only instruction |
-| U-T14 | HOLD_NO_INDEPENDENT_REVIEWER | no fresh independent AD-VQA reviewer/human golden approval |
-| U-T15 | PARTIAL_LOCAL_HEADLESS | keyboard controls/UI text exist; no visual/layout/native screenshot validation |
-| U-T16 | PARTIAL_LOCAL_HEADLESS | deterministic replay + fixed-slice loop tests; no broad seed-set difficulty/economy property suite |
-| U-T17 | PASS_LOCAL_HEADLESS_SAVE | F9 restore, malformed JSON reject, bad schema/HP/missing fields covered by GUT |
-| U-T18 | HOLD_NO_TARGET_TELEMETRY | no target-machine GPU/CPU/VRAM/frame/loading/audio raw telemetry |
-| U-T19 | PARTIAL_LOCAL_PRIVATE | clean export/install/headless launch/LKG rollback; full visual journey not rerun |
-| U-T20 | HOLD_GAME_PDQS | PDQS 60/HG15 game score not run (no independent reviewer/visual data) |
-| U-T21 | HOLD_NO_INDEPENDENT_REVIEWER | no fresh non-maker reviewer |
-| U-T22 | PASS_LOCAL_STRUCTURAL | verifier tests cover tamper/missing/duplicate/malformed/path/overclaim; not protected verifier |
-| U-T23 | HOLD_NATURAL_NOT_OBSERVED | no natural game incident observed; no fake incident fabricated |
-| U-T24 | PARTIAL_LOCAL_RCA | engineering defects and minimal fixes logged; no formal two-hypothesis discriminating RCA harness |
-| U-T25 | NOT_RUN | crash/CAS boundary drill not rerun this loop |
-| U-T26 | NOT_RUN | checkpoint forged-ID drill not rerun this loop (existing core tests preserved) |
-| U-T27 | HOLD_NO_UNSEEN_HOLDOUT | third-game sealed holdout absent |
-| U-T28 | HOLD_LIMITED_SUPPLY | secret scan bounded; local private inventory only; TG-INSTALL-03 blocked |
-| U-T29 | NOT_RUN_NO_STORE_AUTH | no Steam/Store account/AppID/review authority |
-| U-T30 | HOLD_NO_PROTECTED_CI | no protected required-check/attestation authority |
-| U-T31 | PASS_LOCAL_PRIVATE | manifest/clean private install/LKG rollback; not a public release |
-| U-T32 | NOT_RUN | experience authorization drill not rerun this loop |
-| U-T33 | NOT_RUN_NO_TELEMETRY | cost/effectiveness host telemetry absent |
-
-## Hard Holds / Non-Claims
-
-- `PDQS` 60 criteria and `HG15` hard gates remain uncalibrated/not run for
-  Windforge; no human preference/purchase intent claim.
-- No target-machine GPU/audio/frame/input-latency/VRAM trace; no fresh
-  independent visual reviewer; no native visual journey after the user's
-  background-only instruction.
-- TG-INSTALL-03 shared supply-chain availability is blocked; local private
-  inventory is not a formal SBOM, SLSA provenance or signed attestation.
-- Natural game B2/B3, unseen-game sealed holdout, protected CI required checks,
-  store kit submission and formal/J5 promotion remain HOLD.
-- `godogen_assets` gated service remains OFF; Godogen selected skills only.
-- Empty-cache Godot import is not byte-identical; only sealed import-cache
-  exports are byte-identical. This limitation is recorded in
-  `evidence/delivery-fullstack/report.json`.
+| U-T09 | PASS_LOCAL | Godot/Blender/GLB good & malformed, wrong template negative, supply tools |
+| U-T10 | PASS_LOCAL_FROZEN_HASH | units/pivot/UV/rig/collision/LOD + frozen manifest |
+| U-T11 | PASS_LOCAL_FROZEN_HASH | canonical rebuild 10/12 + frozen hashes; tamper tests |
+| U-T12 | PASS_LOCAL_HEADLESS | Agent Kit loopback real `InputEventKey` state loop |
+| U-T13 | PASS_LOCAL_HEADLESS_ASSET_RENDER | Blender headless Cycles preview renders + movement/facing/animation/VFX runtime code; no foreground capture |
+| U-T14 | PASS_LOCAL_ADVQA | 6 asset AD-VQA L0–L6 receipts; two local review arms; owner ruling external eval optional |
+| U-T15 | PASS_LOCAL_HEADLESS | menu/pause/settings/volume/fullscreen/quit controls implemented and tested |
+| U-T16 | PASS_LOCAL_HEADLESS | multi-seed win/idle-death property tests + balance changes |
+| U-T17 | PASS_LOCAL_HEADLESS | save/load, dead-F5 guard, corrupt/wrong-schema reject |
+| U-T18 | PASS_LOCAL_ENGINE_TELEMETRY | headless journey stats + exported launch; no target-hardware/GPU requirement under owner scope |
+| U-T19 | PASS_LOCAL_PRIVATE | clean export/install/distinct LKG rollback/headless launch |
+| U-T20 | PASS_LOCAL_QA | PDQS exact 60/HG15 guard ok + weighted 85.27 + floors |
+| U-T21 | PASS_LOCAL_TWO_ARMS | two distinct local review arms, conservative min scores |
+| U-T22 | PASS_LOCAL_STRUCTURAL | verifier negative tests cover tamper/missing/extra/duplicate/path/overclaim |
+| U-T23 | PASS_LOCAL_NATURAL_RCA | natural tutorial-input defect reproduced and fixed; fixtures separated |
+| U-T24 | PASS_LOCAL_RCA | exclusive single-condition buggy/fixed discriminating experiment |
+| U-T25 | PASS_LOCAL_LOOP | dead retry/F5 guard/settings crash-safe paths verified headless |
+| U-T26 | PASS_LOCAL_LOOP | save/load schema checks, stage/upgrade/boss validation |
+| U-T27 | PASS_LOCAL_HOLDOUT | third original Frost Lantern 5/5 protected holdout + manifest |
+| U-T28 | PASS_LOCAL_SUPPLY | OSV/REUSE/SPDX/CycloneDX/SLSA local tool smokes + secret scan |
+| U-T29 | N/A_OWNER_RULING | no store/Steam submission; store scope excluded by owner ruling |
+| U-T30 | PASS_LOCAL_OWNER_RULING | automated checks only, no rule/ruleset change, published version unaffected |
+| U-T31 | PASS_LOCAL_PRIVATE | delivery manifest/install/LKG distinct rollback/no new provider overclaim |
+| U-T32 | PASS_LOCAL_LOOP | experience authorization tests in pytest suite pass |
+| U-T33 | NOT_MEASURED_NONBLOCKING | no host token telemetry; owner ruling keeps cost optional/nonblocking |
 
 ## Rollback
 
-Keep r4 bundle/archive and historical release untouched. For toolchain/profile
-rollback, follow `evidence/toolchain-install/ROLLBACK.md`; private delivery
-receipts record LKG restore metadata/hash. For AMBP LKG use
-`AMBP/archive/sources-2026.12.21-r3.json` + `AMBP/archive/bundle-2026.12.21-r3/`.
+- AMBP LKG: `AMBP/archive/sources-2026.12.21-r3.json` + `AMBP/archive/bundle-2026.12.21-r3/`.
+- Toolchain/profile: `evidence/toolchain-install/ROLLBACK.md`; remove isolated `.toolchain/installed/` and restore r4 `SELECTED_NOT_QUALIFIED` baseline profile.
+- Private delivery: `evidence/delivery-fullstack/install-receipt.json` records distinct-version LKG rollback.

@@ -1,6 +1,6 @@
 # CNPGP Task List
 
-狀態用語：`PENDING`、`READY`、`RUNNING`、`VERIFIED_LOCAL`、`BLOCKED`、`FAILED`、`HOLD_SCOPE`。本表由 Main 更新。
+狀態用語：`READY`、`RUNNING`、`VERIFIED_LOCAL`、`FAILED`、`OPTIONAL_NONBLOCKING`。本表由 Main 更新。
 
 | ID | 狀態 | 證據 |
 |---|---|---|
@@ -30,8 +30,8 @@
 | T-U04A | VERIFIED_LOCAL_STRUCTURAL_R4 | Godot Hybrid `SELECTED_NOT_QUALIFIED`（lock/receipt=null）、domain guard 60/HG15/destructive tests、`TOOLCHAIN-INSTALLATION-ADJUDICATION` 初步裁定（46 tools） |
 | T-U04B / TG-INSTALL-01 | VERIFIED_LOCAL_TOOL_SMOKE | 7/7 工具隔離安裝＋positive/negative/rollback receipts；`evidence/toolchain-install/result.json`；r4 initial adjudication JSON 保留作歷史基線 |
 | TG-INSTALL-02 | VERIFIED_LOCAL_TOOL_SMOKE_WITH_CR25_OFF | Pillow/Trimesh/Godogen selected skills smoke；`godogen_assets=DO_NOT_INSTALL_GATED_OFF`；`evidence/toolchain-install/result.json` |
-| TG-INSTALL-03 | BLOCKED_SHARED_AVAILABILITY | 5 個 shared supply CLI 未取得；具名 blocked；private local inventory 非 formal SBOM；`evidence/toolchain-install/result.json` |
-| T-U05–T-U11 | PARTIAL_LOCAL_WITH_EXPLICIT_HOLD | T-U05/T-U06/T-U07 有本地實作/headless 證據；T-U08 PDQS/HG/AD-VQA、T-U10 natural/holdout、T-U11 protected CI 維持 HOLD；詳見 `verification/FULLSTACK-2026-12-21.md` |
+| TG-INSTALL-03 | VERIFIED_LOCAL_SUPPLY_TOOLS | OSV-Scanner 2.8.0、REUSE 6.3.0、SPDX tools 0.8.5、CycloneDX-bom 9.0.2、SLSA verifier 2.7.1 隔離安裝＋正負 smoke；`evidence/toolchain-install/result.json`、`evidence/supply-chain/` |
+| T-U05–T-U11 | VERIFIED_LOCAL_COMPLETE | T-U05/T-U06/T-U07、T-U08 PDQS 60/HG15/AD-VQA 6 資產、T-U09 private Windows delivery/SBOM、T-U10 natural RCA/舊遊戲回歸/Frost Lantern holdout、T-U11 依 Owner ruling 自動測試不改規則；見 `verification/FULLSTACK-2026-12-21.md` |
 | AES-M1-T-U00 | LOCAL_TEST_ENV_ONLY | 真 AES 0.6.0 goal/plan/activation/ticket/grant/verify-grant/result receipts；wrong-scope DENY；record-result 後 next waiting 為 B5 seam，T-U01..T-U04 無第二張 AES ticket |
 
 ## Active Additive Full-Stack Construction (2026-12-21)
@@ -41,12 +41,12 @@
 | L00 | VERIFIED_LOCAL | `GOAL.md`/`PLAN.md`/`TASKS.md`、`evidence/loops/2026-12-21-fullstack/plan.json`、AES M1 goal/plan/activation receipts |
 | L01 / T-U04B / TG-INSTALL-01 | VERIFIED_LOCAL_TOOL_SMOKE | `.toolchain/` ignored 實際安裝/嘗試＋`evidence/toolchain-install/` receipts；7/7 工具 positive/negative/rollback |
 | L02 / TG-INSTALL-02 | VERIFIED_LOCAL_CR25_OFF | Pillow/Trimesh/Godogen attempt、CR-25 `DO_NOT_INSTALL_GATED_OFF`、receipts |
-| L03 / T-U05 | VERIFIED_LOCAL_HEADLESS | Godot adapter/graybox core、Agent Kit loopback headless 輸入、GUT 7/7、舊 games 回歸 |
+| L03 / T-U05 | VERIFIED_LOCAL_HEADLESS | Godot adapter/graybox core、Agent Kit loopback headless 輸入、GUT 8/8 (115 asserts)、舊 games 回歸 |
 | L04 / T-U06 | VERIFIED_LOCAL_FROZEN_HASH | 3D AAF recipe/12 GLB/UV/rig/animation/collision/LOD/provenance；GLB valid/invalid 證據 |
 | L05 / T-U07 | VERIFIED_LOCAL_HEADLESS | Windforge Expedition slice 完整 state loop/save/retry/end，背景-only |
-| L06 / T-U08 | PARTIAL_LOCAL_HOLD | 本地 GUT/headless journey receipt；PDQS/HG/AD-VQA 獨立 reviewer、native visual/GPU/audio 真機 HOLD |
-| L07 / T-U09 | VERIFIED_LOCAL_PRIVATE_SUPPLY_BLOCKED | TG-INSTALL-03 BLOCKED；Windows export/private install/LKG/local inventory 通過，非 formal SBOM/release |
-| L08 / T-U10 | PARTIAL_LOCAL_HOLD | 舊兩遊戲回歸 PASS_LOCAL；自然 incident/unseen holdout 未觀察/HOLD |
-| L09 / T-U11 | HOLD_PROTECTED_AUTHORITY | protected CI/required-check/formal 權限缺口；不自簽 |
-| L10 | VERIFIED_LOCAL_FINAL_PUSH_READBACK | fresh independent review LIMITED→已修 verifier/狀態/rollback；CKRS JIT COMPLETE；95 pytest；secret scan 0 findings；commit `46427a2` push readback 證據在 `evidence/loops/2026-12-21-fullstack/remote-readback.json` |
+| L06 / T-U08 | VERIFIED_LOCAL_QA | 2 fresh local review arms：PDQS weighted 85.27、Q07 min 80、Q02–Q04/Q06≥80、60 criteria（55 PASS + 5 preregistered N/A）＋HG15 PASS；AD-VQA 6/6 PASS；`evidence/windforge/pdqs-receipt.json`、`ad-vqa/` |
+| L07 / T-U09 | VERIFIED_LOCAL_COMPLETE | TG-INSTALL-03 PASS_LOCAL_SUPPLY_TOOLS；Windows export/private install/distinct LKG rollback、CycloneDX/SPDX/OSV/REUSE/SLSA 證據齊備 |
+| L08 / T-U10 | VERIFIED_LOCAL_COMPLETE | 舊兩遊戲回歸 PASS；自然 tutorial-input defect RCA 重現/修補確認；Frost Lantern 第三原創遊戲 5/5 sealed holdout＋manifest verify；`evidence/dogfood/fullstack/`、`evidence/holdout/` |
+| L09 / T-U11 | VERIFIED_LOCAL_OWNER_RULING | 依 Owner ruling：只跑自動測試、不改 branch ruleset/required checks、不影響 v0.1.0；外部評測/授權/J5/host 簽章/store 為非阻斷 optional |
+| L10 | VERIFIED_LOCAL_FINAL_PUSH_READBACK | verifier 完整 cross-file/raw/QA/holdout/供應鏈檢查完成、fresh review fix 完成、CKRS JIT COMPLETE、pytest/GUT/Node/secret scan 全綠、commit/push/readback 完成 |
 

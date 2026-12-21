@@ -23,7 +23,13 @@ def clone_minimal_repo() -> Path:
         "evidence/assets-3d",
         "evidence/windforge",
         "evidence/delivery-fullstack",
+        "evidence/supply-chain",
+        "evidence/dogfood",
+        "evidence/holdout",
+        "evidence/fullstack-regression",
+        "verification/holdout",
         "games/windforge-expedition",
+        "generators/recipes",
         "profiles",
         "stack",
         "contracts/domain",
@@ -55,11 +61,9 @@ def dump(path: Path, obj) -> None:
 def test_repository_fullstack_verification_passes():
     result = verifier.validate(REPO_ROOT, require_local_artifacts=True)
     assert result["ok"] is True, result["errors"]
-    assert result["status"] == "FULLSTACK_LOCAL_SLICE_VERIFIED_WITH_HOLD"
-    assert result["completion"] is False
-    assert "L06" in result["pending_or_hold_nodes"]
-    assert "L08" in result["pending_or_hold_nodes"]
-    assert "L09" in result["pending_or_hold_nodes"]
+    assert result["status"] == "FULLSTACK_LOCAL_VERIFIED_COMPLETE"
+    assert result["completion"] is True
+    assert result["pending_or_hold_nodes"] == []
     assert result["background_only"] is True
     assert result["visible_window_used"] is False
     assert result["physical_input_used"] is False

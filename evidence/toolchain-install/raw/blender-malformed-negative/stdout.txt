@@ -1,2 +1,1 @@
-Extensions: writing cache failed ([WinError 5] 存取被拒。: 'C:\\Users\\user\\AppData\\Roaming\\Blender Foundation').
 Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)

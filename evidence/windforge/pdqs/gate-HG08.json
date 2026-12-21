@@ -1,0 +1,15 @@
+{
+  "evidence_refs": [
+    "evidence/assets-3d/report.json",
+    "games/windforge-expedition/assets/models/manifest.json"
+  ],
+  "evidence_sha256": {
+    "evidence/assets-3d/report.json": "bf585ccd3e08c34fb6d994e20c3332017dbb3e02277ab292b9d60e6faa6e18d6",
+    "games/windforge-expedition/assets/models/manifest.json": "71246b4883ae01335336e529115515d45aeef493e7336654941386525ba515f3"
+  },
+  "gate_id": "HG08",
+  "local_scope": "TEST_ENV_ONLY; owner ruling external stamps/store optional/non-blocking",
+  "rule": "不存在重大占位素材及未完成核心功能",
+  "source_ref": "N1 L10142",
+  "verdict": "PASS"
+}

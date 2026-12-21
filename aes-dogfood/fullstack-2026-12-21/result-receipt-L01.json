@@ -4,14 +4,14 @@
   "ok": true,
   "mission_id": "CNPGP-FULLSTACK-2026-12-21",
   "task_id": "L01",
-  "ticket_id": "tkt-b542a3a421fe0c7c",
-  "grant_id": "grant-a7c4c7d9c2da7459",
-  "result_digest": "195266c468bfe48994554b4c38ebfa3f40270b902ac17712d393b03a6edaa509",
+  "ticket_id": "tkt-ee240dd89a73f1cd",
+  "grant_id": "grant-4ae3375d5eb4797d",
+  "result_digest": "f5653e1b306c20daaf7c1e436f6cc4980151c3019026cfb26c8255fe73e2fc1b",
   "raw_result_ref": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\aes-dogfood\\fullstack-2026-12-21\\results\\L01.json",
   "reused": false,
   "recorded_by": "main",
-  "recorded_at": "2026-12-21T10:39:18Z",
+  "recorded_at": "2026-12-21T11:42:59Z",
   "host_authenticity_verified": false,
   "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
-  "digest": "ade535201c6c1d3781e7919686dcd70589947cbfdc0057168ce45e89ea6f5766"
+  "digest": "09cb11ac64c01b37f50da36e96228570b456ae2b23e71cdf1f5da0b11ed6ff5e"
 }

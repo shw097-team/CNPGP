@@ -1,5 +1,8 @@
 # Full-Stack Loop Implementation Notes (2026-12-21)
 
+> **Status:** `FULLSTACK_LOCAL_VERIFIED_COMPLETE` (`completion=true`). All
+> L00–L10 nodes verified; see `verification/FULLSTACK-2026-12-21.md`.
+
 ## What Changed
 
 - Ignored isolated toolchain root `.toolchain/` (pinned Godot 4.8-stable,
@@ -40,6 +43,16 @@
   missing/tampered evidence, wrong lock digest, LOD/hash mismatch, foreground
   use in background-only claims, non-reproducible delivery, formal overclaim
   and cyclic plan DAG.
+- `scripts/toolchain_smoke.py` now also installs/smokes OSV-Scanner, REUSE,
+  SPDX tools, CycloneDX-bom and SLSA verifier in `.toolchain/installed/`,
+  generates `evidence/supply-chain/` SBOM/validation outputs and records
+  `TG-INSTALL-03=PASS_LOCAL_SUPPLY_TOOLS`.
+- `scripts/run_dogfood_audit.py` reproduces the natural tutorial-input defect
+  with exclusive buggy/fixed variants, runs old game Node regressions and the
+  protected Frost Lantern third-game holdout.
+- `scripts/build_windforge_qa.py` binds two fresh local review arms to PDQS
+  60/HG15 and AD-VQA L0–L6 receipts; `evidence/windforge/pdqs/guard-result.json`
+  is `STRUCTURAL_OK_NOT_FORMAL` with conservative weighted score 85.27.
 
 ## Background-Only Execution Rule
 
@@ -47,9 +60,9 @@ After the user's correction, all newly executed checks use `--headless` and no
 physical input. Historical pre-policy GPU render logs/screenshots remain
 preserved under `evidence/toolchain-install/pre-background-policy/` and
 `evidence/toolchain-install/raw/agent-kit-historical-*.png/jsonl`, explicitly
-marked `captured_before_background_only_user_instruction`. No new screenshots
-or native foreground journey were produced after the correction; this is
-reported as a limitation, not hidden.
+marked `captured_before_background_only_user_instruction`. New visual evidence
+uses Blender headless Cycles previews (`evidence/windforge/renders/`), never a
+foreground window or physical HID.
 
 ## Reproduce (Background Only)
 
@@ -61,6 +74,9 @@ python -B scripts\apply_toolchain_install_result.py
 python -B scripts\build_aaf3d.py
 python -B scripts\run_windforge_journey.py
 python -B scripts\deliver_windforge.py
+python -B scripts\build_windforge_qa.py
+python -B scripts\run_dogfood_audit.py
+python -B verification\holdout\frost-lantern\run_holdout.py
 python -B scripts\verify_fullstack.py --out evidence\loops\2026-12-21-fullstack\verification.json
 python -B -m pytest -q -rs -p no:cacheprovider
 ```

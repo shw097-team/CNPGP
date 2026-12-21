@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_OWNER_RULING_COMPLIANCE",
+  "status": "OWNER_RULING_APPLIED_NONBLOCKING",
+  "owner_ruling_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+  "rules_changed": false,
+  "branch_protection_changed": false,
+  "required_checks_changed": false,
+  "workflow_rules_added": false,
+  "automated_tests_only": true,
+  "published_tag": "v0.1.0",
+  "published_tag_peeled_commit": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+  "published_files_touched_by_loop": false,
+  "published_files_check_base": "eedd08f",
+  "optional_nonblocking_items_recorded": [
+    "work license remains all rights reserved current",
+    "external evaluation not used for personal/community build",
+    "external J5/host stamp remains optional pending",
+    "store metadata criteria Q11 N/A"
+  ],
+  "automated_checks": {
+    "python_pytest": "PASS_LOCAL",
+    "gut": "8/8 115 asserts",
+    "r1_node": "5/5",
+    "r2_node": "7/7",
+    "fullstack_verifier": "FULLSTACK_LOCAL_VERIFIED_COMPLETE"
+  }
+}

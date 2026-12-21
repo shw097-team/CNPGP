@@ -1,7 +1,7 @@
 Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
 
 ---  GUT  ---
-[1m[INFO]:  [0musing [C:/Projects/Agent_Workspace/CNPGP_Workspace/.tmp/toolchain-gates-1797849388/gut-appdata/Godot/app_userdata/Windforge Expedition] for temporary output.
+[1m[INFO]:  [0musing [C:/Projects/Agent_Workspace/CNPGP_Workspace/.tmp/toolchain-gates-1797852533/gut-appdata/Godot/app_userdata/Windforge Expedition] for temporary output.
 Godot version:  4.8.0
 GUT version:  9.6.1
 [4m
@@ -14,7 +14,8 @@ res://tests/test_game_state.gd
 * test_upgrade_entry_validation_and_boss_spawn_after_two_choices
 * test_save_roundtrip_and_malformed_or_old_schema_rejection
 * test_upgrade_math_and_stage_bounds_are_consistent
-[1m7/7 passed.
+* test_multiple_seeds_remain_winnable_while_idle_is_lethal
+[1m8/8 passed.
 [0m
 
 
@@ -26,10 +27,10 @@ res://tests/test_game_state.gd
 Totals
 ------
 Scripts               1
-Tests                 7
-Passing Tests         7
-Asserts              68
-Time              0.402s
+Tests                 8
+Passing Tests         8
+Asserts             115
+Time              0.403s
 
 
 [32m---- All tests passed! ----

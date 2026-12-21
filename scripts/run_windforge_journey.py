@@ -221,6 +221,30 @@ def main() -> int:
         bridge.key("ENTER")
         if not bridge.wait_until("root.state.phase == 1", 8):
             raise RuntimeError("ENTER did not enter tutorial")
+        bridge.key("SPACE")
+        if not bridge.wait_until("root.state.phase == 2", 8):
+            raise RuntimeError("SPACE did not complete tutorial")
+        bridge.key("P")
+        paused_check = bridge.call(
+            "game.exec",
+            {"code": "return {'paused': root._paused, 'settings': root.settings_snapshot()}"},
+        )
+        bridge.key("M")
+        bridge.key("F11")
+        settings_check = bridge.call("game.exec", {"code": "return root.settings_snapshot()"})
+        bridge.key("P")
+        resume_check = bridge.call("game.exec", {"code": "return {'paused': root._paused}"})
+        settings_smoke_ok = (
+            paused_check.get("ok") is True
+            and paused_check.get("result", {}).get("paused") is True
+            and settings_check.get("ok") is True
+            and settings_check.get("result", {}).get("muted") is True
+            and settings_check.get("result", {}).get("fullscreen") is True
+            and resume_check.get("ok") is True
+            and resume_check.get("result", {}).get("paused") is False
+        )
+        if not settings_smoke_ok:
+            errors.append(f"pause/settings input smoke failed: {paused_check} {settings_check} {resume_check}")
         attempts = 0
         upgrade_count = 0
         death_retries = 0
@@ -271,26 +295,46 @@ def main() -> int:
         journey_receipt = json.loads(journey_receipt_src.read_text(encoding="utf-8"))
     if save_src.is_file():
         shutil.copy2(save_src, out_dir / "save-stage2.json")
+    settings_src = user_dir / "windforge_settings.json"
+    settings_persisted = False
+    if settings_src.is_file():
+        shutil.copy2(settings_src, out_dir / "settings-persistence.json")
+        persisted = json.loads(settings_src.read_text(encoding="utf-8"))
+        settings_persisted = persisted.get("muted") is True and persisted.get("fullscreen") is True
+    if not settings_persisted:
+        errors.append("settings persistence file missing or unexpected")
 
     # Session 2: restore the stage-2 autosave through F9 at TITLE.
     save_load_ok = False
     corrupt_save_rejected = False
+    restore_settings_ok = False
     stage2_save = out_dir / "save-stage2.json"
     if stage2_save.is_file():
         appdata2 = tmp / "load-appdata"
         target_dir = appdata2 / "Godot" / "app_userdata" / "Windforge Expedition"
         target_dir.mkdir(parents=True, exist_ok=True)
         shutil.copy2(stage2_save, target_dir / "windforge_save.json")
+        settings_src_for_load = out_dir / "settings-persistence.json"
+        if settings_src_for_load.is_file():
+            shutil.copy2(settings_src_for_load, target_dir / "windforge_settings.json")
         port2 = port + 1
         proc2, out2, err2 = launch_headless(godot, project, appdata2, port2, raw, "load-session")
         bridge2 = Bridge(port2, raw / "load-bridge.jsonl")
         try:
             bridge2.connect_wait(20)
+            restored_settings = bridge2.call("game.exec", {"code": "return root.settings_snapshot()"})
+            restore_settings_ok = (
+                restored_settings.get("ok") is True
+                and restored_settings.get("result", {}).get("muted") is True
+                and restored_settings.get("result", {}).get("fullscreen") is True
+            )
             bridge2.key("F9")
             st2 = bridge2.state()
             save_load_ok = st2["phase"] == 2 and st2["stage"] == 2 and st2["boss_spawned"] and len(st2["upgrades"]) == 2
             if not save_load_ok:
                 errors.append(f"F9 load check failed: {st2}")
+            if not restore_settings_ok:
+                errors.append(f"settings restore check failed: {restored_settings}")
         finally:
             stop_process(proc2, out2, err2, bridge2)
 
@@ -327,10 +371,13 @@ def main() -> int:
         bridge4.wait_until("root.state.phase == 2", 8)
         died = bridge4.wait_until("root.state.phase == 4", 35)
         pre_retry = bridge4.state()
+        bridge4.key("F5")
+        dead_save_path = appdata4 / "Godot" / "app_userdata" / "Windforge Expedition" / "windforge_save.json"
+        dead_save_blocked = not dead_save_path.exists()
         bridge4.key("R")
         retry_ready = bridge4.wait_until("root.state.phase == 2", 8)
         post_retry = bridge4.state()
-        death_retry_ok = died and retry_ready and pre_retry["phase"] == 4 and post_retry["phase"] == 2 and post_retry["hp"] == 100.0 and post_retry["enemies"] == 2
+        death_retry_ok = died and retry_ready and dead_save_blocked and pre_retry["phase"] == 4 and post_retry["phase"] == 2 and post_retry["hp"] == 100.0 and post_retry["enemies"] == 2
         if not death_retry_ok:
             errors.append(f"death/retry check failed: pre={pre_retry} post={post_retry}")
     finally:
@@ -363,7 +410,16 @@ def main() -> int:
             "f9_restore_ok": save_load_ok,
             "corrupt_save_rejected": corrupt_save_rejected,
         },
-        "death_retry": {"ok": death_retry_ok},
+        "death_retry": {"ok": death_retry_ok, "dead_f5_save_blocked": dead_save_blocked},
+        "pause_settings": {
+            "ok": settings_smoke_ok and settings_persisted and restore_settings_ok,
+            "paused_check": paused_check,
+            "settings_check": settings_check,
+            "resume_check": resume_check,
+            "persisted_ref": "evidence/windforge/settings-persistence.json",
+            "persisted": settings_persisted,
+            "restored_on_new_session": restore_settings_ok,
+        },
         "headless_screenshot_negative": screenshot_negative,
         "raw": {
             "journey_bridge_log": "evidence/windforge/raw/journey-bridge.jsonl",

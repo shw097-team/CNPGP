@@ -23,7 +23,7 @@
     "requires_protected_assure": true,
     "allow_publication": false
   },
-  "lock_digest": "083d246a79ebb0a0e8af435162485a2a1b02324beeb195fd80f005ad3d38f318",
+  "lock_digest": "d5779b2f0e1afef57b959b895d0415f08a4f47a6aa44b994679fd83d2a26efab",
   "qualification_receipt": "evidence/toolchain-install/result.json",
   "install_gate_ref": "AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md#tg-install-01",
   "install_gate": "TG-INSTALL-01",
@@ -78,6 +78,31 @@
       "tool_id": "CN-TL-GODOGEN",
       "receipt_ref": "evidence/toolchain-install/result.json",
       "status": "VERIFIED_LOCAL_SELECTED_SKILLS_ONLY"
+    },
+    {
+      "tool_id": "CN-TL-OSV-SCANNER",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-REUSE-TOOL",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-SPDX",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-CYCLONEDX",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
+    },
+    {
+      "tool_id": "CN-TL-SLSA",
+      "receipt_ref": "evidence/toolchain-install/result.json",
+      "status": "VERIFIED_LOCAL"
     }
   ],
   "install_required_before_task": "T-U05",
@@ -96,7 +121,7 @@
   "limitations": [
     "Local tool smoke and local render evidence only; visual/screenshot capture stops under background-only user policy.",
     "Not host attestation, PA-ASES J5, formal provider qualification, human review or publication authorization.",
-    "TG-INSTALL-03 supply-chain shared CLI availability remains blocked; SBOM is local private inventory only.",
+    "TG-INSTALL-03 supply tools are locally smoke-verified; CNPGP CycloneDX SBOM is generated and SLSA verifier negative test rejects non-matching provenance; no self-signature.",
     "Godogen is selected skills only; godogen_assets is DO_NOT_INSTALL_GATED_OFF (CR-25)."
   ],
   "successor_of": "profiles/production/godot-hybrid-3d.json",

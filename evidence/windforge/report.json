@@ -1,6 +1,7 @@
 {
   "claim_scope": "TEST_ENV_ONLY_ENGINE_INPUT_HEADLESS",
   "death_retry": {
+    "dead_f5_save_blocked": true,
     "ok": true
   },
   "errors": [],
@@ -8,7 +9,7 @@
   "headless": true,
   "headless_screenshot_negative": {
     "error": "Game runs headless: nothing is rendered.",
-    "id": 24,
+    "id": 33,
     "ok": false
   },
   "host_authenticity_verified": false,
@@ -65,7 +66,7 @@
         "upgrade:Storm Edge",
         "journey_end"
       ],
-      "hp": 100.0,
+      "hp": 56.0,
       "journey_complete": true,
       "kills": 5,
       "phase": 5,
@@ -80,17 +81,17 @@
     "journey_receipt": "evidence/windforge/journey-receipt.json",
     "journey_receipt_present": true,
     "stats": {
-      "id": 23,
+      "id": 32,
       "ok": true,
       "result": {
         "current_scene": "res://scenes/main.tscn",
         "draw_calls": 0.0,
         "fps": 145.0,
-        "frame": 2342,
-        "nodes": 59.0,
+        "frame": 1004,
+        "nodes": 64.0,
         "orphan_nodes": 0.0,
         "paused": false,
-        "static_memory_mb": 47.9,
+        "static_memory_mb": 48.1,
         "time_scale": 1.0,
         "window_size": "Vector2(1280, 720)"
       }
@@ -99,6 +100,44 @@
   },
   "kind": "CNPGP_WINDFORGE_JOURNEY_REPORT",
   "ok": true,
+  "pause_settings": {
+    "ok": true,
+    "paused_check": {
+      "id": 7,
+      "ok": true,
+      "result": {
+        "paused": true,
+        "settings": {
+          "display_driver": "headless",
+          "fullscreen": false,
+          "muted": false,
+          "volume_percent": 80,
+          "volume_step": 8
+        }
+      }
+    },
+    "persisted": true,
+    "persisted_ref": "evidence/windforge/settings-persistence.json",
+    "restored_on_new_session": true,
+    "resume_check": {
+      "id": 12,
+      "ok": true,
+      "result": {
+        "paused": false
+      }
+    },
+    "settings_check": {
+      "id": 10,
+      "ok": true,
+      "result": {
+        "display_driver": "headless",
+        "fullscreen": true,
+        "muted": true,
+        "volume_percent": 0,
+        "volume_step": 8
+      }
+    }
+  },
   "physical_input_used": false,
   "raw": {
     "corrupt_bridge_log": "evidence/windforge/raw/corrupt-save-bridge.jsonl",

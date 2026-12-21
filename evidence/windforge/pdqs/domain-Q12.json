@@ -1,0 +1,58 @@
+{
+  "criteria": [
+    {
+      "case_id": "Q12.1",
+      "criterion": "整款DEMO具有一致的產品識別",
+      "domain": "Q12",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9930",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q12.2",
+      "criterion": "核心玩法及視聽體驗具有明確記憶點",
+      "domain": "Q12",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9931",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q12.3",
+      "criterion": "DEMO足以代表預定正式遊戲品質方向",
+      "domain": "Q12",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9932",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q12.4",
+      "criterion": "相對同類型專業獨立遊戲，無明顯未完成感",
+      "domain": "Q12",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9933",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q12.5",
+      "criterion": "遊戲具有可理解的後續內容及體驗期待",
+      "domain": "Q12",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9934",
+      "source_status": "NOT_RUN"
+    }
+  ],
+  "criteria_source": "AMBP/upgrade/pdqs.tsv",
+  "domain": "Q12",
+  "evidence_refs": [
+    "evidence/windforge/renders/asset-lineup.png",
+    "evidence/windforge/renders/arena-scene-preview.png",
+    "evidence/windforge/journey-receipt.json"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/journey-receipt.json": "29b3574b6a292caef2c9ab23f5b628de7d45f3e0ac1e20de359230a51fdef5f4",
+    "evidence/windforge/renders/arena-scene-preview.png": "ab05effb96336be67c97f1eead78a291a9b6d7d34c947c97e661e6941fc3676e",
+    "evidence/windforge/renders/asset-lineup.png": "90741fcb0e96b6a1a79edd584e6f111c7df8159f3983af9830fa38829125e6aa"
+  },
+  "subject_artifact": "evidence/windforge/qa/pdqs-subject.json",
+  "subject_sha256": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+}

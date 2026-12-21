@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "kind": "ReportAuditReceipt",
+  "result_ref": "report-audit.json",
+  "result_sha256": "c71228f049fb79aa0aad9001242618e8b5edf3877f4fc8ed5430b101f0ba498f",
+  "missing_dimensions": [],
+  "locator_count": 16,
+  "source_coverage_ratio": 0.7143,
+  "errors": [],
+  "warnings": []
+}

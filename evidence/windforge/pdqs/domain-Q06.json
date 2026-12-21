@@ -1,0 +1,60 @@
+{
+  "criteria": [
+    {
+      "case_id": "Q06.1",
+      "criterion": "具有明確且一致的Art Direction",
+      "domain": "Q06",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9864",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q06.2",
+      "criterion": "角色、環境、道具及UI形成統一風格",
+      "domain": "Q06",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9865",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q06.3",
+      "criterion": "場景構圖、色彩、光影及輪廓具有合理層次",
+      "domain": "Q06",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9866",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q06.4",
+      "criterion": "無重大占位素材、破圖、穿模或材質異常",
+      "domain": "Q06",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9867",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q06.5",
+      "criterion": "重要遊戲資訊具有清楚的視覺辨識度",
+      "domain": "Q06",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9868",
+      "source_status": "NOT_RUN"
+    }
+  ],
+  "criteria_source": "AMBP/upgrade/pdqs.tsv",
+  "domain": "Q06",
+  "evidence_refs": [
+    "evidence/assets-3d/report.json",
+    "games/windforge-expedition/assets/models/manifest.json",
+    "evidence/windforge/renders/asset-lineup.png",
+    "evidence/windforge/renders/arena-scene-preview.png"
+  ],
+  "evidence_sha256": {
+    "evidence/assets-3d/report.json": "bf585ccd3e08c34fb6d994e20c3332017dbb3e02277ab292b9d60e6faa6e18d6",
+    "evidence/windforge/renders/arena-scene-preview.png": "ab05effb96336be67c97f1eead78a291a9b6d7d34c947c97e661e6941fc3676e",
+    "evidence/windforge/renders/asset-lineup.png": "90741fcb0e96b6a1a79edd584e6f111c7df8159f3983af9830fa38829125e6aa",
+    "games/windforge-expedition/assets/models/manifest.json": "71246b4883ae01335336e529115515d45aeef493e7336654941386525ba515f3"
+  },
+  "subject_artifact": "evidence/windforge/qa/pdqs-subject.json",
+  "subject_sha256": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+}

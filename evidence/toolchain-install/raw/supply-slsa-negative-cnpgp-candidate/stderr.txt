@@ -1,0 +1,4 @@
+Verified signature against tlog entry index 253498023 at URL: https://rekor.sigstore.dev/api/v1/log/entries/108e9186e8c5677a018ead0f3eeb39cd950f291f27b474c5eb398533dddd50f527d6084e7ed3ceab
+Verifying artifact C:\Projects\Agent_Workspace\CNPGP_Workspace\.toolchain\delivery\windforge-expedition\builds\candidate\WindforgeExpedition.exe: FAILED: expected hash '582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb' not found: artifact hash does not match provenance subject
+
+FAILED: SLSA verification failed: expected hash '582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb' not found: artifact hash does not match provenance subject

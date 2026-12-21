@@ -232,6 +232,15 @@ def main() -> int:
         "trimesh": installed / "cn-tl-trimesh" / "5.2.5",
         "ffmpeg": installed / "cn-tl-ffmpeg" / "8.1-full_build" / "ffmpeg.exe",
         "ffprobe": installed / "cn-tl-ffmpeg" / "8.1-full_build" / "ffprobe.exe",
+        "osv": installed / "cn-tl-osv-scanner" / "2.8.0" / "osv-scanner.exe",
+        "reuse_dir": installed / "cn-tl-reuse" / "6.3.0",
+        "reuse_bin": installed / "cn-tl-reuse" / "6.3.0" / "bin" / "reuse.exe",
+        "spdx_tools_dir": installed / "cn-tl-spdx" / "0.8.5",
+        "spdx_tools_bin": installed / "cn-tl-spdx" / "0.8.5" / "bin" / "pyspdxtools.exe",
+        "cyclonedx_dir": installed / "cn-tl-cyclonedx" / "9.0.2",
+        "cyclonedx_bin": installed / "cn-tl-cyclonedx" / "9.0.2" / "bin" / "cyclonedx-py.exe",
+        "slsa": installed / "cn-tl-slsa-verifier" / "2.7.1" / "slsa-verifier.exe",
+        "slsa_provenance": downloads / "slsa-verifier-v2.7.1-windows-amd64.exe.intoto.jsonl",
     }
     errors: list[str] = []
     tools: dict[str, Any] = {}
@@ -635,8 +644,14 @@ print('BLENDER_IMPORT_OK', len([o for o in bpy.context.scene.objects if o.type =
         headless_shot = bridge_request(port, {"id": 3, "cmd": "game.screenshot", "args": {"max_width": 320}}, timeout=20)
         headless_shot_rejected = headless_shot.get("ok") is False and "headless" in str(headless_shot.get("error", "")).lower()
         historical_screenshot = None
-        historical_probe = ROOT / ".tmp" / "agent-probe-out.jsonl"
-        historical_candidates = sorted((ROOT / ".tmp" / "agent-appdata").rglob("game_*.png")) if (ROOT / ".tmp" / "agent-appdata").exists() else []
+        historical_probe = PRE_POLICY / "agent-kit-historical-probe.jsonl"
+        if not historical_probe.is_file():
+            historical_probe = ROOT / ".tmp" / "agent-probe-out.jsonl"
+        historical_candidates = []
+        if (PRE_POLICY / "agent-kit-historical-render.png").is_file():
+            historical_candidates = [PRE_POLICY / "agent-kit-historical-render.png"]
+        elif (ROOT / ".tmp" / "agent-appdata").exists():
+            historical_candidates = sorted((ROOT / ".tmp" / "agent-appdata").rglob("game_*.png"))
         if historical_candidates and historical_probe.is_file():
             dest_png = RAW / "agent-kit-historical-render.png"
             shutil.copy2(historical_candidates[0], dest_png)
@@ -958,46 +973,389 @@ print(json.dumps({'ok': True, 'triangles': int(tri), 'bounds': bounds.tolist(), 
         "rollback_ref": "No installation exists; keep OFF.",
     }
 
-    # ---------------- TG-INSTALL-03 shared supply availability ----------------
-    supply_names = {
-        "CN-TL-OSV-SCANNER": ["osv-scanner", "osv_scanner"],
-        "CN-TL-REUSE-TOOL": ["reuse"],
-        "CN-TL-SPDX": ["spdx", "spdx-sbom-generator"],
-        "CN-TL-CYCLONEDX": ["cyclonedx", "cyclonedx-cli", "cyclonedx-py"],
-        "CN-TL-SLSA": ["slsa-verifier", "attestation"],
-    }
-    supply_results = {}
+    # ---------------- TG-INSTALL-03 shared supply-chain tools ----------------
+    supply_dir = ROOT / "evidence" / "supply-chain"
+    supply_dir.mkdir(parents=True, exist_ok=True)
+    supply_tmp = TMP / "supply"
+    supply_tmp.mkdir(parents=True, exist_ok=True)
+    supply_results: dict[str, Any] = {}
     supply_raw_logs: dict[str, Any] = {}
-    for tool_id, commands in supply_names.items():
-        found = {name: shutil.which(name) for name in commands}
-        available = [f"{name}={path}" for name, path in found.items() if path]
-        disposition = "SHARED_CLI_AVAILABLE" if available else "BLOCKED_SHARED_CLI_ABSENT"
-        command_logs = {}
-        for name in commands:
-            where_proc = run(["where.exe", name], timeout=30)
-            command_logs[name] = {
-                "command": ["where.exe", name],
-                **save_log(f"supply-availability-{name}-where", where_proc),
-                "which_path": found.get(name),
-            }
-            if where_proc.returncode == 0 and not found.get(name):
-                command_logs[name]["warning"] = "where.exe returned 0 but shutil.which returned None"
-        supply_raw_logs[tool_id] = command_logs
-        supply_results[tool_id] = {
-            "status": disposition,
-            "commands_checked": commands,
-            "found": available,
-            "raw_where_logs": command_logs,
-            "note": "Shared AES supply-chain CLI availability check only; CNPGP does not self-install or self-sign formal provenance.",
-        }
-    try:
-        import cyclonedx  # type: ignore
 
-        supply_results["CN-TL-CYCLONEDX"]["python_library_present"] = True
-        supply_results["CN-TL-CYCLONEDX"]["python_library_version"] = getattr(cyclonedx, "__version__", None)
-    except Exception:
-        supply_results["CN-TL-CYCLONEDX"]["python_library_present"] = False
-    tg03_status = "BLOCKED_SHARED_AVAILABILITY" if any(v["status"].startswith("BLOCKED") for v in supply_results.values()) else "VERIFIED_SHARED_AVAILABILITY"
+    # OSV-Scanner 2.8.0: vulnerable fixture must produce findings/nonzero,
+    # safe fixture must produce zero findings/zero output.
+    osv_version = run([str(gods["osv"]), "--version"])
+    osv_version_log = save_log("supply-osv-version", osv_version)
+    osv_fixture_results = {}
+    osv_fixture_ok = True
+    for fixture_name, requirement in [("vulnerable", "requests==2.20.0\n"), ("safe", "six==1.17.0\n")]:
+        fixture_dir = supply_tmp / f"osv-{fixture_name}"
+        fixture_dir.mkdir(parents=True, exist_ok=True)
+        (fixture_dir / "requirements.txt").write_text(requirement, encoding="utf-8")
+        output = supply_dir / f"osv-{fixture_name}.json"
+        proc = run(
+            [
+                str(gods["osv"]),
+                "scan",
+                "source",
+                "--lockfile",
+                "requirements.txt",
+                "--format",
+                "json",
+                "--output-file",
+                str(output),
+            ],
+            cwd=fixture_dir,
+            timeout=120,
+        )
+        log = save_log(f"supply-osv-{fixture_name}", proc)
+        try:
+            data = json.loads(output.read_text(encoding="utf-8"))
+        except Exception:
+            data = {}
+        vuln_count = 0
+        for result in data.get("results", []) or []:
+            for package in result.get("packages", []) or []:
+                vuln_count += len(package.get("vulnerabilities", []) or [])
+        if fixture_name == "vulnerable":
+            good = proc.returncode != 0 and vuln_count > 0
+        else:
+            good = proc.returncode == 0 and vuln_count == 0
+        osv_fixture_ok = osv_fixture_ok and good
+        osv_fixture_results[fixture_name] = {
+            **log,
+            "vulnerability_count": vuln_count,
+            "expected": "findings_nonzero" if fixture_name == "vulnerable" else "zero_findings",
+            "expected_behavior_ok": good,
+            "output": str(output.relative_to(ROOT).as_posix()),
+        }
+    osv_project_proc = run(
+        [
+            str(gods["osv"]),
+            "scan",
+            "source",
+            "--lockfile",
+            str(ROOT / "requirements.txt"),
+            "--format",
+            "json",
+            "--output-file",
+            str(supply_dir / "osv-project-empty-runtime.json"),
+        ],
+        cwd=ROOT,
+        timeout=120,
+    )
+    osv_project_log = save_log("supply-osv-project-empty-runtime", osv_project_proc)
+    osv_ok = osv_version.returncode == 0 and "2.8.0" in osv_version.stdout and osv_fixture_ok
+    if not osv_ok:
+        errors.append("OSV-Scanner positive/negative smoke failed")
+    supply_results["CN-TL-OSV-SCANNER"] = {
+        "tool_id": "CN-TL-OSV-SCANNER",
+        "status": "VERIFIED_LOCAL" if osv_ok else "FAIL_CLOSED",
+        "installed": True,
+        "version": "2.8.0",
+        "origin": "https://github.com/google/osv-scanner/releases/tag/v2.8.0",
+        "archive_sha256": download_hashes.get("osv-scanner-v2.8.0-windows-amd64.exe"),
+        "official_sha256": "ab2fb619a98d3288f99d275e4076054abf70d0acdc79b27a88c083533d2aed47",
+        "license": "Apache-2.0",
+        "install_root": ".toolchain/installed/cn-tl-osv-scanner/2.8.0",
+        "binary_sha256": sha256(gods["osv"]),
+        "digest_basis": "sha256(osv-scanner.exe)",
+        "smoke": {
+            "version": osv_version_log,
+            "positive_vulnerable_fixture": osv_fixture_results["vulnerable"],
+            "negative_safe_fixture": osv_fixture_results["safe"],
+            "cnpgp_empty_runtime_scan": {
+                **osv_project_log,
+                "exit_expected_128_no_package_sources": osv_project_proc.returncode == 128 and "No package sources found" in (osv_project_proc.stdout + osv_project_proc.stderr),
+                "note": "CNPGP runtime requirements contain no external packages; empty lockfile scan exits 128 by OSV design and is recorded, while tool positive/negative smokes prove scanner functionality.",
+            },
+        },
+        "rollback_ref": "Remove .toolchain/installed/cn-tl-osv-scanner/2.8.0; no runtime dependency.",
+    }
+
+    # REUSE 6.3.0: positive SPDX-header + LICENSES fixture, negative untagged file.
+    reuse_env = os.environ.copy()
+    reuse_env["PYTHONPATH"] = str(gods["reuse_dir"])
+    reuse_env["PYTHONDONTWRITEBYTECODE"] = "1"
+    reuse_mit_text = (
+        "MIT License\n\nCopyright (c) 2026 CNPGP Fixture\n\n"
+        "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), "
+        "to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, "
+        "and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\n"
+        "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\n"
+        "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, "
+        "FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR "
+        "OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"
+    )
+    reuse_pos = supply_tmp / "reuse-positive"
+    reuse_neg = supply_tmp / "reuse-negative"
+    for folder in [reuse_pos, reuse_neg]:
+        (folder / "LICENSES").mkdir(parents=True, exist_ok=True)
+        (folder / "LICENSES" / "MIT.txt").write_text(reuse_mit_text, encoding="utf-8")
+        (folder / "ok.py").write_text(
+            "# SPDX-FileCopyrightText: 2026 CNPGP Fixture\n# SPDX-License-Identifier: MIT\nprint('ok')\n",
+            encoding="utf-8",
+        )
+    (reuse_neg / "missing.py").write_text("print('missing header')\n", encoding="utf-8")
+    reuse_version = run([sys.executable, "-B", "-m", "reuse", "--version"], env=reuse_env)
+    reuse_version_log = save_log("supply-reuse-version", reuse_version)
+    reuse_pos_proc = run(
+        [sys.executable, "-B", "-m", "reuse", "--no-multiprocessing", "--root", str(reuse_pos), "lint", "--json"],
+        env=reuse_env,
+    )
+    reuse_pos_log = save_log("supply-reuse-positive", reuse_pos_proc)
+    reuse_neg_proc = run(
+        [sys.executable, "-B", "-m", "reuse", "--no-multiprocessing", "--root", str(reuse_neg), "lint", "--json"],
+        env=reuse_env,
+    )
+    reuse_neg_log = save_log("supply-reuse-negative", reuse_neg_proc)
+    reuse_spdx_proc = run(
+        [sys.executable, "-B", "-m", "reuse", "--no-multiprocessing", "--root", str(reuse_pos), "spdx"],
+        env=reuse_env,
+    )
+    reuse_spdx_log = save_log("supply-reuse-spdx", reuse_spdx_proc)
+    reuse_spdx_path = supply_dir / "reuse-positive.spdx"
+    reuse_spdx_path.write_text(reuse_spdx_proc.stdout, encoding="utf-8")
+    reuse_ok = (
+        reuse_version.returncode == 0
+        and "6.3.0" in reuse_version.stdout
+        and reuse_pos_proc.returncode == 0
+        and '"compliant": true' in reuse_pos_proc.stdout
+        and reuse_neg_proc.returncode != 0
+        and '"compliant": false' in reuse_neg_proc.stdout
+        and reuse_spdx_proc.returncode == 0
+        and reuse_spdx_path.stat().st_size > 100
+    )
+    if not reuse_ok:
+        errors.append("REUSE positive/negative smoke failed")
+    supply_results["CN-TL-REUSE-TOOL"] = {
+        "tool_id": "CN-TL-REUSE-TOOL",
+        "status": "VERIFIED_LOCAL" if reuse_ok else "FAIL_CLOSED",
+        "installed": True,
+        "version": "6.3.0",
+        "origin": "https://pypi.org/project/reuse/6.3.0/",
+        "license": "GPL-3.0-or-later",
+        "install_root": ".toolchain/installed/cn-tl-reuse/6.3.0",
+        "tree_sha256": tree_digest(gods["reuse_dir"]),
+        "digest_basis": "sha256(canonical_json(reuse isolated tree relative path and sha256))",
+        "smoke": {
+            "version": reuse_version_log,
+            "positive": {**reuse_pos_log, "ok": reuse_pos_proc.returncode == 0},
+            "negative_untagged": {**reuse_neg_log, "rejected": reuse_neg_proc.returncode != 0},
+            "spdx_tag_value": {**reuse_spdx_log, "output": "evidence/supply-chain/reuse-positive.spdx"},
+        },
+        "rollback_ref": "Remove .toolchain/installed/cn-tl-reuse/6.3.0; no runtime dependency.",
+    }
+
+    # SPDX Tools 0.8.5: validate/convert REUSE SPDX tag-value to SPDX JSON;
+    # malformed SPDX negative must fail. The older standalone generator binary
+    # is retained only as an attempted upstream-environment limitation.
+    spdx_env = os.environ.copy()
+    spdx_env["PYTHONPATH"] = str(gods["spdx_tools_dir"])
+    spdx_env["PYTHONDONTWRITEBYTECODE"] = "1"
+    spdx_json = supply_dir / "spdx-positive.json"
+    spdx_source = supply_dir / "cnpgp-spdx-2.3.spdx"
+    spdx_source.write_text(
+        "SPDXVersion: SPDX-2.3\n"
+        "DataLicense: CC0-1.0\n"
+        "SPDXID: SPDXRef-DOCUMENT\n"
+        "DocumentName: cnpgp-local-candidate\n"
+        "DocumentNamespace: https://example.invalid/spdx/cnpgp-local-candidate-1\n"
+        "Creator: Tool: cnpgp-spdx-smoke-1.0\n"
+        "Created: 2026-12-21T00:00:00Z\n\n"
+        "SPDXID: SPDXRef-Package-cnpgp\n"
+        "PackageName: cnpgp\n"
+        "PackageVersion: 0.1.0\n"
+        "PackageDownloadLocation: NOASSERTION\n"
+        "FilesAnalyzed: false\n"
+        "PackageLicenseConcluded: NOASSERTION\n"
+        "PackageLicenseDeclared: NOASSERTION\n"
+        "PackageCopyrightText: NOASSERTION\n",
+        encoding="utf-8",
+    )
+    spdx_pos_proc = run(
+        [str(gods["spdx_tools_bin"]), "--infile", str(spdx_source), "--outfile", str(spdx_json)],
+        env=spdx_env,
+    )
+    spdx_pos_log = save_log("supply-spdx-positive", spdx_pos_proc)
+    spdx_bad = supply_tmp / "spdx-negative.spdx"
+    spdx_bad.write_text("SPDXVersion: SPDX-9.9\nNot a valid SPDX document\n", encoding="utf-8")
+    spdx_neg_proc = run(
+        [str(gods["spdx_tools_bin"]), "--infile", str(spdx_bad), "--outfile", str(supply_dir / "spdx-negative.json")],
+        env=spdx_env,
+    )
+    spdx_neg_log = save_log("supply-spdx-negative", spdx_neg_proc)
+    spdx_doc = json.loads(spdx_json.read_text(encoding="utf-8")) if spdx_json.is_file() else {}
+    spdx_ok = (
+        spdx_pos_proc.returncode == 0
+        and str(spdx_doc.get("spdxVersion", "")).startswith("SPDX-")
+        and bool(spdx_doc.get("SPDXID"))
+        and spdx_neg_proc.returncode != 0
+    )
+    if not spdx_ok:
+        errors.append("SPDX tools positive/negative smoke failed")
+    supply_results["CN-TL-SPDX"] = {
+        "tool_id": "CN-TL-SPDX",
+        "status": "VERIFIED_LOCAL" if spdx_ok else "FAIL_CLOSED",
+        "installed": True,
+        "version": "spdx-tools 0.8.5",
+        "origin": "https://pypi.org/project/spdx-tools/0.8.5/",
+        "license": "Apache-2.0",
+        "install_root": ".toolchain/installed/cn-tl-spdx/0.8.5",
+        "tree_sha256": tree_digest(gods["spdx_tools_dir"]),
+        "digest_basis": "sha256(canonical_json(spdx-tools isolated tree relative path and sha256))",
+        "smoke": {
+            "positive_convert": {**spdx_pos_log, "source": "evidence/supply-chain/cnpgp-spdx-2.3.spdx", "output": "evidence/supply-chain/spdx-positive.json", "ok": spdx_pos_proc.returncode == 0},
+            "reuse_spdx_2_1_observed": {**reuse_spdx_log, "output": "evidence/supply-chain/reuse-positive.spdx", "note": "REUSE 6.3.0 emits SPDX-2.1; spdx-tools validates SPDX-2.2/2.3, so the CNPGP local SPDX-2.3 fixture is converted for positive smoke."},
+            "negative_malformed": {**spdx_neg_log, "rejected": spdx_neg_proc.returncode != 0},
+            "legacy_spdx_sbom_generator_attempt": "installed .toolchain/installed/cn-tl-spdx/0.0.15; Python/npm fixture generator crashed in upstream 0.0.15 runtime; not relied on for gate proof",
+        },
+        "rollback_ref": "Remove .toolchain/installed/cn-tl-spdx/0.8.5; no runtime dependency.",
+    }
+
+    # CycloneDX 9.0.2: generate validated reproducible project SBOM and
+    # validate positive/negative JSON using the library's strict schema validator.
+    cdx_env = os.environ.copy()
+    cdx_env["PYTHONPATH"] = str(gods["cyclonedx_dir"])
+    cdx_env["PYTHONDONTWRITEBYTECODE"] = "1"
+    cdx_output = supply_dir / "cyclonedx-cnpgp.cdx.json"
+    cdx_proc = run(
+        [
+            sys.executable,
+            "-B",
+            "-m",
+            "cyclonedx_py",
+            "requirements",
+            str(ROOT / "requirements.txt"),
+            "--pyproject",
+            str(ROOT / "pyproject.toml"),
+            "--output-reproducible",
+            "--of",
+            "JSON",
+            "-o",
+            str(cdx_output),
+            "--validate",
+        ],
+        env=cdx_env,
+    )
+    cdx_log = save_log("supply-cyclonedx-positive", cdx_proc)
+    cdx_doc = json.loads(cdx_output.read_text(encoding="utf-8")) if cdx_output.is_file() else {}
+    cdx_validator_script = (
+        "import json\n"
+        "from cyclonedx.validation.json import JsonStrictValidator\n"
+        "from cyclonedx.schema import SchemaVersion\n"
+        "v=JsonStrictValidator(SchemaVersion.V1_6)\n"
+        "good=open(r'__GOOD__',encoding='utf-8').read()\n"
+        "valid_ok = v.validate_str(good) is None\n"
+        "bad_ok = v.validate_str('{\"bomFormat\":\"NOT_CYCLONEDX\",\"specVersion\":\"1.6\"}') is not None\n"
+        "print(json.dumps({'valid_ok':valid_ok,'bad_rejected':bad_ok}))\n"
+        "raise SystemExit(0 if valid_ok and bad_ok else 1)\n"
+    ).replace("__GOOD__", str(cdx_output))
+    cdx_validator_path = supply_tmp / "cdx_validate_negative.py"
+    cdx_validator_path.write_text(cdx_validator_script, encoding="utf-8")
+    cdx_val_proc = run([sys.executable, "-B", str(cdx_validator_path)], env=cdx_env)
+    cdx_val_log = save_log("supply-cyclonedx-schema-positive-negative", cdx_val_proc)
+    cdx_ok = (
+        cdx_proc.returncode == 0
+        and cdx_val_proc.returncode == 0
+        and cdx_doc.get("bomFormat") == "CycloneDX"
+        and cdx_doc.get("specVersion") == "1.6"
+        and bool((cdx_doc.get("metadata") or {}).get("component", {}).get("name"))
+    )
+    if not cdx_ok:
+        errors.append("CycloneDX positive/negative smoke failed")
+    supply_results["CN-TL-CYCLONEDX"] = {
+        "tool_id": "CN-TL-CYCLONEDX",
+        "status": "VERIFIED_LOCAL" if cdx_ok else "FAIL_CLOSED",
+        "installed": True,
+        "version": "cyclonedx-bom 9.0.2 / cyclonedx-python-lib 11.14.0",
+        "origin": "https://pypi.org/project/cyclonedx-bom/9.0.2/",
+        "license": "Apache-2.0",
+        "install_root": ".toolchain/installed/cn-tl-cyclonedx/9.0.2",
+        "tree_sha256": tree_digest(gods["cyclonedx_dir"]),
+        "digest_basis": "sha256(canonical_json(cyclonedx isolated tree relative path and sha256))",
+        "smoke": {
+            "positive": {**cdx_log, "ok": cdx_proc.returncode == 0, "output": "evidence/supply-chain/cyclonedx-cnpgp.cdx.json"},
+            "negative_schema": {**cdx_val_log, "schema_smoke_ok": cdx_val_proc.returncode == 0},
+        },
+        "rollback_ref": "Remove .toolchain/installed/cn-tl-cyclonedx/9.0.2; no runtime dependency.",
+    }
+
+    # SLSA verifier 2.7.1: verify its own official provenance/rekor attestation,
+    # then verify that the CNPGP candidate does not match that provenance
+    # (correct negative; no fabricated self-attestation).
+    slsa_version = run([str(gods["slsa"]), "version"])
+    slsa_version_log = save_log("supply-slsa-version", slsa_version)
+    slsa_pos_proc = run(
+        [
+            str(gods["slsa"]),
+            "verify-artifact",
+            str(gods["slsa"]),
+            "--provenance-path",
+            str(gods["slsa_provenance"]),
+            "--source-uri",
+            "github.com/slsa-framework/slsa-verifier",
+            "--source-tag",
+            "v2.7.1",
+        ],
+        timeout=120,
+    )
+    slsa_pos_log = save_log("supply-slsa-positive", slsa_pos_proc)
+    candidate_exe = ROOT / ".toolchain" / "delivery" / "windforge-expedition" / "builds" / "candidate" / "WindforgeExpedition.exe"
+    slsa_neg_proc = run(
+        [
+            str(gods["slsa"]),
+            "verify-artifact",
+            str(candidate_exe),
+            "--provenance-path",
+            str(gods["slsa_provenance"]),
+            "--source-uri",
+            "github.com/slsa-framework/slsa-verifier",
+            "--source-tag",
+            "v2.7.1",
+        ],
+        timeout=120,
+    )
+    slsa_neg_log = save_log("supply-slsa-negative-cnpgp-candidate", slsa_neg_proc)
+    slsa_ok = (
+        slsa_version.returncode == 0
+        and "2.7.1" in (slsa_version.stdout + slsa_version.stderr)
+        and slsa_pos_proc.returncode == 0
+        and "PASSED" in (slsa_pos_proc.stdout + slsa_pos_proc.stderr)
+        and slsa_neg_proc.returncode != 0
+        and "artifact hash does not match provenance subject" in (slsa_neg_proc.stdout + slsa_neg_proc.stderr)
+    )
+    if not slsa_ok:
+        errors.append("SLSA verifier positive/negative smoke failed")
+    supply_results["CN-TL-SLSA"] = {
+        "tool_id": "CN-TL-SLSA",
+        "status": "VERIFIED_LOCAL" if slsa_ok else "FAIL_CLOSED",
+        "installed": True,
+        "version": "2.7.1",
+        "origin": "https://github.com/slsa-framework/slsa-verifier/releases/tag/v2.7.1",
+        "archive_sha256": download_hashes.get("slsa-verifier-v2.7.1-windows-amd64.exe"),
+        "license": "Apache-2.0",
+        "install_root": ".toolchain/installed/cn-tl-slsa-verifier/2.7.1",
+        "binary_sha256": sha256(gods["slsa"]),
+        "digest_basis": "sha256(slsa-verifier.exe)",
+        "smoke": {
+            "version": slsa_version_log,
+            "positive_official_provenance_and_rekor": {**slsa_pos_log, "ok": slsa_pos_proc.returncode == 0},
+            "negative_cnpgp_no_matching_provenance": {**slsa_neg_log, "rejected": slsa_neg_proc.returncode != 0},
+            "cnpgp_attestation_claim": "NOT_SELF_SIGNED; external attestation authority is optional per owner ruling and does not block local use",
+        },
+        "rollback_ref": "Remove .toolchain/installed/cn-tl-slsa-verifier/2.7.1; no runtime dependency.",
+    }
+    supply_raw_logs = {
+        "CN-TL-OSV-SCANNER": osv_version_log,
+        "CN-TL-REUSE-TOOL": reuse_pos_log,
+        "CN-TL-SPDX": spdx_pos_log,
+        "CN-TL-CYCLONEDX": cdx_log,
+        "CN-TL-SLSA": slsa_pos_log,
+    }
+    for tool_id, item in supply_results.items():
+        tools[tool_id] = item
+    tg03_ok = all(v.get("status") == "VERIFIED_LOCAL" for v in supply_results.values())
+    tg03_status = "PASS_LOCAL_SUPPLY_TOOLS" if tg03_ok else "FAIL_CLOSED"
 
     gates = {
         "TG-INSTALL-01": {
@@ -1018,8 +1376,8 @@ print(json.dumps({'ok': True, 'triangles': int(tri), 'bounds': bounds.tolist(), 
         },
         "TG-INSTALL-03": {
             "status": tg03_status,
-            "claim_scope": "TEST_ENV_ONLY_NAMED_BLOCKED",
-            "blocks_formal_supply_claim": True,
+            "claim_scope": "TEST_ENV_ONLY_LOCAL_SUPPLY_TOOLS",
+            "blocks_formal_supply_claim": False,
             "private_delivery_allowed_with_named_block": True,
             "blocks_task_until_pass_or_named_block": "T-U09",
             "tools": supply_results,

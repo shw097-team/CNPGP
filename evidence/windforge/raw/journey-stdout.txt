@@ -1,6 +1,8 @@
 Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
 
 [AgentBridge] runtime bridge listening on 127.0.0.1:6653
-WINDFORGE_READY phase=TITLE version=
+WINDFORGE_READY phase=TITLE version=0.1.0
 WINDFORGE_JOURNEY_STARTED
+WINDFORGE_SETTINGS_UPDATED {"display_driver":"headless","fullscreen":false,"muted":true,"volume_percent":0,"volume_step":8}
+WINDFORGE_SETTINGS_UPDATED {"display_driver":"headless","fullscreen":true,"muted":true,"volume_percent":0,"volume_step":8}
 WINDFORGE_JOURNEY_COMPLETE events=21

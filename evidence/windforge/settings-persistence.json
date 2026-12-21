@@ -1,0 +1,7 @@
+{
+	"display_driver": "headless",
+	"fullscreen": true,
+	"muted": true,
+	"volume_percent": 0,
+	"volume_step": 8
+}

@@ -1,6 +1,6 @@
 Traceback (most recent call last):
-  File "C:\Projects\Agent_Workspace\CNPGP_Workspace\.tmp\toolchain-gates-1797849388\blender_import.py", line 5, in <module>
+  File "C:\Projects\Agent_Workspace\CNPGP_Workspace\.tmp\toolchain-gates-1797852533\blender_import.py", line 5, in <module>
     raise RuntimeError('malformed GLB rejected')
 RuntimeError: malformed GLB rejected
 
-Error: script failed, file: 'C:\Projects\Agent_Workspace\CNPGP_Workspace\.tmp\toolchain-gates-1797849388\blender_import.py', exiting.
+Error: script failed, file: 'C:\Projects\Agent_Workspace\CNPGP_Workspace\.tmp\toolchain-gates-1797852533\blender_import.py', exiting.

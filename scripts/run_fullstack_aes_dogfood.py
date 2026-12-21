@@ -84,28 +84,30 @@ def main() -> int:
     goal_card = {
         "goal_id": "goal-cnpgp-fullstack-2026-12-21",
         "mission_id": MISSION,
-        "objective": "以 AES 0.6.0 M1 local receipts 記錄 CNPGP r4 後續全棧施工：工具鏈安裝閘門、3D AAF、原創 Windforge headless slice、private Windows 交付與殘餘 HOLD；背景-only，不前景搶螢幕/鍵鼠。",
+        "objective": "以 AES 0.6.0 M1 local receipts 記錄 CNPGP r4 後續全棧完整施工：工具鏈/供應鏈閘門、3D AAF、原創 Windforge headless slice、QA/AD-VQA、private Windows 交付、RCA/holdout/回歸；背景-only，不前景搶螢幕/鍵鼠。",
         "constraints": [
             "AES upstream read-only; AES/CKRS/PA authority preserved",
             "Main is single canonical writer",
             "TEST_ENV_ONLY; no host attestation, J5, formal qualification, human preference or Store release",
             "No foreground window or physical input; Godot/Agent Kit checks run with --headless",
             "No secrets in repo/log/argv",
-            "TG-INSTALL-03 blocked and T-U08/T-U10/T-U11 remain explicit HOLD where required",
+            "Owner ruling: license/external evaluation/J5-host stamp/store are non-blocking optional items recorded separately; automated tests do not change rules or v0.1.0",
         ],
         "verification": [
             "scripts/toolchain_smoke.py writes local tool receipts",
             "scripts/build_aaf3d.py validates 12 GLB with Khronos validator and negative fixtures",
             "scripts/run_windforge_journey.py completes headless Agent Kit InputEventKey journey",
             "scripts/deliver_windforge.py reproduces sealed-cache Windows export and LKG rollback",
-            "scripts/verify_fullstack.py returns FULLSTACK_LOCAL_SLICE_VERIFIED_WITH_HOLD",
+            "scripts/build_windforge_qa.py produces PDQS/AD-VQA local QA passing guard and thresholds",
+            "scripts/run_dogfood_audit.py completes natural RCA, old games regression and Frost Lantern holdout",
+            "scripts/verify_fullstack.py returns FULLSTACK_LOCAL_VERIFIED_COMPLETE with completion=true",
             "pytest + R1/R2 Node regression + secret scan pass",
         ],
         "stop_conditions": [
             "max 5 engineering iterations",
             "max 2 strategies per root cause",
             "UNKNOWN effect blocks until reconcile",
-            "missing protected authority remains HOLD",
+            "owner-ruled optional items remain non-blocking and are not dispatched as blockers",
         ],
         "acceptance_ref": "AMBP/acceptance/cases.tsv",
         "scope_ref": "scope:cnpgp-fullstack-2026-12-21",
@@ -117,16 +119,16 @@ def main() -> int:
         ("L03", ["L01"], ["games/windforge-expedition", "scripts"], "T-U05 Godot headless adapter/graybox"),
         ("L04", ["L01", "L02", "L03"], ["generators", "games/windforge-expedition/assets"], "T-U06 3D AAF recipe/GLB/LOD/provenance"),
         ("L05", ["L03", "L04"], ["games/windforge-expedition", "evidence/windforge"], "T-U07 Windforge vertical slice"),
-        ("L06", ["L05"], ["evidence/windforge", "verification"], "T-U08 local QA partial, independent review/visual HOLD"),
-        ("L07", ["L02", "L06"], ["evidence/delivery-fullstack"], "T-U09 private Windows export/install/LKG; supply gate blocked"),
-        ("L08", ["L07"], ["evidence/fullstack-regression"], "T-U10 old games regression; natural/holdout HOLD"),
-        ("L09", ["L07", "L08"], ["verification"], "T-U11 protected CI authority HOLD"),
+        ("L06", ["L05"], ["evidence/windforge", "verification"], "T-U08 PDQS/HG15/AD-VQA local QA complete with two fresh review arms"),
+        ("L07", ["L02", "L06"], ["evidence/delivery-fullstack", "evidence/supply-chain"], "T-U09 supply tools, SBOM/SCA, private Windows export/install/LKG complete"),
+        ("L08", ["L07"], ["evidence/dogfood", "evidence/holdout", "games/frost-lantern"], "T-U10 natural RCA, old games regression, third-game holdout complete"),
+        ("L09", ["L07", "L08"], ["verification", "evidence/fullstack-regression"], "T-U11 automated checks complete; rules unchanged per owner ruling"),
         ("L10", ["L01", "L02", "L03", "L04", "L05", "L06", "L07", "L08", "L09"], ["evidence","research","docs"], "independent audit, regression, push/readback"),
     ]
     plan = {
         "plan_id": "plan-cnpgp-fullstack-2026-12-21-r1",
         "goal_id": "goal-cnpgp-fullstack-2026-12-21",
-        "change_reason": "Native Goal/Plan projection for AES M1 local receipts of the background-only full-stack loop; only L01 has an AES ticket. Workspace evidence covers downstream nodes and explicit HOLDs.",
+        "change_reason": "Native Goal/Plan projection for AES M1 local receipts of the background-only complete full-stack loop; only L01 has an AES ticket. Workspace evidence covers all downstream nodes.",
         "tasks": [
             {
                 "task_id": tid,
@@ -230,7 +232,7 @@ def main() -> int:
         "host_authenticity_verified": False,
         "formal_qualification": False,
         "status": "APPLIED_LOCAL",
-        "summary": "TG-INSTALL-01/02 local smoke verified; TG-INSTALL-03 named blocked; active-local profile added without overwriting r4 baseline.",
+        "summary": "TG-INSTALL-01/02/03 local tool and supply-chain smokes verified; active-local profile added without overwriting r4 baseline.",
         "evidence_refs": {
             "toolchain_result": "evidence/toolchain-install/result.json",
             "lock_profile_update": "evidence/toolchain-install/lock-profile-update.json",
@@ -241,12 +243,13 @@ def main() -> int:
             "lock": sha256(ROOT / "stack/toolchain.lock.json"),
             "active_profile": sha256(ROOT / "profiles/production/godot-hybrid-3d-active.json"),
         },
-        "explicit_holds": [
-            "TG-INSTALL-03 BLOCKED_SHARED_AVAILABILITY",
-            "T-U08 independent reviewer/native visual HOLD (background-only)",
-            "T-U10 natural/holdout not observed",
-            "T-U11 protected CI HOLD",
+        "completed_local_scope": [
+            "TG-INSTALL-01/02/03 PASS_LOCAL",
+            "T-U08 PDQS/HG15/AD-VQA local QA PASS",
+            "T-U10 natural RCA/old games/Frost Lantern holdout PASS",
+            "T-U11 automated tests complete with rules unchanged per owner ruling",
         ],
+        "owner_ruling_ref": "evidence/windforge/owner-ruling-nonblocking.md",
     }
     result_path = RUN / "results" / "L01.json"
     write_json(result_path, result)
@@ -264,7 +267,7 @@ def main() -> int:
     summary = {
         "schema_version": 1,
         "kind": "AES_CNPGP_FULLSTACK_DOGFOOD_SUMMARY",
-        "status": "LOCAL_TEST_ENV_ONLY_M1_L01_RECEIPT_COMPLETE",
+        "status": "LOCAL_TEST_ENV_ONLY_COMPLETE_M1_L01_RECEIPT",
         "claim_scope": "TEST_ENV_ONLY_NOT_ATTESTATION",
         "host_authenticity_verified": False,
         "formal_qualification": False,
@@ -303,7 +306,7 @@ def main() -> int:
             "classification": "B5_AES_LOCAL_SEAM",
             "code": "M1_RESULT_RECORDED_NON_TERMINAL_WAITING",
             "observed": "After L01 record-result, orchestrate next returned waiting=true/ticket=null because RESULT_RECORDED is non-terminal in M1 without host-event merge.",
-            "action": "AES upstream not modified; downstream slices have workspace verifier/evidence and explicit HOLDs instead of fabricated extra tickets.",
+            "action": "AES upstream not modified; downstream slices have complete workspace verifier/evidence instead of fabricated extra tickets.",
             "raw": "raw/10-post-result-next.json",
             "sequential_waiting": waiting,
         },

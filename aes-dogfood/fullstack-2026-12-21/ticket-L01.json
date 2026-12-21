@@ -4,8 +4,8 @@
   "mission_id": "CNPGP-FULLSTACK-2026-12-21",
   "plan_id": "plan-cnpgp-fullstack-2026-12-21-r1",
   "plan_revision": 1,
-  "plan_digest": "848c9372afa1fb9b31d54f9e17e37637c215178086891105b4332c0d5515210b",
-  "activation_id": "act2-e78cb5b1866feba6",
+  "plan_digest": "26dd847f2ff23a38c33d176e3f6bb4ff3f91b061e239f30a13c6fa27d24ab22f",
+  "activation_id": "act2-fbff1208c1ec484f",
   "task_id": "L01",
   "lane_id": "lane-main",
   "role": "implementer",
@@ -14,15 +14,15 @@
     "stack",
     "profiles"
   ],
-  "base_commit": "eedd08f13cab50f2f71c4f935e738171ac0cd467",
+  "base_commit": "ee089a1acbb9085f1dd9d8f61a02b127dc2a3949",
   "expected_output_schema": "AES_TASK_RESULT_V1",
-  "single_use_nonce": "8ef27a600b4bd074e3e5dbb35973245a",
+  "single_use_nonce": "b55d8fd758893ef6ca7af747ebf0a0cc",
   "issued_by": "main",
-  "issued_at": "2026-12-21T10:39:17Z",
-  "expires_at": 1797849857.0316153,
+  "issued_at": "2026-12-21T11:42:58Z",
+  "expires_at": 1797853678.3900435,
   "state": "ISSUED",
   "host_authenticity_verified": false,
   "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
-  "ticket_id": "tkt-b542a3a421fe0c7c",
-  "digest": "989123b29255366973d9067a70ddfa64c8fc852917c07395f369414374655d6b"
+  "ticket_id": "tkt-ee240dd89a73f1cd",
+  "digest": "75c3c6afa2f4b38c1dfe232f55ed6a12661ad7e0c0e2bbbc040af886bc6a7779"
 }

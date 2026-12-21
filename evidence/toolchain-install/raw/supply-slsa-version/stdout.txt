@@ -1,0 +1,15 @@
+  ____    _       ____       _             __     __  _____   ____    ___   _____   ___   _____   ____
+ / ___|  | |     / ___|     / \            \ \   / / | ____| |  _ \  |_ _| |  ___| |_ _| | ____| |  _ \
+ \___ \  | |     \___ \    / _ \    _____   \ \ / /  |  _|   | |_) |  | |  | |_     | |  |  _|   | |_) |
+  ___) | | |___   ___) |  / ___ \  |_____|   \ V /   | |___  |  _ <   | |  |  _|    | |  | |___  |  _ <
+ |____/  |_____| |____/  /_/   \_\            \_/    |_____| |_| \_\ |___| |_|     |___| |_____| |_| \_\
+slsa-verifier: Verify SLSA provenance for Github Actions
+
+GitVersion:    2.7.1
+GitCommit:     ea584f4502babc6f60d9bc799dbbb13c1caa9ee6
+GitTreeState:  clean
+BuildDate:     2025-06-25T21:09:44
+GoVersion:     go1.23.5
+Compiler:      gc
+Platform:      windows/amd64
+

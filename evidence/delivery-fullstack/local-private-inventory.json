@@ -231,9 +231,9 @@
       "sha256": "f2a9251eeef88fe7012d295135ee7622398bb4a0febb7a18c8f347d5ad07e8a6"
     },
     {
-      "bytes": 1203,
+      "bytes": 1204,
       "path": "games/windforge-expedition/export_presets.cfg",
-      "sha256": "4961f42584e526d2fb52d3f2bd9b63128a34e4ae2aadb91aeff4a7347adcd143"
+      "sha256": "2143ca4da2098826ce05892ef86348c69ec071f32ea507e979ba24c1066b2d3f"
     },
     {
       "bytes": 321,
@@ -246,9 +246,9 @@
       "sha256": "3c8acd355c5f116f29b455dac42934fd4db88654aa0843e6c226b0c3496d852e"
     },
     {
-      "bytes": 866,
+      "bytes": 889,
       "path": "games/windforge-expedition/project.godot",
-      "sha256": "b81633af36c3c17eebe074478a800f5feb9144c26309b4a6e23968266866ca05"
+      "sha256": "1a5d102a4a184b4cb0dda1087cf0fcc566cf7756d0459ba0acbb0194cc503104"
     },
     {
       "bytes": 159,
@@ -256,9 +256,9 @@
       "sha256": "64fe18a0958e1fef9ff9ec8f3c85e59e993ca24463f9a3f23c77669fc1762313"
     },
     {
-      "bytes": 10932,
+      "bytes": 12029,
       "path": "games/windforge-expedition/scripts/core/game_state.gd",
-      "sha256": "6415586768f87ccb750527e3eb4a852bb2d661e2d062397dfe26969774ac84f2"
+      "sha256": "223e2ed33e95c02ae3e5a93ef0bd5b5cb78086ced11228e913ffc6c21cf929e5"
     },
     {
       "bytes": 20,
@@ -266,9 +266,9 @@
       "sha256": "3ce7c93b043c5aa70f5f050f9e47e0b299c6214d8cc0b94af12a3f550ddb284a"
     },
     {
-      "bytes": 12531,
+      "bytes": 19267,
       "path": "games/windforge-expedition/scripts/main.gd",
-      "sha256": "c701a8e0257875d78f9c40d203e70fd4c0f4f1224d020b509e3ad3c0e511dc31"
+      "sha256": "d69048c026918eddadfcf5af152a1ae313144289b0a29a57b7813890a80da03b"
     },
     {
       "bytes": 20,
@@ -276,9 +276,9 @@
       "sha256": "cfb7d835f218839d7512a10f7c10b4f96b9027a8f5e276dec444cdaad0871700"
     },
     {
-      "bytes": 4873,
+      "bytes": 5604,
       "path": "games/windforge-expedition/tests/test_game_state.gd",
-      "sha256": "97d1d058e6e4a52389d48676931c8eee02504f279fff1da0aa1d7dbc4ed01980"
+      "sha256": "7e7fa834c98410cd45ad661755771cb31c237b930bb28565c0720df80e1a29f0"
     },
     {
       "bytes": 19,
@@ -286,7 +286,7 @@
       "sha256": "0732e9e95d96d98bfe6d10d130640cbca7a75e26deefd7933cf51db323527b3b"
     }
   ],
-  "project_tree_digest": "cbd30d09dfd53458876e7890b9be2071e9d28150477aafccfa45be3592e0591e",
+  "project_tree_digest": "f9b6dee57f1088a5b542bd30200310629af080d45b1ff0447fb97da30eb61142",
   "runtime_distributed_components": [
     {
       "license": "LicenseRef-CNPGP-Proprietary-Pending",
@@ -300,5 +300,37 @@
     }
   ],
   "schema_version": 1,
-  "shared_supply_gate": "BLOCKED_SHARED_AVAILABILITY"
+  "shared_supply_gate": "PASS_LOCAL_SUPPLY_TOOLS",
+  "supply_chain_bindings": {
+    "cyclonedx_sbom": {
+      "bytes": 3976,
+      "path": "evidence/supply-chain/cyclonedx-cnpgp.cdx.json",
+      "sha256": "3b1a559746d7fe8f771e6a95cd10d3cbb24649ff5ccf8c7318026d4ee5457f12"
+    },
+    "osv_safe_fixture": {
+      "bytes": 124,
+      "path": "evidence/supply-chain/osv-safe.json",
+      "sha256": "54345d5194d238b6017d0f3181f392109ce35023cc6b4bdfa8c134943dcb578e"
+    },
+    "osv_vulnerable_fixture": {
+      "bytes": 226515,
+      "path": "evidence/supply-chain/osv-vulnerable.json",
+      "sha256": "37642e7f5e6a221429fc336b3b22e2849ee3b6b07887175425c34ef69a09f55c"
+    },
+    "reuse_spdx_fixture": {
+      "bytes": 796,
+      "path": "evidence/supply-chain/reuse-positive.spdx",
+      "sha256": "e152f288519427d73e84afa4746b1cea9555bca9fe694141c467d121abd72778"
+    },
+    "spdx_document": {
+      "bytes": 760,
+      "path": "evidence/supply-chain/spdx-positive.json",
+      "sha256": "dc5f620e27ff4b24356f36fe0e225cdf3fd0d36c4cf04ecdec90d35ee76539d1"
+    },
+    "spdx_source": {
+      "bytes": 495,
+      "path": "evidence/supply-chain/cnpgp-spdx-2.3.spdx",
+      "sha256": "61ca7e727844098c2b2db856678625a88b5000d8ac49010943b3483a56a1346a"
+    }
+  }
 }

@@ -18,7 +18,7 @@
         "profiles"
       ],
       "expected": "TG-INSTALL-01/02/03 local receipts and active-local profile",
-      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "input_digest": "5222c835129ed6b03b8c9e94a17c75a93562e04ce8dbeb8123b387474c160cec",
       "acceptance_ref": "AMBP/acceptance/cases.tsv",
       "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
     },
@@ -33,7 +33,7 @@
         "stack"
       ],
       "expected": "TG-INSTALL-02 and CR-25 disposition",
-      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "input_digest": "5222c835129ed6b03b8c9e94a17c75a93562e04ce8dbeb8123b387474c160cec",
       "acceptance_ref": "AMBP/acceptance/cases.tsv",
       "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
     },
@@ -48,7 +48,7 @@
         "scripts"
       ],
       "expected": "T-U05 Godot headless adapter/graybox",
-      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "input_digest": "5222c835129ed6b03b8c9e94a17c75a93562e04ce8dbeb8123b387474c160cec",
       "acceptance_ref": "AMBP/acceptance/cases.tsv",
       "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
     },
@@ -65,7 +65,7 @@
         "games/windforge-expedition/assets"
       ],
       "expected": "T-U06 3D AAF recipe/GLB/LOD/provenance",
-      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "input_digest": "5222c835129ed6b03b8c9e94a17c75a93562e04ce8dbeb8123b387474c160cec",
       "acceptance_ref": "AMBP/acceptance/cases.tsv",
       "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
     },
@@ -81,7 +81,7 @@
         "evidence/windforge"
       ],
       "expected": "T-U07 Windforge vertical slice",
-      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "input_digest": "5222c835129ed6b03b8c9e94a17c75a93562e04ce8dbeb8123b387474c160cec",
       "acceptance_ref": "AMBP/acceptance/cases.tsv",
       "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
     },
@@ -95,8 +95,8 @@
         "evidence/windforge",
         "verification"
       ],
-      "expected": "T-U08 local QA partial, independent review/visual HOLD",
-      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "expected": "T-U08 PDQS/HG15/AD-VQA local QA complete with two fresh review arms",
+      "input_digest": "5222c835129ed6b03b8c9e94a17c75a93562e04ce8dbeb8123b387474c160cec",
       "acceptance_ref": "AMBP/acceptance/cases.tsv",
       "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
     },
@@ -108,10 +108,11 @@
       ],
       "lane_id": "lane-main",
       "write_scope": [
-        "evidence/delivery-fullstack"
+        "evidence/delivery-fullstack",
+        "evidence/supply-chain"
       ],
-      "expected": "T-U09 private Windows export/install/LKG; supply gate blocked",
-      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "expected": "T-U09 supply tools, SBOM/SCA, private Windows export/install/LKG complete",
+      "input_digest": "5222c835129ed6b03b8c9e94a17c75a93562e04ce8dbeb8123b387474c160cec",
       "acceptance_ref": "AMBP/acceptance/cases.tsv",
       "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
     },
@@ -122,10 +123,12 @@
       ],
       "lane_id": "lane-main",
       "write_scope": [
-        "evidence/fullstack-regression"
+        "evidence/dogfood",
+        "evidence/holdout",
+        "games/frost-lantern"
       ],
-      "expected": "T-U10 old games regression; natural/holdout HOLD",
-      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "expected": "T-U10 natural RCA, old games regression, third-game holdout complete",
+      "input_digest": "5222c835129ed6b03b8c9e94a17c75a93562e04ce8dbeb8123b387474c160cec",
       "acceptance_ref": "AMBP/acceptance/cases.tsv",
       "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
     },
@@ -137,10 +140,11 @@
       ],
       "lane_id": "lane-main",
       "write_scope": [
-        "verification"
+        "verification",
+        "evidence/fullstack-regression"
       ],
-      "expected": "T-U11 protected CI authority HOLD",
-      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "expected": "T-U11 automated checks complete; rules unchanged per owner ruling",
+      "input_digest": "5222c835129ed6b03b8c9e94a17c75a93562e04ce8dbeb8123b387474c160cec",
       "acceptance_ref": "AMBP/acceptance/cases.tsv",
       "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
     },
@@ -164,13 +168,13 @@
         "docs"
       ],
       "expected": "independent audit, regression, push/readback",
-      "input_digest": "03ba5e47fa6f189141ef2ed3b9fe72b4c2bc985b75d9e696d863b0bb30cdd3aa",
+      "input_digest": "5222c835129ed6b03b8c9e94a17c75a93562e04ce8dbeb8123b387474c160cec",
       "acceptance_ref": "AMBP/acceptance/cases.tsv",
       "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
     }
   ],
-  "change_reason": "Native Goal/Plan projection for AES M1 local receipts of the background-only full-stack loop; only L01 has an AES ticket. Workspace evidence covers downstream nodes and explicit HOLDs.",
+  "change_reason": "Native Goal/Plan projection for AES M1 local receipts of the background-only complete full-stack loop; only L01 has an AES ticket. Workspace evidence covers all downstream nodes.",
   "actor": "main",
-  "created_at": "2026-12-21T10:39:16Z",
-  "digest": "848c9372afa1fb9b31d54f9e17e37637c215178086891105b4332c0d5515210b"
+  "created_at": "2026-12-21T11:42:57Z",
+  "digest": "26dd847f2ff23a38c33d176e3f6bb4ff3f91b061e239f30a13c6fa27d24ab22f"
 }

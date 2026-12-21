@@ -1,0 +1,25 @@
+{
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "creationInfo": {
+        "created": "2026-12-21T00:00:00Z",
+        "creators": [
+            "Tool: cnpgp-spdx-smoke-1.0"
+        ]
+    },
+    "dataLicense": "CC0-1.0",
+    "name": "cnpgp-local-candidate",
+    "spdxVersion": "SPDX-2.3",
+    "documentNamespace": "https://example.invalid/spdx/cnpgp-local-candidate-1",
+    "packages": [
+        {
+            "SPDXID": "SPDXRef-Package-cnpgp",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "cnpgp",
+            "versionInfo": "0.1.0"
+        }
+    ]
+}

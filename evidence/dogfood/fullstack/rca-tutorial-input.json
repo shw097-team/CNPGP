@@ -1,0 +1,283 @@
+{
+  "affected_tests": [
+    "GUT test_tutorial_to_stage0_spawns_two_archetypes_and_has_original_copy",
+    "headless Agent Kit journey tutorial transition"
+  ],
+  "classification": "B3_ENGINE_RUNTIME_DEFECT_LOCAL",
+  "discriminating_test": {
+    "buggy_variant": {
+      "events": [
+        {
+          "request": {
+            "args": {},
+            "cmd": "ping",
+            "id": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "result": {
+              "pong": true,
+              "port": 6661,
+              "side": "runtime"
+            }
+          }
+        },
+        {
+          "request": {
+            "args": {
+              "events": [
+                {
+                  "key": "ENTER",
+                  "pressed": true
+                },
+                {
+                  "frames": 3
+                },
+                {
+                  "key": "ENTER",
+                  "pressed": false
+                },
+                {
+                  "frames": 3
+                }
+              ]
+            },
+            "cmd": "game.input",
+            "id": 2
+          },
+          "response": {
+            "id": 2,
+            "ok": true,
+            "result": {
+              "events": 4
+            }
+          }
+        },
+        {
+          "request": {
+            "args": {
+              "code": "return root.state.phase"
+            },
+            "cmd": "game.exec",
+            "id": 3
+          },
+          "response": {
+            "id": 3,
+            "ok": true,
+            "result": 1
+          }
+        },
+        {
+          "request": {
+            "args": {
+              "events": [
+                {
+                  "key": "SPACE",
+                  "pressed": true
+                },
+                {
+                  "wait": 0.8
+                },
+                {
+                  "key": "SPACE",
+                  "pressed": false
+                },
+                {
+                  "frames": 3
+                }
+              ]
+            },
+            "cmd": "game.input",
+            "id": 4
+          },
+          "response": {
+            "id": 4,
+            "ok": true,
+            "result": {
+              "events": 4
+            }
+          }
+        },
+        {
+          "request": {
+            "args": {
+              "code": "return root.state.phase"
+            },
+            "cmd": "game.exec",
+            "id": 5
+          },
+          "response": {
+            "id": 5,
+            "ok": true,
+            "result": 1
+          }
+        },
+        {
+          "request": {
+            "args": {},
+            "cmd": "game.quit",
+            "id": 6
+          },
+          "response": {
+            "id": 6,
+            "ok": true,
+            "result": "quitting"
+          }
+        }
+      ],
+      "import_exit": 0,
+      "install_exit": 0,
+      "label": "tutorial-buggy",
+      "phase_after_enter": 1,
+      "phase_after_space": 1,
+      "raw_stderr": "evidence/dogfood/fullstack/raw/rca-tutorial-buggy-godot.stderr.txt",
+      "raw_stdout": "evidence/dogfood/fullstack/raw/rca-tutorial-buggy-godot.stdout.txt",
+      "variant": "buggy_pre_fix"
+    },
+    "fixed_variant": {
+      "events": [
+        {
+          "request": {
+            "args": {},
+            "cmd": "ping",
+            "id": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "result": {
+              "pong": true,
+              "port": 6662,
+              "side": "runtime"
+            }
+          }
+        },
+        {
+          "request": {
+            "args": {
+              "events": [
+                {
+                  "key": "ENTER",
+                  "pressed": true
+                },
+                {
+                  "frames": 3
+                },
+                {
+                  "key": "ENTER",
+                  "pressed": false
+                },
+                {
+                  "frames": 3
+                }
+              ]
+            },
+            "cmd": "game.input",
+            "id": 2
+          },
+          "response": {
+            "id": 2,
+            "ok": true,
+            "result": {
+              "events": 4
+            }
+          }
+        },
+        {
+          "request": {
+            "args": {
+              "code": "return root.state.phase"
+            },
+            "cmd": "game.exec",
+            "id": 3
+          },
+          "response": {
+            "id": 3,
+            "ok": true,
+            "result": 1
+          }
+        },
+        {
+          "request": {
+            "args": {
+              "events": [
+                {
+                  "key": "SPACE",
+                  "pressed": true
+                },
+                {
+                  "wait": 0.8
+                },
+                {
+                  "key": "SPACE",
+                  "pressed": false
+                },
+                {
+                  "frames": 3
+                }
+              ]
+            },
+            "cmd": "game.input",
+            "id": 4
+          },
+          "response": {
+            "id": 4,
+            "ok": true,
+            "result": {
+              "events": 4
+            }
+          }
+        },
+        {
+          "request": {
+            "args": {
+              "code": "return root.state.phase"
+            },
+            "cmd": "game.exec",
+            "id": 5
+          },
+          "response": {
+            "id": 5,
+            "ok": true,
+            "result": 2
+          }
+        },
+        {
+          "request": {
+            "args": {},
+            "cmd": "game.quit",
+            "id": 6
+          },
+          "response": {
+            "id": 6,
+            "ok": true,
+            "result": "quitting"
+          }
+        }
+      ],
+      "import_exit": 0,
+      "install_exit": 0,
+      "label": "tutorial-fixed",
+      "phase_after_enter": 1,
+      "phase_after_space": 2,
+      "raw_stderr": "evidence/dogfood/fullstack/raw/rca-tutorial-fixed-godot.stderr.txt",
+      "raw_stdout": "evidence/dogfood/fullstack/raw/rca-tutorial-fixed-godot.stdout.txt",
+      "variant": "fixed_current"
+    },
+    "rca_confirmed": true
+  },
+  "expected": "SPACE/action in TUTORIAL should call state.step and transition to PLAYING phase 2 with two enemies.",
+  "failure_id": "CNPGP-NATURAL-2026-12-21-TUTORIAL-INPUT",
+  "kind": "CNPGP_NATURAL_DEFECT_RCA",
+  "minimal_fix": "Include state.Phase.TUTORIAL in the _process state.step condition.",
+  "observed": "Pressing SPACE in TUTORIAL left phase stuck at 1 (TUTORIAL) and never spawned Stage I.",
+  "provenance": "Observed during development journey; locally reproduced by reverting the single condition and running the same Agent Kit input test",
+  "raw": {
+    "buggy_events": "evidence/dogfood/fullstack/raw/rca-tutorial-buggy-godot.stdout.txt",
+    "fixed_events": "evidence/dogfood/fullstack/raw/rca-tutorial-fixed-godot.stdout.txt"
+  },
+  "rollback": "Revert the TUTORIAL condition in games/windforge-expedition/scripts/main.gd; retain failed raw.",
+  "root_cause": "main.gd _process called state.step only in PLAYING; TUTORIAL phase could never consume action input.",
+  "schema_version": 1
+}

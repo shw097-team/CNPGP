@@ -1,10 +1,9 @@
-Extensions: writing cache failed ([WinError 5] 存取被拒。: 'C:\\Users\\user\\AppData\\Roaming\\Blender Foundation').
 INFO Draco is available, use library at C:\Projects\Agent_Workspace\CNPGP_Workspace\.toolchain\installed\cn-tl-blender\5.3.1\blender-5.3.1-windows-x64\blender.shared\bf_intern_draco_bridge.dll
 INFO MeshOptimizer is available, use library at C:\Projects\Agent_Workspace\CNPGP_Workspace\.toolchain\installed\cn-tl-blender\5.3.1\blender-5.3.1-windows-x64\blender.shared\bf_intern_meshopt_bridge.dll
-18:37:12 | INFO: Starting glTF 2.0 export
-18:37:12 | INFO: Extracting primitive: Cube
-18:37:12 | INFO: Primitives created: 1
-18:37:12 | INFO: Finished glTF 2.0 export in 0.02354145050048828 s
+19:29:21 | INFO: Starting glTF 2.0 export
+19:29:21 | INFO: Extracting primitive: Cube
+19:29:21 | INFO: Primitives created: 1
+19:29:21 | INFO: Finished glTF 2.0 export in 0.0068187713623046875 s
 
 BLENDER_GEOMETRY_OK 1728
 Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)

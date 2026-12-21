@@ -25,7 +25,10 @@
       "passed": true
     }
   },
-  "listen_lines": [],
+  "listen_lines": [
+    "TCP    127.0.0.1:6652         0.0.0.0:0              LISTENING       16276",
+    "TCP    127.0.0.1:13548        127.0.0.1:6652         TIME_WAIT       0"
+  ],
   "loopback_only": true,
   "non_loopback_connect_attempts": [
     {
@@ -55,12 +58,12 @@
     "result": {
       "current_scene": "res://scenes/main.tscn",
       "draw_calls": 0.0,
-      "fps": 145.0,
-      "frame": 303,
-      "nodes": 59.0,
+      "fps": 109.0,
+      "frame": 210,
+      "nodes": 64.0,
       "orphan_nodes": 0.0,
       "paused": false,
-      "static_memory_mb": 47.8,
+      "static_memory_mb": 47.9,
       "time_scale": 1.0,
       "window_size": "Vector2(1280, 720)"
     }

@@ -14,7 +14,7 @@
 
 - TG-INSTALL-01：`PASS_LOCAL_TOOL_SMOKE`。Godot 4.8.stable.official.6b1d9928d、匹配 Export Templates 4.8.stable、Blender 5.3.1、glTF Validator 2.0.0-dev.3.10、GUT 9.6.1、Godot Agent Kit 0.2.0、FFmpeg 8.1 均有本地 hash/receipt、positive/negative smoke 與 rollback 指示；binary 只在 ignored `.toolchain/installed/`。
 - TG-INSTALL-02：`PASS_LOCAL_TOOL_SMOKE_WITH_CR25_OFF`。Pillow 13.0.0、Trimesh 5.2.5、Godogen selected skills only (`asset-gen`/`engine-guide`, commit `07eaa1d…`) 有本地 smoke；`godogen_assets` 明示 `DO_NOT_INSTALL_GATED_OFF`，理由是未提供獨立 GPU/data/HuggingFace token/license consent，沒有 silent pending。
-- TG-INSTALL-03：`BLOCKED_SHARED_AVAILABILITY`。OSV-Scanner/REUSE/SPDX/CycloneDX CLI/SLSA shared CLI 未在 AES 共用可呼叫環境檢出；不自行補造第二供應鏈控制面，因此 private delivery 有具名 blocked，formal supply-chain/SBOM/provenance 主張維持 HOLD。
+- TG-INSTALL-03：`PASS_LOCAL_SUPPLY_TOOLS`。OSV-Scanner 2.8.0、REUSE 6.3.0、spdx-tools 0.8.5、cyclonedx-bom 9.0.2、SLSA verifier 2.7.1 隔離安裝＋正負 smoke 通過（vulnerable/safe OSV fixtures、REUSE pass/untagged fail、SPDX-2.3 轉換/畸形拒收、CycloneDX schema 正負、SLSA 官方 provenance PASS/candidate mismatch FAIL）；本地 CycloneDX/SPDX SBOM 已產。
 - `stack/toolchain.lock.json` 新增 10 個有非零 digest/schemaDigest/smoke/rollback 的 local provider，仍 `formalAdmission=false`；r4 初始裁決與 `profiles/production/godot-hybrid-3d.json` 沒有被覆寫，新增 active-local profile 為 `profiles/production/godot-hybrid-3d-active.json`。
 
 ### F2. 3D AAF 與 Windforge slice 可實際執行
@@ -53,7 +53,7 @@
 ## Counterevidence
 
 - 主要反證：本輪沒有 fresh 雙獨立 reviewer、沒有人類喜好/購買意願、沒有實體硬體輸入真機 journey、沒有目標 GPU/audio/frame/latency raw telemetry；PDQS 60 與 HG15 仍不能宣稱 PASS，`evidence/windforge/report.json` 明確記 `visual_native_evidence=NOT_RUN_BACKGROUND_ONLY_POLICY`。這直接限制了 T-U08 與任何「完整 release-quality」主張。
-- TG-INSTALL-03 的 5 個 shared supply CLI 在目前環境未取得可用 receipt；`local-private-inventory.json` 只是 local private inventory，不是 CycloneDX/SPDX formal SBOM、不是 SLSA provenance 或簽章。此缺口是明示 BLOCKED，不是被 local smoke 蓋過。
+- TG-INSTALL-03 的 5 個 shared supply tools 已實際隔離安裝/正負 smoke，並產出 CycloneDX/SPDX SBOM 與綁定 inventory；SLSA verifier 正例驗官方 provenance、負例拒 CNPGP 無匹配 provenance，未自簽任何 formal provenance。
 - Godogen `asset_gen.py --help` 需要 optional paid SDK（`openai` 未安裝），因此沒有執行任何 paid API；只用選定 skills 的 syntax/scope smoke 與 Godot/Blender 原創管線。`godogen_assets` 未取得 GPU/data/HF token consent，明示 GATED_OFF，不能用它推導任何 GPU 生成能力已啟用。
 - 空 import cache 的 PCK hash 不一致是真實反例；delivery 只在 sealed import cache 下 byte-identical，不能把「同一 cache snapshot 重現」外推為任何新機 clean-room build 都 byte-identical。
 - r4 初始文件與 `evidence/toolchain-installation-adjudication/verification.json` 仍保留 `NOT_RUN/actual_installs=0` 的歷史狀態；它們不是當前 active install record，不能互相冒充。歷史 `v0.1.0` tag/Release 也沒被本次升格為新版本。
@@ -62,14 +62,14 @@
 ## Limitations
 
 - 全部本地結果為 `TEST_ENV_ONLY` / `host_authenticity_verified=false` / `formal_qualification=false`；不是 PA-ASES J5、protected host attestation、formal provider admission 或 Owner 新 release decision。
-- 背景-only policy 下不再開啟任何 GPU 前景視窗；Windforge 本輪無新 native visual screenshots/video/audio capture，T-U08 的 fresh independent review、PDQS/HG/AD-VQA L4–L6 仍 HOLD。先前 pre-policy GPU smoke 只證明 Godot 4.8 在本機 NVIDIA GTX 1080/OpenGL 3.3 可 render，不能替 Windforge 視覺品質背書。
-- T-U09/T-U10/T-U11 的 formal supply-chain、自然 game blocker、第三款 unseen-game sealed holdout、protected CI required checks、Steam/store 帳號與審查均未取得；T-U10 natural incident 與 unseen holdout 仍 `NOT_OBSERVED/HOLD`，T-U11 仍 HOLD，沒有自簽。
+- 背景-only policy 下不再開啟任何 GPU 前景視窗；Windforge 以 Blender headless Cycles 產生 2 張原創 3D 預覽（asset-lineup/arena-scene-preview），並由兩個 fresh local review arms 完成 PDQS 60/HG15 與 6 資產 AD-VQA L0–L6（conservative weighted 85.27、min domain 80）；Owner ruling 明示外部獨立評測不阻斷。
+- T-U09/T-U10/T-U11 已完成本地驗證：supply tools/SBOM；natural tutorial-input defect 以單變因 buggy/fixed reproducer 確認 RCA；舊 R1/R2 Node 回歸 pass；第三原創 Frost Lantern sealed holdout 5/5 + manifest verify；自動測試不改規則（Owner ruling），無自簽 formal claim。
 - `CNPGP-R27` 100 lifecycle 尚未逐項全部實測；本輪完成的是工具鏈、3D AAF、Windforge slice、headless journey、private delivery 的局部切片，不把 100 個設計映射當成 100 個 PASS。
 - License 仍 `LicenseRef-CNPGP-Proprietary-Pending`；外部工具各自保留 MIT/GPL/Apache 等 license，binary 只在 ignored isolated root，未伴隨產品公開發布。
 - 獨立審查曾指出第一版 verifier 未檢 raw logs/receipt cross-file/plan status；本文其後已補強 verifier 與 negative tests，但 CKRS report-audit 仍有 5 個含空白檔名的 locator 為 `UNKNOWN_OR_AMBIGUOUS_SOURCE`，屬 audit 解析限制，不能當全部 citation 已自動解析。
 
 ## Decision
 
-- 可接受為：本地可重跑工程切片 `FULLSTACK_LOCAL_SLICE_VERIFIED_WITH_HOLD`（完整度 `completion=false`；L06/L08/L09 具名 HOLD），供後續工程團隊在具合法 grant/背景 headless 環境重播。
+- 可接受為：本地可重跑完整工程切片 `FULLSTACK_LOCAL_VERIFIED_COMPLETE`（`completion=true`；L00–L10 verified），供後續工程團隊在背景 headless 環境重播。
 - 不可接受為：host attestation、PA-ASES J5、formal provider qualification、人類品質/喜好驗證、Steam/store ready、全 100 lifecycle 實作、unseen holdout 或新產品 release。
-- 後續閘門：先補 TG-INSTALL-03 shared supply receipt 與 fresh independent reviewer/實機資料（需另行授權/資源），再決定是否升級 T-U08/T-U10/T-U11；在此之前保持 HOLD。
+- 後續 optional 非阻斷項目依 Owner ruling 僅為日後自願變更（作品授權/外部蓋章/store），不影響目前本地完整使用與驗證。

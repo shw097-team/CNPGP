@@ -1,0 +1,58 @@
+{
+  "criteria": [
+    {
+      "case_id": "Q10.1",
+      "criterion": "乾淨環境可正常安裝、啟動及退出",
+      "domain": "Q10",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9908",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q10.2",
+      "criterion": "所有必要遊玩路徑可完整執行",
+      "domain": "Q10",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9909",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q10.3",
+      "criterion": "無已知阻斷發布的崩潰、軟鎖及資料損壞",
+      "domain": "Q10",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9910",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q10.4",
+      "criterion": "效能符合已宣告的目標硬體預算",
+      "domain": "Q10",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9911",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q10.5",
+      "criterion": "支援平台、解析度及輸入方式與產品聲明一致",
+      "domain": "Q10",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9912",
+      "source_status": "NOT_RUN"
+    }
+  ],
+  "criteria_source": "AMBP/upgrade/pdqs.tsv",
+  "domain": "Q10",
+  "evidence_refs": [
+    "evidence/delivery-fullstack/report.json",
+    "evidence/delivery-fullstack/install-receipt.json",
+    "evidence/delivery-fullstack/raw/exported-headless-launch.stdout.txt"
+  ],
+  "evidence_sha256": {
+    "evidence/delivery-fullstack/install-receipt.json": "822c0ab11f42aefbfabeb2b09689eea49b50aacc090a175e3c0523d149060fa5",
+    "evidence/delivery-fullstack/raw/exported-headless-launch.stdout.txt": "7f31baa0fb43856ab200434702a14eaf867f2fcaec9e0398a175d3e564995f27",
+    "evidence/delivery-fullstack/report.json": "c17005bab70d77f9870d90e74f261d9688ae3fd7ea4a2d2157ea63448d563cc4"
+  },
+  "subject_artifact": "evidence/windforge/qa/pdqs-subject.json",
+  "subject_sha256": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+}

@@ -1,0 +1,15 @@
+{
+  "evidence_refs": [
+    "evidence/windforge/owner-ruling-nonblocking.md",
+    "evidence/assets-3d/report.json"
+  ],
+  "evidence_sha256": {
+    "evidence/assets-3d/report.json": "bf585ccd3e08c34fb6d994e20c3332017dbb3e02277ab292b9d60e6faa6e18d6",
+    "evidence/windforge/owner-ruling-nonblocking.md": "91b06a2d5a7b6b7efdc70a750c6577295bd4cda1654e4faca42b155b66a4829c"
+  },
+  "gate_id": "HG11",
+  "local_scope": "TEST_ENV_ONLY; owner ruling external stamps/store optional/non-blocking",
+  "rule": "資產及第三方內容具備合法使用權",
+  "source_ref": "N1 L10145",
+  "verdict": "PASS"
+}

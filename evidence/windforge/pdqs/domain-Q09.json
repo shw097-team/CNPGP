@@ -1,0 +1,58 @@
+{
+  "criteria": [
+    {
+      "case_id": "Q09.1",
+      "criterion": "玩家能理解重要成功及失敗原因",
+      "domain": "Q09",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9898",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q09.2",
+      "criterion": "挑戰難度符合目標玩家及遊戲定位",
+      "domain": "Q09",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9899",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q09.3",
+      "criterion": "主要資源、能力及獎勵具有合理關係",
+      "domain": "Q09",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9900",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q09.4",
+      "criterion": "不存在破壞核心玩法的重大數值失衡",
+      "domain": "Q09",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9901",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q09.5",
+      "criterion": "失敗後具有合理恢復、重試或重新開始機制",
+      "domain": "Q09",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9902",
+      "source_status": "NOT_RUN"
+    }
+  ],
+  "criteria_source": "AMBP/upgrade/pdqs.tsv",
+  "domain": "Q09",
+  "evidence_refs": [
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "games/windforge-expedition/tests/test_game_state.gd",
+    "evidence/windforge/report.json"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/report.json": "4af14c39e6f298ed2e5ddeebd7bade569756ec0b1e739b8ef7fad56c4f38264e",
+    "games/windforge-expedition/scripts/core/game_state.gd": "223e2ed33e95c02ae3e5a93ef0bd5b5cb78086ced11228e913ffc6c21cf929e5",
+    "games/windforge-expedition/tests/test_game_state.gd": "7e7fa834c98410cd45ad661755771cb31c237b930bb28565c0720df80e1a29f0"
+  },
+  "subject_artifact": "evidence/windforge/qa/pdqs-subject.json",
+  "subject_sha256": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+}

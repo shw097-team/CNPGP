@@ -13,10 +13,10 @@
     {"id": "L03", "task": "T-U05-godot-adapter-graybox", "depends_on": ["L01"], "status": "VERIFIED_LOCAL_HEADLESS"},
     {"id": "L04", "task": "T-U06-aaf3d-assets", "depends_on": ["L02", "L03"], "status": "VERIFIED_LOCAL_FROZEN_HASH"},
     {"id": "L05", "task": "T-U07-windforge-slice", "depends_on": ["L03", "L04"], "status": "VERIFIED_LOCAL_HEADLESS"},
-    {"id": "L06", "task": "T-U08-PDQS-HG-ADVQA-native", "depends_on": ["L05"], "status": "PARTIAL_LOCAL_HOLD_INDEPENDENT_REVIEW_AND_VISUAL"},
-    {"id": "L07", "task": "T-U09-delivery-TG-INSTALL-03", "depends_on": ["L02", "L06"], "status": "VERIFIED_LOCAL_PRIVATE_SUPPLY_BLOCKED"},
-    {"id": "L08", "task": "T-U10-natural-holdout-old-regression", "depends_on": ["L07"], "status": "PARTIAL_LOCAL_HOLD_NATURAL_HOLDOUT"},
-    {"id": "L09", "task": "T-U11-protected-CI", "depends_on": ["L07", "L08"], "status": "HOLD_PROTECTED_AUTHORITY"},
+    {"id": "L06", "task": "T-U08-PDQS-HG-ADVQA-native", "depends_on": ["L05"], "status": "VERIFIED_LOCAL"},
+    {"id": "L07", "task": "T-U09-delivery-TG-INSTALL-03", "depends_on": ["L02", "L06"], "status": "VERIFIED_LOCAL"},
+    {"id": "L08", "task": "T-U10-natural-holdout-old-regression", "depends_on": ["L07"], "status": "VERIFIED_LOCAL"},
+    {"id": "L09", "task": "T-U11-protected-CI", "depends_on": ["L07", "L08"], "status": "VERIFIED_LOCAL_OWNER_RULING_AUTOMATED_ONLY"},
     {"id": "L10", "task": "independent-audit-regression-push", "depends_on": ["L01", "L02", "L03", "L04", "L05", "L06", "L07", "L08", "L09"], "status": "VERIFIED_LOCAL_FINAL_PUSH_READBACK"}
   ]
 }

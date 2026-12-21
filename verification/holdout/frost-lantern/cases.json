@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_SEALED_THIRD_GAME_HOLDOUT",
+  "game_id": "frost-lantern",
+  "protected_path": "verification/holdout/frost-lantern",
+  "cases": [
+    {
+      "id": "H-FL-01",
+      "seed": 1,
+      "actions": "RRDRRRDD",
+      "expected_status": "WON",
+      "expected_steps_left": 7,
+      "expected_has_lantern": true,
+      "expected_player": [5, 3],
+      "expected_snapshot_sha256": "85d857fe1f1ef5b7c9abe65621b73e4f3ab0da7ce596b5cbdecb1eb994e64cef"
+    },
+    {
+      "id": "H-FL-02",
+      "seed": 4,
+      "actions": "RRDRRRDD",
+      "expected_status": "WON",
+      "expected_steps_left": 7,
+      "expected_has_lantern": true,
+      "expected_player": [5, 3],
+      "expected_snapshot_sha256": "566422f670f819724555fceddcb2c7ae817c32d2c9bff021635c6c192d552d4d"
+    },
+    {
+      "id": "H-FL-03",
+      "seed": 9,
+      "actions": "RRDRRRDD",
+      "expected_status": "WON",
+      "expected_steps_left": 6,
+      "expected_has_lantern": true,
+      "expected_player": [5, 3],
+      "expected_snapshot_sha256": "8fd023bc37a6843263356899d356bf543725c022cd9abc301c74cd6f0e1811f0"
+    },
+    {
+      "id": "H-FL-04",
+      "seed": 1,
+      "actions": "RRRRRR",
+      "expected_status": "PLAYING",
+      "expected_steps_left": 9,
+      "expected_has_lantern": false,
+      "expected_player": [3, 0]
+    },
+    {
+      "id": "H-FL-05",
+      "seed": 1,
+      "actions": "LLLLLLLLLLLLLLLLLLLL",
+      "expected_status": "LOST",
+      "expected_steps_left": 0,
+      "expected_has_lantern": false,
+      "expected_player": [0, 0]
+    }
+  ]
+}

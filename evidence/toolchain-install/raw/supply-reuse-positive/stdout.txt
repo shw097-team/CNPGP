@@ -1,0 +1,45 @@
+{
+  "lint_version": "1.0",
+  "reuse_spec_version": "3.3",
+  "reuse_tool_version": "6.3.0",
+  "files": [
+    {
+      "path": "ok.py",
+      "copyrights": [
+        {
+          "value": "SPDX-FileCopyrightText: 2026 CNPGP Fixture",
+          "source": "ok.py",
+          "source_type": "file-header"
+        }
+      ],
+      "spdx_expressions": [
+        {
+          "value": "MIT",
+          "is_valid": true,
+          "source": "ok.py",
+          "source_type": "file-header"
+        }
+      ]
+    }
+  ],
+  "non_compliant": {
+    "bad_licenses": [],
+    "deprecated_licenses": [],
+    "licenses_without_extension": [],
+    "missing_licenses": [],
+    "unused_licenses": [],
+    "read_errors": [],
+    "missing_copyright_info": [],
+    "missing_licensing_info": []
+  },
+  "summary": {
+    "used_licenses": [
+      "MIT"
+    ],
+    "files_total": 1,
+    "files_with_copyright_info": 1,
+    "files_with_licensing_info": 1,
+    "compliant": true
+  },
+  "recommendations": []
+}

@@ -1,0 +1,16 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: cnpgp-local-candidate
+DocumentNamespace: https://example.invalid/spdx/cnpgp-local-candidate-1
+Creator: Tool: cnpgp-spdx-smoke-1.0
+Created: 2026-12-21T00:00:00Z
+
+SPDXID: SPDXRef-Package-cnpgp
+PackageName: cnpgp
+PackageVersion: 0.1.0
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION

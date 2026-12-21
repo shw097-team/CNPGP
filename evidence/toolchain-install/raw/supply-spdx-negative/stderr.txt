@@ -1,0 +1,6 @@
+ERROR:root:There have been issues while parsing the provided document:
+Unknown tag provided in line 2
+Unknown tag provided in line 2
+Unknown tag provided in line 2
+Unknown tag provided in line 2
+Unknown tag provided in line 2

@@ -5,16 +5,16 @@
     "kind": "AES_ACTIVATION_RECEIPT_V2",
     "ok": true,
     "status": "LOCAL_TEST_ENV_ONLY",
-    "activation_id": "act2-e78cb5b1866feba6",
+    "activation_id": "act2-fbff1208c1ec484f",
     "profile": "aes-joint",
     "mission_id": "CNPGP-FULLSTACK-2026-12-21",
     "mode": "M1",
-    "goal_binding_digest": "1c990dc6cce3f24e9c52f0c117b8b25ade9bc96ab7cdb103e0d1b0d8b42f1678",
-    "goal_digest": "ef0c7538a8daeca5a4dba6f5b3cae8ae9fbc4a07e800ccbf84b3e44dce8d0e9a",
+    "goal_binding_digest": "aaa75f04c5bbd057875e5dde08964b61a712c086e9a9f6bc34214a9aa30cdb10",
+    "goal_digest": "a7fb7c6d93376dfa76626a8c82348796e3fbc294b9fb363b4e6d1c8a62a30362",
     "plan_id": "plan-cnpgp-fullstack-2026-12-21-r1",
     "plan_revision": 1,
-    "plan_digest": "848c9372afa1fb9b31d54f9e17e37637c215178086891105b4332c0d5515210b",
-    "lane_matrix_digest": "728df7a48db3a68dddecb1924828d9b6a1ff6a75453d08e588fb079488b70d91",
+    "plan_digest": "26dd847f2ff23a38c33d176e3f6bb4ff3f91b061e239f30a13c6fa27d24ab22f",
+    "lane_matrix_digest": "687deb2c0ba673de8c1ab15daebc44d58eb350e5f526b02444c743c78c51565b",
     "host_capability_digest": null,
     "ckrs_binding_digest": null,
     "lanes": [
@@ -36,7 +36,7 @@
         "read_only": false,
         "canonical_writer": false,
         "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
-        "base_commit": "eedd08f13cab50f2f71c4f935e738171ac0cd467",
+        "base_commit": "ee089a1acbb9085f1dd9d8f61a02b127dc2a3949",
         "single_lane_reason": "M1 portable control receipts; all checks background-only; subagents are read-only review lanes."
       }
     ],
@@ -46,8 +46,8 @@
     "authorized_by": "main",
     "host_authenticity_verified": false,
     "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
-    "created_at": "2026-12-21T10:39:16Z",
-    "digest": "2ae322a6af428f3b22714e252830a72d5718d2563fb649092ab50e2721f632a3"
+    "created_at": "2026-12-21T11:42:58Z",
+    "digest": "7f21a62d48cc3ad053465f9a0c23984797e07744a2987645a95849ab0a863b3f"
   },
   "reused": false
 }

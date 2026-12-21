@@ -1,1 +1,1 @@
-installed: C:\Projects\Agent_Workspace\CNPGP_Workspace\.tmp\windforge-journey-1797849575\project\addons\agent_bridge
+installed: C:\Projects\Agent_Workspace\CNPGP_Workspace\.tmp\windforge-journey-1797852484\project\addons\agent_bridge

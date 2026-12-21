@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "GRANT_VERIFICATION_RECEIPT",
-  "verification_id": "gv-6ce4ce87f44b181f",
-  "grant_id": "grant-a7c4c7d9c2da7459",
+  "verification_id": "gv-1218794365f2766b",
+  "grant_id": "grant-4ae3375d5eb4797d",
   "mission_id": "CNPGP-FULLSTACK-2026-12-21",
-  "lease_id": "lease-7e6a96b10bf9d785",
-  "attempt_id": "98476a2c629a11462c0f45122d2ca0dc6d6c8353c3e2adf687d9929f957b383c",
+  "lease_id": "lease-965f3e4405b4d562",
+  "attempt_id": "dfd8ad604f772392b39fc3265ede303e82b763e2e97e513956c7f1dc2daf2e87",
   "role": "implementer",
-  "verified_at": "2026-12-21T10:39:17Z",
+  "verified_at": "2026-12-21T11:42:59Z",
   "state_revision": 5,
-  "inputs_digest": "fa94e043c53e751b650392ee0a5174f699995670e906171d93955a7a6d408533",
+  "inputs_digest": "bb31082b0ffccf7bf8954d62cf0d0df462d5b6799a663686c5167f9b07a4b96b",
   "decision": "DENY",
   "reasons": [
     "WRONG_WRITE_SCOPE"
@@ -21,7 +21,7 @@
   ],
   "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
   "host_authenticity_verified": false,
-  "digest": "98c9a2c6bec3a8aa3e1ad32745b12d09b9580c3f9f5c8a9037275806fb90eeb6",
+  "digest": "ff79fd6fad559b7ccfa78711326048e3f6796e3edd04909c142ce9116865c312",
   "ok": false,
   "exit_code": 2
 }

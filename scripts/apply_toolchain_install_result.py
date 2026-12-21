@@ -52,6 +52,11 @@ def main() -> int:
         ("CN-TL-PILLOW", "pillow", "asset_inspector", ["assets.image.inspect"], "tree_sha256"),
         ("CN-TL-TRIMESH", "trimesh", "asset_inspector", ["assets.mesh.inspect"], "tree_sha256"),
         ("CN-TL-GODOGEN", "godogen-skills", "skill_pack", ["skills.engine_guide", "skills.asset_gen"], "tree_sha256"),
+        ("CN-TL-OSV-SCANNER", "osv-scanner", "supply_verifier", ["supply.vulnerability.scan"], "binary_sha256"),
+        ("CN-TL-REUSE-TOOL", "reuse-tool", "supply_verifier", ["supply.license.lint"], "tree_sha256"),
+        ("CN-TL-SPDX", "spdx-tools", "supply_verifier", ["supply.spdx.validate"], "tree_sha256"),
+        ("CN-TL-CYCLONEDX", "cyclonedx-bom", "supply_sbom", ["supply.cyclonedx.sbom"], "tree_sha256"),
+        ("CN-TL-SLSA", "slsa-verifier", "supply_verifier", ["supply.slsa.verify"], "binary_sha256"),
     ]
     tools = result.get("tools") or {}
     existing = {p.get("id"): p for p in lock.get("providers", [])}
@@ -90,7 +95,7 @@ def main() -> int:
     lock["providers"] = list(existing.values())
     lock["limitations"] = [
         "Godot/Blender/GUT/FFmpeg/glTF/Agent Kit/Pillow/Trimesh/Godogen have LOCAL_TOOL_SMOKE_VERIFIED receipts only; formalAdmission=false and host_authenticity_verified=false remain mandatory.",
-        "TG-INSTALL-03 shared supply-chain CLI availability is BLOCKED_SHARED_AVAILABILITY; local inventory is not formal SBOM/provenance.",
+        "TG-INSTALL-03 supply tools OSV-Scanner 2.8.0, REUSE 6.3.0, spdx-tools 0.8.5, cyclonedx-bom 9.0.2 and SLSA verifier 2.7.1 are locally smoke-verified; protected attestation for CNPGP is not self-signed and is optional per owner ruling.",
         "Godogen assets service remains DO_NOT_INSTALL_GATED_OFF (CR-25); no GPU/data/license consent was asserted.",
     ]
     write_json(lock_path, lock)
@@ -121,7 +126,7 @@ def main() -> int:
             "limitations": [
                 "Local tool smoke and local render evidence only; visual/screenshot capture stops under background-only user policy.",
                 "Not host attestation, PA-ASES J5, formal provider qualification, human review or publication authorization.",
-                "TG-INSTALL-03 supply-chain shared CLI availability remains blocked; SBOM is local private inventory only.",
+                "TG-INSTALL-03 supply tools are locally smoke-verified; CNPGP CycloneDX SBOM is generated and SLSA verifier negative test rejects non-matching provenance; no self-signature.",
                 "Godogen is selected skills only; godogen_assets is DO_NOT_INSTALL_GATED_OFF (CR-25).",
             ],
         }

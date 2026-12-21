@@ -107,10 +107,7 @@ def main() -> int:
         shutil.copytree(import_cache_root / ".godot", project / ".godot")
         project_file = project / "project.godot"
         project_text = project_file.read_text(encoding="utf-8")
-        project_text = project_text.replace(
-            'config/name="Windforge Expedition"',
-            f'config/name="Windforge Expedition"\nconfig/version="{build_version}"',
-        )
+        project_text = project_text.replace('config/version="0.1.0"', f'config/version="{build_version}"')
         project_file.write_text(project_text, encoding="utf-8")
         build_dir = artifact_root / "builds" / run_name
         build_dir.mkdir(parents=True, exist_ok=True)
@@ -279,7 +276,22 @@ def main() -> int:
         "kind": "CNPGP_LOCAL_PRIVATE_INVENTORY",
         "claim_scope": "LOCAL_PRIVATE_INVENTORY_NOT_FORMAL_SBOM_NOT_ATTESTATION",
         "formal_sbom": False,
-        "shared_supply_gate": "BLOCKED_SHARED_AVAILABILITY",
+        "shared_supply_gate": "PASS_LOCAL_SUPPLY_TOOLS",
+        "supply_chain_bindings": {
+            name: {
+                "path": rel,
+                "bytes": (ROOT / rel).stat().st_size if (ROOT / rel).is_file() else None,
+                "sha256": sha256(ROOT / rel) if (ROOT / rel).is_file() else None,
+            }
+            for name, rel in {
+                "cyclonedx_sbom": "evidence/supply-chain/cyclonedx-cnpgp.cdx.json",
+                "spdx_document": "evidence/supply-chain/spdx-positive.json",
+                "osv_vulnerable_fixture": "evidence/supply-chain/osv-vulnerable.json",
+                "osv_safe_fixture": "evidence/supply-chain/osv-safe.json",
+                "reuse_spdx_fixture": "evidence/supply-chain/reuse-positive.spdx",
+                "spdx_source": "evidence/supply-chain/cnpgp-spdx-2.3.spdx",
+            }.items()
+        },
         "build_tools_not_redistributed": [
             {"name": "Godot Engine", "version": "4.8.stable", "license": "MIT"},
             {"name": "Blender", "version": "5.3.1", "license": "GPL-3.0-or-later"},
@@ -331,7 +343,7 @@ def main() -> int:
         },
         "install_receipt": "evidence/delivery-fullstack/install-receipt.json",
         "local_inventory": "evidence/delivery-fullstack/local-private-inventory.json",
-        "tg_install_03_status": "BLOCKED_SHARED_AVAILABILITY",
+        "tg_install_03_status": "PASS_LOCAL_SUPPLY_TOOLS",
         "errors": errors,
     }
     write_json(out / "report.json", report)

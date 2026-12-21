@@ -1,4 +1,4 @@
 Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
 
 [AgentBridge] runtime bridge listening on 127.0.0.1:6654
-WINDFORGE_READY phase=TITLE version=
+WINDFORGE_READY phase=TITLE version=0.1.0

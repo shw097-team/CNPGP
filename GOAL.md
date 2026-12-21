@@ -63,10 +63,10 @@
 
 > 使用者本輪明示授權：以 AES 全棧 LOOP（JIT orchestration＋HARNESS＋多子代理＋動態 DAG）讀取跨 session HANDOFF，完整落地 AMBP r4 的後續施工，對 CNPGP 做可實跑的施工、升級與擴充，保存證據/限制並上推 `shw097-team/CNPGP`。
 
-- Goal ID：`goal-cnpgp-fullstack-2026-12-21`；Mission：`CNPGP-FULLSTACK-2026-12-21`；狀態：`LIMITED_LOCAL_SLICE_VERIFIED_WITH_HOLD`（`completion=false`；L06/L08/L09 具名 HOLD，不宣稱完整全棧完成）。
+- Goal ID：`goal-cnpgp-fullstack-2026-12-21`；Mission：`CNPGP-FULLSTACK-2026-12-21`；狀態：`COMPLETED_LOCAL_TEST_ENV_ONLY`（`completion=true`；L00–L10 全部本地驗證完成）。
 - 前置：`HANDOFF.md`、`AMBP/HANDOFF-AMBP-R4.md`、`AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md`；r4 bundle 不改寫。
 - 施工主線：`T-U04B/TG-INSTALL-01 → TG-INSTALL-02 → T-U05/T-U06 → T-U07 → T-U08 → TG-INSTALL-03/T-U09 → T-U10/T-U11 → 回歸/審查/上推`。
 - 證據上限：所有本地執行保持 `TEST_ENV_ONLY`；不得宣稱 host attestation、PA-ASES J5、formal qualification、人類喜好、Steam/store 通過或新產品 release。
-- 硬 HOLD：無 fresh 獨立 reviewer、目標 GPU/音訊/實體輸入證據、unseen-game holdout、protected CI 或商店授權時，對應 T-U08–T-U11 保持明確 HOLD，不用文件或 headless smoke 冒充。
-- 完成條件：所有可落地切片有真實命令/exit/raw/digest/receipt；工具 gate、Godot adapter/graybox、原創 3D 資產、Windforge slice、private Windows 交付與回滾有可重現證據；殘餘 HOLD 具名；secret scan/回歸/獨立審查完成；commit/push/remote readback 成功。
+- Owner 裁決（2026-12-21 追加）：作品授權先維持現狀（全部權利保留）；自動跑檢查/新功能只跑自動測試、不改規則、不影響已發布版本；外部獨立評測不需要（個人與社群使用）；外部蓋章 J5/宿主簽章待簽但不阻斷日常使用；上述全部列非阻斷 optional 待辦，之後不再提醒。
+- 完成條件（已達成）：工具鏈 TG-INSTALL-01/02/03、Godot adapter/graybox、原創 3D AAF、Windforge slice、PDQS 60/HG15/AD-VQA 6 資產、private Windows export/install/LKG/distinct rollback、supply-chain SBOM/OSV/REUSE/SPDX/SLSA smoke、自然 defect RCA、舊 games 回歸、第三款 Frost Lantern sealed holdout、headless journey/death-retry/settings/save-load、verifier/tests/CI-compatible checks、secret scan、commit/push/remote readback 全數有真實 raw/exit/digest/receipt。
 

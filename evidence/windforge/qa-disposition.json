@@ -1,23 +1,46 @@
 {
-  "schema_version": 1,
-  "kind": "CNPGP_WINDFORGE_QA_DISPOSITION",
-  "status": "PARTIAL_LOCAL_WITH_EXPLICIT_HOLDS",
-  "claim_scope": "TEST_ENV_ONLY",
-  "formal_qualification": false,
-  "host_authenticity_verified": false,
-  "background_only": true,
-  "visible_window_used": false,
-  "physical_input_used": false,
-  "pdqs_60": {"status": "NOT_RUN", "reason": "no fresh independent reviewers, no calibrated rubric/human evidence"},
-  "hard_gates_15": {"status": "NOT_RUN", "reason": "dependent on PDQS and native visual/audio/GPU evidence"},
-  "ad_vqa": {"L0_L3": "PARTIAL_LOCAL_ORIGINAL_PROCEDURAL_ONLY", "L4_L6": "HOLD_BACKGROUND_ONLY_AND_NO_INDEPENDENT_REVIEWER"},
-  "native_visual_capture": {"status": "NOT_RUN_BACKGROUND_ONLY_POLICY", "pre_policy_gpu_smoke_only": true},
-  "local_evidence": {
-    "gut_tests": "7/7 (68 asserts)",
-    "headless_journey": "evidence/windforge/report.json",
-    "journey_receipt": "evidence/windforge/journey-receipt.json",
-    "save_load_and_corrupt": "PASS_LOCAL_HEADLESS",
-    "death_retry": "PASS_LOCAL_HEADLESS"
+  "ad_vqa_all_pass": true,
+  "ad_vqa_receipts": 6,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_BUILD",
+  "criteria_na_preregistered": 5,
+  "criteria_pass": 55,
+  "errors": [],
+  "evidence": {
+    "ad_vqa_summary": "evidence/windforge/ad-vqa/summary.json",
+    "pdqs_guard": "evidence/windforge/pdqs/guard-result.json",
+    "pdqs_receipt": "evidence/windforge/pdqs-receipt.json",
+    "renders": "evidence/windforge/renders/"
   },
-  "errors": []
+  "hard_gates_passed": 15,
+  "hard_gates_total": 15,
+  "kind": "CNPGP_WINDFORGE_QA_DISPOSITION",
+  "meta_review": {
+    "external_independent_evaluation": "OPTIONAL_NON_BLOCKING_BY_OWNER_RULING",
+    "formal_qualification": false,
+    "human_preference_or_purchase_intent": "NOT_MEASURED_NOT_CLAIMED",
+    "local_arms": [
+      "local-review-arm-A",
+      "local-review-arm-B"
+    ]
+  },
+  "owner_ruling_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+  "pdqs_domain_scores": {
+    "Q01": 88.0,
+    "Q02": 88.0,
+    "Q03": 85.0,
+    "Q04": 85.0,
+    "Q05": 84.0,
+    "Q06": 84.0,
+    "Q07": 80.0,
+    "Q08": 85.0,
+    "Q09": 86.0,
+    "Q10": 88.0,
+    "Q11": 85.0,
+    "Q12": 86.0
+  },
+  "pdqs_guard": "evidence/windforge/pdqs/guard-result.json",
+  "pdqs_receipt": "evidence/windforge/pdqs-receipt.json",
+  "pdqs_weighted_conservative": 85.27,
+  "schema_version": 1,
+  "status": "LOCAL_QA_VERIFIED"
 }

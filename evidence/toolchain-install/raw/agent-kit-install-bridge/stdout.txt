@@ -1,1 +1,1 @@
-installed: C:\Projects\Agent_Workspace\CNPGP_Workspace\.tmp\toolchain-gates-1797849388\agent-kit-project\addons\agent_bridge
+installed: C:\Projects\Agent_Workspace\CNPGP_Workspace\.tmp\toolchain-gates-1797852533\agent-kit-project\addons\agent_bridge

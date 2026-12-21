@@ -1,0 +1,1 @@
+{"ok": true, "status": "FROST_LANTERN_HOLDOUT_PASS_LOCAL", "cases_passed": 5, "manifest_digest": "d5bbf41a073f5b7b24a3337d2acaefb149e88e8b714dd395ef55b0adc8d42d8c"}

@@ -1,6 +1,7 @@
 {
-	"attack_damage": 52.0,
-	"attack_range": 3.4,
+	"attack_cd": 0.38,
+	"attack_damage": 48.0,
+	"attack_range": 3.2,
 	"boss_defeated": false,
 	"boss_spawned": true,
 	"kills": 4,

@@ -1,0 +1,58 @@
+{
+  "criteria": [
+    {
+      "case_id": "Q02.1",
+      "criterion": "遊戲啟動後具有一致且完成的視覺呈現",
+      "domain": "Q02",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9820",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q02.2",
+      "criterion": "玩家能清楚理解如何開始遊戲",
+      "domain": "Q02",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9821",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q02.3",
+      "criterion": "重要操作及初始目標具有適當引導",
+      "domain": "Q02",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9822",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q02.4",
+      "criterion": "玩家能在合理時間內接觸核心玩法",
+      "domain": "Q02",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9823",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q02.5",
+      "criterion": "不存在不必要的等待、冗長說明或初始操作障礙",
+      "domain": "Q02",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9824",
+      "source_status": "NOT_RUN"
+    }
+  ],
+  "criteria_source": "AMBP/upgrade/pdqs.tsv",
+  "domain": "Q02",
+  "evidence_refs": [
+    "games/windforge-expedition/scripts/main.gd",
+    "evidence/windforge/raw/journey-bridge.jsonl",
+    "evidence/windforge/report.json"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/raw/journey-bridge.jsonl": "6e3cfff0db91a13bd87583b0296d0b6fe94d990205b64e74545c1d1efdfdb6b6",
+    "evidence/windforge/report.json": "4af14c39e6f298ed2e5ddeebd7bade569756ec0b1e739b8ef7fad56c4f38264e",
+    "games/windforge-expedition/scripts/main.gd": "d69048c026918eddadfcf5af152a1ae313144289b0a29a57b7813890a80da03b"
+  },
+  "subject_artifact": "evidence/windforge/qa/pdqs-subject.json",
+  "subject_sha256": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+}

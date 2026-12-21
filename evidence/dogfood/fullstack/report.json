@@ -1,0 +1,40 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL",
+  "errors": [],
+  "fixture_and_self_hardening": {
+    "refs": [
+      "evidence/assets-3d/raw/negative/",
+      "evidence/windforge/raw/corrupt-save-bridge.jsonl"
+    ],
+    "status": "SEPARATE_NOT_NATURAL_GAME_DOGFOOD"
+  },
+  "kind": "CNPGP_FULLSTACK_DOGFOOD_REPORT",
+  "natural_game_incident": {
+    "classification": "natural_development_defect_not_fabricated_fixture",
+    "rca_ref": "evidence/dogfood/fullstack/rca-tutorial-input.json",
+    "status": "OBSERVED_REPRODUCED_LOCAL"
+  },
+  "ok": true,
+  "old_games_regression": {
+    "neon-tactics": {
+      "exit": 0,
+      "ok": true,
+      "stdout": "evidence/dogfood/fullstack/raw/old-game-neon-tactics.stdout.txt"
+    },
+    "spectrum-harbor": {
+      "exit": 0,
+      "ok": true,
+      "stdout": "evidence/dogfood/fullstack/raw/old-game-spectrum-harbor.stdout.txt"
+    }
+  },
+  "schema_version": 1,
+  "status": "DOGFOOD_LOCAL_COMPLETE",
+  "third_original_game_holdout": {
+    "cases_passed": 5,
+    "cases_total": 5,
+    "game_id": "frost-lantern",
+    "manifest_digest": "d5bbf41a073f5b7b24a3337d2acaefb149e88e8b714dd395ef55b0adc8d42d8c",
+    "result_ref": "evidence/holdout/frost-lantern-result.json",
+    "status": "FROST_LANTERN_HOLDOUT_PASS_LOCAL"
+  }
+}

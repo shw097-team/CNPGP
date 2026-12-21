@@ -7,21 +7,22 @@
   "host_authenticity_verified": false,
   "formal_qualification": false,
   "status": "APPLIED_LOCAL",
-  "summary": "TG-INSTALL-01/02 local smoke verified; TG-INSTALL-03 named blocked; active-local profile added without overwriting r4 baseline.",
+  "summary": "TG-INSTALL-01/02/03 local tool and supply-chain smokes verified; active-local profile added without overwriting r4 baseline.",
   "evidence_refs": {
     "toolchain_result": "evidence/toolchain-install/result.json",
     "lock_profile_update": "evidence/toolchain-install/lock-profile-update.json",
     "fullstack_verification": "evidence/loops/2026-12-21-fullstack/verification.json"
   },
   "evidence_hashes": {
-    "toolchain_result": "86f3b0a38eae204cc9b52380d474a0a934b4c818a1b5e518d4986b15bd90b46e",
-    "lock": "083d246a79ebb0a0e8af435162485a2a1b02324beeb195fd80f005ad3d38f318",
-    "active_profile": "6a844f5d88575c347700aea30bd9e9f04b5c68764af4e7992cff4797bef7b889"
+    "toolchain_result": "1acbdd99a4f93e731324bcb7298e7958d34c85b76c50461aa6fbc79bf096fd72",
+    "lock": "d5779b2f0e1afef57b959b895d0415f08a4f47a6aa44b994679fd83d2a26efab",
+    "active_profile": "66f8c7b806068ddf465d2f661476e0113c76635777569849f578cee254721868"
   },
-  "explicit_holds": [
-    "TG-INSTALL-03 BLOCKED_SHARED_AVAILABILITY",
-    "T-U08 independent reviewer/native visual HOLD (background-only)",
-    "T-U10 natural/holdout not observed",
-    "T-U11 protected CI HOLD"
-  ]
+  "completed_local_scope": [
+    "TG-INSTALL-01/02/03 PASS_LOCAL",
+    "T-U08 PDQS/HG15/AD-VQA local QA PASS",
+    "T-U10 natural RCA/old games/Frost Lantern holdout PASS",
+    "T-U11 automated tests complete with rules unchanged per owner ruling"
+  ],
+  "owner_ruling_ref": "evidence/windforge/owner-ruling-nonblocking.md"
 }
