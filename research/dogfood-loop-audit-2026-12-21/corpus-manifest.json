@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "kind": "DOGFOOD_AUDIT_CORPUS_MANIFEST",
+  "files": [
+    {
+      "name": "aes_seam_finding.md",
+      "bytes": 1728,
+      "sha256": "e9f9eac379277c7b7ffd2abb729e26bf45b9b5c86a022826397a98ece4756a00"
+    },
+    {
+      "name": "aes_summary.json",
+      "bytes": 3138,
+      "sha256": "a077a33d5019d543c7d3ebf5ed0cf13c48a053dad61c9f67a8fbfd6371011397"
+    },
+    {
+      "name": "browser_report.json",
+      "bytes": 8326,
+      "sha256": "2062877087eac40a028ca181bbb5a1a845ba51b3405484f4760043d1856a36ad"
+    },
+    {
+      "name": "cli_version.json",
+      "bytes": 335,
+      "sha256": "85f14135833ead591d8db5d8e3d17ab808f7aa7946f7784f49a5b709386f091c"
+    },
+    {
+      "name": "controlled_experiments.json",
+      "bytes": 557,
+      "sha256": "d59e10e4b008380dff4bf9f3752bafe05f46faa5c7e5d79c2464f779e2cdf620"
+    },
+    {
+      "name": "dogfood_iter04_summary.json",
+      "bytes": 6293,
+      "sha256": "6abd9d276244c76c2cd5f1577be4fa423601cff042afca4a4c1059347b388548"
+    },
+    {
+      "name": "dogfood_iter04_verifier.md",
+      "bytes": 2551,
+      "sha256": "65267185ad4c297b4e391dcb91be2ea873e1aeb2f41e9698ff43ede11d9b5f6f"
+    },
+    {
+      "name": "git_diff_iter04_05.patch",
+      "bytes": 29287,
+      "sha256": "7e0e74c13fcefab0d5ba2d10212189d547406c632205a17579337f68550a06a0"
+    },
+    {
+      "name": "git_diff_post_report_release_only.patch",
+      "bytes": 2508,
+      "sha256": "cf1d031018e9ac73e0440d09f46eaa57b85a10299a1436d00d06362868ee18fb"
+    },
+    {
+      "name": "git_diffstat_iter04_05.txt",
+      "bytes": 19308,
+      "sha256": "7fcffa58dc482136ed51827b94306432fcae11e01798a6a6670dd60409307880"
+    },
+    {
+      "name": "git_log_session_tail.txt",
+      "bytes": 688,
+      "sha256": "6ff91505c95ecd7346390de0b60b318477360a663a5edb5771398870c9892149"
+    },
+    {
+      "name": "holdout_fixture.json",
+      "bytes": 1683,
+      "sha256": "58437298b80212c59014186ca9ea4e787ec76ffc7e6ed6295bca7278ff00377c"
+    },
+    {
+      "name": "holdout_test.py",
+      "bytes": 4903,
+      "sha256": "12b0f891e0ef1aa2c852defd980726565403e6cc3a64ccf1023de3da10e68a1d"
+    },
+    {
+      "name": "loop_report.md",
+      "bytes": 3536,
+      "sha256": "950d4e8d5a35be99dd8c0396cb755a6a9d67b06af47678adaa931aa01c50bb13"
+    },
+    {
+      "name": "old_fail.log",
+      "bytes": 2688,
+      "sha256": "d47a50426ed0179eb1301391aed6b395ffa7884b6d5281fd2b0c05d434a4b7a8"
+    },
+    {
+      "name": "rca.md",
+      "bytes": 4678,
+      "sha256": "1556b4f1b78c8bc546ad34a84790a060a49f67f4ce4f95ede65d5b05e7bf728d"
+    },
+    {
+      "name": "rca_result.json",
+      "bytes": 1371,
+      "sha256": "b1728a9b0322a6b4421d7be43a6f2e6ae04c1f645c3b184de34a7a1c32a78d38"
+    },
+    {
+      "name": "release_readback.json",
+      "bytes": 3386,
+      "sha256": "c696d4ab500a035fc1dad4faab3b35eb5abccb41062f8cdba9568304381c29fc"
+    },
+    {
+      "name": "release_v010.md",
+      "bytes": 3695,
+      "sha256": "bd5fd743f220c97dabc134dbec3977c3b3b2e5c76ea751422f36a91ecb4cb454"
+    },
+    {
+      "name": "scope_generic.md",
+      "bytes": 941,
+      "sha256": "375947b0e7c092af9b6a82fd9f5523004ca2f4f47adb64868eba636d990263a5"
+    },
+    {
+      "name": "session_final_report.md",
+      "bytes": 1433,
+      "sha256": "394f550d52f5d1fb967edb5acc2e116cdd9e3bbdb75420d4ff3b826e0b3c9c07"
+    },
+    {
+      "name": "source_blueprint.md",
+      "bytes": 106148,
+      "sha256": "2aca7e7e0d0d8afeb7d23bc61e4f217f0883905c64c0cd7561f190c247729ca0"
+    },
+    {
+      "name": "source_discussion.md",
+      "bytes": 322046,
+      "sha256": "42394dd946917f61d8bc3610444f743c9b5b8c7899a0a8f2a6f733ed5a5389c4"
+    },
+    {
+      "name": "source_discussion_x.md",
+      "bytes": 84959,
+      "sha256": "315efff62bdaf2e81d0ae0ab9334ba7ea2a7857f2326c87fdcd0935e78913fb9"
+    },
+    {
+      "name": "source_execution_plan.md",
+      "bytes": 77013,
+      "sha256": "c7d18dc027989b517c1ca4de90771d677e139b79712f28f2742e148c2654c23d"
+    },
+    {
+      "name": "strategy1_test.py",
+      "bytes": 2622,
+      "sha256": "a7f795f89f57b2d7042fed6a2e40a0992e84dbc271074f7e6ecf00f66e2c5e8c"
+    },
+    {
+      "name": "strategy2_final_test.py",
+      "bytes": 3566,
+      "sha256": "811e54983b9e5185df18320a4a8270aa45309939bf04cb03255592ebdf81e55c"
+    },
+    {
+      "name": "strategy2_test.py",
+      "bytes": 2418,
+      "sha256": "989ba325ca94827078b915cd5107ef3b94cf2ceb7da7fecf3eb1fa8ae1b1d19e"
+    },
+    {
+      "name": "v2_pass.log",
+      "bytes": 81,
+      "sha256": "a1ff7b18c450107a2b647ba9a8ab650d70cebe1a13a13684583ac4450ea9425a"
+    },
+    {
+      "name": "v3_pass.log",
+      "bytes": 81,
+      "sha256": "9d5a2646cfea101970d3c6e3eb8c2650770734a095b2562b4c25cf9f554c913c"
+    },
+    {
+      "name": "verification_acceptance.md",
+      "bytes": 10047,
+      "sha256": "38fac8842f3774e2f41455ab70ece64787c1d1adad879ceeacddf59d5688966d"
+    },
+    {
+      "name": "verification_dogfood_iter04.md",
+      "bytes": 7451,
+      "sha256": "7bb1bf5e4f245587941493d9d314f7f253ae6b6998a667df2660aacc84b89f2d"
+    },
+    {
+      "name": "verification_genericity.md",
+      "bytes": 1575,
+      "sha256": "3bbe32f59b98691d6f24c806b6d357f756d0fb23e20617928d69b94fd4ccb9a0"
+    }
+  ]
+}

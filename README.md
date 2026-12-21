@@ -7,6 +7,8 @@ CNPGP 把任何經授權的原創遊戲構想，接成「意圖 → GDD → 真 
 GitHub（Owner 2026-12-21 明示授權公開、升格主用並發布 `v0.1.0`）：<https://github.com/shw097-team/CNPGP>  
 Release notes：[`RELEASE-v0.1.0.md`](RELEASE-v0.1.0.md)｜GitHub Release：<https://github.com/shw097-team/CNPGP/releases/tag/v0.1.0>
 
+Session closeout：[`CLOSEOUT.md`](CLOSEOUT.md)｜[`HANDOFF.md`](HANDOFF.md)｜[`docs/SESSION-AUDIT-2026-12-21.md`](docs/SESSION-AUDIT-2026-12-21.md)
+
 > **重要邊界：** 本 repo 已由 Owner 授權升格 `MAIN_PRIMARY_RELEASED_V0_1_0` 並發布。技術證據仍為 `TEST_ENV_ONLY_LOCAL_STRUCTURAL`，不是 host attestation、不是 PA-ASES J5、不是 formal qualification；授權來源為 `LicenseRef-CNPGP-Proprietary-Pending`，未選定 OSS license。
 
 ## 為何是泛用引擎，而不是單一遊戲工具
@@ -28,7 +30,7 @@ Release notes：[`RELEASE-v0.1.0.md`](RELEASE-v0.1.0.md)｜GitHub Release：<htt
 | cnpgp engine | `LOCAL_CANDIDATE_IMPLEMENTED_TESTED`（54 Python tests + 12 Node tests + Edge CDP E2E） |
 | game R1 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
 | game R2 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
-| nested DOGFOOD | `NATURAL_B3_RESUME_BINDING_OBSERVED_LOCAL / GLOBAL_HOLD` |
+| nested DOGFOOD | `CNPGP_SELF_HARDENING_RCA_LOCAL / NATURAL_GAME_DOGFOOD_NOT_OBSERVED / GLOBAL_HOLD` |
 | global promotion | `MAIN_PRIMARY_RELEASED_V0_1_0`（Owner-authorized release；technical global evidence remains LIMITED） |
 | qualification | `NOT_ACHIEVED`（PA-ASES J5 / formal provider lock pending） |
 | public release | `PUBLISHED_BY_OWNER_2026_12_21`（GitHub Release `v0.1.0`） |
@@ -122,7 +124,7 @@ python -B -m pa_ases compile --sources AMBP\sources.json --out AMBP\bundle
 
 - **LOOP A**：遊戲生產、真輸入、結果/重試/存檔、觀測證據。
 - **LOOP B**：B2/B3 blocker → checkpoint → RCA → candidate → exact regression → admission → whole-bundle switch → fresh-grant resume → rollback；B0 只修遊戲、B5 只提案不碰 AES。
-- **Iteration 04 的真正 B3 DOGFOOD**：新 Oracle 發現 resume 接受不屬於 switch journal 的 checkpoint；兩個過早修補被 fresh verifier lanes 拒絕並回滾；最終版鎖定 full `checkpoint_digest`/`old_bundle`/`checkpoint_ref`、canonical `checkpoint_id`、負 counter 與安全 `resume_id`，且 rollback 在 pointer mutation 前 fail closed。Fresh verifier `Carver` 判 `VERIFIED_LOCAL`；同 Goal fresh grant resume、canary-fail rollback、被拒候選、experience 與 holdout regression gate 見 [`verification/DOGFOOD-ITER04.md`](verification/DOGFOOD-ITER04.md) 與 `evidence/dogfood/iter04/`。
+- **Iteration 04 的 CNPGP self-hardening / RCA（不是完整 game-production DOGFOOD）**：新 Oracle 在 hardening 任務中發現 resume 接受不屬於 switch journal 的 checkpoint；兩個過早修補被 fresh verifier lanes 拒絕並回滾；最終版鎖定 full `checkpoint_digest`/`old_bundle`/`checkpoint_ref`、canonical `checkpoint_id`、負 counter 與安全 `resume_id`，且 rollback 在 pointer mutation 前 fail closed。Fresh verifier `Carver` 判 `VERIFIED_LOCAL`；同 Goal fresh grant resume、canary-fail rollback、被拒候選、experience 與 holdout regression gate 見 `evidence/dogfood/iter04/`。依 CKRS 最終 audit，嚴格來源定義的 `NATURAL_GAME_DOGFOOD_NOT_OBSERVED` 仍成立；詳見 [`docs/SESSION-AUDIT-2026-12-21.md`](docs/SESSION-AUDIT-2026-12-21.md)。
 - 真 AES v0.5.0/r6 CLI 收據（M1）與原始 logs 在 `C:\Projects\Agent_Workspace\AES_Workspace\cnpgp-dogfood\`；repo 匯出摘要見 [`aes-dogfood/README.md`](aes-dogfood/README.md)。
 - 實際觀察到 AES `plan import-native` 與 `RoundGuard.init` 在同一 state DB 的 goal_bindings seam 有 `GOAL_KEY_CONFLICT`；本輪不改 AES，分 DB workaround 並以 B5 / CR-16 保留 HOLD，詳見 `aes-dogfood/AES-SEAM-FINDING.md`。
 - 自然 B3 發生於實際 CNPGP hardening 任務（非人工植入）；它證明可重用引擎能力修補與 same-goal 續跑，但不是玩家端 incident。另保留 F04/AES UNKNOWN 作明確故障注入，兩者不混稱。
@@ -150,7 +152,7 @@ dist/                  wheel + plugin ZIP + full source ZIP + hashes
 
 - `host_authenticity_verified=false`；無 protected host attestation、PA-ASES J5、formal verifier、protected CI required check。
 - `LicenseRef-CNPGP-Proprietary-Pending`；不可視為 OSS；Owner 已授權 source/release publication，但未授予 OSS 或再授權條款。
-- 自然 B3 DOGFOOD 已在本地結構範圍成立；仍無獨立 unseen-game holdout，G08/GLOBAL 正式 promotion 保持 HOLD。
+- CNPGP 的 B3 self-hardening / RCA 已在本地結構範圍完成；嚴格 game-production 自然 DOGFOOD 尚未觀察到，且仍無獨立 unseen-game holdout，G08/GLOBAL formal promotion 保持 HOLD。
 - 本地 journal/pointer/checkpoint/bundle 是未簽章 self-digest；可抵抗 stale/偽造 checkpoint、單邊改寫與 partial rollback，但不能抵抗同一 root attacker 同時任意重寫全部狀態；外部 host anchor 仍缺。
 - 視覺/音訊/「好玩」無獨立人評；headless frame sample 只作本地 advisory。
 - 第三方遊戲引擎（Three.js/Blender）與外部 provider 未安裝/未准入；本候選用零依賴 Python + Canvas + Edge CDP。

@@ -17,4 +17,5 @@
 | T11 assurance/fault/RCA | VERIFIED_LOCAL | 自然 B3 resume/rollback DOGFOOD（strategy1/2a 被拒並回滾；strategy2-final VERIFIED_LOCAL）；F12 local holdout gate；NL02/06/09 實證 |
 | T12 delivery/GitHub | VERIFIED_PUBLIC_SOURCE_VISIBILITY | rebuilt artifacts、final manifest、natural B3 DOGFOOD exports；repo 依 Owner 授權改 public |
 | T13 Owner release/promotion | VERIFIED_MAIN_PRIMARY_RELEASED_V0_1_0 | Owner 2026-12-21 升格主用、發布 `v0.1.0`、併入 main、tag/GitHub Release/資產讀回；`RELEASE-v0.1.0.md`、`AMBP/OWNER-AUTHORIZATION-2026-12-21-RELEASE-v0.1.0.md` |
+| T14 Session audit/hygiene/closeout | VERIFIED_LOCAL_CLOSEOUT | CKRS audit `research/dogfood-loop-audit-2026-12-21/`；`.tmp` 1,801 files / 24.01 MB 已清理；`CLOSEOUT.md`、`HANDOFF.md`、`docs/SESSION-AUDIT-2026-12-21.md`、`evidence/delivery/session-cleanup-manifest.json` |
 

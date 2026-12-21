@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-21T01:07:32Z",
+  "created_at": "2026-12-21T01:27:05Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -90,8 +90,8 @@
     },
     {
       "path": "CLOSEOUT.md",
-      "bytes": 1282,
-      "sha256": "8ab6c9cca9bcda6c219d4bbafa2c1b5791696c676947d32f8019b045047ef120"
+      "bytes": 5343,
+      "sha256": "3629defeaccd343c4c24ac7075f59c76be97a4f225856bc6cdee84c6a7b69391"
     },
     {
       "path": "GOAL.md",
@@ -100,8 +100,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 1881,
-      "sha256": "cfe58828dab09e80f4c184ca5548de4692cea69e0c662f79a03e3e95976182db"
+      "bytes": 6896,
+      "sha256": "6cdffdba2debddcb0585217d4bbdb2b69bf1b6b888dee1055a0a07167cfbe01d"
     },
     {
       "path": "LICENSE-PENDING.md",
@@ -115,18 +115,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 11142,
-      "sha256": "3ff893483ba63b9f79b37ec75b2614deb562b86a8c96461c442348a8b2ce9c07"
+      "bytes": 11572,
+      "sha256": "9f22abca7f9b81d86be781fc691806854f8a866ab4368324e2b5545ad08224f2"
     },
     {
       "path": "RELEASE-v0.1.0.md",
-      "bytes": 3695,
-      "sha256": "bd5fd743f220c97dabc134dbec3977c3b3b2e5c76ea751422f36a91ecb4cb454"
+      "bytes": 4180,
+      "sha256": "2556df11fdac76f1799e136b9632f5de0432245b6dcfecfedfa42afd056d8744"
     },
     {
       "path": "TASKS.md",
-      "bytes": 1840,
-      "sha256": "3297af291227ad7a6f6ae384d93805bf269102416bc0eccb63dd9b2e8fa859d9"
+      "bytes": 2122,
+      "sha256": "1badb7eed82b2662219dc253e8e203802ecd336513860090fdcb9e145d67bb23"
     },
     {
       "path": "aes-dogfood/AES-SEAM-FINDING.md",
@@ -359,6 +359,11 @@
       "sha256": "375947b0e7c092af9b6a82fd9f5523004ca2f4f47adb64868eba636d990263a5"
     },
     {
+      "path": "docs/SESSION-AUDIT-2026-12-21.md",
+      "bytes": 2092,
+      "sha256": "781668f69c578377aba5bf51c1f599d876034fa4cfb7ff7b980706bde33c35ae"
+    },
+    {
       "path": "evidence/ambp-bundle-info.json",
       "bytes": 183,
       "sha256": "7f2492eff959c64420e78150efc2a0619acdd3b322ec7ceac52f6c8777afcf6d"
@@ -515,13 +520,18 @@
     },
     {
       "path": "evidence/delivery/secret-scan.json",
-      "bytes": 258,
-      "sha256": "6299313ecd699f545b3886cd18a9949b433d0938a382d45e3c044ee240421189"
+      "bytes": 257,
+      "sha256": "36f453d21bfdb593cdf846df7c3e94e9cc2a74751e87600902e3bf809f74ce94"
     },
     {
       "path": "evidence/delivery/secret-scan.stdout.json",
-      "bytes": 258,
-      "sha256": "6299313ecd699f545b3886cd18a9949b433d0938a382d45e3c044ee240421189"
+      "bytes": 257,
+      "sha256": "36f453d21bfdb593cdf846df7c3e94e9cc2a74751e87600902e3bf809f74ce94"
+    },
+    {
+      "path": "evidence/delivery/session-cleanup-manifest.json",
+      "bytes": 2232,
+      "sha256": "9b5dc004acca62f6cf7f0fd9ddb81c5fb911cf52178091cbe1536e88c093a4af"
     },
     {
       "path": "evidence/delivery/venv-create.log",
@@ -2419,6 +2429,36 @@
       "sha256": "b715d6a1f500ea7c944ef5ad69642ea6c1ae8064d71d991c7fb5f86f834f3b26"
     },
     {
+      "path": "research/dogfood-loop-audit-2026-12-21/brief.json",
+      "bytes": 12189,
+      "sha256": "3c6935b5fa944354319d5b04d4bba17fdf054b8ab5f6210d3add0a0d3e19cc4b"
+    },
+    {
+      "path": "research/dogfood-loop-audit-2026-12-21/corpus-manifest.json",
+      "bytes": 5208,
+      "sha256": "f35251c1cab47cf46ad7e764c3d01a690b7b5d5b1a3d863de3a63e1130c0f24f"
+    },
+    {
+      "path": "research/dogfood-loop-audit-2026-12-21/delivery-manifest.json",
+      "bytes": 10975,
+      "sha256": "409a599a63002cfbabacbe30f4749137da42f1fea8a482243681002ac21cabca"
+    },
+    {
+      "path": "research/dogfood-loop-audit-2026-12-21/query-summary.json",
+      "bytes": 3424,
+      "sha256": "4f1808b01573fed82e3410d68c4581a1bd19fbd21bbc4563838a773332a1ceb8"
+    },
+    {
+      "path": "research/dogfood-loop-audit-2026-12-21/report-audit.json",
+      "bytes": 3419,
+      "sha256": "45ee47df064598069ed6f956efec122567da8f0d7ada2708403b7a6edb26862e"
+    },
+    {
+      "path": "research/dogfood-loop-audit-2026-12-21/research-report.md",
+      "bytes": 12233,
+      "sha256": "5fbc21d86466939eee5a7ac69fa372c8732c935057f74d9be2d0a731f5ea5a23"
+    },
+    {
       "path": "scripts/browser-e2e.mjs",
       "bytes": 29556,
       "sha256": "f87a59436dff8821136242d5a33cad105fa9c73bf7f705c335f828298b086958"
@@ -2659,5 +2699,5 @@
       "sha256": "58437298b80212c59014186ca9ea4e787ec76ffc7e6ed6295bca7278ff00377c"
     }
   ],
-  "manifest_digest": "c4b6033513fb542c21e1e503693b49bf57f0873933386291b545aa42ef1138ba"
+  "manifest_digest": "fab214c558a589e8e628b956c6efddb21d728176e8d18ec0b9b76a1a81b0fb69"
 }

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_SESSION_HYGIENE_2026_12_21",
+  "at": "2026-12-21T01:25:26Z",
+  "workspace": ".",
+  "current_main_at_audit": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+  "release_tag": "v0.1.0",
+  "removed": [
+    {
+      "path": ".tmp",
+      "kind": "ephemeral_test_install_and_venv",
+      "files": 1801,
+      "bytes": 25180549,
+      "lifecycle": "reproducible disposable; removed after release verification; recreate via scripts/build_dist.py + scripts/install_private.py + python -m venv"
+    }
+  ],
+  "temp_profile_dirs_remaining": 0,
+  "retained": [
+    {
+      "path": "dist/",
+      "reason": "immutable release artifacts matching GitHub Release v0.1.0 assets"
+    },
+    {
+      "path": "plugin-dist/cnpgp/",
+      "reason": "reproducible plugin source tree; canonical install source"
+    },
+    {
+      "path": "evidence/",
+      "reason": "tests, browser E2E, AES DOGFOOD, natural B3 self-hardening and release readback evidence"
+    },
+    {
+      "path": "aes-dogfood/",
+      "reason": "AES dogfood receipts referenced by acceptance"
+    },
+    {
+      "path": "research/dogfood-loop-audit-2026-12-21/",
+      "reason": "CKRS final audit of session loop classification"
+    },
+    {
+      "path": "../AES_Workspace/cnpgp-dogfood/",
+      "reason": "canonical AES DOGFOOD run data, state DBs, raw receipts, full CKRS run; required by user location rule"
+    }
+  ],
+  "hygiene_checks": {
+    "worktree_clean_before_hygiene": true,
+    "tmp_exists_after": false,
+    "pycache_or_pytest_cache_or_build_outside_ignored": 0,
+    "release_artifact_hashes_verified": true,
+    "public_release_http": "https://github.com/shw097-team/CNPGP/releases/tag/v0.1.0",
+    "public_repository": "https://github.com/shw097-team/CNPGP",
+    "release_main_sha_at_release": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+    "release_tag_commit": "6b82f2c0a42a95af2a143a286971e9954dca887c"
+  },
+  "notes": [
+    "v0.1.0 tag and GitHub Release remain immutable; post-release closeout documentation lives on main after tag commit.",
+    "No source or game code changed after release; only closeout/audit documentation and delivery manifest are added."
+  ]
+}

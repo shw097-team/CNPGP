@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "kind": "ReportAudit",
+  "at": "2026-12-21T01:20:08.551976+00:00",
+  "report_ref": "research-report.md",
+  "report_sha256": "5fbc21d86466939eee5a7ac69fa372c8732c935057f74d9be2d0a731f5ea5a23",
+  "report_bytes": 12233,
+  "report_lines": 87,
+  "non_whitespace_chars": 7452,
+  "requested_dimensions": [
+    "functions",
+    "comparison",
+    "counterevidence",
+    "root_cause",
+    "evidence",
+    "limitations"
+  ],
+  "covered_dimensions": [
+    "functions",
+    "comparison",
+    "counterevidence",
+    "root_cause",
+    "evidence",
+    "limitations"
+  ],
+  "missing_dimensions": [],
+  "locator_count": 29,
+  "distinct_locator_count": 21,
+  "locator_pattern_counts": {
+    "file_ref": 0,
+    "bracket_ref": 0,
+    "L_ref": 0,
+    "line_cn": 0,
+    "filename_line": 29
+  },
+  "distinct_locator_sample": [
+    "aes_seam_finding.md:15-23",
+    "aes_seam_finding.md:17-19",
+    "dogfood_iter04_summary.json:113-117",
+    "dogfood_iter04_summary.json:117",
+    "dogfood_iter04_summary.json:20-43",
+    "dogfood_iter04_summary.json:44-56",
+    "dogfood_iter04_summary.json:9",
+    "git_diffstat_iter04_05.txt:294-301",
+    "loop_report.md:3-8",
+    "rca_result.json:5-29",
+    "session_final_report.md:6-12",
+    "source_discussion_x.md:284",
+    "source_discussion_x.md:299",
+    "source_execution_plan.md:571",
+    "verification_dogfood_iter04.md:104",
+    "verification_dogfood_iter04.md:3",
+    "verification_dogfood_iter04.md:53-72",
+    "verification_dogfood_iter04.md:55-72",
+    "verification_dogfood_iter04.md:65",
+    "verification_genericity.md:22-25",
+    "verification_genericity.md:5-25"
+  ],
+  "explicit_file_locators": {
+    "checked": 29,
+    "valid": 29,
+    "invalid": [],
+    "unresolved": []
+  },
+  "source_inventory": {
+    "source_root_basename": "corpus",
+    "inventory_file_count": 33,
+    "referenced_source_files": 17,
+    "source_coverage_ratio": 0.5152,
+    "referenced_sample": [
+      "aes_seam_finding.md",
+      "aes_summary.json",
+      "browser_report.json",
+      "dogfood_iter04_summary.json",
+      "dogfood_iter04_verifier.md",
+      "git_diff_iter04_05.patch",
+      "git_diffstat_iter04_05.txt",
+      "holdout_fixture.json",
+      "holdout_test.py",
+      "loop_report.md",
+      "rca_result.json",
+      "session_final_report.md",
+      "source_discussion.md",
+      "source_discussion_x.md",
+      "source_execution_plan.md",
+      "verification_dogfood_iter04.md",
+      "verification_genericity.md"
+    ],
+    "unreferenced_sample": [
+      "cli_version.json",
+      "controlled_experiments.json",
+      "git_diff_post_report_release_only.patch",
+      "git_log_session_tail.txt",
+      "old_fail.log",
+      "rca.md",
+      "release_readback.json",
+      "release_v010.md",
+      "scope_generic.md",
+      "source_blueprint.md",
+      "strategy1_test.py",
+      "strategy2_final_test.py",
+      "strategy2_test.py",
+      "v2_pass.log",
+      "v3_pass.log",
+      "verification_acceptance.md"
+    ],
+    "scan_errors": []
+  },
+  "thresholds": {
+    "min_locators": 12,
+    "min_distinct_source_files": 3,
+    "min_source_coverage_ratio": 0.25,
+    "strict_coverage": true
+  },
+  "errors": [],
+  "warnings": [],
+  "ok": true,
+  "limitations": [
+    "Deterministic coverage audit only; it does not prove semantic truth or completeness of every cited passage.",
+    "Source coverage detects filename mentions, not necessarily substantive reading."
+  ]
+}

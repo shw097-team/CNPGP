@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "kind": "QuerySummary",
+  "computed_from_ledgers": true,
+  "generated_at": "2026-12-21T01:20:30.727668+00:00",
+  "state_dir_ref": ".",
+  "ledger_count": 8,
+  "total_hits": 80,
+  "by_operation_status": {
+    "SUCCESS": 8
+  },
+  "by_retrieval_mode": {
+    "exact_lexical_ripgrep": 8
+  },
+  "queries": [
+    {
+      "ledger_ref": "searches/q01/query-ledger.json",
+      "query": "NATURAL_DOGFOOD_NOT_OBSERVED",
+      "scope_id": "cnpgp-session-dogfood-audit",
+      "created_at": "2026-12-21T01:18:27.479054+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 1,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/q02/query-ledger.json",
+      "query": "natural defect",
+      "scope_id": "cnpgp-session-dogfood-audit",
+      "created_at": "2026-12-21T01:18:27.847128+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 3,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/q03/query-ledger.json",
+      "query": "hardening task",
+      "scope_id": "cnpgp-session-dogfood-audit",
+      "created_at": "2026-12-21T01:18:28.210779+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 2,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/q04/query-ledger.json",
+      "query": "checkpoint_digest",
+      "scope_id": "cnpgp-session-dogfood-audit",
+      "created_at": "2026-12-21T01:18:28.579091+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 31,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/q05/query-ledger.json",
+      "query": "evaluate_holdout",
+      "scope_id": "cnpgp-session-dogfood-audit",
+      "created_at": "2026-12-21T01:18:28.948899+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 22,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/q06/query-ledger.json",
+      "query": "治理面",
+      "scope_id": "cnpgp-session-dogfood-audit",
+      "created_at": "2026-12-21T01:18:29.307617+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/q07/query-ledger.json",
+      "query": "Verified Experience",
+      "scope_id": "cnpgp-session-dogfood-audit",
+      "created_at": "2026-12-21T01:18:29.665715+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 21,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/q08/query-ledger.json",
+      "query": "PLAYABLE_LOCAL_DEMO",
+      "scope_id": "cnpgp-session-dogfood-audit",
+      "created_at": "2026-12-21T01:18:30.017505+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    }
+  ],
+  "errors": [],
+  "ok": true
+}

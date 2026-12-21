@@ -60,3 +60,7 @@ GitHub Release attachments mirror the same artifacts. Pin by tag `v0.1.0` or by 
 ## Rollback
 
 Use `evidence/delivery/restore-instructions.md`, `scripts/install_private.py`, and the immutable tag/release history. Do not rewrite tags or historical receipts.
+
+## Post-release audit addendum (2026-12-21)
+
+CKRS 最終 session audit 已對上方 release-time 的 "Natural B3 DOGFOOD" 措辭作分類校正：iteration 4 是 **CNPGP self-hardening / RCA**（有真實功能修補），不是嚴格來源定義下的完整 game-production DOGFOOD；後者為 `NATURAL_GAME_DOGFOOD_NOT_OBSERVED`。此 addendum 不改變 `v0.1.0` tag、Release assets 或證據 hash；詳見 [`docs/SESSION-AUDIT-2026-12-21.md`](docs/SESSION-AUDIT-2026-12-21.md)。
