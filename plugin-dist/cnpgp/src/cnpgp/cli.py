@@ -30,6 +30,13 @@ from .evolution import (
     verify_bundle,
 )
 from .experience import advance_experience, query_experience, register_experience
+from .full_landing import (
+    classify_rca,
+    unattended_step,
+    validate_per_wp_grant,
+    validate_qa_semantic_chain,
+    validate_sbb_coverage,
+)
 from .identity import core_manifest
 from .preflight import formal_preflight, local_candidate_preflight
 from .triage import failure_signature, record_blocker, triage_route
@@ -169,6 +176,34 @@ def _parser() -> argparse.ArgumentParser:
     emv = ef.add_parser("manifest-verify")
     emv.add_argument("--manifest", required=True)
     emv.add_argument("--root", required=True)
+
+    fl = sub.add_parser("full-landing").add_subparsers(dest="action", required=True)
+    fs = fl.add_parser("sbb-validate")
+    fs.add_argument("--decisions", required=True)
+    fs.add_argument("--required")
+    fs.add_argument("--registry")
+    fs.add_argument("--root")
+    fs.add_argument("--now")
+    fg = fl.add_parser("grant-validate")
+    fg.add_argument("--record", required=True)
+    fg.add_argument("--now")
+    fu = fl.add_parser("unattended-step")
+    fu.add_argument("--policy", required=True)
+    fu.add_argument("--state", required=True)
+    fu.add_argument("--signature", required=True)
+    fu.add_argument("--new-digest", action="store_true")
+    fu.add_argument("--unknown-effect", action="store_true")
+    fu.add_argument("--attempted-publish", action="store_true")
+    fu.add_argument("--now")
+    fq = fl.add_parser("qa-validate")
+    fq.add_argument("--prereg", required=True)
+    fq.add_argument("--execution", required=True)
+    fq.add_argument("--reviews", required=True)
+    fq.add_argument("--receipt", required=True)
+    fq.add_argument("--root")
+    fr = fl.add_parser("rca-classify")
+    fr.add_argument("--input", required=True)
+    fr.add_argument("--root")
     return p
 
 
@@ -310,6 +345,58 @@ def run(args: argparse.Namespace) -> Any:
             m = build_manifest(args.root, args.out, exclude=args.exclude)
             return {"ok": True, "manifest_digest": m["manifest_digest"], "file_count": len(m["files"]), "out": str(Path(args.out).resolve())}
         return verify_manifest(args.manifest, args.root)
+    if args.group == "full-landing":
+        if args.action == "sbb-validate":
+            decisions = load_json(args.decisions)
+            required = load_json(args.required) if args.required else sorted({
+                d.get("work_package_id") for d in decisions if isinstance(d, dict)
+            })
+            registry = load_json(args.registry) if args.registry else None
+            return validate_sbb_coverage(
+                decisions, required, root=args.root, registry=registry, now=args.now
+            )
+        if args.action == "grant-validate":
+            errors = validate_per_wp_grant(load_json(args.record), now=args.now)
+            return {
+                "ok": not errors,
+                "status": "PER_WP_GRANT_VERIFIED_LOCAL" if not errors else "FAIL_CLOSED",
+                "errors": errors,
+                "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+            }
+        if args.action == "unattended-step":
+            return unattended_step(
+                load_json(args.policy),
+                load_json(args.state),
+                signature=args.signature,
+                new_digest=args.new_digest,
+                unknown_effect=args.unknown_effect,
+                attempted_publish=args.attempted_publish,
+                now=args.now,
+            )
+        if args.action == "qa-validate":
+            errors = validate_qa_semantic_chain(
+                prereg=load_json(args.prereg),
+                execution=load_json(args.execution),
+                reviews=load_json(args.reviews),
+                receipt=load_json(args.receipt),
+                root=args.root,
+            )
+            return {
+                "ok": not errors,
+                "status": "QA_SEMANTIC_CHAIN_VERIFIED_LOCAL" if not errors else "FAIL_CLOSED",
+                "errors": errors,
+                "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+            }
+        if args.action == "rca-classify":
+            data = load_json(args.input)
+            return classify_rca(
+                changed_paths=data.get("changed_paths") or [],
+                requested_class=data.get("requested_class") or data.get("classification") or "UNVERIFIED",
+                natural_first_observation=data.get("natural_first_observation") or "UNVERIFIED",
+                natural_raw_ref=data.get("natural_raw_ref"),
+                control=data.get("control"),
+                root=args.root,
+            )
     raise CnpgpError("COMMAND_UNKNOWN", args.group)
 
 

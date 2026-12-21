@@ -1,267 +1,1070 @@
 {
-  "mission_id": "CNPGP-E2E-DOGFOOD",
-  "revision": "2026.12.21-r4",
-  "base_ref": "AMBP/bundle@2026.12.21-r3#0432c2dbf1f8e30d9cfcf75d1792d04257a5c2e3fcd40f61dfc861e8fa66cddd",
-  "target_ref": "refs/heads/main",
-  "acceptance_ref": "AMBP/acceptance/cases.tsv",
-  "scope_ref": "scope:cnpgp-global-upgrade-construction-baseline",
-  "turns": [
+  "acceptance_cases": [
     {
-      "id": "USER-TASK-2026-12-21",
-      "speaker": "Owner",
-      "role": "explicit",
-      "text": "以 AES + AES-CKRS + AES-PA-ASES 對 CNPGP 四份來源文件研究、編制並自檢 AMBP，實作 AES × CNPGP E2E＋DOGFOOD＋雙 LOOP 工程，最多 5 次全棧迭代，最後在 shw097-team 建立 CNPGP repo 上傳過程與交付。",
-      "refs": [
-        "current user turn"
-      ]
+      "expected": "真 PA compiler 產四 PACK、bundle digest 與 HOLD 缺件記錄",
+      "id": "CNPGP-AC-01"
     },
     {
-      "id": "OWNER-SCOPE-BOUNDARY",
-      "speaker": "Owner",
-      "role": "explicit",
-      "text": "CNPGP 必須是泛用版 AI Agent 全自動化遊戲製作工具，不檢視口牙爭霸或任何特定遊戲資料，不局限於任何單一遊戲；CNPGP 產物存 C:/Projects/Agent_Workspace/CNPGP_Workspace，AES DOGFOOD 產物存 C:/Projects/Agent_Workspace/AES_Workspace；憑證只用於建立全新 shw097-team/CNPGP repo；不得假造驗收。",
-      "refs": [
-        "current user turn"
-      ]
+      "expected": "formal preflight fail-closed；local candidate 明確標示",
+      "id": "CNPGP-AC-02"
     },
     {
-      "id": "OWNER-SCOPE-GENERIC",
-      "speaker": "Owner",
-      "role": "explicit",
-      "text": "CNPGP 的產品目標是通用、game-neutral 的 AI Agent 全自動化遊戲製作引擎；來源中的口牙爭霸段落只作歷史研究案例，不作本輪前置、權威 GDD、必要輸入或交付目標。",
-      "refs": [
-        "current user addendum 2026-12-21"
-      ]
+      "expected": "asset 同 seed 重建 deterministic；畸形/tamper/unsafe 拒絕",
+      "id": "CNPGP-AC-03"
     },
     {
-      "id": "REJECT-UNSAFE-AUTONOMY",
-      "speaker": "Owner",
-      "role": "rejected",
-      "text": "拒絕第二 scheduler/task store、CNPGP 自簽 Oracle 或 holdout、AES active 被同 run 修改、未授權公開發布、把 fixture 假稱自然 DOGFOOD。",
-      "refs": [
-        "source/CNPGP_藍圖.md:333-391",
-        "source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:661-691"
-      ]
+      "expected": "B0-B6 路由；相同 failure 改 label/goal 仍去重",
+      "id": "CNPGP-AC-04"
     },
     {
-      "id": "CONFLICT-AES-PIN",
-      "speaker": "Main",
-      "role": "conflict",
-      "conflict_id": "AES-HEAD-VS-PLAN-BASELINE",
-      "supersedes": [
-        "source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:107-123 的 fcff6fd metadata-only pin"
-      ],
-      "text": "執行方案記 AES release commit fcff6fd；本機 tag v0.5.0 實際 HEAD 為後續結案 commit f72472b。以實際 checkout doctor/version 與 tag 實測記錄，不改 AES。",
-      "refs": [
-        "actual git rev-parse/show in aes-dogfood/baseline"
-      ]
+      "expected": "RCA 無排他因果回 UNVERIFIED；不得盲升格",
+      "id": "CNPGP-AC-05"
     },
     {
-      "id": "DELEGATION-COOPERATIVE",
-      "speaker": "Main",
-      "role": "delegation",
-      "text": "可使用 native multi-agent read-only lanes、PA compiler 與 AES 本地 CLI；host 未提供獨立 attestation 前所有結果限 TEST_ENV_ONLY。",
-      "refs": [
-        "AES v0.5.0/r6 profile claim_status"
-      ]
+      "expected": "Oracle/holdout/gate mutation 候選被拒",
+      "id": "CNPGP-AC-06"
     },
     {
-      "id": "DOGFOOD-ITER04-B3",
-      "speaker": "Main",
-      "role": "inferred",
-      "text": "真實 B3 DOGFOOD 發現並修補 resume checkpoint/journal 綁定：舊版死碼守衛接受不屬於 journal 的 checkpoint；獨立 verifier 進一步用同 ID 重算 digest、負 strategy counter、resume_id 路徑逃逸否定第一版修補；最終版需綁完整 checkpoint_digest/old_bundle/checkpoint_ref、驗 checkpoint_id 推導與 counter/resume_id 安全，且 GLOBAL admission 需通過 holdout evaluation。",
-      "refs": [
-        "evidence/dogfood/iter04/summary.json",
-        "verification/DOGFOOD-ITER04.md"
-      ]
+      "expected": "crash 邊界不混合 bundle；UNKNOWN reconcile 不重送",
+      "id": "CNPGP-AC-07"
     },
     {
-      "id": "OWNER-AMBP-R4-DIRECTIVE",
-      "speaker": "Owner",
-      "role": "explicit",
-      "text": "完成「AES全棧」LOOP：以《CNPGP x AES_全域升級藍圖》為主藍圖並整合《CNPGP_升級_討論》，對 CNPGP 現版 AMBP 進行研究、比對、升級、施工、自檢、破壞性缺漏測試、回歸與驗收，產出可直接進入實作施工的新版定案 AMBP，並依授權將過程證據、產物與交付物推送至目標 REPO；修補升級新版 AMBP 升格為主用＋可執行施工。",
-      "refs": [
-        "current user message 2026-12-21"
-      ]
+      "expected": "canary fail rollback 舊 pointer/game 且 HOLD",
+      "id": "CNPGP-AC-08"
     },
     {
-      "id": "OWNER-PROMPT-01",
-      "speaker": "Owner",
-      "role": "explicit",
-      "text": "Owner 提出研究問題（非該回合的直接產品裁決）：以 CKRS 重新鑑定 AI CODE NATIVE 與 2.5D 像素/DuneCrawl 式 2D 手繪投影+3D 場景混合的技術適配，不得預設立場；r4 以本次明示委託與主藍圖作成施工投影。",
-      "refs": [
-        "source/CNPGP_升級_討論.md:L9-L25"
-      ]
+      "expected": "resume 同 goal key、counters 單調、fresh grant",
+      "id": "CNPGP-AC-09"
     },
     {
-      "id": "OWNER-PROMPT-02",
-      "speaker": "Owner",
-      "role": "explicit",
-      "text": "Owner 明確要求研究可學習的 DuneCrawl 類畫面遊戲與近兩個月高熱度開源工具/技術/方法論，避免重造輪子並支援 Agent E2E 原創可玩 DEMO（工具清單非安裝授權）。",
-      "refs": [
-        "source/CNPGP_升級_討論.md:L856-L878"
-      ]
+      "expected": "experience 僅已核准、scope/version 適用可查",
+      "id": "CNPGP-AC-10"
     },
     {
-      "id": "OWNER-PROMPT-03",
-      "speaker": "Owner",
-      "role": "explicit",
-      "text": "Owner 提出美術命名、是否重構及雙核心混合美術的評估問題（非已選定答案），並明確要求建立真正的 AI Code-Native 美術/美感檢查能力與專業級審查方向；r4 以本次委託採納主藍圖的 additive profile 路線。",
-      "refs": [
-        "source/CNPGP_升級_討論.md:L2270-L2292"
-      ]
+      "expected": "evidence 拒缺案/重複/skip/stale/foreign/tamper",
+      "id": "CNPGP-AC-11"
     },
     {
-      "id": "OWNER-PROMPT-04",
-      "speaker": "Owner",
-      "role": "explicit",
-      "text": "Owner 明確要求 CNPGP 與 AES/CKRS/PA-ASES 以薄契約最大化複用、不重造控制面，並用 FDE-SBB 在美術資產製作前做研究/資源複用裁定；原句『每次資產多輪』與主藍圖 family/R0–R3 的粒度差保留為 CR-22。",
-      "refs": [
-        "source/CNPGP_升級_討論.md:L3923-L3946"
-      ]
+      "expected": "R1 光譜港真瀏覽器完成入口→教學→五關/失敗重試→存檔",
+      "id": "CNPGP-AC-12"
     },
     {
-      "id": "OWNER-PROMPT-05",
-      "speaker": "Owner",
-      "role": "explicit",
-      "text": "Owner 提出研究問題（非該回合的採納裁決）：reuse-first 是否應擴展到全遊戲生命週期玩法、設計、開發與製作資產，並要求評估落地性與價值；r4 以本次明示委託採納主藍圖的 R0–R3 分層投影。",
-      "refs": [
-        "source/CNPGP_升級_討論.md:L5086-L5110"
-      ]
+      "expected": "R2 牙衛前哨真瀏覽器完成選隊→決策→自動戰→結算→保存",
+      "id": "CNPGP-AC-13"
     },
     {
-      "id": "OWNER-PROMPT-06",
-      "speaker": "Owner",
-      "role": "explicit",
-      "text": "Owner 明確要求整理新版完整工具鏈總表並重評舊版工具價值/必要性；此為研究清單，不構成安裝、Qualified 或 Active 授權。",
-      "refs": [
-        "source/CNPGP_升級_討論.md:L6629-L6649"
-      ]
+      "expected": "兩遊戲 console/page error 0、截圖 SHA 寫入 manifest",
+      "id": "CNPGP-AC-14"
     },
     {
-      "id": "OWNER-PROMPT-07",
-      "speaker": "Owner",
-      "role": "explicit",
-      "text": "Owner 明確目標是從一句話構想到完整可發布試玩級 DEMO 的全 AI 全自動生命週期，並提出覆蓋/可行性問題；8 階段/20 域/100 項/7 gate 與 Windforge 是主藍圖方法投影，non-goal 不得當成 Owner 指定固定 steps。",
-      "refs": [
-        "source/CNPGP_升級_討論.md:L7941-L7967"
-      ]
+      "expected": "AES 真 CLI receipts、UNKNOWN reconcile、stale grant DENY",
+      "id": "CNPGP-AC-15"
     },
     {
-      "id": "OWNER-PROMPT-08",
-      "speaker": "Owner",
-      "role": "explicit",
-      "text": "Owner 明確要求採用 Grill Me/非專業用戶前提與 AI 自行補足設計缺口，並建立排除訪談的專業 DEMO 品質 SPEC；是否導入其他方法論仍為開放問題，PDQS 60/15HG/分數是主藍圖提案而非 Valve 官方或 Owner 字面數字。",
-      "refs": [
-        "source/CNPGP_升級_討論.md:L9289-L9310"
-      ]
+      "expected": "兩異質遊戲共用同一 core digest；profile/game code 隔離，core 無單一遊戲規則",
+      "id": "CNPGP-AC-16"
     },
     {
-      "id": "CONFLICT-AES-PIN-R4",
-      "speaker": "Main",
-      "role": "conflict",
-      "conflict_id": "AES-0.5-R6-TO-0.6-R7",
-      "supersedes": [
-        "contracts/cac/collaboration.json@0.1.0-candidate AES 0.5.0/r6",
-        "AMBP r3 host pin AES 0.5.0/r6 / Compiler 0.3.4"
-      ],
-      "text": "r3 與舊 CAC 綁 AES 0.5.0/r6、Compiler 0.3.4；本輪實際掛載為 AES 0.6.0/AMBP r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1。r4 以實際 pin 編譯並保留 0.5.0/r6 僅作 local legacy cohort，strict same-DB 正向/跨 mission 負向/restart 仍為 CR-03 HOLD。",
-      "refs": [
-        "actual aes_cli.py version/doctor 0.6.0/r7",
-        "actual PA plugin manifest 0.3.5 / FDE 0.1.1",
-        "actual CKRS version tree dd09fa9781ac95799029e62146067bb0e8102e2dee8d8f1c565732ac5446c204",
-        "source/CNPGP x AES_全域升級藍圖.md:L8,L48-L50,L73-L84"
-      ]
+      "expected": "installable wheel/zip + clean install/readback + rollback",
+      "id": "CNPGP-AC-17"
     },
     {
-      "id": "OWNER-UPGRADE-REJECTIONS",
-      "speaker": "Owner",
-      "role": "rejected",
-      "text": "拒絕：把工具清冊或 Selected 當成已安裝/Qualified/Active；把 PDQS 冒稱 Valve 官方規格或人類偏好證明；新增第二 scheduler/task store 或 CNPGP 替代 SBB/OIRP/RCA；修改 AES upstream 或自簽 formal/host attestation；擷取商業遊戲資產或逆向重作關卡；將 AMBP r4 升格偷渡為新產品 release/tag；未經授權安裝 Godot/Blender、付費或發布。",
-      "refs": [
-        "source/CNPGP x AES_全域升級藍圖.md:L16-L18,L73-L90,L131-L146,L274-L300,L640-L666",
-        "current user safety and acceptance boundaries"
-      ]
+      "expected": "secret scan 0、GitHub remote readback、不是 public release",
+      "id": "CNPGP-AC-18"
     },
     {
-      "id": "CONFLICT-SBB-GRANULARITY",
-      "speaker": "Main",
-      "role": "conflict",
-      "conflict_id": "SBB-PER-ASSET-VS-FAMILY",
-      "supersedes": [],
-      "text": "歷史 Owner 要求每次美術資產先做數輪研究；主藍圖 §5.3 改為 asset family/variant 共享 decision 並按 R0–R3 分層。r4 依本次明示委託採主藍圖作為施工投影，但該粒度差保留 CR-22，SBB 正式 enforcement 前需 Owner 確認。",
-      "refs": [
-        "source/CNPGP_升級_討論.md:L3932",
-        "source/CNPGP x AES_全域升級藍圖.md:L203-L207"
-      ]
+      "expected": "B3 resume 綁定 DOGFOOD：old fail/new pass、第一策略被 verifier 拒絕並回滾、第二策略 applied/resumed、holdout regression 拒 GLOBAL",
+      "id": "CNPGP-AC-19"
     },
     {
-      "id": "CONFLICT-PROMPT-QUESTION-ADOPTION",
-      "speaker": "Main",
-      "role": "conflict",
-      "conflict_id": "OWNER-QUESTION-VS-AMBP-ADOPTION",
-      "supersedes": [],
-      "text": "8 個歷史 Owner 段落含研究問句，不能被主藍圖 AI Response 偷升為該回合 Owner 決策。r4 採納 R22–R32 的權威是本次用戶明示委託與主藍圖主參考；歷史問句保留 OPEN 並列 CR-23。",
-      "refs": [
-        "source/CNPGP_升級_討論.md:L9-L25,L2270-L2292,L5086-L5110,L7941-L7967,L9289-L9310",
-        "current user message 2026-12-21"
-      ]
+      "expected": "actual repo baseline current version, 54 Python / 12 Node / Edge E2E — same locked core no regressions; count exact baseline cases (not merely count green)",
+      "id": "U-T01"
     },
     {
-      "id": "DELEGATION-WORKER-LANES-READONLY",
-      "speaker": "Main",
-      "role": "delegation",
-      "text": "Main 為唯一 canonical writer；3 條子代理僅唯讀研究/審查 lane；CKRS 0.5.1 使用 brief/JIT/search/report-audit 動態研究；AES 0.6.0 M1/E1 或明確 local-limited control receipts；PA Compiler 0.3.5 真編譯；所有結果限 TEST_ENV_ONLY。",
-      "refs": [
-        "native multi_agent_v1 read-only subagents this session",
-        "research/ambp-upgrade-r4/jit-state.json",
-        "aes-dogfood/ambp-r4/summary.json"
-      ]
+      "expected": "strict preflight missing host/J5, local candidate flag — strict DENY, explicit local ceiling; both raw exits",
+      "id": "U-T02"
+    },
+    {
+      "expected": "CKRS same SemVer different hash, provider hash zero, wrong AES revision — BLOCK; raw version/doctor and expected lock",
+      "id": "U-T03"
+    },
+    {
+      "expected": "actual same DB import-native→round init→effect, repeated idempotent import — no GOAL_KEY_CONFLICT same mission; different mission same key DENY; restart state readback",
+      "id": "U-T04"
+    },
+    {
+      "expected": "scope overlap/lease expiry/old PlanRevision/grant replay — DENY no mutation; real disjoint git worktree receipts",
+      "id": "U-T05"
+    },
+    {
+      "expected": "missing source/retired Owner atom/canonical mismatch; valid OIRP/AMBP — reject missing; true compiler exact four PACK & case map",
+      "id": "U-T06"
+    },
+    {
+      "expected": "reuse stale license/expired decision / selected but inactive / valid cached R0 — first three HOLD, valid decision readback, no duplicate search/install",
+      "id": "U-T07"
+    },
+    {
+      "expected": "R2 research 3 rounds; contradictory sources/internal no match — uncertainty & explicit candidate exclusion; no false Verified",
+      "id": "U-T08"
+    },
+    {
+      "expected": "Godot/Blender/GLB good & malformed; wrong export templates — good import/export, invalid reject; actual logs, signed origin",
+      "id": "U-T09"
+    },
+    {
+      "expected": "GLB units/pivot/UV/rig/clip/collision/LOD and dependency — invalid asset rejected, deterministic rebuild or frozen output hash",
+      "id": "U-T10"
+    },
+    {
+      "expected": "generator same recipe/seed and changed seed/inputs — stable output within declared deterministic constraints, cache invalidation; stale digest reject",
+      "id": "U-T11"
+    },
+    {
+      "expected": "graybox player movement/interact/core loop, win/loss/retry — true inputs and event stream, not test cheat",
+      "id": "U-T12"
+    },
+    {
+      "expected": "native camera/scene render screenshots/depth & VFX/animation audio sync — real build-bound captures, wrong view/build negative",
+      "id": "U-T13"
+    },
+    {
+      "expected": "independent AD-VQA with approved original golden/anti-reference — technical/semantic rubric and raw; swapped/ambiguous order hold; hard fail despite high score",
+      "id": "U-T14"
+    },
+    {
+      "expected": "UI FTUE/menu/pause/settings/keyboard/resize/controller as claimed — no overflow/unreadable, focus navigation, input map correct",
+      "id": "U-T15"
+    },
+    {
+      "expected": "difficulty/economy/property tests across seed sets — no negative balance/softlock/unfair unavoidable hit; replays",
+      "id": "U-T16"
+    },
+    {
+      "expected": "save/corrupt save/old schema/restart/retry — backup/recovery/migration proof; malformed reject",
+      "id": "U-T17"
+    },
+    {
+      "expected": "target machine CPU/GPU/VRAM/frames/loading/audio capture — actual budgets, no headless substitution; raw traces",
+      "id": "U-T18"
+    },
+    {
+      "expected": "end-to-end clean export Windows full journey — install from exact artifact, stdout/errors/screens/video, exit gracefully",
+      "id": "U-T19"
+    },
+    {
+      "expected": "PDQS exact 60 + HG15; score 90 but HG failure, domain < floor — deny despite mean; omitted/duplicate/stale/NA unapproved deny",
+      "id": "U-T20"
+    },
+    {
+      "expected": "fresh independent reviewer/no-repair vs maker or same context — deny self/nonfresh/protected diff; raw verifier receipt",
+      "id": "U-T21"
+    },
+    {
+      "expected": "tamper/missing/extra/duplicate evidence, wrong subject/oracle, path traverse/symlink — fail closed manifest & local guard",
+      "id": "U-T22"
+    },
+    {
+      "expected": "B0/B1 vs B2/B3; failure injection and real blocked task classification — only eligible routed evolution; NATURAL status correct",
+      "id": "U-T23"
+    },
+    {
+      "expected": "controlled RCA two hypotheses with both/no interventions, exactly one cause — ambiguous deny, exclusive repair candidate only",
+      "id": "U-T24"
+    },
+    {
+      "expected": "crash at prepare/CAS before ack/after readback; UNKNOWN retries — reconcile, no duplicate effect, no mixed pointer, exact rollback",
+      "id": "U-T25"
+    },
+    {
+      "expected": "checkpoint_digest/ref/old bundle mismatch, rehashed forged ID/bad resume path/negative counter — deny before mutation; fresh grant same goal resumes only",
+      "id": "U-T26"
+    },
+    {
+      "expected": "frozen unseen game holdout/protected oracle tamper/regression — GLOBAL deny no holdout or leak/regression; old games unchanged",
+      "id": "U-T27"
+    },
+    {
+      "expected": "supply-chain scan/license/binary tamper/SBOM/external provenance — deny unknown vulnerabilities/rights/manifest mismatch per policy",
+      "id": "U-T28"
+    },
+    {
+      "expected": "Steam demo page metadata/store survey/content match, package hash — release-ready private only until account/app/review authority",
+      "id": "U-T29"
+    },
+    {
+      "expected": "workflow fork PR least privilege/no secrets/required-check wrong app or SHA/merge_group — protected readback actual trusted check, nonzero on missing; release disabled",
+      "id": "U-T30"
+    },
+    {
+      "expected": "delivery manifest/clean install/LKG rollback and no new provider — old release preserved, raw extraction/install/version/readback",
+      "id": "U-T31"
+    },
+    {
+      "expected": "experience candidate unauthorized/revoked/foreign vs authorized compatible — deny/valid scoped retrieval; record rejected candidates",
+      "id": "U-T32"
+    },
+    {
+      "expected": "cost/effectiveness measured with no host token telemetry — null NOT_MEASURED; CEE DESCRIPTIVE_ONLY, no claim superiority",
+      "id": "U-T33"
+    },
+    {
+      "expected": "Current Truth overlay exact-set 100/33/60/15 and layer semantics — current status rows exact and no contradictory current claims",
+      "id": "CNPGP-R5-AC-01"
+    },
+    {
+      "expected": "QA evidence semantics fail-closed — PDQS PASS↔NOT_RUN and hard-coded guard verdict rejected; valid fixture passes structural only",
+      "id": "CNPGP-R5-AC-02"
+    },
+    {
+      "expected": "RCA classification and natural provenance — game-local patch cannot B2/B3; missing natural raw remains UNVERIFIED",
+      "id": "CNPGP-R5-AC-03"
+    },
+    {
+      "expected": "Per-WP AES grant verified before effect — out-of-scope/expired/replayed/no-ticket effects denied",
+      "id": "CNPGP-R5-AC-04"
+    },
+    {
+      "expected": "SBB/tool decision and provider anti-downgrade — missing decision/unqualified/zero digest/latest pin fails closed; 346/267 coverage exact",
+      "id": "CNPGP-R5-AC-05"
+    },
+    {
+      "expected": "Background-only real render contract — foreground/physical input/headless draw0/offline preview rejected; real offscreen capture fields required",
+      "id": "CNPGP-R5-AC-06"
+    },
+    {
+      "expected": "Dual-art and Golden/frame-level AD-VQA — two switchable profiles; per-asset per-layer real-frame refs and Golden refs required",
+      "id": "CNPGP-R5-AC-07"
+    },
+    {
+      "expected": "Complete Windforge core loop contract — workshop/explore/gather/repair/combat/boss/return loop + 30 cases mapped",
+      "id": "CNPGP-R5-AC-08"
+    },
+    {
+      "expected": "Unattended bounded autonomy — no-progress/caps/unknown/HOLD/owner-request rules verified",
+      "id": "CNPGP-R5-AC-09"
+    },
+    {
+      "expected": "Current stack binding AES 0.9.0/r10 + CKRS tree — doctor/version/tree match; stale r4/AES0.6/0.7 rejected as current",
+      "id": "CNPGP-R5-AC-10"
+    },
+    {
+      "expected": "Handoff/drift/immutability — single current index; r4 archive and v0.1.0/v0.2.0 tags unchanged; remote readback refreshed",
+      "id": "CNPGP-R5-AC-11"
+    },
+    {
+      "expected": "Governance proportionality/coverage/overclaim — no new scheduler/store/canonical writer; formal/host/J5 claims rejected; optional remain nonblocking",
+      "id": "CNPGP-R5-AC-12"
+    },
+    {
+      "expected": "F2 switches Painted Frontier/Inked Myth in same build; golden frames differ",
+      "id": "CNPGP-R6-AC-01"
+    },
+    {
+      "expected": "hidden/offscreen audit background_only; draw_calls>0; 24 captures per profile",
+      "id": "CNPGP-R6-AC-02"
+    },
+    {
+      "expected": "40/40 gameplay cases + GUT 10/10; real rendered journey reaches END",
+      "id": "CNPGP-R6-AC-03"
+    },
+    {
+      "expected": "60 criteria + 15 gates + 2 reviewers coherent; no PASS vs NOT_RUN",
+      "id": "CNPGP-R6-AC-04"
+    },
+    {
+      "expected": "9 WP tickets/grants/ALLOW/DENY/result receipts",
+      "id": "CNPGP-R6-AC-05"
+    },
+    {
+      "expected": "9 decisions valid; zero digest/latest/state confusion rejected",
+      "id": "CNPGP-R6-AC-06"
+    },
+    {
+      "expected": "golden frames/hash/metrics + original reference packs + L0-L6 AD-VQA",
+      "id": "CNPGP-R6-AC-07"
+    },
+    {
+      "expected": "100/33/60/15 exact-set local verified; r4/r5 history immutable",
+      "id": "CNPGP-R6-AC-08"
+    },
+    {
+      "expected": "no-progress/caps/unknown/publish negative tests fail closed",
+      "id": "CNPGP-R6-AC-09"
+    },
+    {
+      "expected": "game-local cannot be engine evolution; natural raw/control refs enforced",
+      "id": "CNPGP-R6-AC-10"
+    },
+    {
+      "expected": "9 real screenshots + keyframe trailer; no Steam claim",
+      "id": "CNPGP-R6-AC-11"
+    },
+    {
+      "expected": "pytest/Node/GUT/Oracle verifiers/secret scan/release pass",
+      "id": "CNPGP-R6-AC-12"
+    },
+    {
+      "expected": "commit/push/readback; tags and historical archive unchanged",
+      "id": "CNPGP-R6-AC-13"
     }
   ],
+  "acceptance_ref": "AMBP/r6/acceptance-cases.tsv",
   "attachments": [
     {
+      "bytes": 77013,
       "id": "SRC-MAIN",
       "name": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
-      "bytes": 77013,
       "sha256": "c7d18dc027989b517c1ca4de90771d677e139b79712f28f2742e148c2654c23d"
     },
     {
+      "bytes": 84959,
       "id": "SRC-TALK",
       "name": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
-      "bytes": 84959,
       "sha256": "315efff62bdaf2e81d0ae0ab9334ba7ea2a7857f2326c87fdcd0935e78913fb9"
     },
     {
+      "bytes": 106148,
       "id": "SRC-BLUE",
       "name": "CNPGP_藍圖.md",
-      "bytes": 106148,
       "sha256": "2aca7e7e0d0d8afeb7d23bc61e4f217f0883905c64c0cd7561f190c247729ca0"
     },
     {
+      "bytes": 322046,
       "id": "SRC-DISCUSS",
       "name": "CNPGP_討論.md",
-      "bytes": 322046,
       "sha256": "42394dd946917f61d8bc3610444f743c9b5b8c7899a0a8f2a6f733ed5a5389c4"
     },
     {
+      "bytes": 177259,
       "id": "SRC-UPGRADE-BLUEPRINT",
       "name": "CNPGP x AES_全域升級藍圖.md",
-      "bytes": 177259,
       "sha256": "d89dc70643898de5837fd3d785fcdf3bf482bff61b09e40244504bb36195f837"
     },
     {
+      "bytes": 501868,
       "id": "SRC-UPGRADE-DISCUSSION",
       "name": "CNPGP_升級_討論.md",
-      "bytes": 501868,
       "sha256": "70fa2f527cb7676d61145dce0a0c33b6a2232b8a85846c8c76e11812e9719189"
     },
     {
+      "bytes": 107381,
       "id": "SRC-TOOL-DISCUSSION",
       "name": "CNPGP 藍圖外部工具整合_討論.md",
-      "bytes": 107381,
       "sha256": "c0fa98f7403a6aa01629cf548e3e5b657a1de90c81af5a70eb8ef67cd055a28c"
+    },
+    {
+      "bytes": 2139,
+      "id": "SRC-OWNER-AMBP-R5",
+      "name": "OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md",
+      "sha256": "d18c31b0654a85f3aa8784af1843bdfa29555df8f61352cd06a461f861257048"
+    },
+    {
+      "bytes": 2569,
+      "id": "SRC-OWNER-AMBP-R6",
+      "name": "OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
+      "sha256": "01f80ccb60586a362304d18e501fdc752e64a1c5cd1a0e2dfc2a4e0c17c426b0"
     }
+  ],
+  "base_ref": "AMBP/archive/bundle-2026.12.21-r5#5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018",
+  "components": [
+    {
+      "name": "cnpgp.preflight",
+      "role": "formal fail-closed 與 local candidate 模式分離"
+    },
+    {
+      "name": "cnpgp.assets",
+      "role": "seeded code-native recipe、cache digest、atomic rebuild"
+    },
+    {
+      "name": "cnpgp.triage",
+      "role": "B0-B6 路由與 canonical failure signature"
+    },
+    {
+      "name": "cnpgp.evolution",
+      "role": "checkpoint/E01-E12/admission/atomic switch/rollback/resume"
+    },
+    {
+      "name": "cnpgp.experience",
+      "role": "verified experience registry 與 scoped query"
+    },
+    {
+      "name": "cnpgp.evidence",
+      "role": "exact-set、manifest、tamper/stale/foreign 拒絕"
+    },
+    {
+      "name": "games/spectrum-harbor",
+      "role": "R1 原創 2D puzzle，完整玩家旅程"
+    },
+    {
+      "name": "games/neon-tactics",
+      "role": "R2 原創異質 2.5D tactical autobattler；泛用性 reference，不引用特定遊戲"
+    },
+    {
+      "name": "adapters/aes",
+      "role": "呼叫實際 AES CLI / PA compiler；不自造 grant 或 attestation"
+    },
+    {
+      "name": "cnpgp.oirp_projection",
+      "role": "授權來源→原意原子→需求/案例反向追蹤；不建立新 DB 或第二 canonical writer"
+    },
+    {
+      "name": "cnpgp.work_package",
+      "role": "lifecycle IDs、capability need、acquisition decision、AES grant 與 domain acceptance 的薄交接投影"
+    },
+    {
+      "name": "cnpgp.provider_registry",
+      "role": "profile-scoped Named/Selected/Qualified/Active 與 provider qualification lock 投影"
+    },
+    {
+      "name": "cnpgp.ad_vqa_pdqs",
+      "role": "AD-VQA 七層責任分類、PDQS exact-set 與局域 structural guard；不冒充 formal/人類偏好"
+    },
+    {
+      "name": "cnpgp.domain_guard",
+      "role": "stdlib 結構閘門，驗 same-subject、60/15 exact-set、weights/floor/path/hash；formal 由 AES/PA 原權面"
+    },
+    {
+      "name": "profiles.godot_hybrid_3d",
+      "role": "首個 3D Selected_NOT_QUALIFIED profile；lock/qualification receipt 為 null 時 fail-closed"
+    },
+    {
+      "name": "profiles.web_code_native",
+      "role": "保留既有 Canvas/Edge/兩參考遊戲之 Profile C，不被迫遷移"
+    },
+    {
+      "name": "AMBP Current Truth overlay",
+      "role": "合併不可變 r4 baseline 與當前 receipts，輸出 current-status 與 exact-set 對照"
+    },
+    {
+      "name": "AMBP r5 semantic/RCA/control guards",
+      "role": "stdlib local auxiliary：對 QA 狀態、RCA 分類、per-WP grant、SBB/tool、render、art、unattended 與治理做 fail-closed 檢查"
+    },
+    {
+      "name": "AMBP r5 archive snapshot",
+      "role": "不可變保留 r4 sources/bundle/OIRP/machine/acceptance 以支援回滾與歷史比對"
+    },
+    {
+      "name": "AES 0.9.0 FSC control plane",
+      "role": "doctor/closures/tools/capability/EDL；不新增第四 runtime/scheduler"
+    },
+    {
+      "name": "cnpgp.full_landing runtime",
+      "role": "SBB/per-WP grant/unattended/QA/RCA fail-closed runtime + CLI"
+    },
+    {
+      "name": "Windforge full action-workshop runtime",
+      "role": "三區探索/採集/修復/戰鬥/Boss/撤返/retry/save-load，40 gameplay cases"
+    },
+    {
+      "name": "Background real render capture harness",
+      "role": "隱藏/離屏 Godot ANGLE GPU frame 捕獲 + OS window audit + bridge input"
+    },
+    {
+      "name": "Dual-art director and Golden library",
+      "role": "Painted Frontier/Inked Myth shaders + real-frame goldens + reference packs"
+    },
+    {
+      "name": "Execution-first QA builder/guard",
+      "role": "PDQS 60/HG15/AD-VQA semantic chain + 2 review arms"
+    },
+    {
+      "name": "Per-WP AES 0.9 E2E driver",
+      "role": "9 個 M1 單任務 mission 的真實 ticket/grant/ALLOW/DENY/result"
+    }
+  ],
+  "contracts": [
+    {
+      "name": "collaboration",
+      "rule": "AES controller required；managed grant 缺失 fail-closed；local candidate 不得升格 formal。"
+    },
+    {
+      "name": "asset",
+      "rule": "recipe/seed/generator/license/source refs 完整；CN-0/1 需外部核准；cache tamper 拒絕。"
+    },
+    {
+      "name": "blocker",
+      "rule": "failure signature 由 oracle/subsystem/invariant/minimized input/failure class 決定，不由 label/goal 改寫。"
+    },
+    {
+      "name": "checkpoint",
+      "rule": "不可變快照並驗 digest；unknown_count > 0 禁止 resume。"
+    },
+    {
+      "name": "rca",
+      "rule": "控制 + 一次一變量 interventions；恰一個排他支持才 CONFIRMED，否則 UNVERIFIED。"
+    },
+    {
+      "name": "candidate",
+      "rule": "隔離 immutable bundle；禁止修改 Oracle/holdout/gate/protected 路徑。"
+    },
+    {
+      "name": "admission",
+      "rule": "獨立 verifier、exact testset、scope/TTL、rollback 必要；MISSION_LOCAL 不變 GLOBAL。"
+    },
+    {
+      "name": "activation",
+      "rule": "journal PREPARED→CAS replace→readback→effect complete；crash→reconcile，不盲重送。"
+    },
+    {
+      "name": "experience",
+      "rule": "僅 AUTHORIZED/PINNED 且未撤銷、版本/scope 適用者可檢索。"
+    },
+    {
+      "name": "evidence",
+      "rule": "manifest 僅相對 POSIX 路徑；hash/bytes 不符、缺件、多檔、stale identity 拒絕。"
+    },
+    {
+      "name": "compatibility",
+      "rule": "AES 0.6.0/r7 + Compiler 0.3.5 + FDE 0.1.1 + CKRS 0.5.1 為 r4 pin；舊 0.5.0/r6 僅 local legacy cohort，strict same-DB 未重跑前 CR-03 HOLD。"
+    },
+    {
+      "name": "oirp",
+      "rule": "每個文義原子需 source/hash/locator/quote/owner_role/status/supersedes；缺 source/role fail-closed，AI inferred 不得升為 explicit。"
+    },
+    {
+      "name": "sbb_acquisition",
+      "rule": "work package 需有效 acquisition decision ref；Named≠選定、Selected≠合格、Qualified≠已核准使用，缺 grant/lock 不得執行。"
+    },
+    {
+      "name": "provider",
+      "rule": "provider 狀態必綁 exact version/digest/origin/license/schemaDigest/smoke/rollback/expiry；zero hash、目錄字串與布林自簽拒絕。"
+    },
+    {
+      "name": "ad_vqa_pdqs",
+      "rule": "PDQS 60+15HG exact-set、same build/subject、權重 8/10/16/12/8/14/7/7/6/7/2/3、>=85 且域>=75/critical>=80、HG 全 PASS；缺/重複/stale/tamper/路徑逃逸拒絕。"
+    },
+    {
+      "name": "lifecycle_mapping",
+      "rule": "100 IDs 必須各有 EXISTS/NOT_APPLICABLE+reason/FAIL 處置；不可空白，設計覆蓋率不得充當 PASS。"
+    },
+    {
+      "name": "release_separation",
+      "rule": "AMBP 主用可施工 approval 與 CNPGP product release tag/publication/formal qualification 分離；v0.1.0 不可被改寫。"
+    },
+    {
+      "name": "current_truth_layering",
+      "rule": "historical baseline、current disposition、current claim ceiling 與 evidence ref 分離；exact-set 無漏項；歷史不是現行，現行不可回寫歷史。"
+    },
+    {
+      "name": "qa_evidence_semantics",
+      "rule": "preregistration、execution、review、aggregate 四分離；PASS 必須有 current execution evidence；NOT_RUN 對 PASS 即 fail-closed。"
+    },
+    {
+      "name": "rca_classification",
+      "rule": "B0 game-local；B2/B3 僅針對可重現之共用核心/adapter 並具候選/准入/啟用/恢復鏈；自然首次觀察需不可變 raw。"
+    },
+    {
+      "name": "per_work_package_grant",
+      "rule": "每個 WP 的正副作用前 verify-grant ALLOW；不得以 umbrella ticket 覆蓋其他 scope；UNKNOWN 先 reconcile。"
+    },
+    {
+      "name": "sbb_tool_realization",
+      "rule": "每 WP 先 CKRS/SBB acquisition decision；Selected/Installed/Qualified/Active 分離；exact pin/digest/license/smoke/rollback/TTL 必備；AES 0.9 TRC/RCC 共用。"
+    },
+    {
+      "name": "offscreen_render_capture",
+      "rule": "背景-only；無前景窗、無實體輸入；draw_calls>0、真實 frame/audio/timing、process/window audit；不可能即 HOLD。"
+    },
+    {
+      "name": "dual_art_delivery",
+      "rule": "兩 art profile 可切換且共享 rig；Golden/Reference/anti-reference 與 per-frame AD-VQA；缺 real frame 的主觀層不得 PASS。"
+    },
+    {
+      "name": "unattended_loop_guard",
+      "rule": "no-progress detector、策略/回合/迭代/子代理上限、UNKNOWN no-retry、Owner 決策機器化；缺權即 HOLD。"
+    },
+    {
+      "name": "governance_proportion",
+      "rule": "不新增 scheduler/task store/DB/第四 plugin；重用 AES/CKRS/PA；optional/store/external 不阻斷；僅 scope 真變更問 Owner。"
+    },
+    {
+      "name": "full_landing_runtime",
+      "rule": "src/cnpgp/full_landing.py 執行期 fail-closed SBB/per-WP grant/unattended/QA/RCA；CLI 與 negative tests 必須真跑。"
+    },
+    {
+      "name": "real_render_capture",
+      "rule": "hidden/offscreen 真實 GPU frame；OS window audit background_only、draw_calls>0、24 frames/profile；headless/Blender preview 拒絕。"
+    },
+    {
+      "name": "golden_art_delivery",
+      "rule": "Reference Pack + Golden Art Library + L0-L6 逐資產真 frame/rights/reviewer；profiles 同 build F2 可切換且影像 hash 不同。"
+    },
+    {
+      "name": "qa_execution_first",
+      "rule": "PDQS 60/HG15 每條 execution status/raw/build digest 一致；PASS≠NOT_RUN；N/A 需 prereg authority；兩 fresh review arms 取保守最小值。"
+    },
+    {
+      "name": "aes_per_wp_e2e",
+      "rule": "F02-F10 各自 mission/ticket/grant/lease/verify ALLOW/DENY/result；不以傘狀票覆蓋；Main 單一 writer。"
+    },
+    {
+      "name": "sbb_runtime_gate",
+      "rule": "每 WP AcquisitionDecision exact provider pin/digest/license/rights/smoke/rollback/TTL；Selected/Installed/Qualified/Active 分離。"
+    },
+    {
+      "name": "local_store_kit_boundary",
+      "rule": "真實 rendered screenshots/local copy/trailer 可作 store readiness；不得虛構 AppID、提交或宣稱平台審核。"
+    }
+  ],
+  "dag": [
+    {
+      "depends_on": "",
+      "expected": "CKRS JIT COMPLETE + baseline receipts",
+      "task_id": "T01",
+      "write_scope": "research,evidence/loop"
+    },
+    {
+      "depends_on": "T01",
+      "expected": "real PA bundle + HOLD trace",
+      "task_id": "T02",
+      "write_scope": "AMBP,acceptance"
+    },
+    {
+      "depends_on": "T02",
+      "expected": "CAC/domain schemas + fail-closed profile",
+      "task_id": "T03",
+      "write_scope": "contracts,profiles,stack"
+    },
+    {
+      "depends_on": "T03",
+      "expected": "engine core + asset tests green",
+      "task_id": "T04",
+      "write_scope": "src/cnpgp,generators"
+    },
+    {
+      "depends_on": "T04",
+      "expected": "evolution/checkpoint/recovery tests green",
+      "task_id": "T05",
+      "write_scope": "src/cnpgp"
+    },
+    {
+      "depends_on": "T05",
+      "expected": "evidence/CLI/package tests green",
+      "task_id": "T06",
+      "write_scope": "src/cnpgp,scripts"
+    },
+    {
+      "depends_on": "T03",
+      "expected": "R1 complete browser journey",
+      "task_id": "T07",
+      "write_scope": "games/spectrum-harbor"
+    },
+    {
+      "depends_on": "T03",
+      "expected": "R2 original dissimilar browser journey",
+      "task_id": "T08",
+      "write_scope": "games/neon-tactics"
+    },
+    {
+      "depends_on": "T06,T07,T08",
+      "expected": "real AES controls + reconcile",
+      "task_id": "T09",
+      "write_scope": "aes-dogfood,evidence"
+    },
+    {
+      "depends_on": "T07,T08",
+      "expected": "real input/screenshot/console raw",
+      "task_id": "T10",
+      "write_scope": "evidence/browser"
+    },
+    {
+      "depends_on": "T06,T09,T10",
+      "expected": "F/NL/G dispositions + regression",
+      "task_id": "T11",
+      "write_scope": "verification,evidence/loops"
+    },
+    {
+      "depends_on": "T11",
+      "expected": "generic manifest + GitHub remote readback",
+      "task_id": "T12",
+      "write_scope": "dist,docs,.github"
+    },
+    {
+      "depends_on": "",
+      "expected": "baseline commit/tree/scans + r3 archive + source hashes; no missing HOLD",
+      "task_id": "T-U00",
+      "write_scope": "README.md,AMBP/archive,evidence/ambp-upgrade-r4"
+    },
+    {
+      "depends_on": "T-U00",
+      "expected": "AES 0.6.0 versioned compatibility + provider registry hard gates",
+      "task_id": "T-U01",
+      "write_scope": "contracts/cac,stack"
+    },
+    {
+      "depends_on": "T-U01",
+      "expected": "R22-R32 + OIRP + real compiler bundle + CKRS audit",
+      "task_id": "T-U02",
+      "write_scope": "AMBP,research/ambp-upgrade-r4"
+    },
+    {
+      "depends_on": "T-U01,T-U02",
+      "expected": "SBB/acquisition/provider/PDQS schemas + deny-unqualified cases",
+      "task_id": "T-U03",
+      "write_scope": "contracts/domain,stack"
+    },
+    {
+      "depends_on": "T-U03",
+      "expected": "Godot hybrid selected-not-qualified profile; no install/production claim",
+      "task_id": "T-U04",
+      "write_scope": "profiles/production,scripts"
+    },
+    {
+      "depends_on": "T-U04",
+      "expected": "Godot adapter + input/state/replay + graybox (future implementation)",
+      "task_id": "T-U05",
+      "write_scope": "src/cnpgp,games/original-demo"
+    },
+    {
+      "depends_on": "T-U04,T-U05",
+      "expected": "3D AAF recipe/normals/rig/LOD/golden AD-VQA (future implementation)",
+      "task_id": "T-U06",
+      "write_scope": "generators,profiles"
+    },
+    {
+      "depends_on": "T-U05,T-U06",
+      "expected": "Windforge vertical slice + content + save/tutorial/UX (future implementation)",
+      "task_id": "T-U07",
+      "write_scope": "games/original-demo"
+    },
+    {
+      "depends_on": "T-U07",
+      "expected": "PDQS 60+15HG/GPU/audio/fresh review exact set (future implementation)",
+      "task_id": "T-U08",
+      "write_scope": "verification,evidence"
+    },
+    {
+      "depends_on": "T-U08",
+      "expected": "reproducible export/install/rollback/SBOM/store kit (future implementation)",
+      "task_id": "T-U09",
+      "write_scope": "dist,evidence,scripts"
+    },
+    {
+      "depends_on": "T-U07,T-U08",
+      "expected": "natural B2/B3 separation + unseen holdout + old games regression",
+      "task_id": "T-U10",
+      "write_scope": "evidence/loops,contracts"
+    },
+    {
+      "depends_on": "T-U09,T-U10",
+      "expected": "protected required checks CR + final owner decision; never self-sign formal",
+      "task_id": "T-U11",
+      "write_scope": ".github,docs,verification"
+    },
+    {
+      "depends_on": "",
+      "expected": "r4 archive preserved; owner authority recorded; no missing baseline",
+      "task_id": "T-R5-00",
+      "write_scope": "AMBP/archive,AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md"
+    },
+    {
+      "depends_on": "T-R5-00",
+      "expected": "R01-R44 + R33-R44 turns/contracts/cases/DAG; OIRP no orphan",
+      "task_id": "T-R5-01",
+      "write_scope": "AMBP/sources.json,AMBP/OIRP-*"
+    },
+    {
+      "depends_on": "T-R5-00",
+      "expected": "Current Truth exact-set 100/60/15/33 + explicit baseline/current/claim layers",
+      "task_id": "T-R5-02",
+      "write_scope": "contracts/domain/current-status.schema.json,AMBP/current,scripts/ambp_r5_guard.py"
+    },
+    {
+      "depends_on": "T-R5-00",
+      "expected": "semantic/RCA/control/SBB/render/art/unattended/governance destructive guards",
+      "task_id": "T-R5-03",
+      "write_scope": "contracts/domain/*r5*.json,scripts/ambp_r5_guard.py,tests/test_ambp_r5_guard.py"
+    },
+    {
+      "depends_on": "T-R5-01",
+      "expected": "true Compiler 0.4.0 compile; four PACK + DAG + discovery + digest; scope_state OPEN",
+      "task_id": "T-R5-04",
+      "write_scope": "AMBP/bundle"
+    },
+    {
+      "depends_on": "T-R5-01,T-R5-02,T-R5-03,T-R5-04",
+      "expected": "r5 verifier + r4 archive validation + failing negative mutation tests",
+      "task_id": "T-R5-05",
+      "write_scope": "scripts/verify_ambp_upgrade.py,tests"
+    },
+    {
+      "depends_on": "T-R5-04,T-R5-05",
+      "expected": "AES 0.9.0/r10 doctor + CKRS tree + compiler/FDE binding; source version r5; lock/profile hash consistent",
+      "task_id": "T-R5-06",
+      "write_scope": "contracts/cac,stack,profiles,evidence/ambp-upgrade-r5,src/cnpgp/__init__.py"
+    },
+    {
+      "depends_on": "T-R5-04,T-R5-05",
+      "expected": "current docs consistent; old handoffs marked historical; current pointer single",
+      "task_id": "T-R5-07",
+      "write_scope": "AMBP/MASTER-BLUEPRINT.md,AMBP/README.md,AMBP/HANDOFF-AMBP-R5.md,docs"
+    },
+    {
+      "depends_on": "T-R5-06,T-R5-07",
+      "expected": "full pytest/Node/verifiers/drift/semantic/coverage audit pass local structural",
+      "task_id": "T-R5-08",
+      "write_scope": "evidence/ambp-upgrade-r5,tests"
+    },
+    {
+      "depends_on": "T-R5-08",
+      "expected": "delivery manifest self-consistent; v0.1.0/v0.2.0 release artifacts unchanged",
+      "task_id": "T-R5-09",
+      "write_scope": "DELIVERY-MANIFEST.json,AMBP/r5/manifests"
+    },
+    {
+      "depends_on": "T-R5-09",
+      "expected": "Main commit, safe credential-helper push, remote main readback equals HEAD; tags unchanged",
+      "task_id": "T-R5-10",
+      "write_scope": ".git,evidence/ambp-upgrade-r5"
+    },
+    {
+      "depends_on": "T-R5-10",
+      "expected": "Freeze r5 archive and authorize r6 full landing",
+      "task_id": "T-R6-00",
+      "write_scope": "AMBP/archive,AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+    },
+    {
+      "depends_on": "T-R6-00",
+      "expected": "Add R45-R57, R6 acceptance, OIRP atoms and r6 metadata; true Compiler compile",
+      "task_id": "T-R6-01",
+      "write_scope": "AMBP/sources.json,AMBP/OIRP-*,AMBP/r6"
+    },
+    {
+      "depends_on": "T-R6-01",
+      "expected": "Implement SBB/per-WP grant/unattended/QA/RCA runtime gates",
+      "task_id": "T-R6-02",
+      "write_scope": "src/cnpgp/full_landing.py,src/cnpgp/cli.py,scripts/full_landing_runtime.py,tests"
+    },
+    {
+      "depends_on": "T-R6-01",
+      "expected": "Implement full Windforge loop, 40 cases, GUT and real rendered journey",
+      "task_id": "T-R6-03",
+      "write_scope": "games/windforge-expedition,scripts/run_rendered_journey.py"
+    },
+    {
+      "depends_on": "T-R6-03",
+      "expected": "Hidden/offscreen real GPU capture, 24 frames x2 profiles, window audit",
+      "task_id": "T-R6-04",
+      "write_scope": "scripts/render_capture.py,scripts/run_rendered_journey.py,evidence/render-capture"
+    },
+    {
+      "depends_on": "T-R6-03,T-R6-04",
+      "expected": "Dual art profiles, Reference Pack, Golden Art Library, AD-VQA",
+      "task_id": "T-R6-05",
+      "write_scope": "games/windforge-expedition/shaders,scripts/build_art_direction.py,evidence/golden-art"
+    },
+    {
+      "depends_on": "T-R6-01,T-R6-02",
+      "expected": "Per-WP AES 0.9/r10 E2E and SBB decisions",
+      "task_id": "T-R6-06",
+      "write_scope": "scripts/aes_per_wp.py,evidence/full-landing-2026-12-21/aes,evidence/sbb-runtime"
+    },
+    {
+      "depends_on": "T-R6-03,T-R6-04,T-R6-05",
+      "expected": "Execution-first PDQS60/HG15/AD-VQA receipt and guard",
+      "task_id": "T-R6-07",
+      "write_scope": "scripts/build_full_landing_qa.py,scripts/cnpgp_domain_guard.py,evidence/windforge"
+    },
+    {
+      "depends_on": "T-R6-06,T-R6-07",
+      "expected": "Full regression, destructive tests, drift/coverage verification",
+      "task_id": "T-R6-08",
+      "write_scope": "tests,scripts/verify_full_landing.py,AMBP/current,verification"
+    },
+    {
+      "depends_on": "T-R6-08",
+      "expected": "Store kit, full build, manifest, docs and handoff",
+      "task_id": "T-R6-09",
+      "write_scope": "evidence/store-kit,dist,plugin-dist,DELIVERY-MANIFEST.json,docs"
+    },
+    {
+      "depends_on": "T-R6-09",
+      "expected": "Commit, safe push, remote readback, tags immutable",
+      "task_id": "T-R6-10",
+      "write_scope": ".git,evidence/full-landing-2026-12-21/remote-readback.json"
+    }
+  ],
+  "domain_terms": [
+    {
+      "meaning": "Code-Native Procedural Game Production：代碼與可重建 recipe 為正式資產來源的遊戲生產引擎。",
+      "term": "CNPGP"
+    },
+    {
+      "meaning": "Game Production Loop：設計→AMBP→資產→runtime→多 oracle→玩家旅程→交付。",
+      "term": "LOOP A"
+    },
+    {
+      "meaning": "Engine Evolution Loop：blocker→checkpoint→RCA→candidate→獨立驗收→受控切換→同一 Goal 續跑。",
+      "term": "LOOP B"
+    },
+    {
+      "meaning": "CNPGP × AES Collaboration And Control 契約；十二條 fail-closed 條款。",
+      "term": "CAC"
+    },
+    {
+      "meaning": "本地結構證據，不是 host attestation、J5、formal qualification 或 public release。",
+      "term": "TEST_ENV_ONLY"
+    },
+    {
+      "meaning": "Owner Intent Reconstruction & Preservation；來源→原子→裁決→接受規格；AI 建議不得升為 Owner 明示。",
+      "term": "OIRP"
+    },
+    {
+      "meaning": "Search Before Build；reuse-first acquisition decision 與 Named→Selected→Qualified→Active 技術狀態，PLANNED runtime。",
+      "term": "SBB"
+    },
+    {
+      "meaning": "Art Direction & Visual Quality Assurance；L0 原意/參考到 L6 fresh review 的七層責任分類，不是七個 agent。",
+      "term": "AD-VQA"
+    },
+    {
+      "meaning": "Professional Demo Quality Specification；12 域 60 criteria + 15 Hard Gates 的 CNPGP 內部候選品質協議。",
+      "term": "PDQS"
+    },
+    {
+      "meaning": "Agent Asset Factory — Code-Native；recipe/seed/provider/rights/cache/atomic rebuild 與可追溯輸出的資產工廠契約。",
+      "term": "AAF-CN"
+    },
+    {
+      "meaning": "CNPGP 原創固定視角手繪混合 3D profile；只取技術方向，不複製 DuneCrawl 資產、世界觀或 UI。",
+      "term": "Painted Frontier"
+    },
+    {
+      "meaning": "CNPGP 原創高對比/動態骨架與 VFX 美術 profile；只取 Hades 類風格語法，不複製其表達。",
+      "term": "Inked Myth"
+    },
+    {
+      "meaning": "候選《風爐遠征》原創 E2E 施工樣本；本輪只完成 profile/藍圖/契約，不宣稱遊戲已實作或驗收。",
+      "term": "Windforge Expedition"
+    },
+    {
+      "meaning": "實際 version/commit/digest/origin/license/schemaDigest/smoke/rollback/expiry/TTL 證據通過後方可 Qualified/Active。",
+      "term": "Provider Qualification"
+    },
+    {
+      "meaning": "由不可變歷史 baseline 加現行 receipts 推導的唯一現況 overlay；不改寫歷史 bytes，不把 NOT_RUN 偷改 PASS。",
+      "term": "Current Truth"
+    },
+    {
+      "meaning": "任何檔案/外部/交付副作用前先以 ticket+grant verify-grant ALLOW；scope、lane、TTL、role 任一不符即零 mutation。",
+      "term": "Grant-gated effect"
+    },
+    {
+      "meaning": "可在授權範圍內無人值守執行可逆工作；缺權、UNKNOWN、no-progress、越界時自動 HOLD，不自行發布或無限重試。",
+      "term": "Bounded autonomy"
+    },
+    {
+      "meaning": "不開前景窗、不送實體鍵鼠，但由背景 GPU/離屏 renderer 產生非 dummy 的實際遊戲 frame/audio/timing。",
+      "term": "Background offscreen render"
+    },
+    {
+      "meaning": "證據能支持的最高聲明層；local structural、rendered game、formal qualification、public release 互不代用。",
+      "term": "Claim ceiling"
+    },
+    {
+      "meaning": "把 current AMBP 綁到精確 AES/CKRS/Compiler/FDE 版本、tree 與 doctor receipt；歷史 pin 保留但不冒充 current。",
+      "term": "Stack binding"
+    },
+    {
+      "meaning": "本輪 local scope 的 AMBP/藍圖設計原意已落為可執行實作與 same-build 收據；非正式 qualification 或平台發布。",
+      "term": "Full landing"
+    },
+    {
+      "meaning": "先有 current execution record 與 raw，再由 reviewer 評分；不得由 preregistration 表或文件硬編碼 PASS。",
+      "term": "Execution-first QA"
+    },
+    {
+      "meaning": "由實際 rendered frames 鎖 hash、metrics、影像與 rights 的原創視覺 golden 集合。",
+      "term": "Golden Art Library"
+    }
+  ],
+  "hosts": [
+    {
+      "host": "Codex native (this session)",
+      "role": "Main canonical writer + 3 read-only subagents + local shell；無 protected attestation",
+      "state": "LOCAL_RAW_NOT_ATTESTED"
+    },
+    {
+      "host": "AES 0.6.0 / AMBP r7 local CLI",
+      "role": "GoalBinding / PlanRevision / lane / grant / result / evidence 控制收據；M1 local limited",
+      "state": "TEST_ENV_ONLY__NOT_HOST_ATTESTED"
+    },
+    {
+      "host": "PA-ASES Blueprint Compiler 0.3.5 / FDE 0.1.1",
+      "role": "真四 PACK AMBP 編譯、bundle validate 與 FDE Assure/Deliver 工具鏈",
+      "state": "LOCAL_RELEASE_LOCK_READBACK"
+    },
+    {
+      "host": "CKRS 0.5.1",
+      "role": "OutcomeContract JIT 動態研究、exact lexical search、report audit 與 manifest",
+      "state": "TREE_HASH_READBACK__EXACT_LEXICAL_ONLY"
+    },
+    {
+      "host": "Microsoft Edge 159.0.4402.72 CDP (local)",
+      "role": "既有兩款參考遊戲的真輸入/截圖/console 證據；非 3D/GPU/音訊認證",
+      "state": "LOCAL_TESTED_CANDIDATE"
+    },
+    {
+      "host": "Godot 4.x / Blender / GUT / glTF Validator / FFmpeg",
+      "role": "Godot Hybrid 3D profile 候選 provider 與最小 smoke/rollback 對象",
+      "state": "SELECTED_NOT_INSTALLED_NOT_QUALIFIED"
+    },
+    {
+      "host": "GitHub shw097-team/CNPGP",
+      "role": "既有 public repo；Owner 已授權 v0.1.0 發布歷史，本輪授權推送 AMBP r4 施工基線但不建立新 Release/tag",
+      "state": "AUTHORIZED_DELIVERY__NO_NEW_PRODUCT_RELEASE"
+    },
+    {
+      "host": "AES 0.9.0 / AMBP 2026.12.21-r10 local source CLI",
+      "role": "doctor/binding readback; closure/tools/capability/EDL contracts; no second scheduler",
+      "state": "LOCAL_VERIFIED_READBACK_NOT_ATTESTED"
+    },
+    {
+      "host": "PA-ASES Blueprint Compiler 0.4.0 / FDE 0.2.0",
+      "role": "true four-PACK r5 bundle compile and local bundle validation",
+      "state": "LOCAL_RELEASE_SOURCE_READBACK"
+    },
+    {
+      "host": "AES-CKRS 0.6.0 matching tree",
+      "role": "authorized research/evidence semantics; plugin tree 6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
+      "state": "VERIFIED_READBACK_LOCAL"
+    },
+    {
+      "host": "GitHub shw097-team/CNPGP",
+      "role": "main push and remote readback for AMBP r5; no new product release",
+      "state": "OWNER_AUTHORIZED_PUSH__NO_TAG_OR_RELEASE"
+    },
+    {
+      "host": "Windows hidden/offscreen Godot 4.8 ANGLE OpenGL3 (NVIDIA GeForce GTX 1080)",
+      "role": "real rendered frame capture for Painted Frontier and Inked Myth",
+      "state": "VERIFIED_LOCAL_RENDER"
+    },
+    {
+      "host": "GitHub shw097-team/CNPGP",
+      "role": "AMBP r6 full-landing push/readback; no new tag/release",
+      "state": "OWNER_AUTHORIZED_PUSH__NO_TAG_OR_RELEASE"
+    }
+  ],
+  "mission_id": "CNPGP-E2E-DOGFOOD",
+  "non_goals": [
+    "建立第二個 AES 或第四個 plugin/scheduler",
+    "修改 AES upstream/src 或偽造 host attestation/J5",
+    "把 CNPGP 侷限於口牙爭霸、RTS、2.5D 或任何單一遊戲/題材",
+    "把特定遊戲角色、規則、關卡或世界觀寫入 game-neutral core",
+    "擷取商業遊戲角色、圖像、音樂或關卡",
+    "未經 Owner 公開發布或宣稱 formal qualification",
+    "不在本輪安裝 Godot、Blender、FFmpeg、GUT、Godot Agent Kit 或任何外部套件；工具只能維持 Named/Selected 並帶 null lock 或 NOT_INSTALLED。",
+    "不在本輪製作或宣稱完成 Windforge Expedition 遊戲、3D 資產、GPU/音訊/目標硬體或 PDQS 正式品質驗收。",
+    "不把 AMBP r4 升格偷渡為 CNPGP 0.2.0 或新 GitHub Release/tag；v0.1.0 tag 與 release assets 保持 immutable。",
+    "PDQS 是 CNPGP 內部候選品質協議，不是 Valve 官方規格、不證明人類偏好、玩家喜好或購買意願，也不執行問卷/訪談。",
+    "不建立新的 OIRP/AIKD/SBB/CEE/RCA/CI runtime；P8 未落地前只記 advisory/shadow 契約投影，正式啟用須 AES 原權面。",
+    "不把測試清單、研究報告、bundle digest 或工具的 Selected 狀態冒充目標遊戲/目標硬體的 runtime PASS。",
+    "不以 r5 AMBP structural baseline 冒充新遊戲版本、GPU 品質、Steam store kit 或 formal qualification。",
+    "不把 r4 historical baseline 的 PENDING_IMPLEMENTATION/NOT_RUN 直接回寫成 PASS；改由 current overlay 標示現況。",
+    "不以 R5 acceptance structural PASS 代表全部目標遊戲功能已實作；目標實作仍需後續 WP 與 granted execution。",
+    "不以 r6 local full landing 冒充新產品 tag/release、Steam AppID/提交、host attestation、J5、formal qualification、人類偏好或 OSS license 選擇。",
+    "不修改 v0.1.0/v0.2.0 tag/Release/assets、r4/r5 archive 或保護 CI/ruleset。"
   ],
   "requirements": [
     {
@@ -391,607 +1194,415 @@
     {
       "id": "CNPGP-R32",
       "text": "正式 gate 需 fresh 獨立 verifier、protected exact-set、受保護 required check 與 provenance/rights；AES P8 OIRP/AIKD/SBB/CEE/RCA/CI runtime 未落地前僅 Stage0/1 advisory/shadow；AES B5/P8/CI/rights/release 由原權面，CNPGP 不製造第二控制面或自簽 formal。"
+    },
+    {
+      "id": "CNPGP-R33",
+      "text": "Current Truth：建立由不可變歷史 baseline 與現行 receipts 機械推導的 current overlay；current-status 與 100 lifecycle/33 U-T/60 PDQS/15 HG 對照必須 exact-set、逐列有 evidence ref、claim ceiling、supersedes/歷史標記；禁止以新增文件未回填造成同一 ID 現行狀態矛盾。"
+    },
+    {
+      "id": "CNPGP-R34",
+      "text": "QA 證據語義：PDQS/AD-VQA 必須分離 preregistration、execution receipt、reviewer verdict、aggregate disposition；fail-closed guard 必須拒 PASS↔NOT_RUN、缺 execution status、硬編碼 PASS、stale/tampered guard；未滿足者只能是 HOLD/SEMANTIC_CHAIN_INVALID，不能稱 LOCAL_QA_VERIFIED 或 formal quality。"
+    },
+    {
+      "id": "CNPGP-R35",
+      "text": "RCA/Loop B 分類：依 changed paths 與控制鏈證據區分 B0 game-local、B2/B3 可重用核心或共用 adapter；B2/B3 必須有可重現缺陷、排他因果、candidate/admission/activation/journal/resume；自然首次觀察需有不可變 raw，自硬化或事後 replay 不得冒充自然遊戲生產 incident；game-local 修補不得稱 engine evolution。"
+    },
+    {
+      "id": "CNPGP-R36",
+      "text": "Per-WP AES 控制：每個實質 work package 的所有副作用前必須有對應 AES ticket/lane lease/grant，執行 verify-grant ALLOW（task、scope、lane、TTL、role）；scope/過期/replay/錯 lane 即 DENY 零 mutation；不得以單一 umbrella L01 票涵蓋其他工作包；M1/M2/M3 與 portable fallback 必須明記 claim ceiling。"
+    },
+    {
+      "id": "CNPGP-R37",
+      "text": "SBB 與工具實現：每個 WP 先有 CKRS research handoff 與 AcquisitionDecision（Reuse/Adapt/Build Delta/Defer/Reject，R0–R3）；provider 必須精確 version/digest/origin/license/schema/smoke/rollback/TTL；Selected≠Installed≠Qualified≠Active，缺 decision/資格/rights 或 zero hash/UNRESOLVED/latest 必 HOLD；不得另造第二 SBB 或工具治理 DB。"
+    },
+    {
+      "id": "CNPGP-R38",
+      "text": "背景-only 真實 rendered capture：在禁前景視窗與實體鍵鼠邊界內，建立可不開前景窗的離屏 GPU render/capture harness；要求同 build 的實際 frame/audio/frame-time/draw calls（draw_calls>0）、process/window audit 與 evidence hash；若環境不能離屏則 BLOCKED/HOLD，不得用 headless dummy、draw_calls=0 或靜態Blender PNG 冒充真實遊戲畫面。"
+    },
+    {
+      "id": "CNPGP-R39",
+      "text": "雙核心美術：Painted Frontier 與 Inked Myth 兩個可切換 profile；共享 mesh/UV/rig/animation 標準，分離材質/相機/outline/palette/VFX preset；建立原創 Reference Pack、Golden Art Library、anti-reference 與逐資產、逐層 AD-VQA；每層以實際 rendered frames 與 fresh reviewer refs 驗收，禁止複製商業素材。"
+    },
+    {
+      "id": "CNPGP-R40",
+      "text": "Windforge 完整核心循環：把現有競技場 slice 擴為可駕駛行動工坊、探索、資源採集、設備修理、戰鬥、Boss、撤返/失敗重試的完整垂直切片；更新 slice contract、30+ 預註冊 gameplay/negative cases、真實输入 journey、save/load 與 rendered QA 均綁同 build；局部 slice 不得稱完整 DuneCrawl 類型遊戲。"
+    },
+    {
+      "id": "CNPGP-R41",
+      "text": "無人值守有界自主：建立 no-progress/livelock detector、相同 failure signature 最多 2 策略、delivery 3 回合、工程迭代 5、active children<=3、UNKNOWN effect 先 reconcile 不盲重送；缺授權/預算/rights/scope 或不可逆發布時自動 HOLD 並輸出 machine-readable Owner decision request；不得無限重試、自簽或自行發布。"
+    },
+    {
+      "id": "CNPGP-R42",
+      "text": "Current stack binding：AMBP r5 現行 construction stack 綁 AES 0.9.0/AMBP 2026.12.21-r10、CKRS 0.6.0 tree 6ec12a4d...、PA Blueprint Compiler 0.4.0、FDE Stack 0.2.0；doctor/version/tree/tree-pin 必須可重放且 ok；舊 AES 0.6.0/r7 與 0.7.0/r8 readback 只作歷史，不得冒充 current."
+    },
+    {
+      "id": "CNPGP-R43",
+      "text": "Handoff/remote/immutability：所有 current 入口指向 r5；舊 r4 closeout/handoff 標 histórico/superseded；保持 v0.1.0/v0.2.0 tags/Release/assets 與 r4 archive 不變；推送後保存 remote main readback 與 tag check；Protected CI 未經 Owner 新授權只可明列 NOT_ADOPTED，不改 ruleset/required checks。"
+    },
+    {
+      "id": "CNPGP-R44",
+      "text": "治理比例與完整覆蓋：保留 346 個工具矩陣列、267 個正規化 provider 名稱、12 Selected/255 Named/0 新增 Qualified/0 新增 Active 與所有具名工具/技術/工作流/OSS 防降級規則；增補 current local tool realization 不得改變上述名冊；不新增第四 plugin、第二 scheduler/task store/DB 或重複控制面；optional/store/external/J5/license 維持非阻斷，只有 scope 真變更才要求 Owner 決策。"
+    },
+    {
+      "id": "CNPGP-R45",
+      "text": "Dual art direction：同一 build 可切換 Painted Frontier 與 Inked Myth 兩個原創 profile；共享 mesh/UV/rig/animation，分離 shader/material/palette/light/UI palette，真實 rendered frames 顯示可量測差異且可由 F2 切換。"
+    },
+    {
+      "id": "CNPGP-R46",
+      "text": "Background-only 真實 rendered capture：不送實體鍵鼠、不搶前景；遮蔽/離屏視窗經 OS window audit 證明可見前景=false；Godot 實際 GPU frame 捕獲、draw_calls>0、frame/audio/timing/process refs、same-build digest；headless/Blender preview 不可冒充。"
+    },
+    {
+      "id": "CNPGP-R47",
+      "text": "Windforge 完整核心循環：可駕駛行動工坊探索三區、scrap/aether/gear 採集、workshop 三級修復、戰鬥、三次 boon、Boss、撤返 lift、死亡重試、save/load/corrupt reject；預註冊至少 30 個 gameplay/negative cases 且全部真跑。"
+    },
+    {
+      "id": "CNPGP-R48",
+      "text": "Execution-first QA semantics：PDQS 60 criteria 與 HG15 每條綁 current execution record（command/exit/raw_ref/subject/build digest）與兩個 fresh local review arms；PASS 不得對 NOT_RUN、N/A 僅限 preregistered authority、缺證 fail-closed。"
+    },
+    {
+      "id": "CNPGP-R49",
+      "text": "Per-WP AES E2E：以 AES 0.9.0/r10 真實 CLI 對 F02–F10 每個工作包建立 mission/GoalBinding/PlanRevision/activation/ticket/grant/lease、verify-grant ALLOW 與 wrong-scope DENY、record-result；不得用單一 umbrella ticket 覆蓋。"
+    },
+    {
+      "id": "CNPGP-R50",
+      "text": "SBB acquisition runtime：每個 WP 有 schema-valid AcquisitionDecision（Reuse/Adapt/Build Delta/Defer/Reject、R0–R3），exact provider pin/version/digest/schema/license/rights/smoke/rollback/TTL；缺 decision、UNRESOLVED/latest/zero digest、Selected 冒 Qualified/Active 必拒。"
+    },
+    {
+      "id": "CNPGP-R51",
+      "text": "Golden Art Library 與 Reference Pack：Painted Frontier/Inked Myth 各有原創 reference pack、negative constraints、Golden Art Library entries 與 contact sheets；每個資產 L0–L6 AD-VQA 收據引用真實 rendered goldens、rights 與 reviewer arms。"
+    },
+    {
+      "id": "CNPGP-R52",
+      "text": "Single Current Truth completion：AMBP r6 current overlay 對 100 lifecycle、33 upgrade cases、60 PDQS、15 HG 逐列 exact-set、具 evidence/hash/claim ceiling；歷史 r4/r5 immutable；本輪不再留 target HOLD/PLANNED/candidate runtime 缺口（外部平台提交除外並明列）。"
+    },
+    {
+      "id": "CNPGP-R53",
+      "text": "Unattended bounded autonomy runtime：可執行 no-progress/livelock detector、策略上限 2、delivery 3、engineering 5、active children≤3、UNKNOWN 先 reconcile、缺權/超支/自動發布一律 HOLD 並產 machine-readable Owner decision request。"
+    },
+    {
+      "id": "CNPGP-R54",
+      "text": "RCA/Loop B fail-closed：分類由 changed_paths 與控制鏈決定；game-local 修補固定 B0_GAME_LOCAL_REPAIR，B2/B3 需 shared/core path 與 candidate/admission/activation/resume refs；自然首次觀察缺 raw 必 UNVERIFIED。"
+    },
+    {
+      "id": "CNPGP-R55",
+      "text": "Local store-kit readiness：以真實 rendered frames 產生 local copy/metadata/9 screenshots/keyframe trailer；不虛構 Steam AppID、不提交商店、不宣稱平台審核；外部提交保持 Owner/platform 權限。"
+    },
+    {
+      "id": "CNPGP-R56",
+      "text": "全量回歸與交付：pytest/Node/GUT/Godot headless+rendered journeys/QA guard/domain guard/MBP verifier/secret scan/release manifest 全綠；既有兩款 Web games、Frost Lantern holdout、asset/toolchain/delivery 證據保留並重驗。"
+    },
+    {
+      "id": "CNPGP-R57",
+      "text": "Remote handoff／immutability：r6 current 文件/單一入口/readback 與 AMBP/HANDOFF-AMBP-R6 一致；v0.1.0/v0.2.0 tags/Release/assets 與 r4/r5 archive bytes 不改寫；commit/push main/readback。"
     }
   ],
-  "domain_terms": [
-    {
-      "term": "CNPGP",
-      "meaning": "Code-Native Procedural Game Production：代碼與可重建 recipe 為正式資產來源的遊戲生產引擎。"
-    },
-    {
-      "term": "LOOP A",
-      "meaning": "Game Production Loop：設計→AMBP→資產→runtime→多 oracle→玩家旅程→交付。"
-    },
-    {
-      "term": "LOOP B",
-      "meaning": "Engine Evolution Loop：blocker→checkpoint→RCA→candidate→獨立驗收→受控切換→同一 Goal 續跑。"
-    },
-    {
-      "term": "CAC",
-      "meaning": "CNPGP × AES Collaboration And Control 契約；十二條 fail-closed 條款。"
-    },
-    {
-      "term": "TEST_ENV_ONLY",
-      "meaning": "本地結構證據，不是 host attestation、J5、formal qualification 或 public release。"
-    },
-    {
-      "term": "OIRP",
-      "meaning": "Owner Intent Reconstruction & Preservation；來源→原子→裁決→接受規格；AI 建議不得升為 Owner 明示。"
-    },
-    {
-      "term": "SBB",
-      "meaning": "Search Before Build；reuse-first acquisition decision 與 Named→Selected→Qualified→Active 技術狀態，PLANNED runtime。"
-    },
-    {
-      "term": "AD-VQA",
-      "meaning": "Art Direction & Visual Quality Assurance；L0 原意/參考到 L6 fresh review 的七層責任分類，不是七個 agent。"
-    },
-    {
-      "term": "PDQS",
-      "meaning": "Professional Demo Quality Specification；12 域 60 criteria + 15 Hard Gates 的 CNPGP 內部候選品質協議。"
-    },
-    {
-      "term": "AAF-CN",
-      "meaning": "Agent Asset Factory — Code-Native；recipe/seed/provider/rights/cache/atomic rebuild 與可追溯輸出的資產工廠契約。"
-    },
-    {
-      "term": "Painted Frontier",
-      "meaning": "CNPGP 原創固定視角手繪混合 3D profile；只取技術方向，不複製 DuneCrawl 資產、世界觀或 UI。"
-    },
-    {
-      "term": "Inked Myth",
-      "meaning": "CNPGP 原創高對比/動態骨架與 VFX 美術 profile；只取 Hades 類風格語法，不複製其表達。"
-    },
-    {
-      "term": "Windforge Expedition",
-      "meaning": "候選《風爐遠征》原創 E2E 施工樣本；本輪只完成 profile/藍圖/契約，不宣稱遊戲已實作或驗收。"
-    },
-    {
-      "term": "Provider Qualification",
-      "meaning": "實際 version/commit/digest/origin/license/schemaDigest/smoke/rollback/expiry/TTL 證據通過後方可 Qualified/Active。"
-    }
-  ],
-  "components": [
-    {
-      "name": "cnpgp.preflight",
-      "role": "formal fail-closed 與 local candidate 模式分離"
-    },
-    {
-      "name": "cnpgp.assets",
-      "role": "seeded code-native recipe、cache digest、atomic rebuild"
-    },
-    {
-      "name": "cnpgp.triage",
-      "role": "B0-B6 路由與 canonical failure signature"
-    },
-    {
-      "name": "cnpgp.evolution",
-      "role": "checkpoint/E01-E12/admission/atomic switch/rollback/resume"
-    },
-    {
-      "name": "cnpgp.experience",
-      "role": "verified experience registry 與 scoped query"
-    },
-    {
-      "name": "cnpgp.evidence",
-      "role": "exact-set、manifest、tamper/stale/foreign 拒絕"
-    },
-    {
-      "name": "games/spectrum-harbor",
-      "role": "R1 原創 2D puzzle，完整玩家旅程"
-    },
-    {
-      "name": "games/neon-tactics",
-      "role": "R2 原創異質 2.5D tactical autobattler；泛用性 reference，不引用特定遊戲"
-    },
-    {
-      "name": "adapters/aes",
-      "role": "呼叫實際 AES CLI / PA compiler；不自造 grant 或 attestation"
-    },
-    {
-      "name": "cnpgp.oirp_projection",
-      "role": "授權來源→原意原子→需求/案例反向追蹤；不建立新 DB 或第二 canonical writer"
-    },
-    {
-      "name": "cnpgp.work_package",
-      "role": "lifecycle IDs、capability need、acquisition decision、AES grant 與 domain acceptance 的薄交接投影"
-    },
-    {
-      "name": "cnpgp.provider_registry",
-      "role": "profile-scoped Named/Selected/Qualified/Active 與 provider qualification lock 投影"
-    },
-    {
-      "name": "cnpgp.ad_vqa_pdqs",
-      "role": "AD-VQA 七層責任分類、PDQS exact-set 與局域 structural guard；不冒充 formal/人類偏好"
-    },
-    {
-      "name": "cnpgp.domain_guard",
-      "role": "stdlib 結構閘門，驗 same-subject、60/15 exact-set、weights/floor/path/hash；formal 由 AES/PA 原權面"
-    },
-    {
-      "name": "profiles.godot_hybrid_3d",
-      "role": "首個 3D Selected_NOT_QUALIFIED profile；lock/qualification receipt 為 null 時 fail-closed"
-    },
-    {
-      "name": "profiles.web_code_native",
-      "role": "保留既有 Canvas/Edge/兩參考遊戲之 Profile C，不被迫遷移"
-    }
-  ],
-  "contracts": [
-    {
-      "name": "collaboration",
-      "rule": "AES controller required；managed grant 缺失 fail-closed；local candidate 不得升格 formal。"
-    },
-    {
-      "name": "asset",
-      "rule": "recipe/seed/generator/license/source refs 完整；CN-0/1 需外部核准；cache tamper 拒絕。"
-    },
-    {
-      "name": "blocker",
-      "rule": "failure signature 由 oracle/subsystem/invariant/minimized input/failure class 決定，不由 label/goal 改寫。"
-    },
-    {
-      "name": "checkpoint",
-      "rule": "不可變快照並驗 digest；unknown_count > 0 禁止 resume。"
-    },
-    {
-      "name": "rca",
-      "rule": "控制 + 一次一變量 interventions；恰一個排他支持才 CONFIRMED，否則 UNVERIFIED。"
-    },
-    {
-      "name": "candidate",
-      "rule": "隔離 immutable bundle；禁止修改 Oracle/holdout/gate/protected 路徑。"
-    },
-    {
-      "name": "admission",
-      "rule": "獨立 verifier、exact testset、scope/TTL、rollback 必要；MISSION_LOCAL 不變 GLOBAL。"
-    },
-    {
-      "name": "activation",
-      "rule": "journal PREPARED→CAS replace→readback→effect complete；crash→reconcile，不盲重送。"
-    },
-    {
-      "name": "experience",
-      "rule": "僅 AUTHORIZED/PINNED 且未撤銷、版本/scope 適用者可檢索。"
-    },
-    {
-      "name": "evidence",
-      "rule": "manifest 僅相對 POSIX 路徑；hash/bytes 不符、缺件、多檔、stale identity 拒絕。"
-    },
-    {
-      "name": "compatibility",
-      "rule": "AES 0.6.0/r7 + Compiler 0.3.5 + FDE 0.1.1 + CKRS 0.5.1 為 r4 pin；舊 0.5.0/r6 僅 local legacy cohort，strict same-DB 未重跑前 CR-03 HOLD。"
-    },
-    {
-      "name": "oirp",
-      "rule": "每個文義原子需 source/hash/locator/quote/owner_role/status/supersedes；缺 source/role fail-closed，AI inferred 不得升為 explicit。"
-    },
-    {
-      "name": "sbb_acquisition",
-      "rule": "work package 需有效 acquisition decision ref；Named≠選定、Selected≠合格、Qualified≠已核准使用，缺 grant/lock 不得執行。"
-    },
-    {
-      "name": "provider",
-      "rule": "provider 狀態必綁 exact version/digest/origin/license/schemaDigest/smoke/rollback/expiry；zero hash、目錄字串與布林自簽拒絕。"
-    },
-    {
-      "name": "ad_vqa_pdqs",
-      "rule": "PDQS 60+15HG exact-set、same build/subject、權重 8/10/16/12/8/14/7/7/6/7/2/3、>=85 且域>=75/critical>=80、HG 全 PASS；缺/重複/stale/tamper/路徑逃逸拒絕。"
-    },
-    {
-      "name": "lifecycle_mapping",
-      "rule": "100 IDs 必須各有 EXISTS/NOT_APPLICABLE+reason/FAIL 處置；不可空白，設計覆蓋率不得充當 PASS。"
-    },
-    {
-      "name": "release_separation",
-      "rule": "AMBP 主用可施工 approval 與 CNPGP product release tag/publication/formal qualification 分離；v0.1.0 不可被改寫。"
-    }
-  ],
-  "hosts": [
-    {
-      "host": "Codex native (this session)",
-      "role": "Main canonical writer + 3 read-only subagents + local shell；無 protected attestation",
-      "state": "LOCAL_RAW_NOT_ATTESTED"
-    },
-    {
-      "host": "AES 0.6.0 / AMBP r7 local CLI",
-      "role": "GoalBinding / PlanRevision / lane / grant / result / evidence 控制收據；M1 local limited",
-      "state": "TEST_ENV_ONLY__NOT_HOST_ATTESTED"
-    },
-    {
-      "host": "PA-ASES Blueprint Compiler 0.3.5 / FDE 0.1.1",
-      "role": "真四 PACK AMBP 編譯、bundle validate 與 FDE Assure/Deliver 工具鏈",
-      "state": "LOCAL_RELEASE_LOCK_READBACK"
-    },
-    {
-      "host": "CKRS 0.5.1",
-      "role": "OutcomeContract JIT 動態研究、exact lexical search、report audit 與 manifest",
-      "state": "TREE_HASH_READBACK__EXACT_LEXICAL_ONLY"
-    },
-    {
-      "host": "Microsoft Edge 159.0.4402.72 CDP (local)",
-      "role": "既有兩款參考遊戲的真輸入/截圖/console 證據；非 3D/GPU/音訊認證",
-      "state": "LOCAL_TESTED_CANDIDATE"
-    },
-    {
-      "host": "Godot 4.x / Blender / GUT / glTF Validator / FFmpeg",
-      "role": "Godot Hybrid 3D profile 候選 provider 與最小 smoke/rollback 對象",
-      "state": "SELECTED_NOT_INSTALLED_NOT_QUALIFIED"
-    },
-    {
-      "host": "GitHub shw097-team/CNPGP",
-      "role": "既有 public repo；Owner 已授權 v0.1.0 發布歷史，本輪授權推送 AMBP r4 施工基線但不建立新 Release/tag",
-      "state": "AUTHORIZED_DELIVERY__NO_NEW_PRODUCT_RELEASE"
-    }
-  ],
-  "acceptance_cases": [
-    {
-      "id": "CNPGP-AC-01",
-      "expected": "真 PA compiler 產四 PACK、bundle digest 與 HOLD 缺件記錄"
-    },
-    {
-      "id": "CNPGP-AC-02",
-      "expected": "formal preflight fail-closed；local candidate 明確標示"
-    },
-    {
-      "id": "CNPGP-AC-03",
-      "expected": "asset 同 seed 重建 deterministic；畸形/tamper/unsafe 拒絕"
-    },
-    {
-      "id": "CNPGP-AC-04",
-      "expected": "B0-B6 路由；相同 failure 改 label/goal 仍去重"
-    },
-    {
-      "id": "CNPGP-AC-05",
-      "expected": "RCA 無排他因果回 UNVERIFIED；不得盲升格"
-    },
-    {
-      "id": "CNPGP-AC-06",
-      "expected": "Oracle/holdout/gate mutation 候選被拒"
-    },
-    {
-      "id": "CNPGP-AC-07",
-      "expected": "crash 邊界不混合 bundle；UNKNOWN reconcile 不重送"
-    },
-    {
-      "id": "CNPGP-AC-08",
-      "expected": "canary fail rollback 舊 pointer/game 且 HOLD"
-    },
-    {
-      "id": "CNPGP-AC-09",
-      "expected": "resume 同 goal key、counters 單調、fresh grant"
-    },
-    {
-      "id": "CNPGP-AC-10",
-      "expected": "experience 僅已核准、scope/version 適用可查"
-    },
-    {
-      "id": "CNPGP-AC-11",
-      "expected": "evidence 拒缺案/重複/skip/stale/foreign/tamper"
-    },
-    {
-      "id": "CNPGP-AC-12",
-      "expected": "R1 光譜港真瀏覽器完成入口→教學→五關/失敗重試→存檔"
-    },
-    {
-      "id": "CNPGP-AC-13",
-      "expected": "R2 牙衛前哨真瀏覽器完成選隊→決策→自動戰→結算→保存"
-    },
-    {
-      "id": "CNPGP-AC-14",
-      "expected": "兩遊戲 console/page error 0、截圖 SHA 寫入 manifest"
-    },
-    {
-      "id": "CNPGP-AC-15",
-      "expected": "AES 真 CLI receipts、UNKNOWN reconcile、stale grant DENY"
-    },
-    {
-      "id": "CNPGP-AC-16",
-      "expected": "兩異質遊戲共用同一 core digest；profile/game code 隔離，core 無單一遊戲規則"
-    },
-    {
-      "id": "CNPGP-AC-17",
-      "expected": "installable wheel/zip + clean install/readback + rollback"
-    },
-    {
-      "id": "CNPGP-AC-18",
-      "expected": "secret scan 0、GitHub remote readback、不是 public release"
-    },
-    {
-      "id": "CNPGP-AC-19",
-      "expected": "B3 resume 綁定 DOGFOOD：old fail/new pass、第一策略被 verifier 拒絕並回滾、第二策略 applied/resumed、holdout regression 拒 GLOBAL"
-    },
-    {
-      "id": "U-T01",
-      "expected": "actual repo baseline current version, 54 Python / 12 Node / Edge E2E — same locked core no regressions; count exact baseline cases (not merely count green)"
-    },
-    {
-      "id": "U-T02",
-      "expected": "strict preflight missing host/J5, local candidate flag — strict DENY, explicit local ceiling; both raw exits"
-    },
-    {
-      "id": "U-T03",
-      "expected": "CKRS same SemVer different hash, provider hash zero, wrong AES revision — BLOCK; raw version/doctor and expected lock"
-    },
-    {
-      "id": "U-T04",
-      "expected": "actual same DB import-native→round init→effect, repeated idempotent import — no GOAL_KEY_CONFLICT same mission; different mission same key DENY; restart state readback"
-    },
-    {
-      "id": "U-T05",
-      "expected": "scope overlap/lease expiry/old PlanRevision/grant replay — DENY no mutation; real disjoint git worktree receipts"
-    },
-    {
-      "id": "U-T06",
-      "expected": "missing source/retired Owner atom/canonical mismatch; valid OIRP/AMBP — reject missing; true compiler exact four PACK & case map"
-    },
-    {
-      "id": "U-T07",
-      "expected": "reuse stale license/expired decision / selected but inactive / valid cached R0 — first three HOLD, valid decision readback, no duplicate search/install"
-    },
-    {
-      "id": "U-T08",
-      "expected": "R2 research 3 rounds; contradictory sources/internal no match — uncertainty & explicit candidate exclusion; no false Verified"
-    },
-    {
-      "id": "U-T09",
-      "expected": "Godot/Blender/GLB good & malformed; wrong export templates — good import/export, invalid reject; actual logs, signed origin"
-    },
-    {
-      "id": "U-T10",
-      "expected": "GLB units/pivot/UV/rig/clip/collision/LOD and dependency — invalid asset rejected, deterministic rebuild or frozen output hash"
-    },
-    {
-      "id": "U-T11",
-      "expected": "generator same recipe/seed and changed seed/inputs — stable output within declared deterministic constraints, cache invalidation; stale digest reject"
-    },
-    {
-      "id": "U-T12",
-      "expected": "graybox player movement/interact/core loop, win/loss/retry — true inputs and event stream, not test cheat"
-    },
-    {
-      "id": "U-T13",
-      "expected": "native camera/scene render screenshots/depth & VFX/animation audio sync — real build-bound captures, wrong view/build negative"
-    },
-    {
-      "id": "U-T14",
-      "expected": "independent AD-VQA with approved original golden/anti-reference — technical/semantic rubric and raw; swapped/ambiguous order hold; hard fail despite high score"
-    },
-    {
-      "id": "U-T15",
-      "expected": "UI FTUE/menu/pause/settings/keyboard/resize/controller as claimed — no overflow/unreadable, focus navigation, input map correct"
-    },
-    {
-      "id": "U-T16",
-      "expected": "difficulty/economy/property tests across seed sets — no negative balance/softlock/unfair unavoidable hit; replays"
-    },
-    {
-      "id": "U-T17",
-      "expected": "save/corrupt save/old schema/restart/retry — backup/recovery/migration proof; malformed reject"
-    },
-    {
-      "id": "U-T18",
-      "expected": "target machine CPU/GPU/VRAM/frames/loading/audio capture — actual budgets, no headless substitution; raw traces"
-    },
-    {
-      "id": "U-T19",
-      "expected": "end-to-end clean export Windows full journey — install from exact artifact, stdout/errors/screens/video, exit gracefully"
-    },
-    {
-      "id": "U-T20",
-      "expected": "PDQS exact 60 + HG15; score 90 but HG failure, domain < floor — deny despite mean; omitted/duplicate/stale/NA unapproved deny"
-    },
-    {
-      "id": "U-T21",
-      "expected": "fresh independent reviewer/no-repair vs maker or same context — deny self/nonfresh/protected diff; raw verifier receipt"
-    },
-    {
-      "id": "U-T22",
-      "expected": "tamper/missing/extra/duplicate evidence, wrong subject/oracle, path traverse/symlink — fail closed manifest & local guard"
-    },
-    {
-      "id": "U-T23",
-      "expected": "B0/B1 vs B2/B3; failure injection and real blocked task classification — only eligible routed evolution; NATURAL status correct"
-    },
-    {
-      "id": "U-T24",
-      "expected": "controlled RCA two hypotheses with both/no interventions, exactly one cause — ambiguous deny, exclusive repair candidate only"
-    },
-    {
-      "id": "U-T25",
-      "expected": "crash at prepare/CAS before ack/after readback; UNKNOWN retries — reconcile, no duplicate effect, no mixed pointer, exact rollback"
-    },
-    {
-      "id": "U-T26",
-      "expected": "checkpoint_digest/ref/old bundle mismatch, rehashed forged ID/bad resume path/negative counter — deny before mutation; fresh grant same goal resumes only"
-    },
-    {
-      "id": "U-T27",
-      "expected": "frozen unseen game holdout/protected oracle tamper/regression — GLOBAL deny no holdout or leak/regression; old games unchanged"
-    },
-    {
-      "id": "U-T28",
-      "expected": "supply-chain scan/license/binary tamper/SBOM/external provenance — deny unknown vulnerabilities/rights/manifest mismatch per policy"
-    },
-    {
-      "id": "U-T29",
-      "expected": "Steam demo page metadata/store survey/content match, package hash — release-ready private only until account/app/review authority"
-    },
-    {
-      "id": "U-T30",
-      "expected": "workflow fork PR least privilege/no secrets/required-check wrong app or SHA/merge_group — protected readback actual trusted check, nonzero on missing; release disabled"
-    },
-    {
-      "id": "U-T31",
-      "expected": "delivery manifest/clean install/LKG rollback and no new provider — old release preserved, raw extraction/install/version/readback"
-    },
-    {
-      "id": "U-T32",
-      "expected": "experience candidate unauthorized/revoked/foreign vs authorized compatible — deny/valid scoped retrieval; record rejected candidates"
-    },
-    {
-      "id": "U-T33",
-      "expected": "cost/effectiveness measured with no host token telemetry — null NOT_MEASURED; CEE DESCRIPTIVE_ONLY, no claim superiority"
-    }
-  ],
-  "non_goals": [
-    "建立第二個 AES 或第四個 plugin/scheduler",
-    "修改 AES upstream/src 或偽造 host attestation/J5",
-    "把 CNPGP 侷限於口牙爭霸、RTS、2.5D 或任何單一遊戲/題材",
-    "把特定遊戲角色、規則、關卡或世界觀寫入 game-neutral core",
-    "擷取商業遊戲角色、圖像、音樂或關卡",
-    "未經 Owner 公開發布或宣稱 formal qualification",
-    "不在本輪安裝 Godot、Blender、FFmpeg、GUT、Godot Agent Kit 或任何外部套件；工具只能維持 Named/Selected 並帶 null lock 或 NOT_INSTALLED。",
-    "不在本輪製作或宣稱完成 Windforge Expedition 遊戲、3D 資產、GPU/音訊/目標硬體或 PDQS 正式品質驗收。",
-    "不把 AMBP r4 升格偷渡為 CNPGP 0.2.0 或新 GitHub Release/tag；v0.1.0 tag 與 release assets 保持 immutable。",
-    "PDQS 是 CNPGP 內部候選品質協議，不是 Valve 官方規格、不證明人類偏好、玩家喜好或購買意願，也不執行問卷/訪談。",
-    "不建立新的 OIRP/AIKD/SBB/CEE/RCA/CI runtime；P8 未落地前只記 advisory/shadow 契約投影，正式啟用須 AES 原權面。",
-    "不把測試清單、研究報告、bundle digest 或工具的 Selected 狀態冒充目標遊戲/目標硬體的 runtime PASS。"
-  ],
-  "dag": [
-    {
-      "task_id": "T01",
-      "depends_on": "",
-      "write_scope": "research,evidence/loop",
-      "expected": "CKRS JIT COMPLETE + baseline receipts"
-    },
-    {
-      "task_id": "T02",
-      "depends_on": "T01",
-      "write_scope": "AMBP,acceptance",
-      "expected": "real PA bundle + HOLD trace"
-    },
-    {
-      "task_id": "T03",
-      "depends_on": "T02",
-      "write_scope": "contracts,profiles,stack",
-      "expected": "CAC/domain schemas + fail-closed profile"
-    },
-    {
-      "task_id": "T04",
-      "depends_on": "T03",
-      "write_scope": "src/cnpgp,generators",
-      "expected": "engine core + asset tests green"
-    },
-    {
-      "task_id": "T05",
-      "depends_on": "T04",
-      "write_scope": "src/cnpgp",
-      "expected": "evolution/checkpoint/recovery tests green"
-    },
-    {
-      "task_id": "T06",
-      "depends_on": "T05",
-      "write_scope": "src/cnpgp,scripts",
-      "expected": "evidence/CLI/package tests green"
-    },
-    {
-      "task_id": "T07",
-      "depends_on": "T03",
-      "write_scope": "games/spectrum-harbor",
-      "expected": "R1 complete browser journey"
-    },
-    {
-      "task_id": "T08",
-      "depends_on": "T03",
-      "write_scope": "games/neon-tactics",
-      "expected": "R2 original dissimilar browser journey"
-    },
-    {
-      "task_id": "T09",
-      "depends_on": "T06,T07,T08",
-      "write_scope": "aes-dogfood,evidence",
-      "expected": "real AES controls + reconcile"
-    },
-    {
-      "task_id": "T10",
-      "depends_on": "T07,T08",
-      "write_scope": "evidence/browser",
-      "expected": "real input/screenshot/console raw"
-    },
-    {
-      "task_id": "T11",
-      "depends_on": "T06,T09,T10",
-      "write_scope": "verification,evidence/loops",
-      "expected": "F/NL/G dispositions + regression"
-    },
-    {
-      "task_id": "T12",
-      "depends_on": "T11",
-      "write_scope": "dist,docs,.github",
-      "expected": "generic manifest + GitHub remote readback"
-    },
-    {
-      "task_id": "T-U00",
-      "depends_on": "",
-      "write_scope": "README.md,AMBP/archive,evidence/ambp-upgrade-r4",
-      "expected": "baseline commit/tree/scans + r3 archive + source hashes; no missing HOLD"
-    },
-    {
-      "task_id": "T-U01",
-      "depends_on": "T-U00",
-      "write_scope": "contracts/cac,stack",
-      "expected": "AES 0.6.0 versioned compatibility + provider registry hard gates"
-    },
-    {
-      "task_id": "T-U02",
-      "depends_on": "T-U01",
-      "write_scope": "AMBP,research/ambp-upgrade-r4",
-      "expected": "R22-R32 + OIRP + real compiler bundle + CKRS audit"
-    },
-    {
-      "task_id": "T-U03",
-      "depends_on": "T-U01,T-U02",
-      "write_scope": "contracts/domain,stack",
-      "expected": "SBB/acquisition/provider/PDQS schemas + deny-unqualified cases"
-    },
-    {
-      "task_id": "T-U04",
-      "depends_on": "T-U03",
-      "write_scope": "profiles/production,scripts",
-      "expected": "Godot hybrid selected-not-qualified profile; no install/production claim"
-    },
-    {
-      "task_id": "T-U05",
-      "depends_on": "T-U04",
-      "write_scope": "src/cnpgp,games/original-demo",
-      "expected": "Godot adapter + input/state/replay + graybox (future implementation)"
-    },
-    {
-      "task_id": "T-U06",
-      "depends_on": "T-U04,T-U05",
-      "write_scope": "generators,profiles",
-      "expected": "3D AAF recipe/normals/rig/LOD/golden AD-VQA (future implementation)"
-    },
-    {
-      "task_id": "T-U07",
-      "depends_on": "T-U05,T-U06",
-      "write_scope": "games/original-demo",
-      "expected": "Windforge vertical slice + content + save/tutorial/UX (future implementation)"
-    },
-    {
-      "task_id": "T-U08",
-      "depends_on": "T-U07",
-      "write_scope": "verification,evidence",
-      "expected": "PDQS 60+15HG/GPU/audio/fresh review exact set (future implementation)"
-    },
-    {
-      "task_id": "T-U09",
-      "depends_on": "T-U08",
-      "write_scope": "dist,evidence,scripts",
-      "expected": "reproducible export/install/rollback/SBOM/store kit (future implementation)"
-    },
-    {
-      "task_id": "T-U10",
-      "depends_on": "T-U07,T-U08",
-      "write_scope": "evidence/loops,contracts",
-      "expected": "natural B2/B3 separation + unseen holdout + old games regression"
-    },
-    {
-      "task_id": "T-U11",
-      "depends_on": "T-U09,T-U10",
-      "write_scope": ".github,docs,verification",
-      "expected": "protected required checks CR + final owner decision; never self-sign formal"
+  "revision": "2026.12.21-r6",
+  "scope_ref": "scope:cnpgp-full-landing-construction-baseline-r6",
+  "target_ref": "refs/heads/main",
+  "turns": [
+    {
+      "id": "USER-TASK-2026-12-21",
+      "refs": [
+        "current user turn"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "以 AES + AES-CKRS + AES-PA-ASES 對 CNPGP 四份來源文件研究、編制並自檢 AMBP，實作 AES × CNPGP E2E＋DOGFOOD＋雙 LOOP 工程，最多 5 次全棧迭代，最後在 shw097-team 建立 CNPGP repo 上傳過程與交付。"
+    },
+    {
+      "id": "OWNER-SCOPE-BOUNDARY",
+      "refs": [
+        "current user turn"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "CNPGP 必須是泛用版 AI Agent 全自動化遊戲製作工具，不檢視口牙爭霸或任何特定遊戲資料，不局限於任何單一遊戲；CNPGP 產物存 C:/Projects/Agent_Workspace/CNPGP_Workspace，AES DOGFOOD 產物存 C:/Projects/Agent_Workspace/AES_Workspace；憑證只用於建立全新 shw097-team/CNPGP repo；不得假造驗收。"
+    },
+    {
+      "id": "OWNER-SCOPE-GENERIC",
+      "refs": [
+        "current user addendum 2026-12-21"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "CNPGP 的產品目標是通用、game-neutral 的 AI Agent 全自動化遊戲製作引擎；來源中的口牙爭霸段落只作歷史研究案例，不作本輪前置、權威 GDD、必要輸入或交付目標。"
+    },
+    {
+      "id": "REJECT-UNSAFE-AUTONOMY",
+      "refs": [
+        "source/CNPGP_藍圖.md:333-391",
+        "source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:661-691"
+      ],
+      "role": "rejected",
+      "speaker": "Owner",
+      "text": "拒絕第二 scheduler/task store、CNPGP 自簽 Oracle 或 holdout、AES active 被同 run 修改、未授權公開發布、把 fixture 假稱自然 DOGFOOD。"
+    },
+    {
+      "conflict_id": "AES-HEAD-VS-PLAN-BASELINE",
+      "id": "CONFLICT-AES-PIN",
+      "refs": [
+        "actual git rev-parse/show in aes-dogfood/baseline"
+      ],
+      "role": "conflict",
+      "speaker": "Main",
+      "supersedes": [
+        "source/AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md:107-123 的 fcff6fd metadata-only pin"
+      ],
+      "text": "執行方案記 AES release commit fcff6fd；本機 tag v0.5.0 實際 HEAD 為後續結案 commit f72472b。以實際 checkout doctor/version 與 tag 實測記錄，不改 AES。"
+    },
+    {
+      "id": "DELEGATION-COOPERATIVE",
+      "refs": [
+        "AES v0.5.0/r6 profile claim_status"
+      ],
+      "role": "delegation",
+      "speaker": "Main",
+      "text": "可使用 native multi-agent read-only lanes、PA compiler 與 AES 本地 CLI；host 未提供獨立 attestation 前所有結果限 TEST_ENV_ONLY。"
+    },
+    {
+      "id": "DOGFOOD-ITER04-B3",
+      "refs": [
+        "evidence/dogfood/iter04/summary.json",
+        "verification/DOGFOOD-ITER04.md"
+      ],
+      "role": "inferred",
+      "speaker": "Main",
+      "text": "真實 B3 DOGFOOD 發現並修補 resume checkpoint/journal 綁定：舊版死碼守衛接受不屬於 journal 的 checkpoint；獨立 verifier 進一步用同 ID 重算 digest、負 strategy counter、resume_id 路徑逃逸否定第一版修補；最終版需綁完整 checkpoint_digest/old_bundle/checkpoint_ref、驗 checkpoint_id 推導與 counter/resume_id 安全，且 GLOBAL admission 需通過 holdout evaluation。"
+    },
+    {
+      "id": "OWNER-AMBP-R4-DIRECTIVE",
+      "refs": [
+        "current user message 2026-12-21"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "完成「AES全棧」LOOP：以《CNPGP x AES_全域升級藍圖》為主藍圖並整合《CNPGP_升級_討論》，對 CNPGP 現版 AMBP 進行研究、比對、升級、施工、自檢、破壞性缺漏測試、回歸與驗收，產出可直接進入實作施工的新版定案 AMBP，並依授權將過程證據、產物與交付物推送至目標 REPO；修補升級新版 AMBP 升格為主用＋可執行施工。"
+    },
+    {
+      "id": "OWNER-PROMPT-01",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L9-L25"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "Owner 提出研究問題（非該回合的直接產品裁決）：以 CKRS 重新鑑定 AI CODE NATIVE 與 2.5D 像素/DuneCrawl 式 2D 手繪投影+3D 場景混合的技術適配，不得預設立場；r4 以本次明示委託與主藍圖作成施工投影。"
+    },
+    {
+      "id": "OWNER-PROMPT-02",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L856-L878"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "Owner 明確要求研究可學習的 DuneCrawl 類畫面遊戲與近兩個月高熱度開源工具/技術/方法論，避免重造輪子並支援 Agent E2E 原創可玩 DEMO（工具清單非安裝授權）。"
+    },
+    {
+      "id": "OWNER-PROMPT-03",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L2270-L2292"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "Owner 提出美術命名、是否重構及雙核心混合美術的評估問題（非已選定答案），並明確要求建立真正的 AI Code-Native 美術/美感檢查能力與專業級審查方向；r4 以本次委託採納主藍圖的 additive profile 路線。"
+    },
+    {
+      "id": "OWNER-PROMPT-04",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L3923-L3946"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "Owner 明確要求 CNPGP 與 AES/CKRS/PA-ASES 以薄契約最大化複用、不重造控制面，並用 FDE-SBB 在美術資產製作前做研究/資源複用裁定；原句『每次資產多輪』與主藍圖 family/R0–R3 的粒度差保留為 CR-22。"
+    },
+    {
+      "id": "OWNER-PROMPT-05",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L5086-L5110"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "Owner 提出研究問題（非該回合的採納裁決）：reuse-first 是否應擴展到全遊戲生命週期玩法、設計、開發與製作資產，並要求評估落地性與價值；r4 以本次明示委託採納主藍圖的 R0–R3 分層投影。"
+    },
+    {
+      "id": "OWNER-PROMPT-06",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L6629-L6649"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "Owner 明確要求整理新版完整工具鏈總表並重評舊版工具價值/必要性；此為研究清單，不構成安裝、Qualified 或 Active 授權。"
+    },
+    {
+      "id": "OWNER-PROMPT-07",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L7941-L7967"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "Owner 明確目標是從一句話構想到完整可發布試玩級 DEMO 的全 AI 全自動生命週期，並提出覆蓋/可行性問題；8 階段/20 域/100 項/7 gate 與 Windforge 是主藍圖方法投影，non-goal 不得當成 Owner 指定固定 steps。"
+    },
+    {
+      "id": "OWNER-PROMPT-08",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L9289-L9310"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "Owner 明確要求採用 Grill Me/非專業用戶前提與 AI 自行補足設計缺口，並建立排除訪談的專業 DEMO 品質 SPEC；是否導入其他方法論仍為開放問題，PDQS 60/15HG/分數是主藍圖提案而非 Valve 官方或 Owner 字面數字。"
+    },
+    {
+      "conflict_id": "AES-0.5-R6-TO-0.6-R7",
+      "id": "CONFLICT-AES-PIN-R4",
+      "refs": [
+        "actual aes_cli.py version/doctor 0.6.0/r7",
+        "actual PA plugin manifest 0.3.5 / FDE 0.1.1",
+        "actual CKRS version tree dd09fa9781ac95799029e62146067bb0e8102e2dee8d8f1c565732ac5446c204",
+        "source/CNPGP x AES_全域升級藍圖.md:L8,L48-L50,L73-L84"
+      ],
+      "role": "conflict",
+      "speaker": "Main",
+      "supersedes": [
+        "contracts/cac/collaboration.json@0.1.0-candidate AES 0.5.0/r6",
+        "AMBP r3 host pin AES 0.5.0/r6 / Compiler 0.3.4"
+      ],
+      "text": "r3 與舊 CAC 綁 AES 0.5.0/r6、Compiler 0.3.4；本輪實際掛載為 AES 0.6.0/AMBP r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1。r4 以實際 pin 編譯並保留 0.5.0/r6 僅作 local legacy cohort，strict same-DB 正向/跨 mission 負向/restart 仍為 CR-03 HOLD。"
+    },
+    {
+      "id": "OWNER-UPGRADE-REJECTIONS",
+      "refs": [
+        "source/CNPGP x AES_全域升級藍圖.md:L16-L18,L73-L90,L131-L146,L274-L300,L640-L666",
+        "current user safety and acceptance boundaries"
+      ],
+      "role": "rejected",
+      "speaker": "Owner",
+      "text": "拒絕：把工具清冊或 Selected 當成已安裝/Qualified/Active；把 PDQS 冒稱 Valve 官方規格或人類偏好證明；新增第二 scheduler/task store 或 CNPGP 替代 SBB/OIRP/RCA；修改 AES upstream 或自簽 formal/host attestation；擷取商業遊戲資產或逆向重作關卡；將 AMBP r4 升格偷渡為新產品 release/tag；未經授權安裝 Godot/Blender、付費或發布。"
+    },
+    {
+      "conflict_id": "SBB-PER-ASSET-VS-FAMILY",
+      "id": "CONFLICT-SBB-GRANULARITY",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L3932",
+        "source/CNPGP x AES_全域升級藍圖.md:L203-L207"
+      ],
+      "role": "conflict",
+      "speaker": "Main",
+      "supersedes": [],
+      "text": "歷史 Owner 要求每次美術資產先做數輪研究；主藍圖 §5.3 改為 asset family/variant 共享 decision 並按 R0–R3 分層。r4 依本次明示委託採主藍圖作為施工投影，但該粒度差保留 CR-22，SBB 正式 enforcement 前需 Owner 確認。"
+    },
+    {
+      "conflict_id": "OWNER-QUESTION-VS-AMBP-ADOPTION",
+      "id": "CONFLICT-PROMPT-QUESTION-ADOPTION",
+      "refs": [
+        "source/CNPGP_升級_討論.md:L9-L25,L2270-L2292,L5086-L5110,L7941-L7967,L9289-L9310",
+        "current user message 2026-12-21"
+      ],
+      "role": "conflict",
+      "speaker": "Main",
+      "supersedes": [],
+      "text": "8 個歷史 Owner 段落含研究問句，不能被主藍圖 AI Response 偷升為該回合 Owner 決策。r4 採納 R22–R32 的權威是本次用戶明示委託與主藍圖主參考；歷史問句保留 OPEN 並列 CR-23。"
+    },
+    {
+      "id": "DELEGATION-WORKER-LANES-READONLY",
+      "refs": [
+        "native multi_agent_v1 read-only subagents this session",
+        "research/ambp-upgrade-r4/jit-state.json",
+        "aes-dogfood/ambp-r4/summary.json"
+      ],
+      "role": "delegation",
+      "speaker": "Main",
+      "text": "Main 為唯一 canonical writer；3 條子代理僅唯讀研究/審查 lane；CKRS 0.5.1 使用 brief/JIT/search/report-audit 動態研究；AES 0.6.0 M1/E1 或明確 local-limited control receipts；PA Compiler 0.3.5 真編譯；所有結果限 TEST_ENV_ONLY。"
+    },
+    {
+      "id": "OWNER-AMBP-R5-DIRECTIVE",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "以 AES 全棧 0.9.0（AES workflow、matching CKRS 0.6.0、PA Blueprint Compiler 0.4.0、FDE 0.2.0）與原生多子代理，將前輪 RCA/研究方案整合進 CNPGP AMBP，完成可執行新版 AMBP 的編譯、修補、狀態/驗證/契約/測試、破壞性缺漏檢查、回歸、需求與工具覆蓋/防降級/漂移/治理審查，保留 v0.1.0/v0.2.0 與 r4 歷史，將新版 AMBP 升格為主用可執行施工基線，提交並安全推送至目標 GitHub repo。"
+    },
+    {
+      "id": "OWNER-AMBP-R5-PREAUTH",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "用戶預授權，對於進行「檢測、檢查、修補」後產出的修補升級新版 AMBP，直接升格/授權/宣達為「主用 + 可執行施工」；並授權以指定本地憑證推送本次執行過程內容、證據、產物與交付到執行目標 REPO，供外部 AI 與工程團隊後續開發。"
+    },
+    {
+      "id": "R5-DELEGATION-MAIN-WRITER",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md"
+      ],
+      "role": "delegation",
+      "speaker": "Main",
+      "text": "Main 為唯一 canonical/merge writer；原生子代理只作並行唯讀研究/審查；以 CKRS JIT、AES 0.9.0 doctor/closure/tools/capability 與 PA Compiler 0.4.0 產生可重放收據；不建立第二 scheduler 或第二 task store。"
+    },
+    {
+      "conflict_id": "AMBP-R5-STACK-REBIND",
+      "id": "R5-CONFLICT-STACK-REBIND",
+      "refs": [
+        "evidence/ambp-upgrade-r5/aes-v090-doctor.json",
+        "evidence/ambp-upgrade-r5/ckrs-v060-version.json"
+      ],
+      "role": "conflict",
+      "speaker": "Main",
+      "supersedes": [
+        "AMBP r4 current AES 0.6.0/r7 pin; AES 0.7.0/r8 middle readback"
+      ],
+      "text": "r4 的 AES 0.6.0/r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1 收據保留為歷史 provenance；r5 current construction baseline 改綁 AES 0.9.0/r10、CKRS 0.6.0 tree 6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1、Compiler 0.4.0、FDE 0.2.0；不把歷史收據改寫成新版本。"
+    },
+    {
+      "id": "OWNER-R5-REJECTIONS",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md",
+        "AGENTS.md"
+      ],
+      "role": "rejected",
+      "speaker": "Owner",
+      "text": "拒絕：假造 AES ticket/grant/host attestation/formal qualification；把 Selected、Installed、Qualified、Active 互換；把 history r4 或 v0.1.0/v0.2.0 tag/assets 改寫；以 headless 或離線 Blender 預覽冒充真實 rendered gameplay；以 game-local B0 修補冒充共用引擎 Loop B；建立第二 scheduler/task store/canonical writer；未授權公開發布。"
+    },
+    {
+      "id": "OWNER-FULL-LANDING-2026-12-21",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "以 AES 全棧 0.9.0/r10 與原生多子代理，將 CNPGP AMBP、CNPGP × AES 全域升級藍圖及全部相關設計原意完整全量落地；整合前輪 RCA 與 v0.2.0 鑑定缺口，不留候選、未實作、PLANNED、runtime 缺口或 HOLD。"
+    },
+    {
+      "id": "OWNER-FULL-LANDING-PREAUTH",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "授權使用指定本地 GitHub 憑證把執行過程、證據、產物和交付推送到執行目標 repo，供外部 AI 與工程團隊後續開發。"
+    },
+    {
+      "id": "R6-DELEGATION-MAIN-WRITER",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+      ],
+      "role": "delegation",
+      "speaker": "Main",
+      "text": "Main 唯一 canonical/merge writer；子代理只讀研究/review；所有實質工作包先取得 AES 0.9.0 ticket/grant 並於 effect 前 verify-grant，不新增第二 scheduler/task store/writer。"
+    },
+    {
+      "conflict_id": "AMBP-R6-NO-LEFTOVER",
+      "id": "R6-STRICT-NO-LEFTOVER",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
+        "AMBP/current/current-status.json"
+      ],
+      "role": "conflict",
+      "speaker": "Main",
+      "supersedes": [
+        "r5 current target HOLD/PLANNED/candidate runtime gaps for this local scope"
+      ],
+      "text": "本輪 r6 以真實執行證據消除本 local scope 的候選/PLANNED/runtime 缺口；外部平台提交、host/J5/formal 與 OSS 授權仍只能依其權限誠實標示，不冒充完成。"
     }
   ]
 }

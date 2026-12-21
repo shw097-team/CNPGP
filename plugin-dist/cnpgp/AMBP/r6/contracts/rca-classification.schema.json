@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "causal_status": {
+      "enum": [
+        "CONFIRMED",
+        "UNVERIFIED",
+        "HOLD"
+      ]
+    },
+    "changed_paths": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "classification": {
+      "enum": [
+        "B0_GAME_LOCAL_REPAIR",
+        "B2_SHARED_ADAPTER_REPAIR",
+        "B3_SHARED_ENGINE_REPAIR",
+        "B4_PROVIDER_INVESTIGATION",
+        "B5_AES_SERIES_PROPOSAL_HOLD",
+        "B6_HOLD",
+        "UNVERIFIED"
+      ]
+    },
+    "control": {
+      "type": "object"
+    },
+    "hypotheses": {
+      "type": "array"
+    },
+    "natural_first_observation": {
+      "enum": [
+        "CONFIRMED",
+        "UNVERIFIED",
+        "NOT_APPLICABLE",
+        "SEPARATE_SYNTHETIC"
+      ]
+    }
+  },
+  "required": [
+    "failure_id",
+    "classification",
+    "changed_paths",
+    "natural_first_observation",
+    "causal_status",
+    "hypotheses",
+    "control"
+  ],
+  "title": "CNPGP RCA Classification r5",
+  "type": "object"
+}

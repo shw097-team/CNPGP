@@ -28,6 +28,28 @@
 | T-U09 | T-U08 | reproducible export/install/rollback/SBOM/store kit (future implementation) |
 | T-U10 | T-U07,T-U08 | natural B2/B3 separation + unseen holdout + old games regression |
 | T-U11 | T-U09,T-U10 | protected required checks CR + final owner decision; never self-sign formal |
+| T-R5-00 |  | r4 archive preserved; owner authority recorded; no missing baseline |
+| T-R5-01 | T-R5-00 | R01-R44 + R33-R44 turns/contracts/cases/DAG; OIRP no orphan |
+| T-R5-02 | T-R5-00 | Current Truth exact-set 100/60/15/33 + explicit baseline/current/claim layers |
+| T-R5-03 | T-R5-00 | semantic/RCA/control/SBB/render/art/unattended/governance destructive guards |
+| T-R5-04 | T-R5-01 | true Compiler 0.4.0 compile; four PACK + DAG + discovery + digest; scope_state OPEN |
+| T-R5-05 | T-R5-01,T-R5-02,T-R5-03,T-R5-04 | r5 verifier + r4 archive validation + failing negative mutation tests |
+| T-R5-06 | T-R5-04,T-R5-05 | AES 0.9.0/r10 doctor + CKRS tree + compiler/FDE binding; source version r5; lock/profile hash consistent |
+| T-R5-07 | T-R5-04,T-R5-05 | current docs consistent; old handoffs marked historical; current pointer single |
+| T-R5-08 | T-R5-06,T-R5-07 | full pytest/Node/verifiers/drift/semantic/coverage audit pass local structural |
+| T-R5-09 | T-R5-08 | delivery manifest self-consistent; v0.1.0/v0.2.0 release artifacts unchanged |
+| T-R5-10 | T-R5-09 | Main commit, safe credential-helper push, remote main readback equals HEAD; tags unchanged |
+| T-R6-00 | T-R5-10 | Freeze r5 archive and authorize r6 full landing |
+| T-R6-01 | T-R6-00 | Add R45-R57, R6 acceptance, OIRP atoms and r6 metadata; true Compiler compile |
+| T-R6-02 | T-R6-01 | Implement SBB/per-WP grant/unattended/QA/RCA runtime gates |
+| T-R6-03 | T-R6-01 | Implement full Windforge loop, 40 cases, GUT and real rendered journey |
+| T-R6-04 | T-R6-03 | Hidden/offscreen real GPU capture, 24 frames x2 profiles, window audit |
+| T-R6-05 | T-R6-03,T-R6-04 | Dual art profiles, Reference Pack, Golden Art Library, AD-VQA |
+| T-R6-06 | T-R6-01,T-R6-02 | Per-WP AES 0.9/r10 E2E and SBB decisions |
+| T-R6-07 | T-R6-03,T-R6-04,T-R6-05 | Execution-first PDQS60/HG15/AD-VQA receipt and guard |
+| T-R6-08 | T-R6-06,T-R6-07 | Full regression, destructive tests, drift/coverage verification |
+| T-R6-09 | T-R6-08 | Store kit, full build, manifest, docs and handoff |
+| T-R6-10 | T-R6-09 | Commit, safe push, remote readback, tags immutable |
 
 ## 驗收
 
@@ -83,3 +105,28 @@
 - `U-T31`：delivery manifest/clean install/LKG rollback and no new provider — old release preserved, raw extraction/install/version/readback
 - `U-T32`：experience candidate unauthorized/revoked/foreign vs authorized compatible — deny/valid scoped retrieval; record rejected candidates
 - `U-T33`：cost/effectiveness measured with no host token telemetry — null NOT_MEASURED; CEE DESCRIPTIVE_ONLY, no claim superiority
+- `CNPGP-R5-AC-01`：Current Truth overlay exact-set 100/33/60/15 and layer semantics — current status rows exact and no contradictory current claims
+- `CNPGP-R5-AC-02`：QA evidence semantics fail-closed — PDQS PASS↔NOT_RUN and hard-coded guard verdict rejected; valid fixture passes structural only
+- `CNPGP-R5-AC-03`：RCA classification and natural provenance — game-local patch cannot B2/B3; missing natural raw remains UNVERIFIED
+- `CNPGP-R5-AC-04`：Per-WP AES grant verified before effect — out-of-scope/expired/replayed/no-ticket effects denied
+- `CNPGP-R5-AC-05`：SBB/tool decision and provider anti-downgrade — missing decision/unqualified/zero digest/latest pin fails closed; 346/267 coverage exact
+- `CNPGP-R5-AC-06`：Background-only real render contract — foreground/physical input/headless draw0/offline preview rejected; real offscreen capture fields required
+- `CNPGP-R5-AC-07`：Dual-art and Golden/frame-level AD-VQA — two switchable profiles; per-asset per-layer real-frame refs and Golden refs required
+- `CNPGP-R5-AC-08`：Complete Windforge core loop contract — workshop/explore/gather/repair/combat/boss/return loop + 30 cases mapped
+- `CNPGP-R5-AC-09`：Unattended bounded autonomy — no-progress/caps/unknown/HOLD/owner-request rules verified
+- `CNPGP-R5-AC-10`：Current stack binding AES 0.9.0/r10 + CKRS tree — doctor/version/tree match; stale r4/AES0.6/0.7 rejected as current
+- `CNPGP-R5-AC-11`：Handoff/drift/immutability — single current index; r4 archive and v0.1.0/v0.2.0 tags unchanged; remote readback refreshed
+- `CNPGP-R5-AC-12`：Governance proportionality/coverage/overclaim — no new scheduler/store/canonical writer; formal/host/J5 claims rejected; optional remain nonblocking
+- `CNPGP-R6-AC-01`：F2 switches Painted Frontier/Inked Myth in same build; golden frames differ
+- `CNPGP-R6-AC-02`：hidden/offscreen audit background_only; draw_calls>0; 24 captures per profile
+- `CNPGP-R6-AC-03`：40/40 gameplay cases + GUT 10/10; real rendered journey reaches END
+- `CNPGP-R6-AC-04`：60 criteria + 15 gates + 2 reviewers coherent; no PASS vs NOT_RUN
+- `CNPGP-R6-AC-05`：9 WP tickets/grants/ALLOW/DENY/result receipts
+- `CNPGP-R6-AC-06`：9 decisions valid; zero digest/latest/state confusion rejected
+- `CNPGP-R6-AC-07`：golden frames/hash/metrics + original reference packs + L0-L6 AD-VQA
+- `CNPGP-R6-AC-08`：100/33/60/15 exact-set local verified; r4/r5 history immutable
+- `CNPGP-R6-AC-09`：no-progress/caps/unknown/publish negative tests fail closed
+- `CNPGP-R6-AC-10`：game-local cannot be engine evolution; natural raw/control refs enforced
+- `CNPGP-R6-AC-11`：9 real screenshots + keyframe trailer; no Steam claim
+- `CNPGP-R6-AC-12`：pytest/Node/GUT/Oracle verifiers/secret scan/release pass
+- `CNPGP-R6-AC-13`：commit/push/readback; tags and historical archive unchanged

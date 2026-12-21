@@ -10,8 +10,8 @@
           "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
         },
         "WindforgeExpedition.pck": {
-          "bytes": 279848,
-          "sha256": "8ce95164040bdfa16d94e28824bfdc6445f741fcdb4df689a02a30720017df82"
+          "bytes": 313248,
+          "sha256": "8523ec336ec9fb1d708e91590f5e1749128d524851fb7837398f3edc6e93388d"
         }
       }
     },
@@ -23,8 +23,8 @@
           "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
         },
         "WindforgeExpedition.pck": {
-          "bytes": 279848,
-          "sha256": "8ce95164040bdfa16d94e28824bfdc6445f741fcdb4df689a02a30720017df82"
+          "bytes": 313248,
+          "sha256": "8523ec336ec9fb1d708e91590f5e1749128d524851fb7837398f3edc6e93388d"
         }
       }
     },
@@ -36,8 +36,8 @@
           "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
         },
         "WindforgeExpedition.pck": {
-          "bytes": 279848,
-          "sha256": "0b53d4a5a54b4203dac0c5cec88c259982cd96df03b52ef646757a4ac3e78459"
+          "bytes": 313248,
+          "sha256": "164151c1568efc856435f15e4a23c356c85407a2ae679bdf5f5c7d9bea922fa1"
         }
       }
     }
@@ -62,7 +62,7 @@
     "exe_byte_identical": true,
     "full_build_files_identical": true,
     "pck_byte_identical": true,
-    "sealed_import_cache_digest": "8999cdd62b6be56e51a80729d7b7a372910b6b2c63189c48ca9946db918e2cfc",
+    "sealed_import_cache_digest": "0441738df251ba574759e4de2830bb3e6417156ec399edd0bf9e3f09216be250",
     "sealed_import_cache_relative": ".toolchain/delivery/windforge-import-cache/.godot"
   },
   "schema_version": 1,

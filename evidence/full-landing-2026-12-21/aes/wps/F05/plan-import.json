@@ -1,0 +1,53 @@
+{
+  "ok": true,
+  "goal_binding": {
+    "ok": true,
+    "schema_version": 1,
+    "kind": "GOAL_BINDING",
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F05",
+    "goal_key": "8b7471860338b10d39da323d9d798909fd3d2ecb4c545f6613c2297d7e40a1a6",
+    "goal_id": "goal-cnpgp-full-landing-2026-12-21-f05",
+    "goal_digest": "a9556c91afdd371a756f8570a56d5f291913103379efc4560af158e013bf4fd1",
+    "objective_digest": "5c186b50b33ba6046ecee7e8abc6110557fed4680a91fc5c847d4d7d97f557fb",
+    "native_goal_ref": null,
+    "source": "PORTABLE_GOAL",
+    "bound_at": "2026-12-21T15:43:49Z",
+    "host_receipt_id": null,
+    "host_authenticity_verified": false,
+    "digest": "a9130984b0c9d39b1e1d6fbc53f6de642d43f284875296e6bdc70d3f5fe5e081",
+    "reused": false
+  },
+  "plan_revision": {
+    "schema_version": 1,
+    "kind": "PLAN_REVISION",
+    "plan_id": "plan-cnpgp-full-landing-2026-12-21-f05",
+    "revision": 1,
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F05",
+    "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "goal_id": "goal-cnpgp-full-landing-2026-12-21-f05",
+    "status": "ACTIVE",
+    "tasks": [
+      {
+        "task_id": "F05",
+        "depends_on": [],
+        "lane_id": "lane-main-F05",
+        "write_scope": [
+          "scripts/render_capture.py",
+          "scripts/run_rendered_journey.py",
+          "scripts/capture_window_audit.py",
+          "evidence/render-capture",
+          "evidence/full-landing-2026-12-21/render-capture"
+        ],
+        "expected": "Hidden offscreen GPU frame capture with no foreground window/physical input, draw_calls>0, audio/timing/process audit",
+        "input_digest": "cf8e4f77532d9e4718890a580357215aa3a814d93530de7b01134cbd94022236",
+        "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+        "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md"
+      }
+    ],
+    "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+    "actor": "main",
+    "created_at": "2026-12-21T15:43:49Z",
+    "digest": "1286ddb0c580291a36ddb060c1971c87223a452bf1bfcf9f81db25c3b8d72fed"
+  },
+  "reused": false
+}

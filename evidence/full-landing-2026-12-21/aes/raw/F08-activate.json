@@ -1,0 +1,53 @@
+{
+  "activation": {
+    "activation_id": "act2-e6dafb76c9255ceb",
+    "authorized_by": "main",
+    "ckrs_binding_digest": null,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "created_at": "2026-12-21T15:43:54Z",
+    "digest": "49bbdcac5b6e05271ef9d81c0c9b554197d8535a9a573990b1e7aa311e33ef86",
+    "goal_binding_digest": "6d41cb265a186a19b904e8bcf76c7ad20ddeda6cbccfc3d230b530b28afc8bc5",
+    "goal_digest": "9b7d23c0e225e935efe3b3bbb05a94f07477f2fe35ad6240c68352f8379ffc3e",
+    "host_authenticity_verified": false,
+    "host_capability_digest": null,
+    "kind": "AES_ACTIVATION_RECEIPT_V2",
+    "lane_matrix_digest": "0b0803aaca8f60587a204ae8455acd9a8bb574c34730323d26feb2410becc0a1",
+    "lane_waves": [
+      1
+    ],
+    "lanes": [
+      {
+        "base_commit": "a67c564d484ade49830ead10b7f8fe1f711d43b2",
+        "canonical_writer": false,
+        "lane_id": "lane-main-F08",
+        "read_only": false,
+        "role": "implementer",
+        "single_lane_reason": "Single Main writer for this work package; all child lanes are read-only research/review.",
+        "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+        "write_scope": [
+          "scripts/build_windforge_qa.py",
+          "scripts/build_full_landing_qa.py",
+          "scripts/cnpgp_domain_guard.py",
+          "scripts/verify_fullstack.py",
+          "scripts/build_windforge_qa.py",
+          "evidence/windforge/qa",
+          "evidence/windforge/pdqs",
+          "evidence/windforge/ad-vqa",
+          "evidence/full-landing-2026-12-21/qa",
+          "tests/test_qa_semantics.py"
+        ]
+      }
+    ],
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F08",
+    "mode": "M1",
+    "ok": true,
+    "plan_digest": "eb3c520a1254788e56c5324ccd4d477d384df5f8b1eede69b8c06150f5479160",
+    "plan_id": "plan-cnpgp-full-landing-2026-12-21-f08",
+    "plan_revision": 1,
+    "profile": "aes-joint",
+    "schema_version": 1,
+    "status": "LOCAL_TEST_ENV_ONLY"
+  },
+  "ok": true,
+  "reused": false
+}

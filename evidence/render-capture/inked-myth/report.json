@@ -1,0 +1,430 @@
+{
+  "art_profile": "inked-myth",
+  "background_only": true,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER",
+  "errors": [],
+  "foreground_window_used": false,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "input_path": "AgentKit loopback TCP game.input -> Input.parse_input_event -> InputEventKey",
+  "journey": {
+    "captures": [
+      "00-title-start",
+      "01-title-alt-art",
+      "02-tutorial",
+      "03-zone0-explore",
+      "04-zone0-gathered",
+      "05-zone0-repaired",
+      "06-zone0-gate",
+      "07-zone0-combat",
+      "08-zone0-upgrade",
+      "09-zone1-explore",
+      "10-zone1-gathered",
+      "11-zone1-repaired",
+      "12-zone1-gate",
+      "13-zone1-combat",
+      "14-zone1-upgrade",
+      "15-zone2-explore",
+      "16-zone2-gathered",
+      "17-zone2-repaired",
+      "18-zone2-gate",
+      "19-zone2-combat",
+      "20-zone2-upgrade",
+      "21-boss-defeated-extract",
+      "22-extraction-lift",
+      "23-end"
+    ],
+    "final_state": {
+      "art_profile": "inked-myth",
+      "boss_defeated": true,
+      "boss_spawned": true,
+      "enemies": 0,
+      "events": 50,
+      "hp": 43.9,
+      "journey_complete": true,
+      "max_hp": 100.0,
+      "nodes": 6,
+      "paused": false,
+      "pending_nodes": 0,
+      "phase": 7,
+      "phase_name": "END",
+      "player_pos": [
+        0.0,
+        -2.87272095680237
+      ],
+      "repair_level": 3,
+      "resources": {
+        "aether": 2,
+        "gear": 0,
+        "scrap": 0
+      },
+      "stage": 2,
+      "upgrades": [
+        "Storm Edge",
+        "Storm Edge",
+        "Storm Edge"
+      ]
+    },
+    "frame_count": 24,
+    "frame_refs": [
+      {
+        "bytes": 182635,
+        "label": "00-title-start",
+        "path": "evidence/render-capture/inked-myth/keyframes/00-title-start.png",
+        "sha256": "e5b8be43284327b373092e6e78467d756cd4b615fcadb4dcb85574fbf121ebeb"
+      },
+      {
+        "bytes": 218859,
+        "label": "01-title-alt-art",
+        "path": "evidence/render-capture/inked-myth/keyframes/01-title-alt-art.png",
+        "sha256": "580448aa8273c5ff3552b07a48527c287dafb48a5c4e4e6f2d2b3d6a430cb009"
+      },
+      {
+        "bytes": 179240,
+        "label": "02-tutorial",
+        "path": "evidence/render-capture/inked-myth/keyframes/02-tutorial.png",
+        "sha256": "6764b5fb8c2a3ee09ef802dc8818656613400d79e9227df6891ee80dfb88d96c"
+      },
+      {
+        "bytes": 183824,
+        "label": "03-zone0-explore",
+        "path": "evidence/render-capture/inked-myth/keyframes/03-zone0-explore.png",
+        "sha256": "b6754208d3b21cfff333df26712fa88380ade2b21faba51dc707173553c26658"
+      },
+      {
+        "bytes": 176372,
+        "label": "04-zone0-gathered",
+        "path": "evidence/render-capture/inked-myth/keyframes/04-zone0-gathered.png",
+        "sha256": "e273f9cf7521c968e957b1ce8b7b1423114aceeff931dcf6c7fc862134b5d21e"
+      },
+      {
+        "bytes": 177031,
+        "label": "05-zone0-repaired",
+        "path": "evidence/render-capture/inked-myth/keyframes/05-zone0-repaired.png",
+        "sha256": "9400abbf500d23cf13e6deccbc7aaf33638519edc40555c95c879dc802b7691f"
+      },
+      {
+        "bytes": 177620,
+        "label": "06-zone0-gate",
+        "path": "evidence/render-capture/inked-myth/keyframes/06-zone0-gate.png",
+        "sha256": "3a16fa7612f90a79856154e767764a45d20bac9884d65d702efe54318b926830"
+      },
+      {
+        "bytes": 179021,
+        "label": "07-zone0-combat",
+        "path": "evidence/render-capture/inked-myth/keyframes/07-zone0-combat.png",
+        "sha256": "d05307d1afe24eafdcaf1df3ba656c9712e768f8d1937d15dd4fce219a614d09"
+      },
+      {
+        "bytes": 169758,
+        "label": "08-zone0-upgrade",
+        "path": "evidence/render-capture/inked-myth/keyframes/08-zone0-upgrade.png",
+        "sha256": "da6baadf272734891b391e30e1c8d04261532f0209c3d247e3a26dcf1c8b67f7"
+      },
+      {
+        "bytes": 186831,
+        "label": "09-zone1-explore",
+        "path": "evidence/render-capture/inked-myth/keyframes/09-zone1-explore.png",
+        "sha256": "6350bbe021b4d938c08f4f680808ece53e645b63d1e2334b4d94081485ea9eea"
+      },
+      {
+        "bytes": 178693,
+        "label": "10-zone1-gathered",
+        "path": "evidence/render-capture/inked-myth/keyframes/10-zone1-gathered.png",
+        "sha256": "a5dcb9d8ff7646e4ba4ea15927dfa278fa8e5e80d92e0715d20e1132b8e6358b"
+      },
+      {
+        "bytes": 178827,
+        "label": "11-zone1-repaired",
+        "path": "evidence/render-capture/inked-myth/keyframes/11-zone1-repaired.png",
+        "sha256": "17b930c355f6746205fe0dac76b31a3328e61ebd7445384b09c6a5cdecef80de"
+      },
+      {
+        "bytes": 179708,
+        "label": "12-zone1-gate",
+        "path": "evidence/render-capture/inked-myth/keyframes/12-zone1-gate.png",
+        "sha256": "5c96a63dd213a44f320fa0794c158ee8f1e084fe4920d7d303e1e1bfb25011d8"
+      },
+      {
+        "bytes": 183144,
+        "label": "13-zone1-combat",
+        "path": "evidence/render-capture/inked-myth/keyframes/13-zone1-combat.png",
+        "sha256": "7134b8588404e129428cbefd34441379673ed3c2ce064e839f6e7c6caefb0d29"
+      },
+      {
+        "bytes": 171664,
+        "label": "14-zone1-upgrade",
+        "path": "evidence/render-capture/inked-myth/keyframes/14-zone1-upgrade.png",
+        "sha256": "00770d75fdc63af991495f10c71421f03c3485750de65602fa3ce42625e7f358"
+      },
+      {
+        "bytes": 187650,
+        "label": "15-zone2-explore",
+        "path": "evidence/render-capture/inked-myth/keyframes/15-zone2-explore.png",
+        "sha256": "fc8fa68176c6035e95e5584c59b5827d75f481c327854cddeeeb8f513f58faef"
+      },
+      {
+        "bytes": 176280,
+        "label": "16-zone2-gathered",
+        "path": "evidence/render-capture/inked-myth/keyframes/16-zone2-gathered.png",
+        "sha256": "a3a0c0fcbb607174b5f37a7a34fcc4bcbeb758e2e71f9c3c0dcf837f19e8f6f1"
+      },
+      {
+        "bytes": 182232,
+        "label": "17-zone2-repaired",
+        "path": "evidence/render-capture/inked-myth/keyframes/17-zone2-repaired.png",
+        "sha256": "314ab84cc1fc67e4ac6f167088eeed16a04fd64ac7633e290fdf54fc1e2e21c1"
+      },
+      {
+        "bytes": 182221,
+        "label": "18-zone2-gate",
+        "path": "evidence/render-capture/inked-myth/keyframes/18-zone2-gate.png",
+        "sha256": "22ff3420a8874d7eae86c4cf7d79856c722d35d7f7464554a291ab49ae452647"
+      },
+      {
+        "bytes": 186688,
+        "label": "19-zone2-combat",
+        "path": "evidence/render-capture/inked-myth/keyframes/19-zone2-combat.png",
+        "sha256": "734a3653ded7ab051ea13f45ba84373021be9796bbe2de25ac5dedd659d957c1"
+      },
+      {
+        "bytes": 170764,
+        "label": "20-zone2-upgrade",
+        "path": "evidence/render-capture/inked-myth/keyframes/20-zone2-upgrade.png",
+        "sha256": "d46a1c495904afbd4207dfc8a9a6fc16ea706bffdcf202da8c0cd05e2d54c2a1"
+      },
+      {
+        "bytes": 171808,
+        "label": "21-boss-defeated-extract",
+        "path": "evidence/render-capture/inked-myth/keyframes/21-boss-defeated-extract.png",
+        "sha256": "37ccf197cba7a769142337b80f3f5d7c6753126f253b8645076f0ea6c7f081ee"
+      },
+      {
+        "bytes": 173572,
+        "label": "22-extraction-lift",
+        "path": "evidence/render-capture/inked-myth/keyframes/22-extraction-lift.png",
+        "sha256": "b7cabd16ba762fec11e9c5e1f8f413315a4d5c300eacd5ada00810541157df1c"
+      },
+      {
+        "bytes": 174192,
+        "label": "23-end",
+        "path": "evidence/render-capture/inked-myth/keyframes/23-end.png",
+        "sha256": "4815a10c15984b31a1d6ffae8589201fbda61d816f1f3c66c37e3abad93cc8ec"
+      }
+    ],
+    "journey_receipt": {
+      "bytes": 2087,
+      "path": "evidence/render-capture/inked-myth/journey_receipt.json",
+      "sha256": "0c9df7ea38509a399f6a77b431bd5d1590da6c61a3d343add2f42d0bc26dfdc8"
+    },
+    "save": {
+      "bytes": 596,
+      "path": "evidence/render-capture/inked-myth/windforge_save.json",
+      "sha256": "047c4af33b3f92c1ed734b2a8fc08dffb33349c1be9ce83ba3b5c431b8259b0d"
+    }
+  },
+  "kind": "CNPGP_RENDERED_JOURNEY_REPORT",
+  "ok": true,
+  "physical_input_used": false,
+  "profile_switches": 2,
+  "project_tree_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+  "raw": {
+    "bridge": "evidence/render-capture/inked-myth/raw/journey-bridge.jsonl",
+    "stderr": "evidence/render-capture/inked-myth/raw/render.stderr.txt",
+    "stdout": "evidence/render-capture/inked-myth/raw/render.stdout.txt"
+  },
+  "rendering": {
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.15.8278)",
+    "animation_plays": 12,
+    "art_profile": "inked-myth",
+    "audio_driver": "Dummy",
+    "captures": 24,
+    "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER",
+    "display_driver": "Windows",
+    "draw_calls_max": 208,
+    "enemy_attack_animations": 4,
+    "fps_from_mean_delta": 28.269,
+    "fps_monitor": 27.0,
+    "frame_time_ms_max": 140.94,
+    "frame_time_ms_mean": 35.374,
+    "frame_time_ms_p95": 38.399,
+    "frame_time_samples": 600,
+    "frames_drawn": 1403,
+    "frames_sampled": 1403,
+    "phase": "END",
+    "primitives_max": 7980,
+    "renderer": "gl_compatibility",
+    "rendering_driver": "opengl3_angle",
+    "samples": 4,
+    "sfx_plays": 54,
+    "vendor": "Google Inc. (NVIDIA)"
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "schema_version": 1,
+  "status": "REAL_OFFSCREEN_RENDER_JOURNEY_VERIFIED_LOCAL",
+  "visible_window_used": false,
+  "window_audit": {
+    "available": true,
+    "background_only_observed": true,
+    "foreground_is_game_any": false,
+    "samples": 5,
+    "visible_on_screen_any": false,
+    "window_sets": [
+      {
+        "available": true,
+        "background_only_observed": true,
+        "foreground_is_game": false,
+        "pid": 10676,
+        "virtual_screen": {
+          "bottom": 1234,
+          "left": 0,
+          "right": 5760,
+          "top": 0
+        },
+        "visible_on_screen": false,
+        "windows": [
+          {
+            "class": "Engine",
+            "hwnd": 1049116,
+            "intersects_virtual_screen": true,
+            "is_foreground": false,
+            "is_visible": false,
+            "pid": 24876,
+            "rect": {
+              "bottom": 1467,
+              "left": 1944,
+              "right": 2689,
+              "top": 1019
+            },
+            "title": "Windforge Expedition (DEBUG)"
+          }
+        ]
+      },
+      {
+        "available": true,
+        "background_only_observed": true,
+        "foreground_is_game": false,
+        "pid": 10676,
+        "virtual_screen": {
+          "bottom": 1234,
+          "left": 0,
+          "right": 5760,
+          "top": 0
+        },
+        "visible_on_screen": false,
+        "windows": [
+          {
+            "class": "Engine",
+            "hwnd": 1049116,
+            "intersects_virtual_screen": true,
+            "is_foreground": false,
+            "is_visible": false,
+            "pid": 24876,
+            "rect": {
+              "bottom": 1467,
+              "left": 1944,
+              "right": 2689,
+              "top": 1019
+            },
+            "title": "Windforge Expedition (DEBUG)"
+          }
+        ]
+      },
+      {
+        "available": true,
+        "background_only_observed": true,
+        "foreground_is_game": false,
+        "pid": 10676,
+        "virtual_screen": {
+          "bottom": 1234,
+          "left": 0,
+          "right": 5760,
+          "top": 0
+        },
+        "visible_on_screen": false,
+        "windows": [
+          {
+            "class": "Engine",
+            "hwnd": 1049116,
+            "intersects_virtual_screen": true,
+            "is_foreground": false,
+            "is_visible": false,
+            "pid": 24876,
+            "rect": {
+              "bottom": 1467,
+              "left": 1944,
+              "right": 2689,
+              "top": 1019
+            },
+            "title": "Windforge Expedition (DEBUG)"
+          }
+        ]
+      },
+      {
+        "available": true,
+        "background_only_observed": true,
+        "foreground_is_game": false,
+        "pid": 10676,
+        "virtual_screen": {
+          "bottom": 1234,
+          "left": 0,
+          "right": 5760,
+          "top": 0
+        },
+        "visible_on_screen": false,
+        "windows": [
+          {
+            "class": "Engine",
+            "hwnd": 1049116,
+            "intersects_virtual_screen": true,
+            "is_foreground": false,
+            "is_visible": false,
+            "pid": 24876,
+            "rect": {
+              "bottom": 1467,
+              "left": 1944,
+              "right": 2689,
+              "top": 1019
+            },
+            "title": "Windforge Expedition (DEBUG)"
+          }
+        ]
+      },
+      {
+        "available": true,
+        "background_only_observed": true,
+        "foreground_is_game": false,
+        "pid": 10676,
+        "virtual_screen": {
+          "bottom": 1234,
+          "left": 0,
+          "right": 5760,
+          "top": 0
+        },
+        "visible_on_screen": false,
+        "windows": [
+          {
+            "class": "Engine",
+            "hwnd": 1049116,
+            "intersects_virtual_screen": true,
+            "is_foreground": false,
+            "is_visible": false,
+            "pid": 24876,
+            "rect": {
+              "bottom": 1467,
+              "left": 1944,
+              "right": 2689,
+              "top": 1019
+            },
+            "title": "Windforge Expedition (DEBUG)"
+          }
+        ]
+      }
+    ]
+  },
+  "window_hidden_by_harness": true,
+  "window_hide_events": 1
+}

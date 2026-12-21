@@ -1,3 +1,3 @@
 Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
 
-WINDFORGE_READY phase=TITLE version=candidate-r1
+WINDFORGE_READY phase=TITLE version=candidate-r1 art_profile=painted-frontier

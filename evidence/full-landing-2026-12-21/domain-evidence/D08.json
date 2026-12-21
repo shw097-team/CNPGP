@@ -1,0 +1,20 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D08",
+  "evidence_refs": [
+    "evidence/assets-3d/report.json",
+    "evidence/art-direction/report.json",
+    "evidence/golden-art/painted-frontier/index.json",
+    "evidence/golden-art/inked-myth/index.json"
+  ],
+  "evidence_sha256": {
+    "evidence/art-direction/report.json": "772089952f201510101657b087f6bd2e9f3036cce9c60ab487810ced7192b9c0",
+    "evidence/assets-3d/report.json": "bf585ccd3e08c34fb6d994e20c3332017dbb3e02277ab292b9d60e6faa6e18d6",
+    "evidence/golden-art/inked-myth/index.json": "bb1417ceea5f5027ce96e8712443a832280dd472e6595d85072e9aba71e772ee",
+    "evidence/golden-art/painted-frontier/index.json": "a58abacad40e9b024edbb4011498dc1174222210234b6e11b28e52e7021bf212"
+  },
+  "kind": "CNPGP_LIFECYCLE_DOMAIN_EVIDENCE",
+  "revision": "2026.12.21-r6",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

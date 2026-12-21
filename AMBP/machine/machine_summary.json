@@ -20,11 +20,11 @@
     "game_neutral": true,
     "host_authenticity_verified": false,
     "new_scheduler": false,
-    "owner_authority_note": "Current user explicitly authorized AMBP r5 upgrade, self-check, destructive tests, promotion to main-use executable construction baseline, and push; not a new product release.",
+    "owner_authority_note": "Owner explicitly authorized r6 full landing, self-check, remediation, promotion to local main-use construction baseline and push; no new product release.",
     "p8_runtime": "IMPLEMENTED_LOCAL_TESTED_AES090",
     "pa_product_hold": true,
     "public_release_authorized_for_new_version": false,
-    "sbb_runtime": "STAGE1_CONTRACT_PROJECTION__RUNTIME_ENFORCEMENT_NEXT",
+    "sbb_runtime": "IMPLEMENTED_LOCAL_RUNTIME_GATE",
     "single_accountable_owner": "Main"
   },
   "base": {
@@ -33,20 +33,20 @@
     "ckrs": "0.6.0",
     "ckrs_plugin_tree_sha256": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
     "cnpgp": "0.2.0",
-    "cnpgp_ambp_previous": "2026.12.21-r4",
-    "cnpgp_ambp_target": "2026.12.21-r5",
+    "cnpgp_ambp_previous": "2026.12.21-r5",
+    "cnpgp_ambp_target": "2026.12.21-r6",
     "compiler": "0.4.0",
     "fde": "0.2.0",
     "historical_r4_pin": "AES 0.6.0/r7, Compiler 0.3.5, FDE 0.1.1, CKRS 0.5.1"
   },
-  "blueprint": "CNPGP x AES Global Upgrade 2026.12.21-r5-AMBP",
+  "blueprint": "CNPGP x AES Global Full Landing 2026.12.21-r6-AMBP",
   "caps": {
     "max_active_children": 3,
     "max_delivery_rounds": 3,
     "max_engineering_loop_iterations": 5,
     "max_same_root_cause_strategies": 2
   },
-  "construction": "AMBP_R5_UPGRADE_AND_EXECUTABLE_CONSTRUCTION_READINESS",
+  "construction": "AMBP_R6_FULL_LANDING_LOCAL_VERIFIED",
   "decision": "APPROVED_FOR_CONSTRUCTION_BASELINE",
   "kind": "CNPGP_AMBP_UPGRADE_MACHINE_SUMMARY",
   "mandatory_shared": [
@@ -128,7 +128,7 @@
       "state": "NAMED_ON_DEMAND"
     }
   ],
-  "proof_status": "AMBP_R5_STRUCTURAL_VERIFIED_LOCAL__TARGET_IMPLEMENTATION_NOT_RUN",
+  "proof_status": "FULL_LANDING_VERIFIED_LOCAL__TEST_ENV_ONLY",
   "quality_hard_gates": [
     "HG01",
     "HG02",
@@ -157,17 +157,63 @@
     "unattended_loop_guard",
     "governance_proportion"
   ],
+  "r6_acceptance_cases": [
+    "CNPGP-R6-AC-01",
+    "CNPGP-R6-AC-02",
+    "CNPGP-R6-AC-03",
+    "CNPGP-R6-AC-04",
+    "CNPGP-R6-AC-05",
+    "CNPGP-R6-AC-06",
+    "CNPGP-R6-AC-07",
+    "CNPGP-R6-AC-08",
+    "CNPGP-R6-AC-09",
+    "CNPGP-R6-AC-10",
+    "CNPGP-R6-AC-11",
+    "CNPGP-R6-AC-12",
+    "CNPGP-R6-AC-13"
+  ],
+  "r6_contracts": [
+    "full_landing_runtime",
+    "real_render_capture",
+    "golden_art_delivery",
+    "qa_execution_first",
+    "aes_per_wp_e2e",
+    "sbb_runtime_gate",
+    "local_store_kit_boundary"
+  ],
+  "r6_requirements": [
+    "CNPGP-R45",
+    "CNPGP-R46",
+    "CNPGP-R47",
+    "CNPGP-R48",
+    "CNPGP-R49",
+    "CNPGP-R50",
+    "CNPGP-R51",
+    "CNPGP-R52",
+    "CNPGP-R53",
+    "CNPGP-R54",
+    "CNPGP-R55",
+    "CNPGP-R56",
+    "CNPGP-R57"
+  ],
   "recommendation": "ADD_DOMAIN_ADAPTERS_NO_CORE_REWRITE",
   "required_case_counts": {
+    "acceptance_total": 77,
+    "dag_total": 46,
     "hard_gates": 15,
     "lifecycle": 100,
     "oird_owner_prompts": 8,
     "pdqs": 60,
     "r5_acceptance": 12,
     "r5_dag_tasks": 11,
+    "r6_acceptance": 13,
+    "r6_dag_tasks": 11,
+    "r6_requirements": 13,
+    "requirements_total": 57,
     "upgrade_regression": 33
   },
   "research_status": "RCA_INTEGRATED__LOCAL_STRUCTURAL_READY",
+  "revision": "2026.12.21-r6",
   "schema_version": 1,
   "selected_candidates": [
     "Godot editor",

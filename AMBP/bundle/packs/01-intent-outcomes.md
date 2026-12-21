@@ -27,6 +27,10 @@
 - `R5-DELEGATION-MAIN-WRITER` [delegation] Main 為唯一 canonical/merge writer；原生子代理只作並行唯讀研究/審查；以 CKRS JIT、AES 0.9.0 doctor/closure/tools/capability 與 PA Compiler 0.4.0 產生可重放收據；不建立第二 scheduler 或第二 task store。
 - `R5-CONFLICT-STACK-REBIND` [conflict] r4 的 AES 0.6.0/r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1 收據保留為歷史 provenance；r5 current construction baseline 改綁 AES 0.9.0/r10、CKRS 0.6.0 tree 6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1、Compiler 0.4.0、FDE 0.2.0；不把歷史收據改寫成新版本。
 - `OWNER-R5-REJECTIONS` [rejected] 拒絕：假造 AES ticket/grant/host attestation/formal qualification；把 Selected、Installed、Qualified、Active 互換；把 history r4 或 v0.1.0/v0.2.0 tag/assets 改寫；以 headless 或離線 Blender 預覽冒充真實 rendered gameplay；以 game-local B0 修補冒充共用引擎 Loop B；建立第二 scheduler/task store/canonical writer；未授權公開發布。
+- `OWNER-FULL-LANDING-2026-12-21` [explicit] 以 AES 全棧 0.9.0/r10 與原生多子代理，將 CNPGP AMBP、CNPGP × AES 全域升級藍圖及全部相關設計原意完整全量落地；整合前輪 RCA 與 v0.2.0 鑑定缺口，不留候選、未實作、PLANNED、runtime 缺口或 HOLD。
+- `OWNER-FULL-LANDING-PREAUTH` [explicit] 授權使用指定本地 GitHub 憑證把執行過程、證據、產物和交付推送到執行目標 repo，供外部 AI 與工程團隊後續開發。
+- `R6-DELEGATION-MAIN-WRITER` [delegation] Main 唯一 canonical/merge writer；子代理只讀研究/review；所有實質工作包先取得 AES 0.9.0 ticket/grant 並於 effect 前 verify-grant，不新增第二 scheduler/task store/writer。
+- `R6-STRICT-NO-LEFTOVER` [conflict] 本輪 r6 以真實執行證據消除本 local scope 的候選/PLANNED/runtime 缺口；外部平台提交、host/J5/formal 與 OSS 授權仍只能依其權限誠實標示，不冒充完成。
 
 ## 已記錄衝突／取代
 
@@ -35,6 +39,7 @@
 - `CONFLICT-SBB-GRANULARITY` 取代 []: 歷史 Owner 要求每次美術資產先做數輪研究；主藍圖 §5.3 改為 asset family/variant 共享 decision 並按 R0–R3 分層。r4 依本次明示委託採主藍圖作為施工投影，但該粒度差保留 CR-22，SBB 正式 enforcement 前需 Owner 確認。
 - `CONFLICT-PROMPT-QUESTION-ADOPTION` 取代 []: 8 個歷史 Owner 段落含研究問句，不能被主藍圖 AI Response 偷升為該回合 Owner 決策。r4 採納 R22–R32 的權威是本次用戶明示委託與主藍圖主參考；歷史問句保留 OPEN 並列 CR-23。
 - `R5-CONFLICT-STACK-REBIND` 取代 ['AMBP r4 current AES 0.6.0/r7 pin; AES 0.7.0/r8 middle readback']: r4 的 AES 0.6.0/r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1 收據保留為歷史 provenance；r5 current construction baseline 改綁 AES 0.9.0/r10、CKRS 0.6.0 tree 6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1、Compiler 0.4.0、FDE 0.2.0；不把歷史收據改寫成新版本。
+- `R6-STRICT-NO-LEFTOVER` 取代 ['r5 current target HOLD/PLANNED/candidate runtime gaps for this local scope']: 本輪 r6 以真實執行證據消除本 local scope 的候選/PLANNED/runtime 缺口；外部平台提交、host/J5/formal 與 OSS 授權仍只能依其權限誠實標示，不冒充完成。
 
 ## 非目標
 
@@ -53,3 +58,5 @@
 - 不以 r5 AMBP structural baseline 冒充新遊戲版本、GPU 品質、Steam store kit 或 formal qualification。
 - 不把 r4 historical baseline 的 PENDING_IMPLEMENTATION/NOT_RUN 直接回寫成 PASS；改由 current overlay 標示現況。
 - 不以 R5 acceptance structural PASS 代表全部目標遊戲功能已實作；目標實作仍需後續 WP 與 granted execution。
+- 不以 r6 local full landing 冒充新產品 tag/release、Steam AppID/提交、host attestation、J5、formal qualification、人類偏好或 OSS license 選擇。
+- 不修改 v0.1.0/v0.2.0 tag/Release/assets、r4/r5 archive 或保護 CI/ruleset。

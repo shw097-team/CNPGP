@@ -1,0 +1,41 @@
+{
+  "candidates": [
+    "aes-pa-ases"
+  ],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "created_at": "2026-12-21T00:00:00Z",
+  "decided_by": "main",
+  "decision": "Reuse",
+  "decision_id": "SBB-FULL-LANDING-F02",
+  "expires_at": "2027-01-20T00:00:00Z",
+  "formal_qualification_claimed": false,
+  "kind": "CNPGP_ACQUISITION_DECISION",
+  "provider_state": "Qualified",
+  "requirement_refs": [
+    "FULL-LANDING-F02"
+  ],
+  "research_depth": "R2",
+  "rights": {
+    "conflicts": [],
+    "license": "LicenseRef-CNPGP-Proprietary-Pending",
+    "reviewed": true
+  },
+  "schema_version": 1,
+  "selected": {
+    "digest": "9d4d2081a0802dc73f80588d361fb74ca25a6e7debefe80a591d79009a731cdd",
+    "formal_qualified": false,
+    "license": "LicenseRef-CNPGP-Proprietary-Pending",
+    "origin": "AES 0.9.0 / PA-ASES Blueprint Compiler 0.4.0 local plugin runtime",
+    "provider_id": "aes-pa-ases",
+    "qualification_evidence_ref": "evidence/toolchain-install/result.json",
+    "qualification_level": "LOCAL_RUNTIME_VERIFIED_NOT_FORMAL",
+    "rights_ref": "evidence/toolchain-install/result.json",
+    "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+    "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+    "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+    "version": "0.4.0"
+  },
+  "source_policy": "Reuse actual installed/pinned local tools with receipts; no new fourth runtime or unverified provider.",
+  "task_title": "AMBP r6 full-landing blueprint compiler",
+  "work_package_id": "F02"
+}

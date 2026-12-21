@@ -1,0 +1,54 @@
+{
+  "goal_binding": {
+    "bound_at": "2026-12-21T14:51:22Z",
+    "digest": "9074926e304720c9d8f0ffa9a7cd2692ccac22ff26d8019f34d6caf4e1ee8512",
+    "goal_digest": "68844d3e6f7dee5c7d4a3bebd76236167e0e653be03134778772906da937f475",
+    "goal_id": "goal-cnpgp-full-landing-2026-12-21-f09",
+    "goal_key": "0ad9ab4e2c6a9d33b66dcff72552a6de5a797197219014ace24dcdca55ec9a86",
+    "host_authenticity_verified": false,
+    "host_receipt_id": null,
+    "kind": "GOAL_BINDING",
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F09",
+    "native_goal_ref": null,
+    "objective_digest": "d11071e4c92c964fc0dff708fa45e5c95ec39877accdd71bcf72bb7d92f14b7a",
+    "ok": true,
+    "reused": false,
+    "schema_version": 1,
+    "source": "PORTABLE_GOAL"
+  },
+  "ok": true,
+  "plan_revision": {
+    "actor": "main",
+    "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+    "created_at": "2026-12-21T14:51:22Z",
+    "digest": "391230c824706ec5c5e7d1b4c9156095dad736090430381d2cd3ea5ed509b681",
+    "goal_id": "goal-cnpgp-full-landing-2026-12-21-f09",
+    "kind": "PLAN_REVISION",
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F09",
+    "plan_id": "plan-cnpgp-full-landing-2026-12-21-f09",
+    "revision": 1,
+    "schema_version": 1,
+    "status": "ACTIVE",
+    "tasks": [
+      {
+        "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+        "depends_on": [],
+        "expected": "All positive/negative/property/GUT/Node/verifier gates pass; current truth has no unfinished target gap",
+        "input_digest": "9c324e734f48031b34b7bbc20ec4d3023648305ae777a86776c8bf591a54dd07",
+        "lane_id": "lane-main-F09",
+        "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+        "task_id": "F09",
+        "write_scope": [
+          "tests",
+          "verification",
+          "evidence/full-landing-2026-12-21",
+          "research/full-landing-2026-12-21-r1",
+          "scripts/verify_full_landing.py",
+          "scripts/secret_scan.py"
+        ]
+      }
+    ]
+  },
+  "reused": false
+}

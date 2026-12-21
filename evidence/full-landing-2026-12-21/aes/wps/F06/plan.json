@@ -1,0 +1,29 @@
+{
+  "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+  "goal_id": "goal-cnpgp-full-landing-2026-12-21-f06",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F06",
+  "plan_id": "plan-cnpgp-full-landing-2026-12-21-f06",
+  "tasks": [
+    {
+      "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+      "depends_on": [],
+      "expected": "Painted Frontier and Inked Myth profiles switchable in one build with Golden Art Library, original references and real rendered frame AD-VQA",
+      "input_digest": "d8cb98ae7dc794d151d49fad18c1cc268294c86f4aacdb8dd53c8429c205326f",
+      "lane_id": "lane-main-F06",
+      "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+      "task_id": "F06",
+      "write_scope": [
+        "games/windforge-expedition/scripts/art_direction.gd",
+        "games/windforge-expedition/shaders",
+        "games/windforge-expedition/scripts/main.gd",
+        "generators/reference-pack",
+        "evidence/art-direction",
+        "evidence/golden-art",
+        "evidence/windforge/renders",
+        "scripts/build_art_direction.py",
+        "scripts/verify_dual_art.py",
+        "verification/ART-DIRECTION.md"
+      ]
+    }
+  ]
+}

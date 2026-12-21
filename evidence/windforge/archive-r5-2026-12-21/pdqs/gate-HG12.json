@@ -1,0 +1,15 @@
+{
+  "evidence_refs": [
+    "evidence/windforge/owner-ruling-nonblocking.md",
+    "evidence/delivery-fullstack/local-private-inventory.json"
+  ],
+  "evidence_sha256": {
+    "evidence/delivery-fullstack/local-private-inventory.json": "973bb6f9ec33dceabdded24be67010ad139a8365f1c174b89f5a65dadefd67e4",
+    "evidence/windforge/owner-ruling-nonblocking.md": "91b06a2d5a7b6b7efdc70a750c6577295bd4cda1654e4faca42b155b66a4829c"
+  },
+  "gate_id": "HG12",
+  "local_scope": "TEST_ENV_ONLY; owner ruling external stamps/store optional/non-blocking",
+  "rule": "Steam相關聲明與實際Build一致",
+  "source_ref": "N1 L10146",
+  "verdict": "PASS"
+}

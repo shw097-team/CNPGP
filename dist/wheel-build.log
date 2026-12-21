@@ -4,7 +4,7 @@ Processing c:\projects\agent_workspace\cnpgp_workspace
 Building wheels for collected packages: cnpgp
   Building wheel for cnpgp (pyproject.toml): started
   Building wheel for cnpgp (pyproject.toml): finished with status 'done'
-  Created wheel for cnpgp: filename=cnpgp-0.2.0-py3-none-any.whl size=45944 sha256=2784d2786dfd697daa9d605858b3e973d2a88790e32b6cebb300bf9ac79c2987
-  Stored in directory: C:\Users\user\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\AC\#!sandbox.{e5f627a4-63ca-4838-80d8-fbff5593da14}\Temp\pip-ephem-wheel-cache-th9unwea\wheels\01\7f\35\d1c646eca1e7f5becf47c428867ceaeaf26d49dd6da8e4f369
+  Created wheel for cnpgp: filename=cnpgp-0.2.0-py3-none-any.whl size=56709 sha256=806c44d3e3bd55941bdba6b3be0e6e772fefbb0dcd63ddec00187b9dceb3823c
+  Stored in directory: C:\Users\user\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\AC\#!sandbox.{ef2114bc-e450-4836-9592-ec7f99296f9f}\Temp\pip-ephem-wheel-cache-pk8rj94m\wheels\01\7f\35\d1c646eca1e7f5becf47c428867ceaeaf26d49dd6da8e4f369
 Successfully built cnpgp
 

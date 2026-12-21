@@ -1,0 +1,12 @@
+{
+  "default_on_no_reply": "HOLD",
+  "evidence_refs": [],
+  "irreversible": false,
+  "kind": "CNPGP_OWNER_DECISION_REQUEST_TEMPLATE",
+  "options": [],
+  "question": null,
+  "schema_version": 1,
+  "scope_change_ref": null,
+  "status": "TEMPLATE_ONLY_NOT_AN_ACTIVE_REQUEST",
+  "why_ai_cannot_decide": null
+}

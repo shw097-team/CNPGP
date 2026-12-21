@@ -1,0 +1,22 @@
+path	change_type	reason	task	gate	source
+AMBP/sources.json	REVISE	R22-R32/OIRP/source trace; compiler input	T-U02	G01	G4/N1
+AMBP/bundle/	GENERATE_ONLY	true PA Compiler output; no hand edits	T-U02	G01	G13
+AMBP/archive/	PRESERVE_LKG	r3 sources and bundle immutable rollback	T-U00	G01	G3
+AMBP/upgrade/	ADD_EXTRACTION	100 lifecycle + 60 PDQS + 15 HG + 33 U-T + provider matrix	T-U02	G01/G07	N1/N2
+contracts/cac/collaboration.json	ADDITIVE_MIGRATION	AES 0.6.0/r7 versioned compatibility; strict same-DB HOLD	T-U01	G00	G6/G8
+stack/toolchain.lock.json	VERSIONED_UPDATE	actual local digests/origin/rights/qualification fields; no zero hash	T-U01	G00/G09	G7/N2
+stack/provider-registry.json	ADD_PROJECTION	Named/Selected/Qualified/Active per named provider	T-U03	G00/G02	G7/N2
+contracts/domain/	ADDITIVE	work package/acquisition/provider/AD-VQA/PDQS schema projections	T-U02/T-U03	G01/G02	G4/N1
+profiles/production/godot-hybrid-3d.json	ADD_CANDIDATE	selected-not-qualified; null lock must hold	T-U04	G02	N1/W7
+profiles/toolchain-profiles.json	ADD_PROJECTION	four profiles without second runtime	T-U04	G00	N1
+scripts/cnpgp_domain_guard.py	ADD_CANDIDATE	stdlib auxiliary exact-domain guard; structural only	T-U08	G07	N1
+skills/cnpgp-*/SKILL.md	EXTEND_FUTURE	minimal domain projections of the eight existing skills	T-U02-T-U10	G01-G08	G1/N1
+src/cnpgp/adapters/	IMPLEMENT_FUTURE	provider call only under qualified lock + AES grant	T-U04/T-U05	G00/G03	G4/G6
+generators/	IMPLEMENT_FUTURE	3D AAF GLB/UV/rig/LOD/collision recipes + provenance	T-U06	G02	N1
+games/original-demo/	IMPLEMENT_FUTURE	Windforge vertical slice; do not alter two old games	T-U07	G04/G06	N1
+verification/	EXTEND_FUTURE	PDQS/HG/GPU/audio/fresh reviewer exact set	T-U08	G07	G5/N1
+evidence/ambp-upgrade-r4/	APPEND_ONLY	baseline/compile/CKRS/AES/AES receipts and failures	T-U00-T-U02	G07/G09	G4
+dist/	DEFER_NEW_VERSION	no new product release; v0.1.0 assets immutable	T-U09	G09	G4
+.github/workflows/	PROPOSED_ONLY	candidate CI; protected required check via separate CR	T-U11	G07/G09	G2/W13
+AES repo	NO_DIRECT_CHANGE	handoff B5/P8/CI CRs to AES authority	T-U01	G00	G2/G10
+games/spectrum-harbor;games/neon-tactics	PRESERVE_REGRESS	no forced conversion	T-U00	G04	G1/G5

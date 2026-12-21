@@ -1,0 +1,671 @@
+{
+  "artifact_path": "evidence/windforge/qa/pdqs-subject.json",
+  "build_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+  "claim_scope": "TEST_ENV_ONLY",
+  "criteria": [
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q01.json",
+      "evidence_sha256": "fe2e7b4de73a4ca2e16e033b2de0a224fce8b30a66624907ed367ffff197209d",
+      "id": "Q01.1",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q01.json",
+      "evidence_sha256": "fe2e7b4de73a4ca2e16e033b2de0a224fce8b30a66624907ed367ffff197209d",
+      "id": "Q01.2",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q01.json",
+      "evidence_sha256": "fe2e7b4de73a4ca2e16e033b2de0a224fce8b30a66624907ed367ffff197209d",
+      "id": "Q01.3",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q01.json",
+      "evidence_sha256": "fe2e7b4de73a4ca2e16e033b2de0a224fce8b30a66624907ed367ffff197209d",
+      "id": "Q01.4",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q01.json",
+      "evidence_sha256": "fe2e7b4de73a4ca2e16e033b2de0a224fce8b30a66624907ed367ffff197209d",
+      "id": "Q01.5",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q02.json",
+      "evidence_sha256": "bd20532ed85d63c154743504a553167a4b836f7d67e77c996f701358c90c46bf",
+      "id": "Q02.1",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q02.json",
+      "evidence_sha256": "bd20532ed85d63c154743504a553167a4b836f7d67e77c996f701358c90c46bf",
+      "id": "Q02.2",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q02.json",
+      "evidence_sha256": "bd20532ed85d63c154743504a553167a4b836f7d67e77c996f701358c90c46bf",
+      "id": "Q02.3",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q02.json",
+      "evidence_sha256": "bd20532ed85d63c154743504a553167a4b836f7d67e77c996f701358c90c46bf",
+      "id": "Q02.4",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q02.json",
+      "evidence_sha256": "bd20532ed85d63c154743504a553167a4b836f7d67e77c996f701358c90c46bf",
+      "id": "Q02.5",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q03.json",
+      "evidence_sha256": "a75a29b4a48b44a47813431b00e4c4707c702475e6eaa38d1fccfcdcee6d2641",
+      "id": "Q03.1",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q03.json",
+      "evidence_sha256": "a75a29b4a48b44a47813431b00e4c4707c702475e6eaa38d1fccfcdcee6d2641",
+      "id": "Q03.2",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q03.json",
+      "evidence_sha256": "a75a29b4a48b44a47813431b00e4c4707c702475e6eaa38d1fccfcdcee6d2641",
+      "id": "Q03.3",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q03.json",
+      "evidence_sha256": "a75a29b4a48b44a47813431b00e4c4707c702475e6eaa38d1fccfcdcee6d2641",
+      "id": "Q03.4",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q03.json",
+      "evidence_sha256": "a75a29b4a48b44a47813431b00e4c4707c702475e6eaa38d1fccfcdcee6d2641",
+      "id": "Q03.5",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q04.json",
+      "evidence_sha256": "efb781d3647d11eec6c402fd38dd2571400935109a703e92059fc5edfdb62b9b",
+      "id": "Q04.1",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q04.json",
+      "evidence_sha256": "efb781d3647d11eec6c402fd38dd2571400935109a703e92059fc5edfdb62b9b",
+      "id": "Q04.2",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q04.json",
+      "evidence_sha256": "efb781d3647d11eec6c402fd38dd2571400935109a703e92059fc5edfdb62b9b",
+      "id": "Q04.3",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q04.json",
+      "evidence_sha256": "efb781d3647d11eec6c402fd38dd2571400935109a703e92059fc5edfdb62b9b",
+      "id": "Q04.4",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q04.json",
+      "evidence_sha256": "efb781d3647d11eec6c402fd38dd2571400935109a703e92059fc5edfdb62b9b",
+      "id": "Q04.5",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q05.json",
+      "evidence_sha256": "ade52580d3a60921726558659e7654e8f0c18f9377e32aa5994c6dc84b97892d",
+      "id": "Q05.1",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q05.json",
+      "evidence_sha256": "ade52580d3a60921726558659e7654e8f0c18f9377e32aa5994c6dc84b97892d",
+      "id": "Q05.2",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q05.json",
+      "evidence_sha256": "ade52580d3a60921726558659e7654e8f0c18f9377e32aa5994c6dc84b97892d",
+      "id": "Q05.3",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q05.json",
+      "evidence_sha256": "ade52580d3a60921726558659e7654e8f0c18f9377e32aa5994c6dc84b97892d",
+      "id": "Q05.4",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q05.json",
+      "evidence_sha256": "ade52580d3a60921726558659e7654e8f0c18f9377e32aa5994c6dc84b97892d",
+      "id": "Q05.5",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q06.json",
+      "evidence_sha256": "7aef21f864cc6714b1dd494d9c3b345fd22281dce7dccdacc21fe7b96934e652",
+      "id": "Q06.1",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q06.json",
+      "evidence_sha256": "7aef21f864cc6714b1dd494d9c3b345fd22281dce7dccdacc21fe7b96934e652",
+      "id": "Q06.2",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q06.json",
+      "evidence_sha256": "7aef21f864cc6714b1dd494d9c3b345fd22281dce7dccdacc21fe7b96934e652",
+      "id": "Q06.3",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q06.json",
+      "evidence_sha256": "7aef21f864cc6714b1dd494d9c3b345fd22281dce7dccdacc21fe7b96934e652",
+      "id": "Q06.4",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q06.json",
+      "evidence_sha256": "7aef21f864cc6714b1dd494d9c3b345fd22281dce7dccdacc21fe7b96934e652",
+      "id": "Q06.5",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q07.json",
+      "evidence_sha256": "a98e51f45a41e07063c712675131dfe92a9f83184c8275cfbf26452bc6beb4a8",
+      "id": "Q07.1",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q07.json",
+      "evidence_sha256": "a98e51f45a41e07063c712675131dfe92a9f83184c8275cfbf26452bc6beb4a8",
+      "id": "Q07.2",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q07.json",
+      "evidence_sha256": "a98e51f45a41e07063c712675131dfe92a9f83184c8275cfbf26452bc6beb4a8",
+      "id": "Q07.3",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q07.json",
+      "evidence_sha256": "a98e51f45a41e07063c712675131dfe92a9f83184c8275cfbf26452bc6beb4a8",
+      "id": "Q07.4",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q07.json",
+      "evidence_sha256": "a98e51f45a41e07063c712675131dfe92a9f83184c8275cfbf26452bc6beb4a8",
+      "id": "Q07.5",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q08.json",
+      "evidence_sha256": "91c15d6c65bea6f76feebd4923c441bb6a2b012b618c363a6f20541d13625f71",
+      "id": "Q08.1",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q08.json",
+      "evidence_sha256": "91c15d6c65bea6f76feebd4923c441bb6a2b012b618c363a6f20541d13625f71",
+      "id": "Q08.2",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q08.json",
+      "evidence_sha256": "91c15d6c65bea6f76feebd4923c441bb6a2b012b618c363a6f20541d13625f71",
+      "id": "Q08.3",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q08.json",
+      "evidence_sha256": "91c15d6c65bea6f76feebd4923c441bb6a2b012b618c363a6f20541d13625f71",
+      "id": "Q08.4",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q08.json",
+      "evidence_sha256": "91c15d6c65bea6f76feebd4923c441bb6a2b012b618c363a6f20541d13625f71",
+      "id": "Q08.5",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q09.json",
+      "evidence_sha256": "f7611a4209b0c025aabb5c430f5ed6e7cd97263ccebc643b55cbe2a5c07bcbba",
+      "id": "Q09.1",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q09.json",
+      "evidence_sha256": "f7611a4209b0c025aabb5c430f5ed6e7cd97263ccebc643b55cbe2a5c07bcbba",
+      "id": "Q09.2",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q09.json",
+      "evidence_sha256": "f7611a4209b0c025aabb5c430f5ed6e7cd97263ccebc643b55cbe2a5c07bcbba",
+      "id": "Q09.3",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q09.json",
+      "evidence_sha256": "f7611a4209b0c025aabb5c430f5ed6e7cd97263ccebc643b55cbe2a5c07bcbba",
+      "id": "Q09.4",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q09.json",
+      "evidence_sha256": "f7611a4209b0c025aabb5c430f5ed6e7cd97263ccebc643b55cbe2a5c07bcbba",
+      "id": "Q09.5",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q10.json",
+      "evidence_sha256": "4a62f7cacd8f2d4311f56f30fabdab72e7b37deebbdcca1fca24a86746e65a89",
+      "id": "Q10.1",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q10.json",
+      "evidence_sha256": "4a62f7cacd8f2d4311f56f30fabdab72e7b37deebbdcca1fca24a86746e65a89",
+      "id": "Q10.2",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q10.json",
+      "evidence_sha256": "4a62f7cacd8f2d4311f56f30fabdab72e7b37deebbdcca1fca24a86746e65a89",
+      "id": "Q10.3",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q10.json",
+      "evidence_sha256": "4a62f7cacd8f2d4311f56f30fabdab72e7b37deebbdcca1fca24a86746e65a89",
+      "id": "Q10.4",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q10.json",
+      "evidence_sha256": "4a62f7cacd8f2d4311f56f30fabdab72e7b37deebbdcca1fca24a86746e65a89",
+      "id": "Q10.5",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q11.json",
+      "evidence_sha256": "0a89d7f8243e57b600973ee995d19f6fd4586ea8fc08524a04395938163ecb62",
+      "id": "Q11.1",
+      "na_authority_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+      "na_reason": "Owner ruling: local personal/community build; no Steam/store submission or store metadata scope.",
+      "preregistered_na": true,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "N/A"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q11.json",
+      "evidence_sha256": "0a89d7f8243e57b600973ee995d19f6fd4586ea8fc08524a04395938163ecb62",
+      "id": "Q11.2",
+      "na_authority_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+      "na_reason": "Owner ruling: local personal/community build; no Steam/store submission or store metadata scope.",
+      "preregistered_na": true,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "N/A"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q11.json",
+      "evidence_sha256": "0a89d7f8243e57b600973ee995d19f6fd4586ea8fc08524a04395938163ecb62",
+      "id": "Q11.3",
+      "na_authority_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+      "na_reason": "Owner ruling: local personal/community build; no Steam/store submission or store metadata scope.",
+      "preregistered_na": true,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "N/A"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q11.json",
+      "evidence_sha256": "0a89d7f8243e57b600973ee995d19f6fd4586ea8fc08524a04395938163ecb62",
+      "id": "Q11.4",
+      "na_authority_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+      "na_reason": "Owner ruling: local personal/community build; no Steam/store submission or store metadata scope.",
+      "preregistered_na": true,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "N/A"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q11.json",
+      "evidence_sha256": "0a89d7f8243e57b600973ee995d19f6fd4586ea8fc08524a04395938163ecb62",
+      "id": "Q11.5",
+      "na_authority_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+      "na_reason": "Owner ruling: local personal/community build; no Steam/store submission or store metadata scope.",
+      "preregistered_na": true,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "N/A"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q12.json",
+      "evidence_sha256": "0a93ee6ce7cf4668b7550b2eebb0a6aca465c56b6cf06837ef47a9eb90930458",
+      "id": "Q12.1",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q12.json",
+      "evidence_sha256": "0a93ee6ce7cf4668b7550b2eebb0a6aca465c56b6cf06837ef47a9eb90930458",
+      "id": "Q12.2",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q12.json",
+      "evidence_sha256": "0a93ee6ce7cf4668b7550b2eebb0a6aca465c56b6cf06837ef47a9eb90930458",
+      "id": "Q12.3",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q12.json",
+      "evidence_sha256": "0a93ee6ce7cf4668b7550b2eebb0a6aca465c56b6cf06837ef47a9eb90930458",
+      "id": "Q12.4",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q12.json",
+      "evidence_sha256": "0a93ee6ce7cf4668b7550b2eebb0a6aca465c56b6cf06837ef47a9eb90930458",
+      "id": "Q12.5",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    }
+  ],
+  "discrepancy_review_ref": "evidence/windforge/pdqs/discrepancy-review.json",
+  "hard_gates": [
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG01.json",
+      "evidence_sha256": "24fd19d9f32b2a56ae0f927b8ff3788b608662cfa9c4c851a93c60daa5e8969a",
+      "id": "HG01",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG02.json",
+      "evidence_sha256": "e7a949f62daafd47ea2770ef6abfb54c5bbc5462069b3eca70e8492e341dca68",
+      "id": "HG02",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG03.json",
+      "evidence_sha256": "e8ed20b6e12d093793e2ab9f4f055d06882a471e6098522353400270e382a938",
+      "id": "HG03",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG04.json",
+      "evidence_sha256": "21948e731e265ee166956853dcdc4f5de9977a9347692268cb20a8b2d8975957",
+      "id": "HG04",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG05.json",
+      "evidence_sha256": "295146f4c08aa9bcfb31563a908a99f6503a4c4be9526aaf8e619d441a530e95",
+      "id": "HG05",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG06.json",
+      "evidence_sha256": "af9abf96236f86a3aa848a2923852564ee6763ba2159e799386edba088b4a799",
+      "id": "HG06",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG07.json",
+      "evidence_sha256": "69283f7c2ff96cf05af98f21b671bb86d1c8711f5d0c377cce69476ab3f090f8",
+      "id": "HG07",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG08.json",
+      "evidence_sha256": "b476eb18a2fdf526b274010a1770243bada20eace9862ffb87359f6ca3dc7fcd",
+      "id": "HG08",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG09.json",
+      "evidence_sha256": "856f8e4f8f3afd7d777a42e15811bb7ee06f7484cebfebc7536bb6a8cd4cf0ae",
+      "id": "HG09",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG10.json",
+      "evidence_sha256": "b67cb3a629047d2783e493ef81b0c143e696382c2e2d12023fe5cae3ef68d9ac",
+      "id": "HG10",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG11.json",
+      "evidence_sha256": "817de675c3573bec4a549627f3ca9c3fcd414957d72ad4843c7099b9d24e7a99",
+      "id": "HG11",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG12.json",
+      "evidence_sha256": "75bd5f35dc6171327eb363e436608faec052a463d26e77d69e79ec3f508dd409",
+      "id": "HG12",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG13.json",
+      "evidence_sha256": "dd52de696119dc79db91356f15b99b8f245c183a3d8bc06b08480ecd62e1ffe3",
+      "id": "HG13",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG14.json",
+      "evidence_sha256": "08d2c9b9803a23708f98ff79face6caedbc707e587dfc6841c8e9dec8e8801a3",
+      "id": "HG14",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    },
+    {
+      "evidence_path": "evidence/windforge/pdqs/gate-HG15.json",
+      "evidence_sha256": "fa8f3c366b5840da4d22dd24922d911d7efaa4809338476cc6ed0f73ab661f4f",
+      "id": "HG15",
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+      "verdict": "PASS"
+    }
+  ],
+  "independent_from_maker": true,
+  "kind": "CNPGP_PDQS_RECEIPT",
+  "maker_ref": "main-cnpgp-agent",
+  "preregistered_case_set_digest": "9f4e90a52f8dfea2f8752bb301c5cbee7c5b76e2dd6d9325d2151e4776ef281d",
+  "profile_ref": "profiles/games/windforge-expedition.json",
+  "review_refs": [
+    {
+      "independent_from_maker": true,
+      "reviewer_ref": "local-review-arm-1",
+      "scores": {
+        "Q01": 92.0,
+        "Q02": 88.0,
+        "Q03": 86.0,
+        "Q04": 85.0,
+        "Q05": 84.0,
+        "Q06": 86.0,
+        "Q07": 80.0,
+        "Q08": 88.0,
+        "Q09": 86.0,
+        "Q10": 88.0,
+        "Q11": 100.0,
+        "Q12": 86.0
+      }
+    },
+    {
+      "independent_from_maker": true,
+      "reviewer_ref": "local-review-arm-2",
+      "scores": {
+        "Q01": 88.0,
+        "Q02": 89.0,
+        "Q03": 85.0,
+        "Q04": 90.0,
+        "Q05": 84.0,
+        "Q06": 84.0,
+        "Q07": 87.0,
+        "Q08": 85.0,
+        "Q09": 88.0,
+        "Q10": 92.0,
+        "Q11": 85.0,
+        "Q12": 86.0
+      }
+    }
+  ],
+  "reviewer_ref": "local-review-arm-A+local-review-arm-B",
+  "schema_version": 1,
+  "scores": {
+    "Q01": {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q01.json",
+      "evidence_sha256": "fe2e7b4de73a4ca2e16e033b2de0a224fce8b30a66624907ed367ffff197209d",
+      "score": 88.0,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+    },
+    "Q02": {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q02.json",
+      "evidence_sha256": "bd20532ed85d63c154743504a553167a4b836f7d67e77c996f701358c90c46bf",
+      "score": 88.0,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+    },
+    "Q03": {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q03.json",
+      "evidence_sha256": "a75a29b4a48b44a47813431b00e4c4707c702475e6eaa38d1fccfcdcee6d2641",
+      "score": 85.0,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+    },
+    "Q04": {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q04.json",
+      "evidence_sha256": "efb781d3647d11eec6c402fd38dd2571400935109a703e92059fc5edfdb62b9b",
+      "score": 85.0,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+    },
+    "Q05": {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q05.json",
+      "evidence_sha256": "ade52580d3a60921726558659e7654e8f0c18f9377e32aa5994c6dc84b97892d",
+      "score": 84.0,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+    },
+    "Q06": {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q06.json",
+      "evidence_sha256": "7aef21f864cc6714b1dd494d9c3b345fd22281dce7dccdacc21fe7b96934e652",
+      "score": 84.0,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+    },
+    "Q07": {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q07.json",
+      "evidence_sha256": "a98e51f45a41e07063c712675131dfe92a9f83184c8275cfbf26452bc6beb4a8",
+      "score": 80.0,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+    },
+    "Q08": {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q08.json",
+      "evidence_sha256": "91c15d6c65bea6f76feebd4923c441bb6a2b012b618c363a6f20541d13625f71",
+      "score": 85.0,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+    },
+    "Q09": {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q09.json",
+      "evidence_sha256": "f7611a4209b0c025aabb5c430f5ed6e7cd97263ccebc643b55cbe2a5c07bcbba",
+      "score": 86.0,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+    },
+    "Q10": {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q10.json",
+      "evidence_sha256": "4a62f7cacd8f2d4311f56f30fabdab72e7b37deebbdcca1fca24a86746e65a89",
+      "score": 88.0,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+    },
+    "Q11": {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q11.json",
+      "evidence_sha256": "0a89d7f8243e57b600973ee995d19f6fd4586ea8fc08524a04395938163ecb62",
+      "score": 85.0,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+    },
+    "Q12": {
+      "evidence_path": "evidence/windforge/pdqs/domain-Q12.json",
+      "evidence_sha256": "0a93ee6ce7cf4668b7550b2eebb0a6aca465c56b6cf06837ef47a9eb90930458",
+      "score": 86.0,
+      "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+    }
+  },
+  "subject_digest": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4",
+  "unresolved_major_gaps": []
+}

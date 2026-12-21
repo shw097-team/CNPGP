@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "kind": "GRANT_VERIFICATION_RECEIPT",
+  "verification_id": "gv-2328cbb6145c9338",
+  "grant_id": "grant-4ada70159b10606d",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F09",
+  "lease_id": "lease-ef8c0a23bb0e3572",
+  "attempt_id": "6e368e0ff7e16f6da3514629cfd289d5b88ff78c7f48f813ab5f5a5a9b63f671",
+  "fencing_token": "48cf685452b343aeb4e6a3adabe4a4b2",
+  "role": "implementer",
+  "verified_at": "2026-12-21T15:47:22Z",
+  "state_revision": 47,
+  "inputs_digest": "1793082c75029788b704010b149019dea41d357369768a233160f883b53fec6a",
+  "decision": "ALLOW",
+  "reasons": [],
+  "task_id": "F09",
+  "lane_id": "lane-main-F09",
+  "write_scope": [
+    "evidence/full-landing-2026-12-21",
+    "research/full-landing-2026-12-21-r1",
+    "scripts/secret_scan.py",
+    "scripts/verify_full_landing.py",
+    "tests",
+    "verification"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "host_authenticity_verified": false,
+  "digest": "9804ffc15f37012e95898d365a574263345f52da195bd45379bb15f510c20a41",
+  "ok": true,
+  "exit_code": 0
+}

@@ -1,0 +1,32 @@
+=== games\spectrum-harbor\tests\logic.test.mjs (exit=0) ===
+✔ every level has a valid size and is solvable by its independent solution (0.9962ms)
+✔ toggle is self-inverse and respects board boundaries (1.4707ms)
+✔ move budget, time formatting and star thresholds (0.2025ms)
+✔ corrupt or foreign save is normalized to a safe default without throwing (0.4797ms)
+✔ win recording unlocks next level and only improves best score (0.333ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 90.1714
+
+=== games\neon-tactics\tests\sim.test.mjs (exit=0) ===
+✔ same seed and inputs produce identical deterministic battle (13.0244ms)
+✔ different seed changes the stochastic attack sequence (0.3068ms)
+✔ every squad can complete the three-sector campaign through the normal progression (1.7198ms)
+✔ a real losing battle is possible and does not grant rewards (0.1931ms)
+✔ decision availability and invalid squads fail closed (0.3607ms)
+✔ hold decision raises armor and pulse damages every enemy (0.323ms)
+✔ corrupt save falls back safely and upgrades survive normalized reload (0.2747ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 101.0894
+

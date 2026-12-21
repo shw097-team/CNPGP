@@ -39,6 +39,17 @@
 | T-R5-08 | T-R5-06,T-R5-07 | full pytest/Node/verifiers/drift/semantic/coverage audit pass local structural |
 | T-R5-09 | T-R5-08 | delivery manifest self-consistent; v0.1.0/v0.2.0 release artifacts unchanged |
 | T-R5-10 | T-R5-09 | Main commit, safe credential-helper push, remote main readback equals HEAD; tags unchanged |
+| T-R6-00 | T-R5-10 | Freeze r5 archive and authorize r6 full landing |
+| T-R6-01 | T-R6-00 | Add R45-R57, R6 acceptance, OIRP atoms and r6 metadata; true Compiler compile |
+| T-R6-02 | T-R6-01 | Implement SBB/per-WP grant/unattended/QA/RCA runtime gates |
+| T-R6-03 | T-R6-01 | Implement full Windforge loop, 40 cases, GUT and real rendered journey |
+| T-R6-04 | T-R6-03 | Hidden/offscreen real GPU capture, 24 frames x2 profiles, window audit |
+| T-R6-05 | T-R6-03,T-R6-04 | Dual art profiles, Reference Pack, Golden Art Library, AD-VQA |
+| T-R6-06 | T-R6-01,T-R6-02 | Per-WP AES 0.9/r10 E2E and SBB decisions |
+| T-R6-07 | T-R6-03,T-R6-04,T-R6-05 | Execution-first PDQS60/HG15/AD-VQA receipt and guard |
+| T-R6-08 | T-R6-06,T-R6-07 | Full regression, destructive tests, drift/coverage verification |
+| T-R6-09 | T-R6-08 | Store kit, full build, manifest, docs and handoff |
+| T-R6-10 | T-R6-09 | Commit, safe push, remote readback, tags immutable |
 
 ## 驗收
 
@@ -106,3 +117,16 @@
 - `CNPGP-R5-AC-10`：Current stack binding AES 0.9.0/r10 + CKRS tree — doctor/version/tree match; stale r4/AES0.6/0.7 rejected as current
 - `CNPGP-R5-AC-11`：Handoff/drift/immutability — single current index; r4 archive and v0.1.0/v0.2.0 tags unchanged; remote readback refreshed
 - `CNPGP-R5-AC-12`：Governance proportionality/coverage/overclaim — no new scheduler/store/canonical writer; formal/host/J5 claims rejected; optional remain nonblocking
+- `CNPGP-R6-AC-01`：F2 switches Painted Frontier/Inked Myth in same build; golden frames differ
+- `CNPGP-R6-AC-02`：hidden/offscreen audit background_only; draw_calls>0; 24 captures per profile
+- `CNPGP-R6-AC-03`：40/40 gameplay cases + GUT 10/10; real rendered journey reaches END
+- `CNPGP-R6-AC-04`：60 criteria + 15 gates + 2 reviewers coherent; no PASS vs NOT_RUN
+- `CNPGP-R6-AC-05`：9 WP tickets/grants/ALLOW/DENY/result receipts
+- `CNPGP-R6-AC-06`：9 decisions valid; zero digest/latest/state confusion rejected
+- `CNPGP-R6-AC-07`：golden frames/hash/metrics + original reference packs + L0-L6 AD-VQA
+- `CNPGP-R6-AC-08`：100/33/60/15 exact-set local verified; r4/r5 history immutable
+- `CNPGP-R6-AC-09`：no-progress/caps/unknown/publish negative tests fail closed
+- `CNPGP-R6-AC-10`：game-local cannot be engine evolution; natural raw/control refs enforced
+- `CNPGP-R6-AC-11`：9 real screenshots + keyframe trailer; no Steam claim
+- `CNPGP-R6-AC-12`：pytest/Node/GUT/Oracle verifiers/secret scan/release pass
+- `CNPGP-R6-AC-13`：commit/push/readback; tags and historical archive unchanged

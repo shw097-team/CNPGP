@@ -1,0 +1,38 @@
+{
+  "done": false,
+  "ok": true,
+  "ticket": {
+    "activation_id": "act2-a85b2bacd2d89fbf",
+    "base_commit": "a67c564d484ade49830ead10b7f8fe1f711d43b2",
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "digest": "8de38110fc29a6ae335e0eec75aba7722d5c5a26615df3889abec4b0b5cdbcc8",
+    "expected_output_schema": "AES_TASK_RESULT_V1",
+    "expires_at": 1797864974.710079,
+    "host_authenticity_verified": false,
+    "issued_at": "2026-12-21T14:51:14Z",
+    "issued_by": "main",
+    "kind": "DISPATCH_TICKET",
+    "lane_id": "lane-main-F04",
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F04",
+    "plan_digest": "e1a297b5f372fd7b49baae5ea0d174e16b638e337cf847d40fede20931af1621",
+    "plan_id": "plan-cnpgp-full-landing-2026-12-21-f04",
+    "plan_revision": 1,
+    "role": "implementer",
+    "schema_version": 1,
+    "single_use_nonce": "42a4beee2e6007688697832a20851d55",
+    "state": "ISSUED",
+    "task_id": "F04",
+    "ticket_id": "tkt-556b100b4aa94c85",
+    "write_scope": [
+      "games/windforge-expedition",
+      "generators/blender/aaf3d_generator.py",
+      "generators/recipes/windforge-aaf3d-v1.json",
+      "scripts/build_aaf3d.py",
+      "scripts/run_windforge_journey.py",
+      "scripts/deliver_windforge.py",
+      "evidence/windforge",
+      "evidence/assets-3d",
+      "evidence/delivery-fullstack"
+    ]
+  }
+}

@@ -106,7 +106,7 @@ def test_version_exposes_r5_ambp_status_without_changing_release_version():
     result = run(args)
     assert result["version"] == "0.2.0"
     assert result["releaseStatus"] == "MAIN_PRIMARY_RELEASED_V0_2_0"
-    assert result["ambpRevision"] == "2026.12.21-r5"
+    assert result["ambpRevision"] == "2026.12.21-r6"
     assert result["ambpStatus"] == "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION"
     assert result["formalQualification"] is False
 

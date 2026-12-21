@@ -1,0 +1,58 @@
+{
+  "criteria": [
+    {
+      "case_id": "Q03.1",
+      "criterion": "核心玩法循環完整且可重複執行",
+      "domain": "Q03",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9832",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q03.2",
+      "criterion": "玩家行為具有清楚且有意義的結果",
+      "domain": "Q03",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9833",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q03.3",
+      "criterion": "存在符合遊戲類型的挑戰、探索、解題或決策",
+      "domain": "Q03",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9834",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q03.4",
+      "criterion": "遊戲系統具有合理互補性",
+      "domain": "Q03",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9835",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q03.5",
+      "criterion": "核心特色在DEMO中獲得充分展示",
+      "domain": "Q03",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9836",
+      "source_status": "NOT_RUN"
+    }
+  ],
+  "criteria_source": "AMBP/upgrade/pdqs.tsv",
+  "domain": "Q03",
+  "evidence_refs": [
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/windforge/journey-receipt.json",
+    "evidence/toolchain-install/raw/gut-positive/stdout.txt"
+  ],
+  "evidence_sha256": {
+    "evidence/toolchain-install/raw/gut-positive/stdout.txt": "a33a3840eaf237121524f9677b2a9695afe1ebb27da8f1debf3c799198d87955",
+    "evidence/windforge/journey-receipt.json": "29b3574b6a292caef2c9ab23f5b628de7d45f3e0ac1e20de359230a51fdef5f4",
+    "games/windforge-expedition/scripts/core/game_state.gd": "223e2ed33e95c02ae3e5a93ef0bd5b5cb78086ced11228e913ffc6c21cf929e5"
+  },
+  "subject_artifact": "evidence/windforge/qa/pdqs-subject.json",
+  "subject_sha256": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+}

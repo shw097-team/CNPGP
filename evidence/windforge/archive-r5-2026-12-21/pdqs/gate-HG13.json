@@ -1,0 +1,15 @@
+{
+  "evidence_refs": [
+    "games/windforge-expedition/scripts/main.gd",
+    "evidence/windforge/report.json"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/report.json": "4af14c39e6f298ed2e5ddeebd7bade569756ec0b1e739b8ef7fad56c4f38264e",
+    "games/windforge-expedition/scripts/main.gd": "d69048c026918eddadfcf5af152a1ae313144289b0a29a57b7813890a80da03b"
+  },
+  "gate_id": "HG13",
+  "local_scope": "TEST_ENV_ONLY; owner ruling external stamps/store optional/non-blocking",
+  "rule": "必要語言及輸入支援正常",
+  "source_ref": "N1 L10147",
+  "verdict": "PASS"
+}

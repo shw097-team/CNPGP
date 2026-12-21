@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_AMBP_R6_FULL_LANDING_GUARD",
+  "status": "STRUCTURAL_PASS_ONLY",
+  "ok": true,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "full_verification": {
+    "schema_version": 1,
+    "kind": "CNPGP_FULL_LANDING_VERIFICATION",
+    "status": "CNPGP_FULL_LANDING_VERIFIED_LOCAL",
+    "ok": true,
+    "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+    "formal_qualification": false,
+    "host_authenticity_verified": false,
+    "background_only": true,
+    "visible_window_used": false,
+    "physical_input_used": false,
+    "checks": {
+      "bundle": {
+        "bundle_digest": "e14fa2458109a3f455c4ded828c20ac41652cbfe77f382b7c4dac39ba91ef29a",
+        "requirements": 57,
+        "acceptance_cases": 77,
+        "dag_tasks": 46
+      },
+      "current_truth": {
+        "lifecycle": 100,
+        "upgrade_cases": 33,
+        "pdqs": 60,
+        "hard_gates": 15
+      },
+      "qa_art": {
+        "render": {
+          "painted-frontier": {
+            "adapter": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.15.8278)",
+            "animation_plays": 12,
+            "art_profile": "painted-frontier",
+            "audio_driver": "Dummy",
+            "captures": 24,
+            "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER",
+            "display_driver": "Windows",
+            "draw_calls_max": 199,
+            "enemy_attack_animations": 4,
+            "fps_from_mean_delta": 28.392,
+            "fps_monitor": 29.0,
+            "frame_time_ms_max": 142.078,
+            "frame_time_ms_mean": 35.22,
+            "frame_time_ms_p95": 40.712,
+            "frame_time_samples": 600,
+            "frames_drawn": 1380,
+            "frames_sampled": 1380,
+            "phase": "END",
+            "primitives_max": 7776,
+            "renderer": "gl_compatibility",
+            "rendering_driver": "opengl3_angle",
+            "samples": 4,
+            "sfx_plays": 54,
+            "vendor": "Google Inc. (NVIDIA)"
+          },
+          "inked-myth": {
+            "adapter": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.15.8278)",
+            "animation_plays": 12,
+            "art_profile": "inked-myth",
+            "audio_driver": "Dummy",
+            "captures": 24,
+            "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER",
+            "display_driver": "Windows",
+            "draw_calls_max": 208,
+            "enemy_attack_animations": 4,
+            "fps_from_mean_delta": 28.269,
+            "fps_monitor": 27.0,
+            "frame_time_ms_max": 140.94,
+            "frame_time_ms_mean": 35.374,
+            "frame_time_ms_p95": 38.399,
+            "frame_time_samples": 600,
+            "frames_drawn": 1403,
+            "frames_sampled": 1403,
+            "phase": "END",
+            "primitives_max": 7980,
+            "renderer": "gl_compatibility",
+            "rendering_driver": "opengl3_angle",
+            "samples": 4,
+            "sfx_plays": 54,
+            "vendor": "Google Inc. (NVIDIA)"
+          }
+        },
+        "weighted": 80.49
+      },
+      "aes_sbb": {
+        "per_wp_completed": 9,
+        "db_counts": {
+          "plan_revisions": 9,
+          "activations": 9,
+          "dispatch_tickets": 9,
+          "execution_grants": 9,
+          "task_results": 9
+        }
+      },
+      "game_store": {
+        "store_screenshots": 9
+      },
+      "git_tags": {
+        "v0.1.0^{commit}": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+        "v0.2.0^{commit}": "c1011d9db434d4f435d05bf7bdd2951c48d6bf39"
+      }
+    },
+    "errors": []
+  },
+  "qa_guard": {
+    "schema_version": 1,
+    "kind": "CNPGP_DOMAIN_QA_SEMANTIC_GUARD",
+    "status": "STRUCTURAL_OK_NOT_FORMAL",
+    "ok": true,
+    "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+    "formal_qualification": false,
+    "host_authenticity_verified": false,
+    "receipt": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\evidence\\windforge\\pdqs-receipt.json",
+    "subject_digest": "aacc520b2ea90e6a3c69941e4bc511c1ea8bcf71c1ff99a89e82af5c98b9fb72",
+    "checks": {
+      "criteria_exact_60": true,
+      "hard_gates_exact_15": true,
+      "two_review_arms": true,
+      "semantic_chain_errors": 0
+    },
+    "errors": []
+  },
+  "errors": []
+}

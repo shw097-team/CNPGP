@@ -37,7 +37,7 @@
     "Godot/Blender/GUT/FFmpeg/glTF/Agent Kit/Pillow/Trimesh/Godogen have LOCAL_TOOL_SMOKE_VERIFIED receipts only; formalAdmission=false and host_authenticity_verified=false remain mandatory.",
     "TG-INSTALL-03 supply tools OSV-Scanner 2.8.0, REUSE 6.3.0, spdx-tools 0.8.5, cyclonedx-bom 9.0.2 and SLSA verifier 2.7.1 are locally smoke-verified; protected attestation for CNPGP is not self-signed and is optional per owner ruling.",
     "Godogen assets service remains DO_NOT_INSTALL_GATED_OFF (CR-25); no GPU/data/license consent was asserted.",
-    "Current CNPGP AMBP r5 stack binding: AES 0.9.0/r10, CKRS 0.6.0 matching tree, Compiler 0.4.0, FDE 0.2.0; all local smoke receipts remain non-formal and historical r4/r9 receipts remain provenance."
+    "Current CNPGP AMBP r6 stack binding: AES 0.9.0/r10, CKRS 0.6.0 matching tree, Compiler 0.4.0, FDE 0.2.0; all local smoke receipts remain non-formal and historical r4/r9 receipts remain provenance."
   ],
   "providers": [
     {
@@ -51,7 +51,7 @@
         "evidence",
         "preflight"
       ],
-      "digest": "6b32e3c97342f61fcfd5ee29cae1bce301cbb7c7a0fe4ee8db3bfa1bde4828d7",
+      "digest": "29a9ab7dc8b32ad27e9a30a02bf12406727b4469463b9d0cc7916ddbd6601035",
       "digestBasis": "sha256(canonical_json(sorted src/cnpgp/*.py path/sha256/bytes))",
       "formalQualified": false,
       "id": "cnpgp-local-engine",

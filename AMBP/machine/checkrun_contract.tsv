@@ -23,3 +23,8 @@ cnpgp-r5-offscreen-render	Main + future QA harness	NOT_RUN_TARGET	HOLD real-rend
 cnpgp-r5-dual-art	Main + future art lane	NOT_RUN_TARGET	HOLD until two profiles + real-frame AD-VQA
 cnpgp-r5-windforge-core-loop	Main + future game lane	NOT_RUN_TARGET	HOLD until complete workshop-explore-repair loop
 cnpgp-r5-unattended-loop	Main + future harness	CONTRACT_ONLY	HOLD no-progress/authority missing
+cnpgp-r6-full-landing	Main + full landing verifier	PASS_LOCAL_FULL_LANDING	FAIL_CLOSED on any missing/contradictory evidence
+cnpgp-r6-dual-art-render	Main + build_art_direction	PASS_LOCAL_REAL_RENDER	HOLD if profile/frame/window audit fails
+cnpgp-r6-qa-semantic-chain	Main + cnpgp_domain_guard	PASS_LOCAL_EXECUTION_FIRST	HOLD if PASS vs NOT_RUN or reviewer stale
+cnpgp-r6-per-wp-aes	Main + AES 0.9 E2E	PASS_LOCAL_CONTROL_RECEIPTS	HOLD if ticket/grant/ALLOW/DENY/result missing
+cnpgp-r6-sbb-runtime	Main + full_landing_runtime	PASS_LOCAL_SBB_RUNTIME	HOLD if decision missing/invalid

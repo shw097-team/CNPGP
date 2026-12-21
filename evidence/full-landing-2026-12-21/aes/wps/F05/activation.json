@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "AES_ACTIVATION_RECEIPT_V2",
+  "ok": true,
+  "status": "LOCAL_TEST_ENV_ONLY",
+  "activation_id": "act2-898439f890e4de89",
+  "profile": "aes-joint",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F05",
+  "mode": "M1",
+  "goal_binding_digest": "a9130984b0c9d39b1e1d6fbc53f6de642d43f284875296e6bdc70d3f5fe5e081",
+  "goal_digest": "a9556c91afdd371a756f8570a56d5f291913103379efc4560af158e013bf4fd1",
+  "plan_id": "plan-cnpgp-full-landing-2026-12-21-f05",
+  "plan_revision": 1,
+  "plan_digest": "1286ddb0c580291a36ddb060c1971c87223a452bf1bfcf9f81db25c3b8d72fed",
+  "lane_matrix_digest": "ea54007184c819b2c8d9f430a27b82f8799129d28b27c2a69823a4f13fa0e680",
+  "host_capability_digest": null,
+  "ckrs_binding_digest": null,
+  "lanes": [
+    {
+      "base_commit": "a67c564d484ade49830ead10b7f8fe1f711d43b2",
+      "canonical_writer": false,
+      "lane_id": "lane-main-F05",
+      "read_only": false,
+      "role": "implementer",
+      "single_lane_reason": "Single Main writer for this work package; all child lanes are read-only research/review.",
+      "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+      "write_scope": [
+        "scripts/render_capture.py",
+        "scripts/run_rendered_journey.py",
+        "scripts/capture_window_audit.py",
+        "evidence/render-capture",
+        "evidence/full-landing-2026-12-21/render-capture"
+      ]
+    }
+  ],
+  "lane_waves": [
+    1
+  ],
+  "authorized_by": "main",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "created_at": "2026-12-21T15:43:49Z",
+  "digest": "71f8b1edb9ecb0777da582d0b2da29686e1d3036c23ffb4c6bfec28f2438ab6a"
+}

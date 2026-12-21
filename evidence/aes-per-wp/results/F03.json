@@ -1,0 +1,24 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "completed_local_scope": [
+    "SBB/per-WP grant/unattended/QA/RCA fail-closed runtime + CLI + 9 runtime negative tests passed"
+  ],
+  "evidence_hashes": {
+    "scripts/full_landing_runtime.py": "3ed945e2479ba7fbc62074c16aa2d37c7c60f6ab4b70c5879d32c1ff48e904b1",
+    "src/cnpgp/full_landing.py": "61e32743f6364d9fe068ddff6ea0b10dcdddb0b21df73f4d13f73636be4354b1",
+    "tests/test_full_landing_runtime.py": "2e2cee0e8c3a8084f6aa433df760a9445730e6b33f1e33da169cd7e2029a3a94"
+  },
+  "evidence_refs": {
+    "0": "src/cnpgp/full_landing.py",
+    "1": "tests/test_full_landing_runtime.py",
+    "2": "scripts/full_landing_runtime.py"
+  },
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "AES_TASK_RESULT_V1",
+  "producer": "main",
+  "schema_version": 1,
+  "status": "APPLIED_LOCAL",
+  "summary": "Core full-landing runtime gates implemented",
+  "task_id": "F03"
+}

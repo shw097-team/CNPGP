@@ -1,0 +1,55 @@
+{
+  "budget": {
+    "max_draw_calls": 1000,
+    "max_primitives": 20000,
+    "mean_frame_ms_max": 40.0,
+    "min_animation_plays": 1,
+    "min_captured_frames": 20,
+    "min_measured_fps": 25.0,
+    "min_sfx_plays": 1,
+    "p95_frame_ms_max": 50.0
+  },
+  "budget_profile": "local-720p-hidden-angle-v1",
+  "budget_ref": "verification/PERFORMANCE-BUDGET.json",
+  "budget_scope_note": "Calibrated local background-only 720p prototype capture budget on the declared local GPU; this is not a 1080p60 target-hardware certification or store performance claim.",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_PERFORMANCE_BUDGET",
+  "delivery_inventory_tree_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+  "errors": [],
+  "kind": "CNPGP_RENDER_PERFORMANCE_WINDOW_AUDIT",
+  "ok": true,
+  "profiles": {
+    "inked-myth": {
+      "animation_plays": 12,
+      "background_only_observed": true,
+      "captures": 24,
+      "draw_calls_max": 208,
+      "enemy_attack_animations": 4,
+      "fps_from_mean_delta": 28.269,
+      "fps_monitor": 27.0,
+      "frame_time_ms_mean": 35.374,
+      "frame_time_ms_p95": 38.399,
+      "primitives_max": 7980,
+      "project_tree_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+      "report": "evidence/render-capture/inked-myth/report.json",
+      "sfx_plays": 54
+    },
+    "painted-frontier": {
+      "animation_plays": 12,
+      "background_only_observed": true,
+      "captures": 24,
+      "draw_calls_max": 199,
+      "enemy_attack_animations": 4,
+      "fps_from_mean_delta": 28.392,
+      "fps_monitor": 29.0,
+      "frame_time_ms_mean": 35.22,
+      "frame_time_ms_p95": 40.712,
+      "primitives_max": 7776,
+      "project_tree_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+      "report": "evidence/render-capture/painted-frontier/report.json",
+      "sfx_plays": 54
+    }
+  },
+  "schema_version": 1,
+  "shared_project_tree_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+  "status": "RENDER_PERFORMANCE_BUDGET_PASS_LOCAL"
+}

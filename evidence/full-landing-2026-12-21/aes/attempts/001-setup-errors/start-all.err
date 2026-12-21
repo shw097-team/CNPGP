@@ -1,0 +1,10 @@
+AES command failed: F02-import exit=2
+{
+  "ok": false,
+  "error": {
+    "code": "GOAL_BINDING_CONFLICT",
+    "message": "mission 已有不同的 GoalBinding；不得重綁"
+  }
+}
+
+

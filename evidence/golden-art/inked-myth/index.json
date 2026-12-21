@@ -1,0 +1,222 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER",
+  "contact_sheet": "evidence/golden-art/inked-myth-contact-sheet.png",
+  "contact_sheet_sha256": "5ff600caffdc9c69a7332d383ccaa8486082f56c5a139bc6e00bcb7f4c1450e0",
+  "entries": [
+    {
+      "bytes": 182635,
+      "golden_id": "GOLDEN-inked-myth-00-title-start",
+      "golden_path": "evidence/golden-art/inked-myth/inked-myth-00-title-start.png",
+      "golden_sha256": "e5b8be43284327b373092e6e78467d756cd4b615fcadb4dcb85574fbf121ebeb",
+      "metrics": {
+        "distinct_sample_colors": 1938,
+        "edge_mean": 6.64,
+        "height": 720,
+        "luma_mean": 35.351,
+        "mean_rgb": [
+          57.545,
+          24.363,
+          33.818
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          40.609,
+          28.448,
+          27.844
+        ],
+        "width": 1280
+      },
+      "profile": "inked-myth",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/inked-myth/keyframes/00-title-start.png",
+      "source_frame_sha256": "e5b8be43284327b373092e6e78467d756cd4b615fcadb4dcb85574fbf121ebeb",
+      "source_label": "00-title-start",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    },
+    {
+      "bytes": 183824,
+      "golden_id": "GOLDEN-inked-myth-03-zone0-explore",
+      "golden_path": "evidence/golden-art/inked-myth/inked-myth-03-zone0-explore.png",
+      "golden_sha256": "b6754208d3b21cfff333df26712fa88380ade2b21faba51dc707173553c26658",
+      "metrics": {
+        "distinct_sample_colors": 2042,
+        "edge_mean": 6.89,
+        "height": 720,
+        "luma_mean": 35.467,
+        "mean_rgb": [
+          57.681,
+          24.471,
+          33.924
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          41.114,
+          28.809,
+          28.218
+        ],
+        "width": 1280
+      },
+      "profile": "inked-myth",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/inked-myth/keyframes/03-zone0-explore.png",
+      "source_frame_sha256": "b6754208d3b21cfff333df26712fa88380ade2b21faba51dc707173553c26658",
+      "source_label": "03-zone0-explore",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    },
+    {
+      "bytes": 179021,
+      "golden_id": "GOLDEN-inked-myth-07-zone0-combat",
+      "golden_path": "evidence/golden-art/inked-myth/inked-myth-07-zone0-combat.png",
+      "golden_sha256": "d05307d1afe24eafdcaf1df3ba656c9712e768f8d1937d15dd4fce219a614d09",
+      "metrics": {
+        "distinct_sample_colors": 2014,
+        "edge_mean": 5.995,
+        "height": 720,
+        "luma_mean": 34.683,
+        "mean_rgb": [
+          57.497,
+          23.405,
+          32.982
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          41.108,
+          26.457,
+          26.607
+        ],
+        "width": 1280
+      },
+      "profile": "inked-myth",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/inked-myth/keyframes/07-zone0-combat.png",
+      "source_frame_sha256": "d05307d1afe24eafdcaf1df3ba656c9712e768f8d1937d15dd4fce219a614d09",
+      "source_label": "07-zone0-combat",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    },
+    {
+      "bytes": 171664,
+      "golden_id": "GOLDEN-inked-myth-14-zone1-upgrade",
+      "golden_path": "evidence/golden-art/inked-myth/inked-myth-14-zone1-upgrade.png",
+      "golden_sha256": "00770d75fdc63af991495f10c71421f03c3485750de65602fa3ce42625e7f358",
+      "metrics": {
+        "distinct_sample_colors": 1851,
+        "edge_mean": 6.015,
+        "height": 720,
+        "luma_mean": 34.565,
+        "mean_rgb": [
+          57.187,
+          23.388,
+          32.881
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          40.195,
+          26.358,
+          26.343
+        ],
+        "width": 1280
+      },
+      "profile": "inked-myth",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/inked-myth/keyframes/14-zone1-upgrade.png",
+      "source_frame_sha256": "00770d75fdc63af991495f10c71421f03c3485750de65602fa3ce42625e7f358",
+      "source_label": "14-zone1-upgrade",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    },
+    {
+      "bytes": 186688,
+      "golden_id": "GOLDEN-inked-myth-19-zone2-combat",
+      "golden_path": "evidence/golden-art/inked-myth/inked-myth-19-zone2-combat.png",
+      "golden_sha256": "734a3653ded7ab051ea13f45ba84373021be9796bbe2de25ac5dedd659d957c1",
+      "metrics": {
+        "distinct_sample_colors": 2057,
+        "edge_mean": 6.361,
+        "height": 720,
+        "luma_mean": 35.037,
+        "mean_rgb": [
+          57.98,
+          23.701,
+          33.296
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          42.042,
+          27.213,
+          27.281
+        ],
+        "width": 1280
+      },
+      "profile": "inked-myth",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/inked-myth/keyframes/19-zone2-combat.png",
+      "source_frame_sha256": "734a3653ded7ab051ea13f45ba84373021be9796bbe2de25ac5dedd659d957c1",
+      "source_label": "19-zone2-combat",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    },
+    {
+      "bytes": 171808,
+      "golden_id": "GOLDEN-inked-myth-21-boss-defeated-extract",
+      "golden_path": "evidence/golden-art/inked-myth/inked-myth-21-boss-defeated-extract.png",
+      "golden_sha256": "37ccf197cba7a769142337b80f3f5d7c6753126f253b8645076f0ea6c7f081ee",
+      "metrics": {
+        "distinct_sample_colors": 1978,
+        "edge_mean": 6.561,
+        "height": 720,
+        "luma_mean": 35.862,
+        "mean_rgb": [
+          57.863,
+          24.961,
+          34.378
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          41.814,
+          31.11,
+          30.405
+        ],
+        "width": 1280
+      },
+      "profile": "inked-myth",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/inked-myth/keyframes/21-boss-defeated-extract.png",
+      "source_frame_sha256": "37ccf197cba7a769142337b80f3f5d7c6753126f253b8645076f0ea6c7f081ee",
+      "source_label": "21-boss-defeated-extract",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    },
+    {
+      "bytes": 174192,
+      "golden_id": "GOLDEN-inked-myth-23-end",
+      "golden_path": "evidence/golden-art/inked-myth/inked-myth-23-end.png",
+      "golden_sha256": "4815a10c15984b31a1d6ffae8589201fbda61d816f1f3c66c37e3abad93cc8ec",
+      "metrics": {
+        "distinct_sample_colors": 1913,
+        "edge_mean": 6.275,
+        "height": 720,
+        "luma_mean": 34.858,
+        "mean_rgb": [
+          57.279,
+          23.762,
+          33.227
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          40.326,
+          27.229,
+          26.977
+        ],
+        "width": 1280
+      },
+      "profile": "inked-myth",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/inked-myth/keyframes/23-end.png",
+      "source_frame_sha256": "4815a10c15984b31a1d6ffae8589201fbda61d816f1f3c66c37e3abad93cc8ec",
+      "source_label": "23-end",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    }
+  ],
+  "kind": "CNPGP_GOLDEN_ART_INDEX",
+  "profile": "inked-myth",
+  "reference_pack": "generators/reference-pack/inked-myth.json",
+  "reference_pack_sha256": "9c7a24c34a46d398648e24c830d236156ad290ddd030cfe5da8cf49e731dc13b",
+  "schema_version": 1
+}

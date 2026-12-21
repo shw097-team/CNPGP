@@ -1,0 +1,36 @@
+{
+  "ad_vqa": {
+    "assessment": "STRUCTURAL_RECEIPTS_ONLY_NOT_SUBSTANTIVE",
+    "note": "six asset receipts and L0-L6 verdict templates exist; per-asset substantive reviewer/Golden proof is not present",
+    "summary": "evidence/windforge/ad-vqa/summary.json"
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "kind": "CNPGP_R5_SEMANTIC_AUDIT",
+  "pdqs": {
+    "domain_execution_status_counts_referenced": {
+      "NOT_RUN": 60
+    },
+    "na_verdict_with_not_run_evidence": 5,
+    "pass_verdict_with_nonpass_execution_evidence": 55,
+    "preregistered_gate_execution_not_run": 15,
+    "receipt": "evidence/windforge/pdqs-receipt.json",
+    "receipt_gate_pass": 15,
+    "receipt_verdict_counts": {
+      "N/A": 5,
+      "PASS": 55
+    },
+    "score_note": "85.27 is reviewer-arm conservative arithmetic only; not validated QA execution proof",
+    "semantic_chain_status": "HOLD_SEMANTIC_CHAIN"
+  },
+  "rca": {
+    "historical_iter04": "SEPARATE_SYNTHETIC_INTERNAL_HARDENING_NOT_GAME_PRODUCTION_NATURAL_INCIDENT",
+    "loop_b_status": "NOT_DEMONSTRATED_FOR_THIS_INCIDENT",
+    "natural_first_observation": "UNVERIFIED",
+    "recorded_classification": "B3_ENGINE_RUNTIME_DEFECT_LOCAL",
+    "required_classification": "B0_GAME_LOCAL_REPAIR",
+    "source_scope": "games/windforge-expedition/scripts/main.gd",
+    "tutorial_record": "evidence/dogfood/fullstack/rca-tutorial-input.json"
+  },
+  "result": "FAIL_CLOSED_HOLDS_RECORDED",
+  "schema_version": 1
+}

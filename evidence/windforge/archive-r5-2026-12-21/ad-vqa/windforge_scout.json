@@ -1,0 +1,75 @@
+{
+  "asset_id": "windforge_scout",
+  "blind_seed": "windforge-local-qa-2026-12-21",
+  "build_digest": "8ce95164040bdfa16d94e28824bfdc6445f741fcdb4df689a02a30720017df82",
+  "claim_scope": "TEST_ENV_ONLY",
+  "hard_failures": [],
+  "kind": "CNPGP_AD_VQA_REVIEW",
+  "layers": {
+    "L0": {
+      "disposition": "PASS",
+      "evidence_refs": [
+        "evidence/windforge/owner-ruling-nonblocking.md",
+        "generators/recipes/windforge-aaf3d-v1.json",
+        "evidence/windforge/pdqs/rubric.md"
+      ]
+    },
+    "L1": {
+      "disposition": "PASS",
+      "evidence_refs": [
+        "evidence/assets-3d/raw/validator/windforge_scout.lod0.glb.json",
+        "evidence/assets-3d/report.json",
+        "games/windforge-expedition/assets/models/manifest.json"
+      ]
+    },
+    "L2": {
+      "disposition": "PASS",
+      "evidence_refs": [
+        "evidence/windforge/renders/asset-lineup.png",
+        "evidence/assets-3d/palette-alpha-contact-sheet.png",
+        "evidence/windforge/pdqs/reviewer-A.json",
+        "evidence/windforge/pdqs/reviewer-B.json"
+      ]
+    },
+    "L3": {
+      "disposition": "PASS",
+      "evidence_refs": [
+        "evidence/windforge/pdqs/discrepancy-review.json",
+        "evidence/windforge/pdqs-receipt.json"
+      ]
+    },
+    "L4": {
+      "disposition": "PASS",
+      "evidence_refs": [
+        "evidence/windforge/report.json",
+        "evidence/windforge/qa/pdqs-subject.json",
+        "evidence/windforge/journey-receipt.json"
+      ]
+    },
+    "L5": {
+      "disposition": "PASS",
+      "evidence_refs": [
+        "evidence/toolchain-install/raw/ffmpeg-probe/stdout.txt",
+        "evidence/windforge/renders/arena-scene-preview.png",
+        "evidence/windforge/report.json"
+      ]
+    },
+    "L6": {
+      "disposition": "PASS",
+      "evidence_refs": [
+        "evidence/windforge/pdqs/guard-result.json",
+        "evidence/windforge/pdqs/discrepancy-review.json",
+        "evidence/windforge/pdqs/reviewer-A.json",
+        "evidence/windforge/pdqs/reviewer-B.json"
+      ]
+    }
+  },
+  "license_ref": "LicenseRef-CNPGP-Proprietary-Pending",
+  "reference_id": "original-procedural-reference-v1:windforge_scout",
+  "reviewer_model_version": "local subagents 2026-12-21 (Hegel; Volta)",
+  "reviewer_ref": "local-review-arm-A+local-review-arm-B",
+  "rubric_digest": "0bc60228475d202bce24386760d57945ee831965f20b3a8c3502e330b06e0f21",
+  "schema_version": 1,
+  "subject_digest": "7a1c949e4612e170f21a99ceb543790dc177efde610f17d9da1c9c42f0cb6f8d",
+  "verdict": "PASS"
+}

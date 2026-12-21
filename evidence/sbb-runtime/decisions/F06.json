@@ -1,0 +1,41 @@
+{
+  "candidates": [
+    "godot"
+  ],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "created_at": "2026-12-21T00:00:00Z",
+  "decided_by": "main",
+  "decision": "Reuse",
+  "decision_id": "SBB-FULL-LANDING-F06",
+  "expires_at": "2027-01-20T00:00:00Z",
+  "formal_qualification_claimed": false,
+  "kind": "CNPGP_ACQUISITION_DECISION",
+  "provider_state": "Qualified",
+  "requirement_refs": [
+    "FULL-LANDING-F06"
+  ],
+  "research_depth": "R2",
+  "rights": {
+    "conflicts": [],
+    "license": "MIT",
+    "reviewed": true
+  },
+  "schema_version": 1,
+  "selected": {
+    "digest": "8c7728414c31641c0ce9411dc0e00f2f06915890d7fbf94e63b6592379ee491c",
+    "formal_qualified": false,
+    "license": "MIT",
+    "origin": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip",
+    "provider_id": "godot",
+    "qualification_evidence_ref": "evidence/toolchain-install/result.json",
+    "qualification_level": "LOCAL_RUNTIME_VERIFIED_NOT_FORMAL",
+    "rights_ref": "evidence/toolchain-install/result.json",
+    "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+    "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+    "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+    "version": "4.8.stable.official.6b1d9928d"
+  },
+  "source_policy": "Reuse actual installed/pinned local tools with receipts; no new fourth runtime or unverified provider.",
+  "task_title": "dual art direction and golden library",
+  "work_package_id": "F06"
+}

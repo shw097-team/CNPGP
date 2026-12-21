@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "GOAL_BINDING_CONFLICT",
+    "message": "mission 已有不同的 GoalBinding；不得重綁"
+  },
+  "ok": false
+}

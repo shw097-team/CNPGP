@@ -1,0 +1,222 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER",
+  "contact_sheet": "evidence/golden-art/painted-frontier-contact-sheet.png",
+  "contact_sheet_sha256": "a9f09ef879c2c87e84b9aee545a50747eb647cf4194431c35c43b49f07bd16b2",
+  "entries": [
+    {
+      "bytes": 217575,
+      "golden_id": "GOLDEN-painted-frontier-00-title-start",
+      "golden_path": "evidence/golden-art/painted-frontier/painted-frontier-00-title-start.png",
+      "golden_sha256": "94dffa86961ea3a9ce62ac6d3f4f4043de97bffde8bf2c196f8ccb94236dc578",
+      "metrics": {
+        "distinct_sample_colors": 1956,
+        "edge_mean": 8.492,
+        "height": 720,
+        "luma_mean": 69.42,
+        "mean_rgb": [
+          93.603,
+          63.443,
+          37.319
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          45.24,
+          33.568,
+          24.302
+        ],
+        "width": 1280
+      },
+      "profile": "painted-frontier",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/painted-frontier/keyframes/00-title-start.png",
+      "source_frame_sha256": "94dffa86961ea3a9ce62ac6d3f4f4043de97bffde8bf2c196f8ccb94236dc578",
+      "source_label": "00-title-start",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    },
+    {
+      "bytes": 214917,
+      "golden_id": "GOLDEN-painted-frontier-03-zone0-explore",
+      "golden_path": "evidence/golden-art/painted-frontier/painted-frontier-03-zone0-explore.png",
+      "golden_sha256": "3fff48127f7b2490c87816dd1f7d817ff6ff00d30f8d7b5e61fb6099cbd2e422",
+      "metrics": {
+        "distinct_sample_colors": 2052,
+        "edge_mean": 8.652,
+        "height": 720,
+        "luma_mean": 69.502,
+        "mean_rgb": [
+          93.742,
+          63.512,
+          37.321
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          45.521,
+          33.69,
+          24.316
+        ],
+        "width": 1280
+      },
+      "profile": "painted-frontier",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/painted-frontier/keyframes/03-zone0-explore.png",
+      "source_frame_sha256": "3fff48127f7b2490c87816dd1f7d817ff6ff00d30f8d7b5e61fb6099cbd2e422",
+      "source_label": "03-zone0-explore",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    },
+    {
+      "bytes": 216892,
+      "golden_id": "GOLDEN-painted-frontier-07-zone0-combat",
+      "golden_path": "evidence/golden-art/painted-frontier/painted-frontier-07-zone0-combat.png",
+      "golden_sha256": "50c006f0dfefde7bd014af2a2b30f002ede92379d1d6186550b5c86aa8105091",
+      "metrics": {
+        "distinct_sample_colors": 2025,
+        "edge_mean": 7.678,
+        "height": 720,
+        "luma_mean": 69.646,
+        "mean_rgb": [
+          93.878,
+          63.687,
+          37.363
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          45.157,
+          32.863,
+          22.773
+        ],
+        "width": 1280
+      },
+      "profile": "painted-frontier",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/painted-frontier/keyframes/07-zone0-combat.png",
+      "source_frame_sha256": "50c006f0dfefde7bd014af2a2b30f002ede92379d1d6186550b5c86aa8105091",
+      "source_label": "07-zone0-combat",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    },
+    {
+      "bytes": 209675,
+      "golden_id": "GOLDEN-painted-frontier-14-zone1-upgrade",
+      "golden_path": "evidence/golden-art/painted-frontier/painted-frontier-14-zone1-upgrade.png",
+      "golden_sha256": "b0a49b489092f2b8c13b0a6a484636cde4444015abb7c0b1f790fee746ac9ddd",
+      "metrics": {
+        "distinct_sample_colors": 1894,
+        "edge_mean": 7.618,
+        "height": 720,
+        "luma_mean": 69.415,
+        "mean_rgb": [
+          93.589,
+          63.456,
+          37.297
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          44.425,
+          32.386,
+          22.595
+        ],
+        "width": 1280
+      },
+      "profile": "painted-frontier",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/painted-frontier/keyframes/14-zone1-upgrade.png",
+      "source_frame_sha256": "b0a49b489092f2b8c13b0a6a484636cde4444015abb7c0b1f790fee746ac9ddd",
+      "source_label": "14-zone1-upgrade",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    },
+    {
+      "bytes": 226154,
+      "golden_id": "GOLDEN-painted-frontier-19-zone2-combat",
+      "golden_path": "evidence/golden-art/painted-frontier/painted-frontier-19-zone2-combat.png",
+      "golden_sha256": "4bbd71d14f44f4a32c17fc729ae6e3aff1fd0437c03611df3dfdf898d51f4b01",
+      "metrics": {
+        "distinct_sample_colors": 2106,
+        "edge_mean": 8.015,
+        "height": 720,
+        "luma_mean": 69.709,
+        "mean_rgb": [
+          93.578,
+          63.882,
+          37.694
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          44.79,
+          33.311,
+          23.549
+        ],
+        "width": 1280
+      },
+      "profile": "painted-frontier",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/painted-frontier/keyframes/19-zone2-combat.png",
+      "source_frame_sha256": "4bbd71d14f44f4a32c17fc729ae6e3aff1fd0437c03611df3dfdf898d51f4b01",
+      "source_label": "19-zone2-combat",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    },
+    {
+      "bytes": 206638,
+      "golden_id": "GOLDEN-painted-frontier-21-boss-defeated-extract",
+      "golden_path": "evidence/golden-art/painted-frontier/painted-frontier-21-boss-defeated-extract.png",
+      "golden_sha256": "7928d9cd42a284777920ac7b02b06512a298c3449309cb1a7a521f8c15f9a4a3",
+      "metrics": {
+        "distinct_sample_colors": 2025,
+        "edge_mean": 8.304,
+        "height": 720,
+        "luma_mean": 69.661,
+        "mean_rgb": [
+          93.737,
+          63.779,
+          37.355
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          45.822,
+          34.832,
+          24.2
+        ],
+        "width": 1280
+      },
+      "profile": "painted-frontier",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/painted-frontier/keyframes/21-boss-defeated-extract.png",
+      "source_frame_sha256": "7928d9cd42a284777920ac7b02b06512a298c3449309cb1a7a521f8c15f9a4a3",
+      "source_label": "21-boss-defeated-extract",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    },
+    {
+      "bytes": 212611,
+      "golden_id": "GOLDEN-painted-frontier-23-end",
+      "golden_path": "evidence/golden-art/painted-frontier/painted-frontier-23-end.png",
+      "golden_sha256": "c3f35e74433b72da5f823f3b7622d586a82293d05bec698eb2c05bee5d2e039a",
+      "metrics": {
+        "distinct_sample_colors": 1938,
+        "edge_mean": 7.972,
+        "height": 720,
+        "luma_mean": 69.341,
+        "mean_rgb": [
+          93.431,
+          63.411,
+          37.319
+        ],
+        "mode": "RGBA",
+        "stddev_rgb": [
+          44.651,
+          32.869,
+          23.251
+        ],
+        "width": 1280
+      },
+      "profile": "painted-frontier",
+      "rights": "LicenseRef-CNPGP-Proprietary-Pending; 100% original procedural output",
+      "source_frame_ref": "evidence/render-capture/painted-frontier/keyframes/23-end.png",
+      "source_frame_sha256": "c3f35e74433b72da5f823f3b7622d586a82293d05bec698eb2c05bee5d2e039a",
+      "source_label": "23-end",
+      "status": "GOLDEN_LOCAL_LOCKED"
+    }
+  ],
+  "kind": "CNPGP_GOLDEN_ART_INDEX",
+  "profile": "painted-frontier",
+  "reference_pack": "generators/reference-pack/painted-frontier.json",
+  "reference_pack_sha256": "9d5ca68bf11b7108f50a11601bdaea8796b0abffdca18e7edc9c5d992c584d33",
+  "schema_version": 1
+}

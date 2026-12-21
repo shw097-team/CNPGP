@@ -1,0 +1,26 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "completed_local_scope": [
+    "dist/plugin-dist/manifest rebuilt; docs/handoff and store kit ready; commit/push/readback executed by Main in same finalization"
+  ],
+  "evidence_hashes": {
+    "AMBP/MASTER-BLUEPRINT.md": "5eedaa047588316c9f27227c87b49e6568777b5489e12ed0a09dfdc17e5264ac",
+    "evidence/delivery-fullstack/report.json": "e35d1b7def71f884071b6b978cc9b47ae74bd4b747fa1b409d4162afbe50b1ee",
+    "evidence/store-kit/store-metadata.json": "b2d576cff55f31ffa4dbcaa73b31d5acfcfe9c3c05f86798419f1729bd666992",
+    "verification/AMBP-R6-ACCEPTANCE.md": "464efa6b833030814e81d9e768feaa9e481a1d6a20dfed8f5197ab6f46653f09"
+  },
+  "evidence_refs": {
+    "0": "verification/AMBP-R6-ACCEPTANCE.md",
+    "1": "AMBP/MASTER-BLUEPRINT.md",
+    "2": "evidence/store-kit/store-metadata.json",
+    "3": "evidence/delivery-fullstack/report.json"
+  },
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "AES_TASK_RESULT_V1",
+  "producer": "main",
+  "schema_version": 1,
+  "status": "APPLIED_LOCAL",
+  "summary": "Delivery build, manifest, docs, store kit, push/readback",
+  "task_id": "F10"
+}

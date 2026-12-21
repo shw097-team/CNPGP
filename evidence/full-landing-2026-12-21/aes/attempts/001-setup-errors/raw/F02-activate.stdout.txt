@@ -1,0 +1,7 @@
+{
+  "ok": false,
+  "error": {
+    "code": "LANES_CANONICAL_WRITER",
+    "message": "lane-main-F02 不得是 canonical writer"
+  }
+}

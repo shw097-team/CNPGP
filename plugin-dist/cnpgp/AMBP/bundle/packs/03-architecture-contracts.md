@@ -18,6 +18,16 @@
 - **cnpgp.domain_guard**：stdlib 結構閘門，驗 same-subject、60/15 exact-set、weights/floor/path/hash；formal 由 AES/PA 原權面
 - **profiles.godot_hybrid_3d**：首個 3D Selected_NOT_QUALIFIED profile；lock/qualification receipt 為 null 時 fail-closed
 - **profiles.web_code_native**：保留既有 Canvas/Edge/兩參考遊戲之 Profile C，不被迫遷移
+- **AMBP Current Truth overlay**：合併不可變 r4 baseline 與當前 receipts，輸出 current-status 與 exact-set 對照
+- **AMBP r5 semantic/RCA/control guards**：stdlib local auxiliary：對 QA 狀態、RCA 分類、per-WP grant、SBB/tool、render、art、unattended 與治理做 fail-closed 檢查
+- **AMBP r5 archive snapshot**：不可變保留 r4 sources/bundle/OIRP/machine/acceptance 以支援回滾與歷史比對
+- **AES 0.9.0 FSC control plane**：doctor/closures/tools/capability/EDL；不新增第四 runtime/scheduler
+- **cnpgp.full_landing runtime**：SBB/per-WP grant/unattended/QA/RCA fail-closed runtime + CLI
+- **Windforge full action-workshop runtime**：三區探索/採集/修復/戰鬥/Boss/撤返/retry/save-load，40 gameplay cases
+- **Background real render capture harness**：隱藏/離屏 Godot ANGLE GPU frame 捕獲 + OS window audit + bridge input
+- **Dual-art director and Golden library**：Painted Frontier/Inked Myth shaders + real-frame goldens + reference packs
+- **Execution-first QA builder/guard**：PDQS 60/HG15/AD-VQA semantic chain + 2 review arms
+- **Per-WP AES 0.9 E2E driver**：9 個 M1 單任務 mission 的真實 ticket/grant/ALLOW/DENY/result
 
 ## 契約
 
@@ -38,6 +48,22 @@
 - `ad_vqa_pdqs`：PDQS 60+15HG exact-set、same build/subject、權重 8/10/16/12/8/14/7/7/6/7/2/3、>=85 且域>=75/critical>=80、HG 全 PASS；缺/重複/stale/tamper/路徑逃逸拒絕。
 - `lifecycle_mapping`：100 IDs 必須各有 EXISTS/NOT_APPLICABLE+reason/FAIL 處置；不可空白，設計覆蓋率不得充當 PASS。
 - `release_separation`：AMBP 主用可施工 approval 與 CNPGP product release tag/publication/formal qualification 分離；v0.1.0 不可被改寫。
+- `current_truth_layering`：historical baseline、current disposition、current claim ceiling 與 evidence ref 分離；exact-set 無漏項；歷史不是現行，現行不可回寫歷史。
+- `qa_evidence_semantics`：preregistration、execution、review、aggregate 四分離；PASS 必須有 current execution evidence；NOT_RUN 對 PASS 即 fail-closed。
+- `rca_classification`：B0 game-local；B2/B3 僅針對可重現之共用核心/adapter 並具候選/准入/啟用/恢復鏈；自然首次觀察需不可變 raw。
+- `per_work_package_grant`：每個 WP 的正副作用前 verify-grant ALLOW；不得以 umbrella ticket 覆蓋其他 scope；UNKNOWN 先 reconcile。
+- `sbb_tool_realization`：每 WP 先 CKRS/SBB acquisition decision；Selected/Installed/Qualified/Active 分離；exact pin/digest/license/smoke/rollback/TTL 必備；AES 0.9 TRC/RCC 共用。
+- `offscreen_render_capture`：背景-only；無前景窗、無實體輸入；draw_calls>0、真實 frame/audio/timing、process/window audit；不可能即 HOLD。
+- `dual_art_delivery`：兩 art profile 可切換且共享 rig；Golden/Reference/anti-reference 與 per-frame AD-VQA；缺 real frame 的主觀層不得 PASS。
+- `unattended_loop_guard`：no-progress detector、策略/回合/迭代/子代理上限、UNKNOWN no-retry、Owner 決策機器化；缺權即 HOLD。
+- `governance_proportion`：不新增 scheduler/task store/DB/第四 plugin；重用 AES/CKRS/PA；optional/store/external 不阻斷；僅 scope 真變更問 Owner。
+- `full_landing_runtime`：src/cnpgp/full_landing.py 執行期 fail-closed SBB/per-WP grant/unattended/QA/RCA；CLI 與 negative tests 必須真跑。
+- `real_render_capture`：hidden/offscreen 真實 GPU frame；OS window audit background_only、draw_calls>0、24 frames/profile；headless/Blender preview 拒絕。
+- `golden_art_delivery`：Reference Pack + Golden Art Library + L0-L6 逐資產真 frame/rights/reviewer；profiles 同 build F2 可切換且影像 hash 不同。
+- `qa_execution_first`：PDQS 60/HG15 每條 execution status/raw/build digest 一致；PASS≠NOT_RUN；N/A 需 prereg authority；兩 fresh review arms 取保守最小值。
+- `aes_per_wp_e2e`：F02-F10 各自 mission/ticket/grant/lease/verify ALLOW/DENY/result；不以傘狀票覆蓋；Main 單一 writer。
+- `sbb_runtime_gate`：每 WP AcquisitionDecision exact provider pin/digest/license/rights/smoke/rollback/TTL；Selected/Installed/Qualified/Active 分離。
+- `local_store_kit_boundary`：真實 rendered screenshots/local copy/trailer 可作 store readiness；不得虛構 AppID、提交或宣稱平台審核。
 
 ## 宿主角色
 
@@ -48,3 +74,9 @@
 - Microsoft Edge 159.0.4402.72 CDP (local)：既有兩款參考遊戲的真輸入/截圖/console 證據；非 3D/GPU/音訊認證（LOCAL_TESTED_CANDIDATE）
 - Godot 4.x / Blender / GUT / glTF Validator / FFmpeg：Godot Hybrid 3D profile 候選 provider 與最小 smoke/rollback 對象（SELECTED_NOT_INSTALLED_NOT_QUALIFIED）
 - GitHub shw097-team/CNPGP：既有 public repo；Owner 已授權 v0.1.0 發布歷史，本輪授權推送 AMBP r4 施工基線但不建立新 Release/tag（AUTHORIZED_DELIVERY__NO_NEW_PRODUCT_RELEASE）
+- AES 0.9.0 / AMBP 2026.12.21-r10 local source CLI：doctor/binding readback; closure/tools/capability/EDL contracts; no second scheduler（LOCAL_VERIFIED_READBACK_NOT_ATTESTED）
+- PA-ASES Blueprint Compiler 0.4.0 / FDE 0.2.0：true four-PACK r5 bundle compile and local bundle validation（LOCAL_RELEASE_SOURCE_READBACK）
+- AES-CKRS 0.6.0 matching tree：authorized research/evidence semantics; plugin tree 6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1（VERIFIED_READBACK_LOCAL）
+- GitHub shw097-team/CNPGP：main push and remote readback for AMBP r5; no new product release（OWNER_AUTHORIZED_PUSH__NO_TAG_OR_RELEASE）
+- Windows hidden/offscreen Godot 4.8 ANGLE OpenGL3 (NVIDIA GeForce GTX 1080)：real rendered frame capture for Painted Frontier and Inked Myth（VERIFIED_LOCAL_RENDER）
+- GitHub shw097-team/CNPGP：AMBP r6 full-landing push/readback; no new tag/release（OWNER_AUTHORIZED_PUSH__NO_TAG_OR_RELEASE）

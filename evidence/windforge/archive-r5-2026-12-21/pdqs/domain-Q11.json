@@ -1,0 +1,54 @@
+{
+  "criteria": [
+    {
+      "case_id": "Q11.1",
+      "criterion": "DEMO與正式遊戲的App關聯及發布配置正確",
+      "domain": "Q11",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9918",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q11.2",
+      "criterion": "商店文案只承諾實際提供的試玩內容",
+      "domain": "Q11",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9919",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q11.3",
+      "criterion": "截圖及影片來自真實DEMO體驗",
+      "domain": "Q11",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9920",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q11.4",
+      "criterion": "DEMO內容、限制及支援功能清楚標示",
+      "domain": "Q11",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9921",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q11.5",
+      "criterion": "資產授權、內容調查及AI內容相關揭露符合適用規範",
+      "domain": "Q11",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9922",
+      "source_status": "NOT_RUN"
+    }
+  ],
+  "criteria_source": "AMBP/upgrade/pdqs.tsv",
+  "domain": "Q11",
+  "evidence_refs": [
+    "evidence/windforge/owner-ruling-nonblocking.md"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/owner-ruling-nonblocking.md": "91b06a2d5a7b6b7efdc70a750c6577295bd4cda1654e4faca42b155b66a4829c"
+  },
+  "subject_artifact": "evidence/windforge/qa/pdqs-subject.json",
+  "subject_sha256": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+}

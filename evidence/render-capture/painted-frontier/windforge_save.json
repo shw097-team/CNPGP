@@ -1,0 +1,39 @@
+{
+	"attack_cd": 0.38,
+	"attack_damage": 55.0,
+	"attack_range": 3.35,
+	"boss_defeated": true,
+	"boss_spawned": true,
+	"collected": [
+		"z2-scrap-a",
+		"z2-scrap-b",
+		"z2-aether-a",
+		"z2-aether-b",
+		"z2-gear-a",
+		"z2-gear-b"
+	],
+	"enemy_state": [],
+	"kills": 6,
+	"move_speed": 4.6,
+	"phase": "EXTRACT",
+	"player_hp": 43.9,
+	"player_max_hp": 100.0,
+	"player_pos": [
+		0.0,
+		0.800000011920929
+	],
+	"repair_level": 3,
+	"resources": {
+		"aether": 2,
+		"gear": 0,
+		"scrap": 0
+	},
+	"schema_version": 2,
+	"seed": 71041,
+	"stage": 2,
+	"upgrades": [
+		"Storm Edge",
+		"Storm Edge",
+		"Storm Edge"
+	]
+}

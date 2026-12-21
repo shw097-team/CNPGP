@@ -259,6 +259,46 @@
         "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md",
         "AGENTS.md"
       ]
+    },
+    {
+      "turn": "OWNER-FULL-LANDING-2026-12-21",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "以 AES 全棧 0.9.0/r10 與原生多子代理，將 CNPGP AMBP、CNPGP × AES 全域升級藍圖及全部相關設計原意完整全量落地；整合前輪 RCA 與 v0.2.0 鑑定缺口，不留候選、未實作、PLANNED、runtime 缺口或 HOLD。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+      ]
+    },
+    {
+      "turn": "OWNER-FULL-LANDING-PREAUTH",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "授權使用指定本地 GitHub 憑證把執行過程、證據、產物和交付推送到執行目標 repo，供外部 AI 與工程團隊後續開發。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+      ]
+    },
+    {
+      "turn": "R6-DELEGATION-MAIN-WRITER",
+      "speaker": "Main",
+      "role": "delegation",
+      "text": "Main 唯一 canonical/merge writer；子代理只讀研究/review；所有實質工作包先取得 AES 0.9.0 ticket/grant 並於 effect 前 verify-grant，不新增第二 scheduler/task store/writer。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+      ]
+    },
+    {
+      "turn": "R6-STRICT-NO-LEFTOVER",
+      "speaker": "Main",
+      "role": "conflict",
+      "text": "本輪 r6 以真實執行證據消除本 local scope 的候選/PLANNED/runtime 缺口；外部平台提交、host/J5/formal 與 OSS 授權仍只能依其權限誠實標示，不冒充完成。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
+        "AMBP/current/current-status.json"
+      ],
+      "supersedes": [
+        "r5 current target HOLD/PLANNED/candidate runtime gaps for this local scope"
+      ]
     }
   ],
   "missing": [],
@@ -324,6 +364,19 @@
       ],
       "supersedes": [
         "AMBP r4 current AES 0.6.0/r7 pin; AES 0.7.0/r8 middle readback"
+      ]
+    },
+    {
+      "turn": "R6-STRICT-NO-LEFTOVER",
+      "speaker": "Main",
+      "role": "conflict",
+      "text": "本輪 r6 以真實執行證據消除本 local scope 的候選/PLANNED/runtime 缺口；外部平台提交、host/J5/formal 與 OSS 授權仍只能依其權限誠實標示，不冒充完成。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
+        "AMBP/current/current-status.json"
+      ],
+      "supersedes": [
+        "r5 current target HOLD/PLANNED/candidate runtime gaps for this local scope"
       ]
     }
   ],

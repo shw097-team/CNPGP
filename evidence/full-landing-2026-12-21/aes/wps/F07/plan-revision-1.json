@@ -1,0 +1,37 @@
+{
+  "actor": "main",
+  "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+  "created_at": "2026-12-21T15:43:53Z",
+  "digest": "040481d6669b305b24c1a9040cab849edfcc07d7cf0255d76f61ffd1a6708e21",
+  "goal_id": "goal-cnpgp-full-landing-2026-12-21-f07",
+  "kind": "PLAN_REVISION",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F07",
+  "plan_id": "plan-cnpgp-full-landing-2026-12-21-f07",
+  "revision": 1,
+  "schema_version": 1,
+  "status": "ACTIVE",
+  "tasks": [
+    {
+      "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+      "depends_on": [],
+      "expected": "Provider/SBB decisions enforced before effects; every work package has real AES ticket, grant, verify-grant ALLOW/DENY and result",
+      "input_digest": "03fd22f7abc6bddaf994394d3140285de0b5c87cdf4e73493539df03b8acf939",
+      "lane_id": "lane-main-F07",
+      "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+      "task_id": "F07",
+      "write_scope": [
+        "stack",
+        "profiles",
+        "contracts/cac",
+        "scripts/aes_per_wp.py",
+        "scripts/build_toolchain_adjudication.py",
+        "scripts/verify_toolchain_install_adjudication.py",
+        "evidence/sbb-runtime",
+        "evidence/aes-per-wp",
+        "evidence/full-landing-2026-12-21/aes",
+        "evidence/toolchain-install"
+      ]
+    }
+  ]
+}

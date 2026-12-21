@@ -1,6 +1,6 @@
 # CNPGP × AES 工程 Goal
 
-> **Current AMBP（2026-12-21）：** `2026.12.21-r5` / `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION` / `scope_state=OPEN`；Compiler 0.4.0 bundle digest `5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018`；current stack AES 0.9.0/r10、CKRS 0.6.0 tree `6ec12a4d…`、Compiler 0.4.0、FDE 0.2.0。r4 已封存為歷史；現行狀態見 `AMBP/current/current-status.json`。以下 v0.2.0 release 段為歷史保存，不代表 AMBP current。
+> **Current AMBP（2026-12-21）：** `2026.12.21-r6` / `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION` / `scope_state=OPEN` / `CNPGP_FULL_LANDING_VERIFIED_LOCAL`；Compiler 0.4.0 bundle digest `e14fa2458109a3f455c4ded828c20ac41652cbfe77f382b7c4dac39ba91ef29a`；current stack AES 0.9.0/r10、CKRS 0.6.0 tree `6ec12a4d…`、Compiler 0.4.0、FDE 0.2.0。r4/r5 已封存為歷史；現行狀態見 `AMBP/current/current-status.json`、`AMBP/r6/` 與 `verification/AMBP-R6-ACCEPTANCE.md`。以下 v0.2.0 release 段為歷史保存，不代表 AMBP current。
 
 > 狀態：`MAIN_PRIMARY_RELEASED_V0_2_0`（Owner 2026-12-21 授權將全棧版本升格、發布並併入 main）  
 > 目標版本：`CNPGP 0.2.0`  

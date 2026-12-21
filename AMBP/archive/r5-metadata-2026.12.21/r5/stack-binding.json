@@ -1,0 +1,40 @@
+{
+  "binding_status": "CURRENT_R5_BOUND_TO_AES_0_9_0_R10",
+  "current": {
+    "aes": {
+      "ambp_revision": "2026.12.21-r10",
+      "version": "0.9.0"
+    },
+    "ckrs": {
+      "plugin_tree_sha256": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
+      "version": "0.6.0"
+    },
+    "pa_blueprint_compiler": "0.4.0",
+    "pa_fde_stack": "0.2.0",
+    "proof_commands": [
+      "python -B -m aes doctor --root <AES> --ckrs-root <matching CKRS plugin-dist>",
+      "python -B <CKRS>/scripts/ckrs.py version",
+      "python -B -m pa_ases bundle-info --bundle AMBP/bundle"
+    ]
+  },
+  "formal_qualification": false,
+  "historical": {
+    "mid_readback": {
+      "aes": "0.7.0",
+      "ampp": "2026.12.21-r8",
+      "ckrs_tree": "df242325f454a6bd7f9a1ac31e4276dbbc295aec88e5268afbfb7dfb236cd024"
+    },
+    "policy": "historical receipts remain provenance; not re-labeled as r5",
+    "r4_pin": {
+      "aes": "0.6.0",
+      "ampp": "2026.12.21-r7",
+      "ckrs": "0.5.1",
+      "compiler": "0.3.5",
+      "fde": "0.1.1"
+    }
+  },
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_AMBP_R5_STACK_BINDING",
+  "revision": "2026.12.21-r5",
+  "schema_version": 1
+}

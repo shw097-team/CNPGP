@@ -1,0 +1,18 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D12",
+  "evidence_refs": [
+    "games/windforge-expedition/scripts/main.gd",
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/render-capture/painted-frontier/report.json"
+  ],
+  "evidence_sha256": {
+    "evidence/render-capture/painted-frontier/report.json": "95fba1e759acb0102892e5fa86283b8e554b97d5b78413f466204bd8da516143",
+    "games/windforge-expedition/scripts/core/game_state.gd": "9a34324daad27f099d651edf6df9758dffecd07423712eafdc23c68b79924e65",
+    "games/windforge-expedition/scripts/main.gd": "e29ff6f610f9e130814aff8e9efda3de8faaf4726411b722225b16fd1043ada6"
+  },
+  "kind": "CNPGP_LIFECYCLE_DOMAIN_EVIDENCE",
+  "revision": "2026.12.21-r6",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

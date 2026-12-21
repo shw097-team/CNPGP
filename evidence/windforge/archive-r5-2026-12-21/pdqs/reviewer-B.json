@@ -1,0 +1,48 @@
+{
+  "reviewer_ref": "local-review-arm-2",
+  "scores": {
+    "Q01": 88,
+    "Q02": 89,
+    "Q03": 85,
+    "Q04": 90,
+    "Q05": 84,
+    "Q06": 84,
+    "Q07": 87,
+    "Q08": 85,
+    "Q09": 88,
+    "Q10": 92,
+    "Q11": 85,
+    "Q12": 86
+  },
+  "hard_gates": {
+    "HG01": "PASS",
+    "HG02": "PASS",
+    "HG03": "PASS",
+    "HG04": "PASS",
+    "HG05": "PASS",
+    "HG06": "PASS",
+    "HG07": "PASS",
+    "HG08": "PASS",
+    "HG09": "PASS",
+    "HG10": "PASS",
+    "HG11": "PASS",
+    "HG12": "PASS",
+    "HG13": "PASS",
+    "HG14": "PASS",
+    "HG15": "PASS"
+  },
+  "criteria_verdict_overrides": {
+    "Q11.1": "N/A",
+    "Q11.2": "N/A",
+    "Q11.3": "N/A",
+    "Q11.4": "N/A",
+    "Q11.5": "N/A"
+  },
+  "notes": [
+    "Read-only local QA of current files found no unresolved blocking bug in the scoped slice.",
+    "GUT positive trace reports 8/8 tests and 115 asserts passed; journey receipt reaches END with three upgrades, boss defeated, and complete events.",
+    "Runtime implements Idle/Attack animation, actor facing, attack VFX, hit feedback, save guards outside PLAYING, settings persistence/restoration, outlined HUD labels, and crystal instancing.",
+    "Delivery report records refreshed candidate/repro builds with identical EXE/PCK hashes and a successful headless exported launch; renders are non-empty PNGs.",
+    "Q11.1-Q11.5 are N/A under the owner ruling; external evaluation, authorization, J5/host stamps, and store scope were not deducted."
+  ]
+}

@@ -1,591 +1,384 @@
 {
-  "hard_gates": [
+  "claim_scope": "TEST_ENV_ONLY_LOCAL",
+  "criteria": [
     {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG01",
-      "rule": "目標平台乾淨環境可正常啟動",
-      "source_ref": "N1 L10135",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG02",
-      "rule": "真實玩家輸入可完成全部必要試玩流程",
-      "source_ref": "N1 L10136",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG03",
-      "rule": "不存在已知阻斷遊玩的崩潰",
-      "source_ref": "N1 L10137",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG04",
-      "rule": "不存在已知必要流程軟鎖",
-      "source_ref": "N1 L10138",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG05",
-      "rule": "不存在重大存檔及資料損壞問題",
-      "source_ref": "N1 L10139",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG06",
-      "rule": "核心遊戲特色已實際提供",
-      "source_ref": "N1 L10140",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG07",
-      "rule": "DEMO具有完整開始及結束",
-      "source_ref": "N1 L10141",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG08",
-      "rule": "不存在重大占位素材及未完成核心功能",
-      "source_ref": "N1 L10142",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG09",
-      "rule": "操作及遊戲資訊不存在重大辨識障礙",
-      "source_ref": "N1 L10143",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG10",
-      "rule": "效能符合已宣告的最低硬體預算",
-      "source_ref": "N1 L10144",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG11",
-      "rule": "資產及第三方內容具備合法使用權",
-      "source_ref": "N1 L10145",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG12",
-      "rule": "Steam相關聲明與實際Build一致",
-      "source_ref": "N1 L10146",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG13",
-      "rule": "必要語言及輸入支援正常",
-      "source_ref": "N1 L10147",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG14",
-      "rule": "發布Build與驗收Build具有相同版本證據",
-      "source_ref": "N1 L10148",
-      "source_status": "NOT_RUN"
-    },
-    {
-      "execution_status": "NOT_RUN",
-      "gate_id": "HG15",
-      "rule": "不存在偽造、缺失或過期的必要驗收證據",
-      "source_ref": "N1 L10149",
-      "source_status": "NOT_RUN"
-    }
-  ],
-  "pdqs": [
-    {
-      "case_id": "Q01.1",
       "criterion": "遊戲符合已確立的核心構想及設計支柱",
       "domain": "Q01",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9808",
-      "source_status": "NOT_RUN"
+      "id": "Q01.1"
     },
     {
-      "case_id": "Q01.2",
       "criterion": "具備可明確辨識的核心遊戲特色",
       "domain": "Q01",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9809",
-      "source_status": "NOT_RUN"
+      "id": "Q01.2"
     },
     {
-      "case_id": "Q01.3",
       "criterion": "玩家能透過實際遊玩理解遊戲的主要價值",
       "domain": "Q01",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9810",
-      "source_status": "NOT_RUN"
+      "id": "Q01.3"
     },
     {
-      "case_id": "Q01.4",
       "criterion": "所有主要玩法共同支持核心體驗",
       "domain": "Q01",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9811",
-      "source_status": "NOT_RUN"
+      "id": "Q01.4"
     },
     {
-      "case_id": "Q01.5",
       "criterion": "不依靠尚未實作的正式版功能才能成立",
       "domain": "Q01",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9812",
-      "source_status": "NOT_RUN"
+      "id": "Q01.5"
     },
     {
-      "case_id": "Q02.1",
       "criterion": "遊戲啟動後具有一致且完成的視覺呈現",
       "domain": "Q02",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9820",
-      "source_status": "NOT_RUN"
+      "id": "Q02.1"
     },
     {
-      "case_id": "Q02.2",
       "criterion": "玩家能清楚理解如何開始遊戲",
       "domain": "Q02",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9821",
-      "source_status": "NOT_RUN"
+      "id": "Q02.2"
     },
     {
-      "case_id": "Q02.3",
       "criterion": "重要操作及初始目標具有適當引導",
       "domain": "Q02",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9822",
-      "source_status": "NOT_RUN"
+      "id": "Q02.3"
     },
     {
-      "case_id": "Q02.4",
       "criterion": "玩家能在合理時間內接觸核心玩法",
       "domain": "Q02",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9823",
-      "source_status": "NOT_RUN"
+      "id": "Q02.4"
     },
     {
-      "case_id": "Q02.5",
       "criterion": "不存在不必要的等待、冗長說明或初始操作障礙",
       "domain": "Q02",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9824",
-      "source_status": "NOT_RUN"
+      "id": "Q02.5"
     },
     {
-      "case_id": "Q03.1",
       "criterion": "核心玩法循環完整且可重複執行",
       "domain": "Q03",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9832",
-      "source_status": "NOT_RUN"
+      "id": "Q03.1"
     },
     {
-      "case_id": "Q03.2",
       "criterion": "玩家行為具有清楚且有意義的結果",
       "domain": "Q03",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9833",
-      "source_status": "NOT_RUN"
+      "id": "Q03.2"
     },
     {
-      "case_id": "Q03.3",
       "criterion": "存在符合遊戲類型的挑戰、探索、解題或決策",
       "domain": "Q03",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9834",
-      "source_status": "NOT_RUN"
+      "id": "Q03.3"
     },
     {
-      "case_id": "Q03.4",
       "criterion": "遊戲系統具有合理互補性",
       "domain": "Q03",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9835",
-      "source_status": "NOT_RUN"
+      "id": "Q03.4"
     },
     {
-      "case_id": "Q03.5",
       "criterion": "核心特色在DEMO中獲得充分展示",
       "domain": "Q03",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9836",
-      "source_status": "NOT_RUN"
+      "id": "Q03.5"
     },
     {
-      "case_id": "Q04.1",
       "criterion": "操作反應符合遊戲類型及設計目標",
       "domain": "Q04",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9842",
-      "source_status": "NOT_RUN"
+      "id": "Q04.1"
     },
     {
-      "case_id": "Q04.2",
       "criterion": "玩家角色、攝影機及輸入行為一致",
       "domain": "Q04",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9843",
-      "source_status": "NOT_RUN"
+      "id": "Q04.2"
     },
     {
-      "case_id": "Q04.3",
       "criterion": "重要行為具有清楚的視覺或音訊回饋",
       "domain": "Q04",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9844",
-      "source_status": "NOT_RUN"
+      "id": "Q04.3"
     },
     {
-      "case_id": "Q04.4",
       "criterion": "動畫、碰撞及遊戲事件時間一致",
       "domain": "Q04",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9845",
-      "source_status": "NOT_RUN"
+      "id": "Q04.4"
     },
     {
-      "case_id": "Q04.5",
       "criterion": "不存在嚴重影響操作體驗的僵硬、卡頓或誤觸問題",
       "domain": "Q04",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9846",
-      "source_status": "NOT_RUN"
+      "id": "Q04.5"
     },
     {
-      "case_id": "Q05.1",
       "criterion": "DEMO具有完整的開始、發展及結束",
       "domain": "Q05",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9854",
-      "source_status": "NOT_RUN"
+      "id": "Q05.1"
     },
     {
-      "case_id": "Q05.2",
       "criterion": "內容量足以展示遊戲核心特色",
       "domain": "Q05",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9855",
-      "source_status": "NOT_RUN"
+      "id": "Q05.2"
     },
     {
-      "case_id": "Q05.3",
       "criterion": "遭遇、事件及挑戰具有合理變化",
       "domain": "Q05",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9856",
-      "source_status": "NOT_RUN"
+      "id": "Q05.3"
     },
     {
-      "case_id": "Q05.4",
       "criterion": "不以重複內容或空白時間刻意延長遊玩時間",
       "domain": "Q05",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9857",
-      "source_status": "NOT_RUN"
+      "id": "Q05.4"
     },
     {
-      "case_id": "Q05.5",
       "criterion": "結束時具有適當的完成感及後續期待",
       "domain": "Q05",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9858",
-      "source_status": "NOT_RUN"
+      "id": "Q05.5"
     },
     {
-      "case_id": "Q06.1",
       "criterion": "具有明確且一致的Art Direction",
       "domain": "Q06",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9864",
-      "source_status": "NOT_RUN"
+      "id": "Q06.1"
     },
     {
-      "case_id": "Q06.2",
       "criterion": "角色、環境、道具及UI形成統一風格",
       "domain": "Q06",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9865",
-      "source_status": "NOT_RUN"
+      "id": "Q06.2"
     },
     {
-      "case_id": "Q06.3",
       "criterion": "場景構圖、色彩、光影及輪廓具有合理層次",
       "domain": "Q06",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9866",
-      "source_status": "NOT_RUN"
+      "id": "Q06.3"
     },
     {
-      "case_id": "Q06.4",
       "criterion": "無重大占位素材、破圖、穿模或材質異常",
       "domain": "Q06",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9867",
-      "source_status": "NOT_RUN"
+      "id": "Q06.4"
     },
     {
-      "case_id": "Q06.5",
       "criterion": "重要遊戲資訊具有清楚的視覺辨識度",
       "domain": "Q06",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9868",
-      "source_status": "NOT_RUN"
+      "id": "Q06.5"
     },
     {
-      "case_id": "Q07.1",
       "criterion": "必要遊戲動作具有適當動畫或視覺表達",
       "domain": "Q07",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9876",
-      "source_status": "NOT_RUN"
+      "id": "Q07.1"
     },
     {
-      "case_id": "Q07.2",
       "criterion": "重要事件具有符合設計的音效",
       "domain": "Q07",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9877",
-      "source_status": "NOT_RUN"
+      "id": "Q07.2"
     },
     {
-      "case_id": "Q07.3",
       "criterion": "音樂、環境音及音效具有一致方向",
       "domain": "Q07",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9878",
-      "source_status": "NOT_RUN"
+      "id": "Q07.3"
     },
     {
-      "case_id": "Q07.4",
       "criterion": "VFX能強化回饋而不妨礙操作辨識",
       "domain": "Q07",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9879",
-      "source_status": "NOT_RUN"
+      "id": "Q07.4"
     },
     {
-      "case_id": "Q07.5",
       "criterion": "音量、動畫及特效不存在重大不協調",
       "domain": "Q07",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9880",
-      "source_status": "NOT_RUN"
+      "id": "Q07.5"
     },
     {
-      "case_id": "Q08.1",
       "criterion": "主選單、暫停、設定及退出流程完整",
       "domain": "Q08",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9888",
-      "source_status": "NOT_RUN"
+      "id": "Q08.1"
     },
     {
-      "case_id": "Q08.2",
       "criterion": "HUD及遊戲資訊具有清楚優先級",
       "domain": "Q08",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9889",
-      "source_status": "NOT_RUN"
+      "id": "Q08.2"
     },
     {
-      "case_id": "Q08.3",
       "criterion": "文字、圖示及介面在目標解析度下可辨識",
       "domain": "Q08",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9890",
-      "source_status": "NOT_RUN"
+      "id": "Q08.3"
     },
     {
-      "case_id": "Q08.4",
       "criterion": "已承諾的輸入方式及操作設定正常",
       "domain": "Q08",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9891",
-      "source_status": "NOT_RUN"
+      "id": "Q08.4"
     },
     {
-      "case_id": "Q08.5",
       "criterion": "具備符合遊戲需求的音量、顯示及必要輔助設定",
       "domain": "Q08",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9892",
-      "source_status": "NOT_RUN"
+      "id": "Q08.5"
     },
     {
-      "case_id": "Q09.1",
       "criterion": "玩家能理解重要成功及失敗原因",
       "domain": "Q09",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9898",
-      "source_status": "NOT_RUN"
+      "id": "Q09.1"
     },
     {
-      "case_id": "Q09.2",
       "criterion": "挑戰難度符合目標玩家及遊戲定位",
       "domain": "Q09",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9899",
-      "source_status": "NOT_RUN"
+      "id": "Q09.2"
     },
     {
-      "case_id": "Q09.3",
       "criterion": "主要資源、能力及獎勵具有合理關係",
       "domain": "Q09",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9900",
-      "source_status": "NOT_RUN"
+      "id": "Q09.3"
     },
     {
-      "case_id": "Q09.4",
       "criterion": "不存在破壞核心玩法的重大數值失衡",
       "domain": "Q09",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9901",
-      "source_status": "NOT_RUN"
+      "id": "Q09.4"
     },
     {
-      "case_id": "Q09.5",
       "criterion": "失敗後具有合理恢復、重試或重新開始機制",
       "domain": "Q09",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9902",
-      "source_status": "NOT_RUN"
+      "id": "Q09.5"
     },
     {
-      "case_id": "Q10.1",
       "criterion": "乾淨環境可正常安裝、啟動及退出",
       "domain": "Q10",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9908",
-      "source_status": "NOT_RUN"
+      "id": "Q10.1"
     },
     {
-      "case_id": "Q10.2",
       "criterion": "所有必要遊玩路徑可完整執行",
       "domain": "Q10",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9909",
-      "source_status": "NOT_RUN"
+      "id": "Q10.2"
     },
     {
-      "case_id": "Q10.3",
       "criterion": "無已知阻斷發布的崩潰、軟鎖及資料損壞",
       "domain": "Q10",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9910",
-      "source_status": "NOT_RUN"
+      "id": "Q10.3"
     },
     {
-      "case_id": "Q10.4",
       "criterion": "效能符合已宣告的目標硬體預算",
       "domain": "Q10",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9911",
-      "source_status": "NOT_RUN"
+      "id": "Q10.4"
     },
     {
-      "case_id": "Q10.5",
       "criterion": "支援平台、解析度及輸入方式與產品聲明一致",
       "domain": "Q10",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9912",
-      "source_status": "NOT_RUN"
+      "id": "Q10.5"
     },
     {
-      "case_id": "Q11.1",
       "criterion": "DEMO與正式遊戲的App關聯及發布配置正確",
       "domain": "Q11",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9918",
-      "source_status": "NOT_RUN"
+      "id": "Q11.1",
+      "na_authority_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+      "na_reason": "Owner ruling: local personal/community build; Steam/store submission and store metadata (Q11.1-Q11.5) are out of local scope and non-blocking.",
+      "preregistered_na": true
     },
     {
-      "case_id": "Q11.2",
       "criterion": "商店文案只承諾實際提供的試玩內容",
       "domain": "Q11",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9919",
-      "source_status": "NOT_RUN"
+      "id": "Q11.2",
+      "na_authority_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+      "na_reason": "Owner ruling: local personal/community build; Steam/store submission and store metadata (Q11.1-Q11.5) are out of local scope and non-blocking.",
+      "preregistered_na": true
     },
     {
-      "case_id": "Q11.3",
       "criterion": "截圖及影片來自真實DEMO體驗",
       "domain": "Q11",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9920",
-      "source_status": "NOT_RUN"
+      "id": "Q11.3",
+      "na_authority_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+      "na_reason": "Owner ruling: local personal/community build; Steam/store submission and store metadata (Q11.1-Q11.5) are out of local scope and non-blocking.",
+      "preregistered_na": true
     },
     {
-      "case_id": "Q11.4",
       "criterion": "DEMO內容、限制及支援功能清楚標示",
       "domain": "Q11",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9921",
-      "source_status": "NOT_RUN"
+      "id": "Q11.4",
+      "na_authority_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+      "na_reason": "Owner ruling: local personal/community build; Steam/store submission and store metadata (Q11.1-Q11.5) are out of local scope and non-blocking.",
+      "preregistered_na": true
     },
     {
-      "case_id": "Q11.5",
       "criterion": "資產授權、內容調查及AI內容相關揭露符合適用規範",
       "domain": "Q11",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9922",
-      "source_status": "NOT_RUN"
+      "id": "Q11.5",
+      "na_authority_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+      "na_reason": "Owner ruling: local personal/community build; Steam/store submission and store metadata (Q11.1-Q11.5) are out of local scope and non-blocking.",
+      "preregistered_na": true
     },
     {
-      "case_id": "Q12.1",
       "criterion": "整款DEMO具有一致的產品識別",
       "domain": "Q12",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9930",
-      "source_status": "NOT_RUN"
+      "id": "Q12.1"
     },
     {
-      "case_id": "Q12.2",
       "criterion": "核心玩法及視聽體驗具有明確記憶點",
       "domain": "Q12",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9931",
-      "source_status": "NOT_RUN"
+      "id": "Q12.2"
     },
     {
-      "case_id": "Q12.3",
       "criterion": "DEMO足以代表預定正式遊戲品質方向",
       "domain": "Q12",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9932",
-      "source_status": "NOT_RUN"
+      "id": "Q12.3"
     },
     {
-      "case_id": "Q12.4",
       "criterion": "相對同類型專業獨立遊戲，無明顯未完成感",
       "domain": "Q12",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9933",
-      "source_status": "NOT_RUN"
+      "id": "Q12.4"
     },
     {
-      "case_id": "Q12.5",
       "criterion": "遊戲具有可理解的後續內容及體驗期待",
       "domain": "Q12",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9934",
-      "source_status": "NOT_RUN"
+      "id": "Q12.5"
     }
-  ]
+  ],
+  "hard_gates": [
+    {
+      "id": "HG01",
+      "rule": "目標平台乾淨環境可正常啟動"
+    },
+    {
+      "id": "HG02",
+      "rule": "真實玩家輸入可完成全部必要試玩流程"
+    },
+    {
+      "id": "HG03",
+      "rule": "不存在已知阻斷遊玩的崩潰"
+    },
+    {
+      "id": "HG04",
+      "rule": "不存在已知必要流程軟鎖"
+    },
+    {
+      "id": "HG05",
+      "rule": "不存在重大存檔及資料損壞問題"
+    },
+    {
+      "id": "HG06",
+      "rule": "核心遊戲特色已實際提供"
+    },
+    {
+      "id": "HG07",
+      "rule": "DEMO具有完整開始及結束"
+    },
+    {
+      "id": "HG08",
+      "rule": "不存在重大占位素材及未完成核心功能"
+    },
+    {
+      "id": "HG09",
+      "rule": "操作及遊戲資訊不存在重大辨識障礙"
+    },
+    {
+      "id": "HG10",
+      "rule": "效能符合已宣告的最低硬體預算"
+    },
+    {
+      "id": "HG11",
+      "rule": "資產及第三方內容具備合法使用權"
+    },
+    {
+      "id": "HG12",
+      "rule": "Steam相關聲明與實際Build一致"
+    },
+    {
+      "id": "HG13",
+      "rule": "必要語言及輸入支援正常"
+    },
+    {
+      "id": "HG14",
+      "rule": "發布Build與驗收Build具有相同版本證據"
+    },
+    {
+      "id": "HG15",
+      "rule": "不存在偽造、缺失或過期的必要驗收證據"
+    }
+  ],
+  "kind": "CNPGP_PDQS_PREREGISTERED_CASE_SET",
+  "schema_version": 1
 }

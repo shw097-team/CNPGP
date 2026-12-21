@@ -1,0 +1,36 @@
+{
+  "done": false,
+  "ok": true,
+  "ticket": {
+    "activation_id": "act2-1f75711f574f6088",
+    "base_commit": "a67c564d484ade49830ead10b7f8fe1f711d43b2",
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "digest": "afeb566785cc90310adf68e759d452a7164bf48ab35f3e9e6144568d7547900e",
+    "expected_output_schema": "AES_TASK_RESULT_V1",
+    "expires_at": 1797864973.0046442,
+    "host_authenticity_verified": false,
+    "issued_at": "2026-12-21T14:51:13Z",
+    "issued_by": "main",
+    "kind": "DISPATCH_TICKET",
+    "lane_id": "lane-main-F03",
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F03",
+    "plan_digest": "baff6b3363ea2fcb1de103bf1e52590586bb8f42bbbc88db8bf719944fd89a79",
+    "plan_id": "plan-cnpgp-full-landing-2026-12-21-f03",
+    "plan_revision": 1,
+    "role": "implementer",
+    "schema_version": 1,
+    "single_use_nonce": "b9667c81a6fce286c3489e6be5aaccd3",
+    "state": "ISSUED",
+    "task_id": "F03",
+    "ticket_id": "tkt-e20d602d8e3f5978",
+    "write_scope": [
+      "src/cnpgp",
+      "contracts/domain",
+      "scripts/full_landing_runtime.py",
+      "scripts/ambp_full_landing_guard.py",
+      "scripts/aes_per_wp.py",
+      "tests/test_full_landing_runtime.py",
+      "tests/test_ambp_full_landing_guard.py"
+    ]
+  }
+}

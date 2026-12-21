@@ -1,0 +1,15 @@
+{
+  "evidence_refs": [
+    "evidence/delivery-fullstack/install-receipt.json",
+    "evidence/delivery-fullstack/raw/exported-headless-launch.stdout.txt"
+  ],
+  "evidence_sha256": {
+    "evidence/delivery-fullstack/install-receipt.json": "822c0ab11f42aefbfabeb2b09689eea49b50aacc090a175e3c0523d149060fa5",
+    "evidence/delivery-fullstack/raw/exported-headless-launch.stdout.txt": "7f31baa0fb43856ab200434702a14eaf867f2fcaec9e0398a175d3e564995f27"
+  },
+  "gate_id": "HG01",
+  "local_scope": "TEST_ENV_ONLY; owner ruling external stamps/store optional/non-blocking",
+  "rule": "目標平台乾淨環境可正常啟動",
+  "source_ref": "N1 L10135",
+  "verdict": "PASS"
+}

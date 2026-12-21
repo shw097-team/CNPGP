@@ -1,0 +1,15 @@
+{
+  "evidence_refs": [
+    "evidence/windforge/report.json",
+    "evidence/toolchain-install/raw/gut-positive/stdout.txt"
+  ],
+  "evidence_sha256": {
+    "evidence/toolchain-install/raw/gut-positive/stdout.txt": "a33a3840eaf237121524f9677b2a9695afe1ebb27da8f1debf3c799198d87955",
+    "evidence/windforge/report.json": "4af14c39e6f298ed2e5ddeebd7bade569756ec0b1e739b8ef7fad56c4f38264e"
+  },
+  "gate_id": "HG03",
+  "local_scope": "TEST_ENV_ONLY; owner ruling external stamps/store optional/non-blocking",
+  "rule": "不存在已知阻斷遊玩的崩潰",
+  "source_ref": "N1 L10137",
+  "verdict": "PASS"
+}

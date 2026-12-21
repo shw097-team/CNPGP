@@ -1,0 +1,39 @@
+{
+  "done": false,
+  "ok": true,
+  "ticket": {
+    "activation_id": "act2-0c6005939801b958",
+    "base_commit": "a67c564d484ade49830ead10b7f8fe1f711d43b2",
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "digest": "efb3c6c586b847b5467a44feca9f7fb5fc3e56dd47073e0e2c951caf604fbe59",
+    "expected_output_schema": "AES_TASK_RESULT_V1",
+    "expires_at": 1797864979.9769819,
+    "host_authenticity_verified": false,
+    "issued_at": "2026-12-21T14:51:19Z",
+    "issued_by": "main",
+    "kind": "DISPATCH_TICKET",
+    "lane_id": "lane-main-F07",
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F07",
+    "plan_digest": "a9c157f3252771e4032f7fb7afca14c98b54a49a2e985f6be6fa3fb938fca136",
+    "plan_id": "plan-cnpgp-full-landing-2026-12-21-f07",
+    "plan_revision": 1,
+    "role": "implementer",
+    "schema_version": 1,
+    "single_use_nonce": "bf0fa1b5cfe6a56ff84d6ec9eea2fd2f",
+    "state": "ISSUED",
+    "task_id": "F07",
+    "ticket_id": "tkt-5d766a1d48edfedf",
+    "write_scope": [
+      "stack",
+      "profiles",
+      "contracts/cac",
+      "scripts/aes_per_wp.py",
+      "scripts/build_toolchain_adjudication.py",
+      "scripts/verify_toolchain_install_adjudication.py",
+      "evidence/sbb-runtime",
+      "evidence/aes-per-wp",
+      "evidence/full-landing-2026-12-21/aes",
+      "evidence/toolchain-install"
+    ]
+  }
+}

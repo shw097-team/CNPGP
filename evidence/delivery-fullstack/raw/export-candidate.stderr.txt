@@ -1,2 +1,10 @@
 ERROR: Safe save failed. This may be a permissions problem, but also may happen because you are running a paranoid antivirus. If this is the case, please switch to Windows Defender or disable the 'safe save' option in editor settings. This makes it work, but increases the risk of file corruption in a crash.
    at: _close (drivers/windows/file_access_windows.cpp:277)
+WARNING: Missing .uid file for path "res://scripts/art_direction.gd". The file was re-created from cache.
+   at: _process_file_system (editor/file_system/editor_file_system.cpp:1388)
+WARNING: Missing .uid file for path "res://shaders/inked_myth.gdshader". The file was re-created from cache.
+   at: _process_file_system (editor/file_system/editor_file_system.cpp:1388)
+WARNING: Missing .uid file for path "res://shaders/painted_frontier.gdshader". The file was re-created from cache.
+   at: _process_file_system (editor/file_system/editor_file_system.cpp:1388)
+WARNING: Missing .uid file for path "res://tests/run_gameplay_cases.gd". The file was re-created from cache.
+   at: _process_file_system (editor/file_system/editor_file_system.cpp:1388)

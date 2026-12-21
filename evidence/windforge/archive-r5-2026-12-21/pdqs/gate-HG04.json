@@ -1,0 +1,15 @@
+{
+  "evidence_refs": [
+    "evidence/windforge/raw/death-retry-bridge.jsonl",
+    "evidence/windforge/report.json"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/raw/death-retry-bridge.jsonl": "7006ea093debfcfb0bd2217c3a0cec8a4a50d400fe8a1b779d3af2f32d0316a6",
+    "evidence/windforge/report.json": "4af14c39e6f298ed2e5ddeebd7bade569756ec0b1e739b8ef7fad56c4f38264e"
+  },
+  "gate_id": "HG04",
+  "local_scope": "TEST_ENV_ONLY; owner ruling external stamps/store optional/non-blocking",
+  "rule": "不存在已知必要流程軟鎖",
+  "source_ref": "N1 L10138",
+  "verdict": "PASS"
+}

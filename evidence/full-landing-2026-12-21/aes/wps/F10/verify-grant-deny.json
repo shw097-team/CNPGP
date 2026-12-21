@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "kind": "GRANT_VERIFICATION_RECEIPT",
+  "verification_id": "gv-e88e29203257e147",
+  "grant_id": "grant-22abc74764c12091",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F10",
+  "lease_id": "lease-9fd01f9aed2ecf1d",
+  "attempt_id": "e05752ed70339c39a967e63d79cd54e9247186a7c09c6b6208dc8bbba6f2ee1e",
+  "fencing_token": "d43185f89bb59f7440987b48e2a773df",
+  "role": "implementer",
+  "verified_at": "2026-12-21T15:47:24Z",
+  "state_revision": 53,
+  "inputs_digest": "f11ef4dcb7237a49efb1302df872ac8f570086d112685b912ba38d509b91ca19",
+  "decision": "DENY",
+  "reasons": [
+    "WRONG_WRITE_SCOPE"
+  ],
+  "task_id": "F10",
+  "lane_id": "lane-main-F10",
+  "write_scope": [
+    "forbidden/outside-wp-scope"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "host_authenticity_verified": false,
+  "digest": "2d9b0b7fafc707c2059d9ce050e7a53e04a658565024e9ae312fe124e6cf24c2",
+  "ok": false,
+  "exit_code": 2
+}

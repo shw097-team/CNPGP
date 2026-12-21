@@ -226,9 +226,14 @@
       "sha256": "d24c82664a37a41df125b3d0dffdcb3aaea9e34788c8ba10c9c6edc0f82f3d77"
     },
     {
-      "bytes": 668,
+      "bytes": 4763,
+      "path": "games/windforge-expedition/contracts/gameplay-cases.json",
+      "sha256": "ac86cc9e1c8637485a8f75ba4590e6fdde0c54c473319f2ef6db316a2be47acb"
+    },
+    {
+      "bytes": 1226,
       "path": "games/windforge-expedition/contracts/slice.json",
-      "sha256": "f2a9251eeef88fe7012d295135ee7622398bb4a0febb7a18c8f347d5ad07e8a6"
+      "sha256": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784"
     },
     {
       "bytes": 1204,
@@ -256,9 +261,14 @@
       "sha256": "64fe18a0958e1fef9ff9ec8f3c85e59e993ca24463f9a3f23c77669fc1762313"
     },
     {
-      "bytes": 12029,
+      "bytes": 6641,
+      "path": "games/windforge-expedition/scripts/art_direction.gd",
+      "sha256": "9fd367d9f28143c8aa19ce97535e12f5983e30d839a7c21143fe325cb3d16364"
+    },
+    {
+      "bytes": 21663,
       "path": "games/windforge-expedition/scripts/core/game_state.gd",
-      "sha256": "223e2ed33e95c02ae3e5a93ef0bd5b5cb78086ced11228e913ffc6c21cf929e5"
+      "sha256": "9a34324daad27f099d651edf6df9758dffecd07423712eafdc23c68b79924e65"
     },
     {
       "bytes": 20,
@@ -266,9 +276,9 @@
       "sha256": "3ce7c93b043c5aa70f5f050f9e47e0b299c6214d8cc0b94af12a3f550ddb284a"
     },
     {
-      "bytes": 19267,
+      "bytes": 29006,
       "path": "games/windforge-expedition/scripts/main.gd",
-      "sha256": "d69048c026918eddadfcf5af152a1ae313144289b0a29a57b7813890a80da03b"
+      "sha256": "e29ff6f610f9e130814aff8e9efda3de8faaf4726411b722225b16fd1043ada6"
     },
     {
       "bytes": 20,
@@ -276,9 +286,24 @@
       "sha256": "cfb7d835f218839d7512a10f7c10b4f96b9027a8f5e276dec444cdaad0871700"
     },
     {
-      "bytes": 5604,
+      "bytes": 723,
+      "path": "games/windforge-expedition/shaders/inked_myth.gdshader",
+      "sha256": "044dbd8219a9a311b14fd25b0d2dba6341d6831799857c58bc7f1f3cacab70ef"
+    },
+    {
+      "bytes": 727,
+      "path": "games/windforge-expedition/shaders/painted_frontier.gdshader",
+      "sha256": "daf5b1d876cc73dff04ae0172f8ee56d244746b24771df08ce18af180bb4240b"
+    },
+    {
+      "bytes": 12064,
+      "path": "games/windforge-expedition/tests/run_gameplay_cases.gd",
+      "sha256": "ed34fc9441a8ca38af4143d31d6570536f7da1c213240518e4d3874550857c39"
+    },
+    {
+      "bytes": 6837,
       "path": "games/windforge-expedition/tests/test_game_state.gd",
-      "sha256": "7e7fa834c98410cd45ad661755771cb31c237b930bb28565c0720df80e1a29f0"
+      "sha256": "d60575433b080d9bb1b0776bf111a13a008a8b03d0c9ef6106a2e1af90bede43"
     },
     {
       "bytes": 19,
@@ -286,7 +311,7 @@
       "sha256": "0732e9e95d96d98bfe6d10d130640cbca7a75e26deefd7933cf51db323527b3b"
     }
   ],
-  "project_tree_digest": "f9b6dee57f1088a5b542bd30200310629af080d45b1ff0447fb97da30eb61142",
+  "project_tree_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
   "runtime_distributed_components": [
     {
       "license": "LicenseRef-CNPGP-Proprietary-Pending",

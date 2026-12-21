@@ -1,0 +1,46 @@
+{
+  "ad_vqa_all_pass": true,
+  "ad_vqa_receipts": 6,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_BUILD",
+  "criteria_na_preregistered": 5,
+  "criteria_pass": 55,
+  "errors": [],
+  "evidence": {
+    "ad_vqa_summary": "evidence/windforge/ad-vqa/summary.json",
+    "pdqs_guard": "evidence/windforge/pdqs/guard-result.json",
+    "pdqs_receipt": "evidence/windforge/pdqs-receipt.json",
+    "renders": "evidence/windforge/renders/"
+  },
+  "hard_gates_passed": 15,
+  "hard_gates_total": 15,
+  "kind": "CNPGP_WINDFORGE_QA_DISPOSITION",
+  "meta_review": {
+    "external_independent_evaluation": "OPTIONAL_NON_BLOCKING_BY_OWNER_RULING",
+    "formal_qualification": false,
+    "human_preference_or_purchase_intent": "NOT_MEASURED_NOT_CLAIMED",
+    "local_arms": [
+      "local-review-arm-A",
+      "local-review-arm-B"
+    ]
+  },
+  "owner_ruling_ref": "evidence/windforge/owner-ruling-nonblocking.md",
+  "pdqs_domain_scores": {
+    "Q01": 88.0,
+    "Q02": 88.0,
+    "Q03": 85.0,
+    "Q04": 85.0,
+    "Q05": 84.0,
+    "Q06": 84.0,
+    "Q07": 80.0,
+    "Q08": 85.0,
+    "Q09": 86.0,
+    "Q10": 88.0,
+    "Q11": 85.0,
+    "Q12": 86.0
+  },
+  "pdqs_guard": "evidence/windforge/pdqs/guard-result.json",
+  "pdqs_receipt": "evidence/windforge/pdqs-receipt.json",
+  "pdqs_weighted_conservative": 85.27,
+  "schema_version": 1,
+  "status": "LOCAL_QA_VERIFIED"
+}

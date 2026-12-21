@@ -1,0 +1,49 @@
+{
+  "anti_reference_policy": "Reject external screenshots, copied characters, commercial logos, unlicensed textures, and palette collapse to Painted Frontier.",
+  "camera_profile": {
+    "follows_player": true,
+    "fov": 54.0,
+    "projection": "perspective",
+    "type": "fixed_topdown_three_quarter"
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER",
+  "display_name": "Painted Frontier",
+  "golden_ids": [
+    "GOLDEN-painted-frontier-00-title-start",
+    "GOLDEN-painted-frontier-03-zone0-explore",
+    "GOLDEN-painted-frontier-07-zone0-combat",
+    "GOLDEN-painted-frontier-14-zone1-upgrade",
+    "GOLDEN-painted-frontier-19-zone2-combat",
+    "GOLDEN-painted-frontier-21-boss-defeated-extract",
+    "GOLDEN-painted-frontier-23-end"
+  ],
+  "golden_library_ref": "evidence/golden-art/painted-frontier/index.json",
+  "kind": "CNPGP_ART_REFERENCE_PACK",
+  "license": "LicenseRef-CNPGP-Proprietary-Pending",
+  "negative_constraints": [
+    "no external copyrighted texture, mesh, logo, character or music",
+    "no flat untextured slate-gray default look",
+    "no unreadable dark-on-dark combat silhouettes"
+  ],
+  "palette": {
+    "accent": "#f0c266",
+    "fog": "#754d2e",
+    "ground": "#2b241c",
+    "horizon": "#9e6133",
+    "primary": "#296b80",
+    "secondary": "#d18f40",
+    "sky": "#0d2138"
+  },
+  "profile": "painted-frontier",
+  "reviewer_claim_ceiling": "Local rule-based and fresh local reviewer arms only; no human preference or formal qualification claim.",
+  "schema_version": 1,
+  "shader_ref": "games/windforge-expedition/shaders/painted_frontier.gdshader",
+  "shader_sha256": "daf5b1d876cc73dff04ae0172f8ee56d244746b24771df08ce18af180bb4240b",
+  "source_policy": "100% original procedural meshes, shaders, colors, UI and audio recipes; no external assets or cloned game art",
+  "style_rules": [
+    "layered gouache brush bands driven by world position",
+    "warm ochre rim light against cool teal silhouettes",
+    "original procedural geometry only; no copied game assets or UI",
+    "readability before micro-detail in every fixed-camera encounter"
+  ]
+}

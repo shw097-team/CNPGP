@@ -1,0 +1,17 @@
+{
+  "asset_manifest_sha256": "71246b4883ae01335336e529115515d45aeef493e7336654941386525ba515f3",
+  "assets_report_sha256": "bf585ccd3e08c34fb6d994e20c3332017dbb3e02277ab292b9d60e6faa6e18d6",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_BUILD",
+  "delivery_report_sha256": "c17005bab70d77f9870d90e74f261d9688ae3fd7ea4a2d2157ea63448d563cc4",
+  "gut_log_sha256": "a33a3840eaf237121524f9677b2a9695afe1ebb27da8f1debf3c799198d87955",
+  "journey_receipt_sha256": "29b3574b6a292caef2c9ab23f5b628de7d45f3e0ac1e20de359230a51fdef5f4",
+  "kind": "CNPGP_WINDFORGE_QA_SUBJECT",
+  "owner_ruling_sha256": "91b06a2d5a7b6b7efdc70a750c6577295bd4cda1654e4faca42b155b66a4829c",
+  "renders": {
+    "arena-scene-preview.png": "ab05effb96336be67c97f1eead78a291a9b6d7d34c947c97e661e6941fc3676e",
+    "asset-lineup.png": "90741fcb0e96b6a1a79edd584e6f111c7df8159f3983af9830fa38829125e6aa"
+  },
+  "schema_version": 1,
+  "settings_sha256": "f36f57b8b02a80e68f13f7c661f760ac60be91f67531c4a4273b1d7bf54d4c7e",
+  "windforge_report_sha256": "4af14c39e6f298ed2e5ddeebd7bade569756ec0b1e739b8ef7fad56c4f38264e"
+}

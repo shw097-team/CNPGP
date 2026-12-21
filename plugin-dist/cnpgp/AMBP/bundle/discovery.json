@@ -209,6 +209,96 @@
         "research/ambp-upgrade-r4/jit-state.json",
         "aes-dogfood/ambp-r4/summary.json"
       ]
+    },
+    {
+      "turn": "OWNER-AMBP-R5-DIRECTIVE",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "以 AES 全棧 0.9.0（AES workflow、matching CKRS 0.6.0、PA Blueprint Compiler 0.4.0、FDE 0.2.0）與原生多子代理，將前輪 RCA/研究方案整合進 CNPGP AMBP，完成可執行新版 AMBP 的編譯、修補、狀態/驗證/契約/測試、破壞性缺漏檢查、回歸、需求與工具覆蓋/防降級/漂移/治理審查，保留 v0.1.0/v0.2.0 與 r4 歷史，將新版 AMBP 升格為主用可執行施工基線，提交並安全推送至目標 GitHub repo。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md"
+      ]
+    },
+    {
+      "turn": "OWNER-AMBP-R5-PREAUTH",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "用戶預授權，對於進行「檢測、檢查、修補」後產出的修補升級新版 AMBP，直接升格/授權/宣達為「主用 + 可執行施工」；並授權以指定本地憑證推送本次執行過程內容、證據、產物與交付到執行目標 REPO，供外部 AI 與工程團隊後續開發。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md"
+      ]
+    },
+    {
+      "turn": "R5-DELEGATION-MAIN-WRITER",
+      "speaker": "Main",
+      "role": "delegation",
+      "text": "Main 為唯一 canonical/merge writer；原生子代理只作並行唯讀研究/審查；以 CKRS JIT、AES 0.9.0 doctor/closure/tools/capability 與 PA Compiler 0.4.0 產生可重放收據；不建立第二 scheduler 或第二 task store。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md"
+      ]
+    },
+    {
+      "turn": "R5-CONFLICT-STACK-REBIND",
+      "speaker": "Main",
+      "role": "conflict",
+      "text": "r4 的 AES 0.6.0/r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1 收據保留為歷史 provenance；r5 current construction baseline 改綁 AES 0.9.0/r10、CKRS 0.6.0 tree 6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1、Compiler 0.4.0、FDE 0.2.0；不把歷史收據改寫成新版本。",
+      "refs": [
+        "evidence/ambp-upgrade-r5/aes-v090-doctor.json",
+        "evidence/ambp-upgrade-r5/ckrs-v060-version.json"
+      ],
+      "supersedes": [
+        "AMBP r4 current AES 0.6.0/r7 pin; AES 0.7.0/r8 middle readback"
+      ]
+    },
+    {
+      "turn": "OWNER-R5-REJECTIONS",
+      "speaker": "Owner",
+      "role": "rejected",
+      "text": "拒絕：假造 AES ticket/grant/host attestation/formal qualification；把 Selected、Installed、Qualified、Active 互換；把 history r4 或 v0.1.0/v0.2.0 tag/assets 改寫；以 headless 或離線 Blender 預覽冒充真實 rendered gameplay；以 game-local B0 修補冒充共用引擎 Loop B；建立第二 scheduler/task store/canonical writer；未授權公開發布。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md",
+        "AGENTS.md"
+      ]
+    },
+    {
+      "turn": "OWNER-FULL-LANDING-2026-12-21",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "以 AES 全棧 0.9.0/r10 與原生多子代理，將 CNPGP AMBP、CNPGP × AES 全域升級藍圖及全部相關設計原意完整全量落地；整合前輪 RCA 與 v0.2.0 鑑定缺口，不留候選、未實作、PLANNED、runtime 缺口或 HOLD。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+      ]
+    },
+    {
+      "turn": "OWNER-FULL-LANDING-PREAUTH",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "授權使用指定本地 GitHub 憑證把執行過程、證據、產物和交付推送到執行目標 repo，供外部 AI 與工程團隊後續開發。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+      ]
+    },
+    {
+      "turn": "R6-DELEGATION-MAIN-WRITER",
+      "speaker": "Main",
+      "role": "delegation",
+      "text": "Main 唯一 canonical/merge writer；子代理只讀研究/review；所有實質工作包先取得 AES 0.9.0 ticket/grant 並於 effect 前 verify-grant，不新增第二 scheduler/task store/writer。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+      ]
+    },
+    {
+      "turn": "R6-STRICT-NO-LEFTOVER",
+      "speaker": "Main",
+      "role": "conflict",
+      "text": "本輪 r6 以真實執行證據消除本 local scope 的候選/PLANNED/runtime 缺口；外部平台提交、host/J5/formal 與 OSS 授權仍只能依其權限誠實標示，不冒充完成。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
+        "AMBP/current/current-status.json"
+      ],
+      "supersedes": [
+        "r5 current target HOLD/PLANNED/candidate runtime gaps for this local scope"
+      ]
     }
   ],
   "missing": [],
@@ -262,6 +352,32 @@
         "current user message 2026-12-21"
       ],
       "supersedes": []
+    },
+    {
+      "turn": "R5-CONFLICT-STACK-REBIND",
+      "speaker": "Main",
+      "role": "conflict",
+      "text": "r4 的 AES 0.6.0/r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1 收據保留為歷史 provenance；r5 current construction baseline 改綁 AES 0.9.0/r10、CKRS 0.6.0 tree 6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1、Compiler 0.4.0、FDE 0.2.0；不把歷史收據改寫成新版本。",
+      "refs": [
+        "evidence/ambp-upgrade-r5/aes-v090-doctor.json",
+        "evidence/ambp-upgrade-r5/ckrs-v060-version.json"
+      ],
+      "supersedes": [
+        "AMBP r4 current AES 0.6.0/r7 pin; AES 0.7.0/r8 middle readback"
+      ]
+    },
+    {
+      "turn": "R6-STRICT-NO-LEFTOVER",
+      "speaker": "Main",
+      "role": "conflict",
+      "text": "本輪 r6 以真實執行證據消除本 local scope 的候選/PLANNED/runtime 缺口；外部平台提交、host/J5/formal 與 OSS 授權仍只能依其權限誠實標示，不冒充完成。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
+        "AMBP/current/current-status.json"
+      ],
+      "supersedes": [
+        "r5 current target HOLD/PLANNED/candidate runtime gaps for this local scope"
+      ]
     }
   ],
   "rejected": [
@@ -283,6 +399,16 @@
       "refs": [
         "source/CNPGP x AES_全域升級藍圖.md:L16-L18,L73-L90,L131-L146,L274-L300,L640-L666",
         "current user safety and acceptance boundaries"
+      ]
+    },
+    {
+      "turn": "OWNER-R5-REJECTIONS",
+      "speaker": "Owner",
+      "role": "rejected",
+      "text": "拒絕：假造 AES ticket/grant/host attestation/formal qualification；把 Selected、Installed、Qualified、Active 互換；把 history r4 或 v0.1.0/v0.2.0 tag/assets 改寫；以 headless 或離線 Blender 預覽冒充真實 rendered gameplay；以 game-local B0 修補冒充共用引擎 Loop B；建立第二 scheduler/task store/canonical writer；未授權公開發布。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md",
+        "AGENTS.md"
       ]
     }
   ],

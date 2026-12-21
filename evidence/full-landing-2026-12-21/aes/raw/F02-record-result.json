@@ -1,0 +1,17 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "digest": "2960e67e2384f055737a7c2f09cb7831ba374240463e0c62520c637a7350dc74",
+  "grant_id": "grant-f2d69bbc9d3293a6",
+  "host_authenticity_verified": false,
+  "kind": "AES_RESULT_RECEIPT",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F02",
+  "ok": true,
+  "raw_result_ref": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\evidence\\aes-per-wp\\results\\F02.json",
+  "recorded_at": "2026-12-21T15:43:56Z",
+  "recorded_by": "main",
+  "result_digest": "9adbcb171fd6d829021207ff44b744d365c46daca49d98fd678a3c9e0d5251b5",
+  "reused": false,
+  "schema_version": 1,
+  "task_id": "F02",
+  "ticket_id": "tkt-b1360d283eda161c"
+}

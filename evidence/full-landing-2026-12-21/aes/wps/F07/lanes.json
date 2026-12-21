@@ -1,0 +1,23 @@
+[
+  {
+    "base_commit": "a67c564d484ade49830ead10b7f8fe1f711d43b2",
+    "canonical_writer": false,
+    "lane_id": "lane-main-F07",
+    "read_only": false,
+    "role": "implementer",
+    "single_lane_reason": "Single Main writer for this work package; all child lanes are read-only research/review.",
+    "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+    "write_scope": [
+      "stack",
+      "profiles",
+      "contracts/cac",
+      "scripts/aes_per_wp.py",
+      "scripts/build_toolchain_adjudication.py",
+      "scripts/verify_toolchain_install_adjudication.py",
+      "evidence/sbb-runtime",
+      "evidence/aes-per-wp",
+      "evidence/full-landing-2026-12-21/aes",
+      "evidence/toolchain-install"
+    ]
+  }
+]

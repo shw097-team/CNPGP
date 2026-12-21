@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "goal_binding": {
+    "ok": true,
+    "schema_version": 1,
+    "kind": "GOAL_BINDING",
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F06",
+    "goal_key": "2db74d49acea8a89a50f5b64c2122448cee3b532e02d0465f7a7f447bc54be87",
+    "goal_id": "goal-cnpgp-full-landing-2026-12-21-f06",
+    "goal_digest": "72eb38680cfd94a9c179b9a47eccb24e1f3581084beffd73afccad10350b32af",
+    "objective_digest": "30e2d84ceb9c90c426fc3aa1c02c4cea777f9c5bc8f1faf1f3284171f792d6e3",
+    "native_goal_ref": null,
+    "source": "PORTABLE_GOAL",
+    "bound_at": "2026-12-21T15:43:51Z",
+    "host_receipt_id": null,
+    "host_authenticity_verified": false,
+    "digest": "41f8d0e917918627c153cf718c2f038b8f7d904e53d7a33b4c4f3046061d8747",
+    "reused": false
+  },
+  "plan_revision": {
+    "schema_version": 1,
+    "kind": "PLAN_REVISION",
+    "plan_id": "plan-cnpgp-full-landing-2026-12-21-f06",
+    "revision": 1,
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F06",
+    "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "goal_id": "goal-cnpgp-full-landing-2026-12-21-f06",
+    "status": "ACTIVE",
+    "tasks": [
+      {
+        "task_id": "F06",
+        "depends_on": [],
+        "lane_id": "lane-main-F06",
+        "write_scope": [
+          "games/windforge-expedition/scripts/art_direction.gd",
+          "games/windforge-expedition/shaders",
+          "games/windforge-expedition/scripts/main.gd",
+          "generators/reference-pack",
+          "evidence/art-direction",
+          "evidence/golden-art",
+          "evidence/windforge/renders",
+          "scripts/build_art_direction.py",
+          "scripts/verify_dual_art.py",
+          "verification/art-direction.md"
+        ],
+        "expected": "Painted Frontier and Inked Myth profiles switchable in one build with Golden Art Library, original references and real rendered frame AD-VQA",
+        "input_digest": "d8cb98ae7dc794d151d49fad18c1cc268294c86f4aacdb8dd53c8429c205326f",
+        "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+        "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md"
+      }
+    ],
+    "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+    "actor": "main",
+    "created_at": "2026-12-21T15:43:51Z",
+    "digest": "f1d7fff7048e7554d7cbb0ab6bce48495c8a76a194063b82a35fb85f0e9d3d9c"
+  },
+  "reused": false
+}

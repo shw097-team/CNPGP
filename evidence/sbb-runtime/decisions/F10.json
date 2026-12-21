@@ -1,0 +1,41 @@
+{
+  "candidates": [
+    "git"
+  ],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "created_at": "2026-12-21T00:00:00Z",
+  "decided_by": "main",
+  "decision": "Reuse",
+  "decision_id": "SBB-FULL-LANDING-F10",
+  "expires_at": "2027-01-20T00:00:00Z",
+  "formal_qualification_claimed": false,
+  "kind": "CNPGP_ACQUISITION_DECISION",
+  "provider_state": "Qualified",
+  "requirement_refs": [
+    "FULL-LANDING-F10"
+  ],
+  "research_depth": "R2",
+  "rights": {
+    "conflicts": [],
+    "license": "GPL-2.0-or-later",
+    "reviewed": true
+  },
+  "schema_version": 1,
+  "selected": {
+    "digest": "484b945250e6475a36d0a70e080e883c823ea83b414231932069d0c3b8705777",
+    "formal_qualified": false,
+    "license": "GPL-2.0-or-later",
+    "origin": "local Git for commit/push/readback",
+    "provider_id": "git",
+    "qualification_evidence_ref": "evidence/toolchain-install/result.json",
+    "qualification_level": "LOCAL_RUNTIME_VERIFIED_NOT_FORMAL",
+    "rights_ref": "evidence/toolchain-install/result.json",
+    "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+    "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+    "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+    "version": "2.53.0.windows.1"
+  },
+  "source_policy": "Reuse actual installed/pinned local tools with receipts; no new fourth runtime or unverified provider.",
+  "task_title": "delivery, manifest, docs, push and readback",
+  "work_package_id": "F10"
+}

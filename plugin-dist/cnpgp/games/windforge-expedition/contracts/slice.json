@@ -4,16 +4,30 @@
   "game_id": "windforge-expedition",
   "title": "Windforge Expedition",
   "original": true,
-  "art_profile": "painted-frontier-original",
+  "art_profile": "painted-frontier",
+  "art_profiles": ["painted-frontier", "inked-myth"],
   "runtime_profile": "godot-hybrid-3d",
   "scope": {
     "player_characters": 1,
     "enemy_archetypes": ["cinder_hound", "slag_sentry"],
     "bosses": ["mire_colossus"],
     "upgrades": 3,
-    "journey": ["title", "tutorial", "stage0", "upgrade0", "stage1", "upgrade1", "boss", "upgrade2", "end", "death", "retry", "save_reload"]
+    "resource_kinds": ["scrap", "aether", "gear"],
+    "zones": 3,
+    "workshop_repair_levels": 3,
+    "gameplay_cases": 40,
+    "gameplay_cases_ref": "games/windforge-expedition/contracts/gameplay-cases.json",
+    "journey": [
+      "title", "tutorial", "explore_zone1", "gather_scrap_aether",
+      "repair_workshop_1", "gate1", "combat_stage0", "upgrade0",
+      "explore_zone2", "gather_scrap_aether_gear", "repair_workshop_2",
+      "gate2", "combat_stage1", "upgrade1", "explore_zone3",
+      "gather_final_resources", "repair_workshop_3", "gate3",
+      "boss_mire_colossus", "upgrade2", "extract_return", "end",
+      "death", "retry", "save_reload"
+    ]
   },
-  "claim_ceiling": "TEST_ENV_ONLY_LOCAL_PLAYABLE_CANDIDATE",
+  "claim_ceiling": "TEST_ENV_ONLY_LOCAL_RUNTIME",
   "formal_qualification": false,
   "human_review_performed": false
 }

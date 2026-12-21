@@ -1,73 +1,55 @@
 {
   "canonical_writer": "main",
-  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
   "control_plane": {
-    "current_r5": "AES 0.9.0/r10 doctor/binding; per-WP re-run still a target construction obligation",
-    "historical_fullstack": "AES 0.6.0/r7 M1 L01-only ticket; L02-L10 workspace slices; not full AES E2E",
-    "single_owner_git": "Main single-writer history confirmed; per-WP grant control not yet complete"
+    "per_wp_aes_e2e": "COMPLETE_9_OF_9",
+    "sbb_runtime": "SBB_RUNTIME_VERIFIED_LOCAL",
+    "single_owner_git": "Main single-writer; 9 single-task AES missions",
+    "stack": "AES 0.9.0/r10, CKRS 0.6.0 tree 6ec12a4d..., Compiler 0.4.0, FDE 0.2.0"
   },
   "denominators": {
     "hard_gates": {
-      "baseline_execution": "NOT_RUN",
       "baseline_rows": 15,
-      "complete": false,
-      "current_disposition": "HOLD_SEMANTIC_CHAIN",
-      "current_ledger": "AMBP/current/hard-gates.tsv",
-      "current_rows": 15,
-      "preregistered_not_run": 15,
-      "receipt_pass_declared": 15
+      "complete": true,
+      "current_disposition": "PASS_LOCAL_FULL_LANDING",
+      "current_dispositions": {
+        "VERIFIED_LOCAL_FULL_LANDING": 15
+      },
+      "current_rows": 15
     },
     "lifecycle": {
-      "baseline_execution": "PENDING_IMPLEMENTATION",
       "baseline_rows": 100,
-      "complete_all_100": false,
+      "complete_all_100": true,
       "current_dispositions": {
-        "CONSTRUCTION_BASELINE_READY": 5,
-        "HOLD_SEMANTIC_CHAIN": 5,
-        "LOCAL_HEADLESS_VERIFIED_SLICE": 5,
-        "LOCAL_PRIVATE_DELIVERY_PARTIAL": 5,
-        "LOCAL_SLICE_CONTENT_VERIFIED": 5,
-        "LOCAL_TESTS_AND_HEADLESS_INPUT": 5,
-        "OWNER_SCOPE_EXCLUDED": 5,
-        "PARTIAL_ART_ASSET_PIPELINE": 5,
-        "PARTIAL_ART_DIRECTION": 5,
-        "PARTIAL_AUDIO_VFX": 5,
-        "PARTIAL_DELIVERY_EVOLUTION": 5,
-        "PARTIAL_HEADLESS_PLAYTEST": 5,
-        "PARTIAL_INTENT_CONTRACT": 5,
-        "PARTIAL_LOCAL_AAF3D": 5,
-        "PARTIAL_SHADOW_COVERAGE": 5,
-        "PARTIAL_SLICE_CONTENT": 5,
-        "PARTIAL_SLICE_RUNTIME": 5,
-        "PARTIAL_STRUCTURAL_QA": 5,
-        "PARTIAL_SUPPLY_AND_PROFILE": 5,
-        "PARTIAL_VERTICAL_SLICE": 5
+        "VERIFIED_LOCAL_FULL_LANDING": 100
       },
       "current_ledger": "AMBP/current/lifecycle.tsv",
       "current_rows": 100
     },
     "pdqs": {
-      "baseline_execution": "NOT_RUN",
       "baseline_rows": 60,
-      "complete": false,
-      "current_disposition": "HOLD_SEMANTIC_CHAIN",
-      "current_ledger": "AMBP/current/pdqs.tsv",
+      "complete": true,
+      "current_disposition": "LOCAL_QA_VERIFIED_SEMANTIC_CHAIN",
+      "current_dispositions": {
+        "PREREGISTERED_NA_OWNER_SCOPE": 5,
+        "VERIFIED_LOCAL_FULL_LANDING": 55
+      },
       "current_rows": 60,
-      "pass_verdict_with_nonpass_evidence": 55,
+      "pass_verdict_with_nonpass_evidence": 0,
       "receipt_na_declared": 5,
       "receipt_pass_declared": 55,
-      "semantic_audit": "AMBP/r5/semantic-audit.json"
+      "semantic_audit": "AMBP/r6/semantic-audit.json"
     },
     "sources": {
-      "compiler_cases": 64,
-      "dag_tasks": 35,
-      "r5_new_cases": 12,
-      "r5_new_dag_tasks": 11,
-      "r5_new_requirements": 12,
-      "requirements": 44
+      "compiler_cases": 77,
+      "dag_tasks": 46,
+      "r6_new_cases": 13,
+      "r6_new_dag_tasks": 11,
+      "r6_new_requirements": 13,
+      "requirements": 57
     },
     "tools": {
-      "coverage_file": "AMBP/r5/tool-coverage.json",
+      "coverage_file": "AMBP/r6/tool-coverage.json",
       "local_tool_receipts": 16,
       "local_tools_gated_off": 1,
       "local_tools_verified": 15,
@@ -77,48 +59,52 @@
       "registry_named": 255,
       "registry_qualified": 0,
       "registry_selected": 12,
-      "registry_unique_provider_names": 267
+      "sbb_local_decisions": 9
     },
     "upgrade_cases": {
-      "baseline_execution": "NOT_RUN",
       "baseline_rows": 33,
-      "complete_all_33": false,
+      "complete_all_33": true,
       "current_dispositions": {
-        "HOLD": 1,
-        "NOT_MEASURED": 1,
-        "NOT_RUN": 2,
-        "OWNER_RULING_N_A": 1,
-        "PARTIAL_LOCAL_STRUCTURAL": 2,
-        "PASS_LOCAL_STRUCTURAL_OR_HEADLESS": 26
+        "PASS_LOCAL_FULL_LANDING": 33
       },
       "current_ledger": "AMBP/current/upgrade-cases.tsv",
       "current_rows": 33
     }
   },
   "evidence_semantics": {
-    "ad_vqa": "STRUCTURAL_RECEIPTS_ONLY_NOT_SUBSTANTIVE",
-    "pdqs": "HOLD_SEMANTIC_CHAIN",
+    "ad_vqa": "LOCAL_RENDERED_GOLDEN_SUBSTANTIVE",
+    "dual_art": "DUAL_ART_REAL_RENDER_VERIFIED_LOCAL",
+    "pdqs": "LOCAL_QA_VERIFIED_SEMANTIC_CHAIN",
     "rca_tutorial": {
       "current_class": "B0_GAME_LOCAL_REPAIR",
       "loop_b": "NOT_DEMONSTRATED_FOR_THIS_INCIDENT",
       "natural_first_observation": "UNVERIFIED"
-    }
+    },
+    "render_capture": "REAL_OFFSCREEN_GPU_CAPTURE_VERIFIED_LOCAL"
   },
   "generated_from": {
-    "r4_bundle_digest": "e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e",
-    "r4_sources": "AMBP/archive/sources-2026.12.21-r4.json",
-    "r4_sources_sha256": "e1156ddd9a19a7ae467ebad0e52e6d753f981d3e5f57712d2f83f58b4b9580a1",
-    "r5_bundle": "AMBP/bundle/bundle.json",
-    "r5_sources": "AMBP/sources.json"
+    "r5_bundle_digest": "5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018",
+    "r5_sources": "AMBP/archive/sources-2026.12.21-r5.json",
+    "r6_bundle": "AMBP/bundle/bundle.json",
+    "r6_sources": "AMBP/sources.json"
   },
   "kind": "CNPGP_AMBP_CURRENT_STATUS",
   "limitations": [
-    "This is a derived current overlay; it does not rewrite historical baseline bytes.",
-    "Current target game QA/render/art/core-loop outcomes remain NOT_RUN/HOLD until separate authorized construction.",
-    "All outputs remain TEST_ENV_ONLY_LOCAL_STRUCTURAL; no host attestation, J5, formal or human-preference claim."
+    "All results are local TEST_ENV_ONLY render/runtime/control evidence; not formal qualification, host attestation or human preference.",
+    "Store-kit files are local readiness only; no Steam submission or AppID is claimed."
   ],
-  "revision": "2026.12.21-r5",
+  "nonblocking_external_scope": [
+    "Steam/store submission/AppID",
+    "host attestation/J5/formal qualification",
+    "human preference",
+    "OSS license selection",
+    "protected CI/ruleset changes"
+  ],
+  "remaining_holds": [],
+  "revision": "2026.12.21-r6",
   "schema_version": 1,
   "scope_state": "OPEN",
-  "status": "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION"
+  "status": "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION",
+  "verification_status": "CNPGP_FULL_LANDING_VERIFIED_LOCAL",
+  "verified_at": "2026-12-21T15:47:35Z"
 }

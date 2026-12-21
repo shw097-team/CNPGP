@@ -1,27 +1,26 @@
-# CNPGP AMBP（2026.12.21-r5 · Main-Primary Executable Construction Baseline）
+# CNPGP AMBP — 2026.12.21-r6 Full-Landing Executable Construction Baseline
 
-此目錄是 CNPGP 的 Agent-Ready Master Blueprint Package。`sources.json` 是唯一 r5 編譯輸入；`bundle/` 是 PA-ASES Blueprint Compiler 0.4.0 的真實產物，禁止手改。r4 bundle/sources/metadata 已完整封存在 `AMBP/archive/`，供歷史審計與回滾。
+此目錄是 CNPGP 的 Agent-Ready Master Blueprint Package。`AMBP/sources.json` 是 r6 唯一編譯輸入；`AMBP/bundle/` 是 PA-ASES Blueprint Compiler `0.4.0` 的真實產物（不得手改）。r4/r5 的 sources、bundle、OIRP、machine、current、contracts 已完整封存在 `AMBP/archive/`。
 
 ## 目前狀態（唯一入口）
 
-- **AMBP revision：** `2026.12.21-r5`
-- **狀態：** `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`
-- **scope_state：** `OPEN`
-- **current stack：** AES `0.9.0` / AMBP `2026.12.21-r10`；CKRS `0.6.0` tree `6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1`；Compiler `0.4.0`；FDE `0.2.0`
-- **bundle digest：** `5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018`
-- **歷史 baseline：** r4 digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e`（archive；不是 current）
-- **證據上限：** `TEST_ENV_ONLY_LOCAL_STRUCTURAL`；`host_authenticity_verified=false`、`formal_qualification=false`。
-- **產品 release 分離：** CNPGP `v0.2.0` 已發布歷史保持不變；r5 AMBP 升格**不是**新產品版本、tag、GitHub Release、Steam/store、host attestation、J5、formal qualification 或 license 選擇。
+- **Revision：** `2026.12.21-r6`
+- **驗證狀態：** `CNPGP_FULL_LANDING_VERIFIED_LOCAL`（`TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`）
+- **狀態：** `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`；`scope_state=OPEN`
+- **Bundle digest：** `e14fa2458109a3f455c4ded828c20ac41652cbfe77f382b7c4dac39ba91ef29a`
+- **Current stack：** AES `0.9.0` / AMBP `2026.12.21-r10`、CKRS `0.6.0` tree `6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1`、Compiler `0.4.0`、FDE `0.2.0`
+- **歷史：** r5 (`5869006a…3018`)、r4 (`e7494047…814e`)、r3；r4/r5 archive immutable；`v0.1.0`／`v0.2.0` tags/Release/assets 未移動
+- **外部邊界：** 不是新產品 tag/Release、Steam AppID/提交、host attestation/J5、formal qualification、人類偏好或 OSS 授權選擇
 
-## 單一現行入口
+## 唯一入口
 
-1. `AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md` — 本次 Owner 授權及邊界。
-2. `AMBP/MASTER-BLUEPRINT.md` — r5 主施工藍圖與 current truth索引。
-3. `AMBP/current/current-status.json` / `.tsv` 與 `AMBP/current/*.tsv` — 由 r4 immutable baseline＋receipts 推導的現行 disposition。
-4. `AMBP/r5/semantic-audit.json` — PDQS/RCA 現況 hold；`AMBP/r5/tool-coverage.json` — 346/267/12/255/0/0 工具覆蓋。
-5. `AMBP/r5/stack-binding.json` — current AES 0.9.0/r10 與 CKRS tree；`evidence/ambp-upgrade-r5/aes-v090-doctor.json` 是實際 doctor 讀回。
-6. `AMBP/r5/acceptance-cases.tsv` — 12 個 r5 AMBP structural acceptance cases；`AMBP/r5/requirement-coverage.tsv` — R33–R44 反向追蹤。
-7. `AMBP/HANDOFF-AMBP-R5.md` — 新 session/子代理接手機制。
+1. `AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md` — Owner Full-Landing 授權與邊界。
+2. `AMBP/MASTER-BLUEPRINT.md` — r6 完整施工藍圖、R45–R57、實際落地與證據索引。
+3. `AMBP/current/current-status.json` / `.tsv` 與 `AMBP/current/*.tsv` — 100 lifecycle／33 U-T／60 PDQS／15 HG 的 derived current truth。
+4. `AMBP/r6/per-wp-aes-e2e.json` — F02–F10 的 AES 0.9.0/r10 per-WP tickets/grants/ALLOW/DENY/result。
+5. `AMBP/r6/semantic-audit.json`、`evidence/windforge/pdqs-receipt.json` — execution-first QA。
+6. `AMBP/r6/stack-binding.json`、`AMBP/r6/tool-coverage.json` — stack 與 346/267/12/255/0/0 + local SBB 邊界；`AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md` 與 `TG-INSTALL-01` 收據維持歷史 provenance。
+7. `AMBP/HANDOFF-AMBP-R6.md` — 新 session／子代理接手。
 
 ## 真編譯
 
@@ -32,32 +31,26 @@ python -B -m pa_ases compile --sources AMBP\sources.json --out AMBP\bundle
 python -B -m pa_ases bundle-info --bundle AMBP\bundle
 ```
 
-註：bundle digest 包含 `created_at`；未授權重編時不要任意重跑 compiler。若重編，必須同步更新 current docs/evidence 並重跑 verifier。
+註：bundle digest 包含 `created_at`；變更 sources 後由 Main 授權重編並同步 docs/evidence。
 
-## 現況重點（不美化）
-
-- 工具安裝裁定的原文件為 `AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md`（含 `TG-INSTALL-01`／`TG-INSTALL-02`／`TG-INSTALL-03`）；r4 的 `NOT_RUN` 是歷史初步裁定，後續 local smoke receipts 已在 `evidence/toolchain-install/`，但 formal qualification 仍 false。
-- **100 lifecycle：** `AMBP/current/lifecycle.tsv` 100 列均有 current disposition 與 claim ceiling；不是 100/100 完成。
-- **33 U-T：** `AMBP/current/upgrade-cases.tsv` 為 26 local/headless、2 partial、1 HOLD、2 NOT_RUN、1 Owner N/A、1 NOT_MEASURED；不是 33 PASS。
-- **60 PDQS／15 HG：** `AMBP/current/pdqs.tsv`、`hard-gates.tsv` 全部 `HOLD_SEMANTIC_CHAIN`；receipt 的 55 PASS + 5 N/A、HG15 PASS 與 domain `NOT_RUN` 矛盾，85.27 只算 review arms 算術分。
-- **RCA：** tutorial-input bug 應屬 `B0_GAME_LOCAL_REPAIR`，自然首次觀察 `UNVERIFIED`；不能稱 B3 共用引擎 Loop B。
-- **控制面：** 歷史 fullstack 只有 AES 0.6.0/r7 的 L01 ticket；L02–L10 是 workspace slices；r5 current 已綁 AES 0.9.0/r10，但 per-WP E2E 留待後續授權施工。
-- **未完能力：** 背景離屏真實 render、Painted Frontier × Inked Myth 雙美術、Golden Art Library、Windforge 完整探索/採集/修復/Boss 循環、SBB runtime enforcement、自然共用引擎 Loop B 仍未完成。
-
-## 驗證
+## Full-Landing 驗證
 
 ```powershell
 $env:PYTHONDONTWRITEBYTECODE = "1"
 $env:PYTHONPATH = "$PWD\src"
-python -B scripts\verify_ambp_upgrade.py --out evidence\ambp-upgrade-r5\verification.json
+python -B scripts\verify_full_landing.py --out evidence\full-landing-2026-12-21\verification.json
+python -B scripts\ambp_full_landing_guard.py
+python -B scripts\cnpgp_domain_guard.py --out evidence\windforge\pdqs\guard-result.json
+python -B scripts\capture_window_audit.py
+python -B scripts\full_landing_runtime.py verify-sbb
 python -B -m pytest -q -rs -p no:cacheprovider
-python -B scripts\secret_scan.py --root .
 ```
 
-完整驗收證據見 `verification/AMBP-R5-ACCEPTANCE.md`、`evidence/ambp-upgrade-r5/`。任何 PASS 都只能是 local structural；target Godot/GPU/audio/PDQS 仍需後續授權施工與真 receipts。
+完整收據入口：`verification/AMBP-R6-ACCEPTANCE.md`、`evidence/full-landing-2026-12-21/`、`evidence/render-capture/`、`evidence/golden-art/`、`evidence/windforge/`、`evidence/sbb-runtime/`、`evidence/store-kit/`。
 
-## 歷史檔案標記
+## 歷史檔案
 
-- `AMBP/archive/bundle-2026.12.21-r4/`、`sources-2026.12.21-r4.json`、`r4-metadata-2026.12.21/`：r4 LKG，不可改寫。
-- `AMBP/HANDOFF-AMBP-R4.md`、`AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R4.md`、root `CLOSEOUT.md`、`CLOSEOUT-v0.2.0-2026-12-21.md` 等：**historical，不代表 r5 current**；只作 provenance。
-- `AMBP/upgrade/`：r4 抽取清冊（100/60/15/33/346）保留；current 解讀一律看 `AMBP/current/` 與 `AMBP/r5/`。
+- `AMBP/archive/sources-2026.12.21-r5.json`、`AMBP/archive/bundle-2026.12.21-r5/`、`AMBP/archive/r5-metadata-2026.12.21/` — r5 LKG。
+- `AMBP/archive/bundle-2026.12.21-r4/`、`AMBP/archive/sources-2026.12.21-r4.json`、`AMBP/archive/r4-metadata-2026.12.21/` — r4 LKG。
+- `AMBP/HANDOFF-AMBP-R5.md`、`AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md`、r4 handoff/auth 只作 historical provenance；current 一律讀 r6 入口。
+- `AMBP/upgrade/` 與 legacy TSV 為 r4 baseline；不改寫，current 解讀只看 `AMBP/current/`、`AMBP/r6/`。

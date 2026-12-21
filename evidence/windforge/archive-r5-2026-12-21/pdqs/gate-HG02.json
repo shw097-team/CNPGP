@@ -1,0 +1,15 @@
+{
+  "evidence_refs": [
+    "evidence/windforge/raw/journey-bridge.jsonl",
+    "evidence/windforge/report.json"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/raw/journey-bridge.jsonl": "6e3cfff0db91a13bd87583b0296d0b6fe94d990205b64e74545c1d1efdfdb6b6",
+    "evidence/windforge/report.json": "4af14c39e6f298ed2e5ddeebd7bade569756ec0b1e739b8ef7fad56c4f38264e"
+  },
+  "gate_id": "HG02",
+  "local_scope": "TEST_ENV_ONLY; owner ruling external stamps/store optional/non-blocking",
+  "rule": "真實玩家輸入可完成全部必要試玩流程",
+  "source_ref": "N1 L10136",
+  "verdict": "PASS"
+}

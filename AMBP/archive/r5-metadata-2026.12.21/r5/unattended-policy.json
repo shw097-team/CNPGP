@@ -1,0 +1,18 @@
+{
+  "auto_publish": false,
+  "canonical_writer": "main",
+  "claim_scope": "POLICY_CONTRACT_ONLY_NOT_EXECUTION_EVIDENCE",
+  "kind": "CNPGP_R5_UNATTENDED_POLICY",
+  "max_active_children": 3,
+  "max_delivery_rounds": 3,
+  "max_engineering_iterations": 5,
+  "max_strategies_per_root": 2,
+  "new_scheduler": false,
+  "no_progress_detector": true,
+  "no_progress_window": 3,
+  "owner_decision_request": "AMBP/r5/owner-decision-request.json",
+  "schema_version": 1,
+  "single_canonical_writer": true,
+  "single_owner": true,
+  "unknown_effect_policy": "RECONCILE_BEFORE_RETRY"
+}

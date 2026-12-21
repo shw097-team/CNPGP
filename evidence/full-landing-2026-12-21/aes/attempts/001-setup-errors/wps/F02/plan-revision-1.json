@@ -1,0 +1,45 @@
+{
+  "actor": "main",
+  "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+  "created_at": "2026-12-21T14:50:38Z",
+  "digest": "096fb27cc1dcb9bd27efd32f294b0f19882b8c0336a38b8d5928feff388c1651",
+  "goal_id": "goal-cnpgp-full-landing-2026-12-21-f02",
+  "kind": "PLAN_REVISION",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F02",
+  "plan_id": "plan-cnpgp-full-landing-2026-12-21-f02",
+  "revision": 1,
+  "schema_version": 1,
+  "status": "ACTIVE",
+  "tasks": [
+    {
+      "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+      "depends_on": [],
+      "expected": "True Compiler 0.4.0 r6 bundle with full-landing requirements/cases/DAG/OIRP and current status; historical r4/r5 immutable",
+      "input_digest": "77fe4e8be201544633022f6dd46457ae07b52d52f4f37b691ecf2e1f3f5c8e56",
+      "lane_id": "lane-main-F02",
+      "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+      "task_id": "F02",
+      "write_scope": [
+        "ambp/sources.json",
+        "ambp/oirp-atoms.jsonl",
+        "ambp/oirp-coverage.json",
+        "ambp/oirp-cr-open.md",
+        "ambp/bundle",
+        "ambp/current",
+        "ambp/r6",
+        "ambp/readme.md",
+        "ambp/master-blueprint.md",
+        "ambp/handoff-ambp-r6.md",
+        "ambp/owner-authorization-2026-12-21-ambp-r6.md",
+        "ambp/archive/bundle-2026.12.21-r5",
+        "ambp/archive/r5-metadata-2026.12.21",
+        "ambp/archive/sources-2026.12.21-r5.json",
+        "ambp/machine",
+        "scripts/build_ambp_r6.py",
+        "scripts/verify_ambp_upgrade.py",
+        "tests/test_ambp_r6.py"
+      ]
+    }
+  ]
+}

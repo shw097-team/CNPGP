@@ -1,56 +1,18 @@
 {
-  "schema_version": 1,
-  "kind": "OIRP_COVERAGE",
-  "scope_ref": "scope:cnpgp-global-upgrade-construction-baseline",
-  "revision": "2026.12.21-r4",
-  "source_inventory": [
-    {
-      "name": "AES × CNPGP_E2E＋DOGFOOD+雙LOOP_討論.md",
-      "bytes": 84959,
-      "sha256": "315efff62bdaf2e81d0ae0ab9334ba7ea2a7857f2326c87fdcd0935e78913fb9"
-    },
-    {
-      "name": "AES × CNPGP_E2E＋DOGFOOD＋雙LOOP 完整工程執行方案.md",
-      "bytes": 77013,
-      "sha256": "c7d18dc027989b517c1ca4de90771d677e139b79712f28f2742e148c2654c23d"
-    },
-    {
-      "name": "CNPGP x AES_全域升級藍圖.md",
-      "bytes": 177259,
-      "sha256": "d89dc70643898de5837fd3d785fcdf3bf482bff61b09e40244504bb36195f837"
-    },
-    {
-      "name": "CNPGP 藍圖外部工具整合_討論.md",
-      "bytes": 107381,
-      "sha256": "c0fa98f7403a6aa01629cf548e3e5b657a1de90c81af5a70eb8ef67cd055a28c"
-    },
-    {
-      "name": "CNPGP_升級_討論.md",
-      "bytes": 501868,
-      "sha256": "70fa2f527cb7676d61145dce0a0c33b6a2232b8a85846c8c76e11812e9719189"
-    },
-    {
-      "name": "CNPGP_藍圖.md",
-      "bytes": 106148,
-      "sha256": "2aca7e7e0d0d8afeb7d23bc61e4f217f0883905c64c0cd7561f190c247729ca0"
-    },
-    {
-      "name": "CNPGP_討論.md",
-      "bytes": 322046,
-      "sha256": "42394dd946917f61d8bc3610444f743c9b5b8c7899a0a8f2a6f733ed5a5389c4"
-    }
-  ],
+  "adoption_authority": "current user explicit full-landing directive 2026-12-21 AMBP r6; prior Owner prompts remain provenance",
+  "atoms_without_requirement": [],
   "counts": {
-    "authorized_source_files": 7,
-    "direct_owner_prompt_sections": 8,
-    "atoms_total": 15,
-    "explicit": 8,
-    "inferred": 4,
+    "atoms_total": 21,
     "conflict": 1,
-    "rejected": 2,
-    "missing": 0
+    "explicit": 14,
+    "inferred": 4,
+    "rejected": 2
   },
-  "owner_roles_are_not_upgraded": true,
+  "formal_semantic_closure": false,
+  "kind": "OIRP_COVERAGE",
+  "limitations": [
+    "OIRP coverage is structural reverse-trace; direct owner prompts are not upgraded to adopted decisions."
+  ],
   "requirements_covered": [
     "CNPGP-R22",
     "CNPGP-R23",
@@ -62,19 +24,38 @@
     "CNPGP-R29",
     "CNPGP-R30",
     "CNPGP-R31",
-    "CNPGP-R32"
+    "CNPGP-R32",
+    "CNPGP-R33",
+    "CNPGP-R34",
+    "CNPGP-R35",
+    "CNPGP-R36",
+    "CNPGP-R37",
+    "CNPGP-R38",
+    "CNPGP-R39",
+    "CNPGP-R40",
+    "CNPGP-R41",
+    "CNPGP-R42",
+    "CNPGP-R43",
+    "CNPGP-R44",
+    "CNPGP-R45",
+    "CNPGP-R46",
+    "CNPGP-R47",
+    "CNPGP-R48",
+    "CNPGP-R49",
+    "CNPGP-R50",
+    "CNPGP-R51",
+    "CNPGP-R52",
+    "CNPGP-R53",
+    "CNPGP-R54",
+    "CNPGP-R55",
+    "CNPGP-R56",
+    "CNPGP-R57"
   ],
   "requirements_without_atom": [],
-  "atoms_without_requirement": [],
-  "source_to_atom_to_requirement_closure": "STRUCTURAL_CLOSED_FOR_R22-R32",
-  "formal_semantic_closure": false,
-  "adoption_authority": "current user explicit directive 2026-12-21 + main blueprint as primary reference; historical Owner prompts remain prompts/questions and are not individually promoted to adopted decisions",
-  "direct_prompt_questions_not_ratified": [
-    "OWNER-PROMPT-01",
-    "OWNER-PROMPT-03",
-    "OWNER-PROMPT-05",
-    "OWNER-PROMPT-07"
-  ],
+  "revision": "2026.12.21-r6",
+  "schema_version": 1,
+  "scope_ref": "scope:cnpgp-full-landing-construction-baseline-r6",
+  "source_to_atom_to_requirement_closure": "STRUCTURAL_CLOSED_R22_R57",
   "unresolved_cr": [
     "CR-01",
     "CR-02",
@@ -100,12 +81,12 @@
     "CR-22",
     "CR-23",
     "CR-24",
-    "CR-25"
-  ],
-  "limitations": [
-    "Direct Owner prompts are quoted from the authorized discussion file; assistant research is support only.",
-    "Main-blueprint synthesized findings remain owner_role=inferred and are not promoted to Owner explicit.",
-    "Historical N3-N5 original bytes are not re-audited here; their inherited CRs remain open.",
-    "Coverage is structural reverse-trace for R22-R32, not independent semantic verification."
+    "CR-25",
+    "CR-26",
+    "CR-27",
+    "CR-28",
+    "CR-29",
+    "CR-30",
+    "CR-31"
   ]
 }

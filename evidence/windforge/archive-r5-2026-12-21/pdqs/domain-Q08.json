@@ -1,0 +1,58 @@
+{
+  "criteria": [
+    {
+      "case_id": "Q08.1",
+      "criterion": "主選單、暫停、設定及退出流程完整",
+      "domain": "Q08",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9888",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q08.2",
+      "criterion": "HUD及遊戲資訊具有清楚優先級",
+      "domain": "Q08",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9889",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q08.3",
+      "criterion": "文字、圖示及介面在目標解析度下可辨識",
+      "domain": "Q08",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9890",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q08.4",
+      "criterion": "已承諾的輸入方式及操作設定正常",
+      "domain": "Q08",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9891",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q08.5",
+      "criterion": "具備符合遊戲需求的音量、顯示及必要輔助設定",
+      "domain": "Q08",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9892",
+      "source_status": "NOT_RUN"
+    }
+  ],
+  "criteria_source": "AMBP/upgrade/pdqs.tsv",
+  "domain": "Q08",
+  "evidence_refs": [
+    "games/windforge-expedition/scripts/main.gd",
+    "evidence/windforge/settings-persistence.json",
+    "evidence/windforge/report.json"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/report.json": "4af14c39e6f298ed2e5ddeebd7bade569756ec0b1e739b8ef7fad56c4f38264e",
+    "evidence/windforge/settings-persistence.json": "f36f57b8b02a80e68f13f7c661f760ac60be91f67531c4a4273b1d7bf54d4c7e",
+    "games/windforge-expedition/scripts/main.gd": "d69048c026918eddadfcf5af152a1ae313144289b0a29a57b7813890a80da03b"
+  },
+  "subject_artifact": "evidence/windforge/qa/pdqs-subject.json",
+  "subject_sha256": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+}

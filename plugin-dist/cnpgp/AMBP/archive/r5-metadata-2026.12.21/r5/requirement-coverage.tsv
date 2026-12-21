@@ -1,0 +1,13 @@
+req_id	atom_ids	r5_case_ids	task_ids	contract_surface	current_status
+CNPGP-R33	OIRP-R5-01	CNPGP-R5-AC-01	T-R5-01,T-R5-02,T-R5-05	AMBP/current/current-status.json; AMBP/r5/contracts/current-status.schema.json; scripts/ambp_r5_guard.py	STRUCTURAL_SPEC_READY__TARGET_IMPLEMENTATION_NOT_RUN
+CNPGP-R34	OIRP-R5-01	CNPGP-R5-AC-02	T-R5-03,T-R5-05	AMBP/r5/semantic-audit.json; AMBP/r5/contracts/evidence-semantics.schema.json; scripts/ambp_r5_guard.py	STRUCTURAL_SPEC_READY__TARGET_IMPLEMENTATION_NOT_RUN
+CNPGP-R35	OIRP-R5-01	CNPGP-R5-AC-03	T-R5-03,T-R5-05	AMBP/r5/semantic-audit.json; AMBP/r5/contracts/rca-classification.schema.json; scripts/ambp_r5_guard.py	STRUCTURAL_SPEC_READY__TARGET_IMPLEMENTATION_NOT_RUN
+CNPGP-R36	OIRP-R5-01	CNPGP-R5-AC-04	T-R5-03,T-R5-06	AMBP/r5/contracts/per-wp-control.schema.json; scripts/ambp_r5_guard.py; evidence/ambp-upgrade-r5/aes-v090-doctor.json	STRUCTURAL_SPEC_READY__TARGET_IMPLEMENTATION_NOT_RUN
+CNPGP-R37	OIRP-R5-01	CNPGP-R5-AC-05	T-R5-03,T-R5-05,T-R5-06	AMBP/r5/tool-coverage.json; AMBP/r5/contracts/sbb-acquisition-gate.schema.json; stack/provider-registry.json	STRUCTURAL_SPEC_READY__TARGET_IMPLEMENTATION_NOT_RUN
+CNPGP-R38	OIRP-R5-02	CNPGP-R5-AC-06	T-R5-03,T-R5-05	AMBP/r5/contracts/render-capture.schema.json; scripts/ambp_r5_guard.py	STRUCTURAL_SPEC_READY__TARGET_IMPLEMENTATION_NOT_RUN
+CNPGP-R39	OIRP-R5-02	CNPGP-R5-AC-07	T-R5-03,T-R5-05	AMBP/r5/contracts/render-capture.schema.json; AMBP/r5/requirement-coverage.tsv	STRUCTURAL_SPEC_READY__TARGET_IMPLEMENTATION_NOT_RUN
+CNPGP-R40	OIRP-R5-02	CNPGP-R5-AC-08	T-R5-03,T-R5-05	games/windforge-expedition/contracts/slice.json; verification/FULLSTACK-2026-12-21.md	STRUCTURAL_SPEC_READY__TARGET_IMPLEMENTATION_NOT_RUN
+CNPGP-R41	OIRP-R5-01	CNPGP-R5-AC-09	T-R5-03,T-R5-05	AMBP/r5/contracts/unattended-loop.schema.json; scripts/ambp_r5_guard.py	STRUCTURAL_SPEC_READY__TARGET_IMPLEMENTATION_NOT_RUN
+CNPGP-R42	OIRP-R5-01,OIRP-R5-03	CNPGP-R5-AC-10	T-R5-06	AMBP/r5/stack-binding.json; evidence/ambp-upgrade-r5/aes-v090-doctor.json; evidence/ambp-upgrade-r5/ckrs-v060-version.json	STRUCTURAL_SPEC_READY__TARGET_IMPLEMENTATION_NOT_RUN
+CNPGP-R43	OIRP-R5-01,OIRP-R5-03	CNPGP-R5-AC-11	T-R5-07,T-R5-08,T-R5-09,T-R5-10	AMBP/README.md; AMBP/HANDOFF-AMBP-R5.md; evidence/ambp-upgrade-r5/remote-readback.json	STRUCTURAL_SPEC_READY__TARGET_IMPLEMENTATION_NOT_RUN
+CNPGP-R44	OIRP-R5-01,OIRP-R5-03	CNPGP-R5-AC-12	T-R5-03,T-R5-05,T-R5-09	AMBP/r5/tool-coverage.json; AMBP/r5/contracts/governance-budget.schema.json; stack/provider-registry.json	STRUCTURAL_SPEC_READY__TARGET_IMPLEMENTATION_NOT_RUN

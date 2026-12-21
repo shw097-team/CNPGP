@@ -1,0 +1,47 @@
+{
+  "reviewer_ref": "local-review-arm-1",
+  "scores": {
+    "Q01": 92,
+    "Q02": 88,
+    "Q03": 86,
+    "Q04": 85,
+    "Q05": 84,
+    "Q06": 86,
+    "Q07": 80,
+    "Q08": 88,
+    "Q09": 86,
+    "Q10": 88,
+    "Q11": 100,
+    "Q12": 86
+  },
+  "hard_gates": {
+    "HG01": "PASS",
+    "HG02": "PASS",
+    "HG03": "PASS",
+    "HG04": "PASS",
+    "HG05": "PASS",
+    "HG06": "PASS",
+    "HG07": "PASS",
+    "HG08": "PASS",
+    "HG09": "PASS",
+    "HG10": "PASS",
+    "HG11": "PASS",
+    "HG12": "PASS",
+    "HG13": "PASS",
+    "HG14": "PASS",
+    "HG15": "PASS"
+  },
+  "criteria_verdict_overrides": {
+    "Q11.1": "N/A",
+    "Q11.2": "N/A",
+    "Q11.3": "N/A",
+    "Q11.4": "N/A",
+    "Q11.5": "N/A"
+  },
+  "notes": [
+    "本地證據一致：GUT 8/8、115 asserts；headless 完整通關、死亡重試、F5 死亡禁用、F9/設定跨程序還原、腐敗存檔拒絕、candidate-r1 匯出可啟動。",
+    "Q11.1–Q11.5 依 owner ruling 標記 N/A；不因外部評測、授權、J5/host 簽章或 store 扣分。",
+    "非阻斷 polish 限制：部分敵方 GLB 含 Attack 動畫，但目前 main.gd 僅觸發玩家 Attack 與 Idle，敵方攻擊主要靠受擊音效及位移回饋。",
+    "renders 兩張 PNG 均存在且非空：arena-scene-preview.png 976,579 bytes；asset-lineup.png 908,201 bytes。"
+  ]
+}

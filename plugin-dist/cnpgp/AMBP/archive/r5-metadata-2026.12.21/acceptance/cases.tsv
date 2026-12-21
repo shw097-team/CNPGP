@@ -1,0 +1,53 @@
+id	status	scope	oracle	evidence	r4_disposition
+CNPGP-AC-01	PASS_LOCAL	AMB	real PA compile + bundle digest	AMBP/bundle/bundle.json	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-02	PASS_LOCAL	engine	formal deny/local candidate TEST_ENV_ONLY	tests/test_preflight.py	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-03	PASS_LOCAL	assets	determinism/tamper/malformed/CN-0 deny	evidence/assets	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-04	PASS_LOCAL	triage	B0-B6 + signature dedup	tests/test_triage_checkpoint.py	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-05	PASS_LOCAL	rca	UNVERIFIED unless exclusive cause	tests/test_evolution.py	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-06	PASS_LOCAL	candidate	protected path mutation rejected	tests/test_evolution.py	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-07	PASS_LOCAL	evolution	crash boundary + reconcile no duplicate	tests/test_evolution.py	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-08	PASS_LOCAL	rollback	canary fail -> old pointer + HOLD	tests/test_evolution.py	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-09	PASS_LOCAL	resume	same goal key/monotonic counters	tests/test_evolution.py	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-10	PASS_LOCAL	experience	authorized/scoped only	tests/test_experience_evidence.py	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-11	PASS_LOCAL	evidence	exact-set/foreign/stale/tamper deny	tests/test_experience_evidence.py	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-12	PASS_LOCAL_BROWSER	R1	real Edge journey	evidence/browser/browser-report.json	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-13	PASS_LOCAL_BROWSER	R2	real Edge journey	evidence/browser/browser-report.json	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-14	PASS_LOCAL_BROWSER	browser	console error 0 + screenshot digest	evidence/browser/browser-report.json	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-15	PASS_LOCAL_M1	AES	real CLI receipts + UNKNOWN reconcile	aes-dogfood/summary.json	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-16	PASS_LOCAL_LIMITED	scope	generic two-game same-core check	verification/GENERICITY.md	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-17	PASS_LOCAL_PACKAGE	package	wheel/zip clean install/readback/rollback	evidence/delivery	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-18	PASS_LOCAL_REMOTE	delivery	secret scan 0 + GitHub readback	evidence/delivery/remote-readback.json	LEGACY_ONLY_NOT_R4_BASELINE
+CNPGP-AC-19	PASS_LOCAL_DOGFOOD	evolution	B3 resume binding + holdout regression gate	evidence/dogfood/iter04/summary.json	LEGACY_ONLY_NOT_R4_BASELINE
+U-T01	PASS_LOCAL_STRUCTURAL_R4	AMBP-R4-UPGRADE	actual repo baseline current version, 54 Python / 12 Node / Edge E2E	evidence/ambp-upgrade-r4/baseline-summary.json	PASS_LOCAL_STRUCTURAL_R4
+U-T02	PASS_LOCAL_STRUCTURAL_R4	AMBP-R4-UPGRADE	strict preflight missing host/J5, local candidate flag	evidence/ambp-upgrade-r4/version-preflight.txt	PASS_LOCAL_STRUCTURAL_R4
+U-T03	PARTIAL_LOCAL_STRUCTURAL_R4	AMBP-R4-UPGRADE	CKRS same SemVer different hash, provider hash zero, wrong AES revision	evidence/ambp-upgrade-r4/pytest.txt	PARTIAL_LOCAL_STRUCTURAL_R4
+U-T04	HOLD	AMBP-R4-UPGRADE	actual same DB import-native→round init→effect, repeated idempotent import	AMBP/OIRP-CR-OPEN.md	HOLD_CR03
+U-T05	NOT_RUN	AMBP-R4-UPGRADE	scope overlap/lease expiry/old PlanRevision/grant replay	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T06	PASS_LOCAL_STRUCTURAL_R4	AMBP-R4-UPGRADE	missing source/retired Owner atom/canonical mismatch; valid OIRP/AMBP	evidence/ambp-upgrade-r4/verification.json	PASS_LOCAL_STRUCTURAL_R4
+U-T07	PARTIAL_LOCAL_STRUCTURAL_R4	AMBP-R4-UPGRADE	reuse stale license/expired decision / selected but inactive / valid cached R0	tests/test_ambp_upgrade.py	PARTIAL_LOCAL_STRUCTURAL_R4
+U-T08	NOT_RUN	AMBP-R4-UPGRADE	R2 research 3 rounds; contradictory sources/internal no match	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T09	NOT_RUN	AMBP-R4-UPGRADE	Godot/Blender/GLB good & malformed; wrong export templates	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T10	NOT_RUN	AMBP-R4-UPGRADE	GLB units/pivot/UV/rig/clip/collision/LOD and dependency	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T11	NOT_RUN	AMBP-R4-UPGRADE	generator same recipe/seed and changed seed/inputs	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T12	NOT_RUN	AMBP-R4-UPGRADE	graybox player movement/interact/core loop, win/loss/retry	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T13	NOT_RUN	AMBP-R4-UPGRADE	native camera/scene render screenshots/depth & VFX/animation audio sync	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T14	NOT_RUN	AMBP-R4-UPGRADE	independent AD-VQA with approved original golden/anti-reference	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T15	NOT_RUN	AMBP-R4-UPGRADE	UI FTUE/menu/pause/settings/keyboard/resize/controller as claimed	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T16	NOT_RUN	AMBP-R4-UPGRADE	difficulty/economy/property tests across seed sets	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T17	NOT_RUN	AMBP-R4-UPGRADE	save/corrupt save/old schema/restart/retry	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T18	NOT_RUN	AMBP-R4-UPGRADE	target machine CPU/GPU/VRAM/frames/loading/audio capture	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T19	NOT_RUN	AMBP-R4-UPGRADE	end-to-end clean export Windows full journey	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T20	PASS_LOCAL_STRUCTURAL_R4	AMBP-R4-UPGRADE	PDQS exact 60 + HG15; score 90 but HG failure, domain < floor	evidence/ambp-upgrade-r4/pytest-domain-guard.txt	PASS_LOCAL_STRUCTURAL_R4
+U-T21	PARTIAL_LOCAL_STRUCTURAL_R4	AMBP-R4-UPGRADE	fresh independent reviewer/no-repair vs maker or same context	tests/test_domain_guard.py	PARTIAL_LOCAL_STRUCTURAL_R4
+U-T22	PARTIAL_LOCAL_STRUCTURAL_R4	AMBP-R4-UPGRADE	tamper/missing/extra/duplicate evidence, wrong subject/oracle, path traverse/symlink	tests/test_ambp_upgrade.py	PARTIAL_LOCAL_STRUCTURAL_R4
+U-T23	HOLD	AMBP-R4-UPGRADE	B0/B1 vs B2/B3; failure injection and real blocked task classification	AMBP/OIRP-CR-OPEN.md	HOLD_CR11
+U-T24	NOT_RUN	AMBP-R4-UPGRADE	controlled RCA two hypotheses with both/no interventions, exactly one cause	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T25	NOT_RUN	AMBP-R4-UPGRADE	crash at prepare/CAS before ack/after readback; UNKNOWN retries	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T26	NOT_RUN	AMBP-R4-UPGRADE	checkpoint_digest/ref/old bundle mismatch, rehashed forged ID/bad resume path/negative counter	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T27	HOLD	AMBP-R4-UPGRADE	frozen unseen game holdout/protected oracle tamper/regression	AMBP/OIRP-CR-OPEN.md	HOLD_CR11
+U-T28	HOLD	AMBP-R4-UPGRADE	supply-chain scan/license/binary tamper/SBOM/external provenance	evidence/ambp-upgrade-r4/secret-scan.txt	HOLD_SCAN_LIMITATION
+U-T29	NOT_RUN	AMBP-R4-UPGRADE	Steam demo page metadata/store survey/content match, package hash	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T30	NOT_RUN	AMBP-R4-UPGRADE	workflow fork PR least privilege/no secrets/required-check wrong app or SHA/merge_group	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T31	NOT_RUN	AMBP-R4-UPGRADE	delivery manifest/clean install/LKG rollback and no new provider	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T32	NOT_RUN	AMBP-R4-UPGRADE	experience candidate unauthorized/revoked/foreign vs authorized compatible	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN
+U-T33	NOT_RUN	AMBP-R4-UPGRADE	cost/effectiveness measured with no host token telemetry	AMBP/upgrade/upgrade-cases.tsv	NOT_RUN

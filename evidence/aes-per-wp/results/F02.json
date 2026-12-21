@@ -1,0 +1,28 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "completed_local_scope": [
+    "57 requirements / 77 cases / 46 DAG / true Compiler 0.4.0 r6 bundle; r4/r5 archive preserved"
+  ],
+  "evidence_hashes": {
+    "AMBP/bundle/bundle.json": "539b70f6bc02c621130aa86b1b798d3ee99cffb61f0e89645c974dd95f360015",
+    "AMBP/current/current-status.json": "fa19005a023989cde82da7896efaf5b72f445a655113b911461b1b7c8352896a",
+    "AMBP/r6/semantic-audit.json": "83d9713ef2ecad65024607ff12b35c474f01bf2435d78fbe11bf3745f80384d2",
+    "AMBP/sources.json": "e9cd55e35ab94cc1167d04e71f402d34dd2280f1563706fc7d2d53bcf485a865",
+    "verification/AMBP-R6-ACCEPTANCE.md": "464efa6b833030814e81d9e768feaa9e481a1d6a20dfed8f5197ab6f46653f09"
+  },
+  "evidence_refs": {
+    "0": "AMBP/sources.json",
+    "1": "AMBP/bundle/bundle.json",
+    "2": "AMBP/r6/semantic-audit.json",
+    "3": "AMBP/current/current-status.json",
+    "4": "verification/AMBP-R6-ACCEPTANCE.md"
+  },
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "AES_TASK_RESULT_V1",
+  "producer": "main",
+  "schema_version": 1,
+  "status": "APPLIED_LOCAL",
+  "summary": "AMBP r6 full landing blueprint compiled",
+  "task_id": "F02"
+}

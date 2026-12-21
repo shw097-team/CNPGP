@@ -1,0 +1,15 @@
+{
+  "evidence_refs": [
+    "evidence/windforge/report.json",
+    "evidence/delivery-fullstack/report.json"
+  ],
+  "evidence_sha256": {
+    "evidence/delivery-fullstack/report.json": "c17005bab70d77f9870d90e74f261d9688ae3fd7ea4a2d2157ea63448d563cc4",
+    "evidence/windforge/report.json": "4af14c39e6f298ed2e5ddeebd7bade569756ec0b1e739b8ef7fad56c4f38264e"
+  },
+  "gate_id": "HG10",
+  "local_scope": "TEST_ENV_ONLY; owner ruling external stamps/store optional/non-blocking",
+  "rule": "效能符合已宣告的最低硬體預算",
+  "source_ref": "N1 L10144",
+  "verdict": "PASS"
+}

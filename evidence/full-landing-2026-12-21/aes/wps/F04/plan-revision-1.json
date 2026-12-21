@@ -1,0 +1,36 @@
+{
+  "actor": "main",
+  "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+  "created_at": "2026-12-21T15:43:48Z",
+  "digest": "6f7a4b456b882221e4b6bbba1e2db1989afa70b8f928ca0fc5319203d330c77e",
+  "goal_id": "goal-cnpgp-full-landing-2026-12-21-f04",
+  "kind": "PLAN_REVISION",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F04",
+  "plan_id": "plan-cnpgp-full-landing-2026-12-21-f04",
+  "revision": 1,
+  "schema_version": 1,
+  "status": "ACTIVE",
+  "tasks": [
+    {
+      "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+      "depends_on": [],
+      "expected": "Playable workshop-explore-gather-repair-combat-boss-extract loop, save/load, death/retry and 30+ exact prereg cases",
+      "input_digest": "931dd2376c929f732c71d5414f3878a9643561678423658b5e64f99d6f94f148",
+      "lane_id": "lane-main-F04",
+      "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+      "task_id": "F04",
+      "write_scope": [
+        "games/windforge-expedition",
+        "generators/blender/aaf3d_generator.py",
+        "generators/recipes/windforge-aaf3d-v1.json",
+        "scripts/build_aaf3d.py",
+        "scripts/run_windforge_journey.py",
+        "scripts/deliver_windforge.py",
+        "evidence/windforge",
+        "evidence/assets-3d",
+        "evidence/delivery-fullstack"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "allow": "evidence/full-landing-2026-12-21/aes/wps/F10/verify-grant-allow.json",
+  "allow_digest": "d6a48537b74280e0ebd47d3037219bac5a03587b018f9367f49807e915a18120",
+  "base_commit": "a67c564d484ade49830ead10b7f8fe1f711d43b2",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_CONTROL_RECEIPTS",
+  "deny": "evidence/full-landing-2026-12-21/aes/wps/F10/verify-grant-deny.json",
+  "deny_digest": "2d9b0b7fafc707c2059d9ce050e7a53e04a658565024e9ae312fe124e6cf24c2",
+  "grant": "evidence/full-landing-2026-12-21/aes/wps/F10/grant.json",
+  "grant_id": "grant-22abc74764c12091",
+  "lease_id": "lease-9fd01f9aed2ecf1d",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F10",
+  "mode": "M1",
+  "task_id": "F10",
+  "ticket": "evidence/full-landing-2026-12-21/aes/wps/F10/ticket.json",
+  "ticket_id": "tkt-952a723380f86845",
+  "wp": "F10"
+}

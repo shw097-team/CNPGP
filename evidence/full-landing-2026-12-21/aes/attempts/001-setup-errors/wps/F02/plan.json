@@ -1,0 +1,37 @@
+{
+  "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+  "goal_id": "goal-cnpgp-full-landing-2026-12-21-f02",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F02",
+  "plan_id": "plan-cnpgp-full-landing-2026-12-21-f02",
+  "tasks": [
+    {
+      "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+      "depends_on": [],
+      "expected": "True Compiler 0.4.0 r6 bundle with full-landing requirements/cases/DAG/OIRP and current status; historical r4/r5 immutable",
+      "input_digest": "77fe4e8be201544633022f6dd46457ae07b52d52f4f37b691ecf2e1f3f5c8e56",
+      "lane_id": "lane-main-F02",
+      "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+      "task_id": "F02",
+      "write_scope": [
+        "AMBP/sources.json",
+        "AMBP/OIRP-ATOMS.jsonl",
+        "AMBP/OIRP-COVERAGE.json",
+        "AMBP/OIRP-CR-OPEN.md",
+        "AMBP/bundle",
+        "AMBP/current",
+        "AMBP/r6",
+        "AMBP/README.md",
+        "AMBP/MASTER-BLUEPRINT.md",
+        "AMBP/HANDOFF-AMBP-R6.md",
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
+        "AMBP/archive/bundle-2026.12.21-r5",
+        "AMBP/archive/r5-metadata-2026.12.21",
+        "AMBP/archive/sources-2026.12.21-r5.json",
+        "AMBP/machine",
+        "scripts/build_ambp_r6.py",
+        "scripts/verify_ambp_upgrade.py",
+        "tests/test_ambp_r6.py"
+      ]
+    }
+  ]
+}

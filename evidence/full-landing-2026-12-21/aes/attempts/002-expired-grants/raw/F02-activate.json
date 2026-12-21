@@ -1,0 +1,61 @@
+{
+  "activation": {
+    "activation_id": "act2-029481eaef214814",
+    "authorized_by": "main",
+    "ckrs_binding_digest": null,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "created_at": "2026-12-21T14:51:10Z",
+    "digest": "588717c24ca53c54f045beb8b06d3e501d4799bb416c066fc4bce4316b1c2366",
+    "goal_binding_digest": "54113add6d1744642b00d3e2083cfa3f55b50859baab2f48149721231fbda4f8",
+    "goal_digest": "aa226cd63809a3ed2c70736dad81a5c10ecdc685a54c99f5fb9f16d32c9bd061",
+    "host_authenticity_verified": false,
+    "host_capability_digest": null,
+    "kind": "AES_ACTIVATION_RECEIPT_V2",
+    "lane_matrix_digest": "52708f11b30cd05170b3d9053cd8d3c79feb7943e256d61dd7c0aa3b62f910c3",
+    "lane_waves": [
+      1
+    ],
+    "lanes": [
+      {
+        "base_commit": "a67c564d484ade49830ead10b7f8fe1f711d43b2",
+        "canonical_writer": false,
+        "lane_id": "lane-main-F02",
+        "read_only": false,
+        "role": "implementer",
+        "single_lane_reason": "Single Main writer for this work package; all child lanes are read-only research/review.",
+        "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+        "write_scope": [
+          "AMBP/sources.json",
+          "AMBP/OIRP-ATOMS.jsonl",
+          "AMBP/OIRP-COVERAGE.json",
+          "AMBP/OIRP-CR-OPEN.md",
+          "AMBP/bundle",
+          "AMBP/current",
+          "AMBP/r6",
+          "AMBP/README.md",
+          "AMBP/MASTER-BLUEPRINT.md",
+          "AMBP/HANDOFF-AMBP-R6.md",
+          "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
+          "AMBP/archive/bundle-2026.12.21-r5",
+          "AMBP/archive/r5-metadata-2026.12.21",
+          "AMBP/archive/sources-2026.12.21-r5.json",
+          "AMBP/machine",
+          "scripts/build_ambp_r6.py",
+          "scripts/verify_ambp_upgrade.py",
+          "tests/test_ambp_r6.py"
+        ]
+      }
+    ],
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F02",
+    "mode": "M1",
+    "ok": true,
+    "plan_digest": "212fb0d65b7be468672f1c844c5cd829ab05a724ce49df7905635f55472224c2",
+    "plan_id": "plan-cnpgp-full-landing-2026-12-21-f02",
+    "plan_revision": 1,
+    "profile": "aes-joint",
+    "schema_version": 1,
+    "status": "LOCAL_TEST_ENV_ONLY"
+  },
+  "ok": true,
+  "reused": false
+}

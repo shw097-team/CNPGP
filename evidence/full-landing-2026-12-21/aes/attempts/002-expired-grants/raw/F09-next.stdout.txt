@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "done": false,
+  "ticket": {
+    "schema_version": 1,
+    "kind": "DISPATCH_TICKET",
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F09",
+    "plan_id": "plan-cnpgp-full-landing-2026-12-21-f09",
+    "plan_revision": 1,
+    "plan_digest": "391230c824706ec5c5e7d1b4c9156095dad736090430381d2cd3ea5ed509b681",
+    "activation_id": "act2-5a1d22381992e607",
+    "task_id": "F09",
+    "lane_id": "lane-main-F09",
+    "role": "implementer",
+    "write_scope": [
+      "tests",
+      "verification",
+      "evidence/full-landing-2026-12-21",
+      "research/full-landing-2026-12-21-r1",
+      "scripts/verify_full_landing.py",
+      "scripts/secret_scan.py"
+    ],
+    "base_commit": "a67c564d484ade49830ead10b7f8fe1f711d43b2",
+    "expected_output_schema": "AES_TASK_RESULT_V1",
+    "single_use_nonce": "b22e1fa021a723615412e7e16e0e1612",
+    "issued_by": "main",
+    "issued_at": "2026-12-21T14:51:23Z",
+    "expires_at": 1797864983.5843265,
+    "state": "ISSUED",
+    "host_authenticity_verified": false,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "ticket_id": "tkt-1dbdec8fda54602d",
+    "digest": "6c2dce5de7282a9177398254285e1f8deab927f7c06e4a9c35978bc9dd794200"
+  }
+}

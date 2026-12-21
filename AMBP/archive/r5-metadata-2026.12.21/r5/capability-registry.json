@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "kind": "AES_CAPABILITY_REGISTRY",
+  "capabilities": {
+    "ckrs_knowledge_search": {
+      "owner": "AES-CKRS",
+      "trigger": "corpus/repo locators needed",
+      "producer": "locator/hash",
+      "consumer": "ckrs_research/pa_oirp"
+    },
+    "ckrs_research": {
+      "owner": "AES-CKRS",
+      "trigger": "multi-source selection/architecture",
+      "producer": "evidence/counterevidence",
+      "consumer": "pa_sbb/pa_compiler"
+    },
+    "ckrs_aikd": {
+      "owner": "AES-CKRS",
+      "trigger": "large heterogeneous knowledge distillation",
+      "producer": "body/trace/coverage",
+      "consumer": "pa_oirp/pa_compiler"
+    },
+    "ckrs_technical_investigation": {
+      "owner": "AES-CKRS",
+      "trigger": "version/engineering fault",
+      "producer": "facts/hypotheses",
+      "consumer": "pa_rca_specialist"
+    },
+    "ckrs_evidence_verification": {
+      "owner": "AES-CKRS",
+      "trigger": "substantive claim/conflict/high risk",
+      "producer": "four-axis verdict",
+      "consumer": "main/fde_assure"
+    },
+    "ckrs_rca_research": {
+      "owner": "AES-CKRS",
+      "trigger": "unknown root cause",
+      "producer": "discriminating experiments",
+      "consumer": "pa_rca_specialist"
+    },
+    "pa_oirp": {
+      "owner": "AES-PA-ASES",
+      "trigger": "multi-turn/noisy/conflicting intent",
+      "producer": "source atoms/authority",
+      "consumer": "pa_compiler"
+    },
+    "pa_sbb": {
+      "owner": "AES-PA-ASES",
+      "trigger": "new build/replacement/dependency",
+      "producer": "reuse-adapt-build + TRC",
+      "consumer": "fde_execute"
+    },
+    "aes_cee": {
+      "owner": "AES",
+      "trigger": "feature/version/routing change diagnostic",
+      "producer": "diagnostic metrics",
+      "consumer": "main"
+    },
+    "pa_compiler": {
+      "owner": "AES-PA-ASES",
+      "trigger": "formal spec/root-cause revision",
+      "producer": "4 PACK/OpenSpec/DAG/AC",
+      "consumer": "plan/assure"
+    },
+    "pa_rca_specialist": {
+      "owner": "AES-PA-ASES",
+      "trigger": "real failure",
+      "producer": "cause route/repair",
+      "consumer": "fde_execute/revise"
+    },
+    "fde_execute": {
+      "owner": "AES-PA-ASES",
+      "trigger": "ready task with valid grant",
+      "producer": "code/install/effect raw",
+      "consumer": "fde_assure"
+    },
+    "fde_assure": {
+      "owner": "AES-PA-ASES",
+      "trigger": "behavior change/repair",
+      "producer": "exact-case/fresh review",
+      "consumer": "main"
+    },
+    "fde_deliver": {
+      "owner": "AES-PA-ASES",
+      "trigger": "accepted/blocked disposition",
+      "producer": "manifest/package/install/LKG",
+      "consumer": "owner"
+    }
+  },
+  "composition": {
+    "AES-CKRS": 6,
+    "AES-PA-ASES": 7,
+    "AES": 1
+  },
+  "total": 14,
+  "status_values": [
+    "INVOKED",
+    "NOT_TRIGGERED",
+    "BLOCKED",
+    "SKIPPED_BY_POLICY"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY"
+}

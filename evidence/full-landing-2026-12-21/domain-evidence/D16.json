@@ -1,0 +1,18 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D16",
+  "evidence_refs": [
+    "evidence/render-capture/painted-frontier/report.json",
+    "evidence/toolchain-install/result.json",
+    "evidence/assets-3d/report.json"
+  ],
+  "evidence_sha256": {
+    "evidence/assets-3d/report.json": "bf585ccd3e08c34fb6d994e20c3332017dbb3e02277ab292b9d60e6faa6e18d6",
+    "evidence/render-capture/painted-frontier/report.json": "95fba1e759acb0102892e5fa86283b8e554b97d5b78413f466204bd8da516143",
+    "evidence/toolchain-install/result.json": "1acbdd99a4f93e731324bcb7298e7958d34c85b76c50461aa6fbc79bf096fd72"
+  },
+  "kind": "CNPGP_LIFECYCLE_DOMAIN_EVIDENCE",
+  "revision": "2026.12.21-r6",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

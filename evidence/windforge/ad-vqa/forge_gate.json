@@ -1,18 +1,29 @@
 {
   "asset_id": "forge_gate",
-  "blind_seed": "windforge-local-qa-2026-12-21",
-  "build_digest": "8ce95164040bdfa16d94e28824bfdc6445f741fcdb4df689a02a30720017df82",
-  "claim_scope": "TEST_ENV_ONLY",
+  "blind_seed": "windforge-full-landing-qa-2026-12-21",
+  "build_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "formal_qualification": false,
+  "golden_refs": {
+    "inked-myth": "evidence/golden-art/inked-myth/index.json#GOLDEN-inked-myth-07-zone0-combat",
+    "painted-frontier": "evidence/golden-art/painted-frontier/index.json#GOLDEN-painted-frontier-07-zone0-combat"
+  },
   "hard_failures": [],
+  "host_authenticity_verified": false,
   "kind": "CNPGP_AD_VQA_REVIEW",
   "layers": {
     "L0": {
       "disposition": "PASS",
       "evidence_refs": [
-        "evidence/windforge/owner-ruling-nonblocking.md",
-        "generators/recipes/windforge-aaf3d-v1.json",
-        "evidence/windforge/pdqs/rubric.md"
-      ]
+        "generators/reference-pack/art-bible.md",
+        "generators/reference-pack/painted-frontier.json",
+        "generators/reference-pack/inked-myth.json"
+      ],
+      "evidence_sha256": {
+        "generators/reference-pack/art-bible.md": "3275c80b3c63037e50034cb1e99d6d3fa7a11b13b959c90587741922778c8b5f",
+        "generators/reference-pack/inked-myth.json": "9c7a24c34a46d398648e24c830d236156ad290ddd030cfe5da8cf49e731dc13b",
+        "generators/reference-pack/painted-frontier.json": "9d5ca68bf11b7108f50a11601bdaea8796b0abffdca18e7edc9c5d992c584d33"
+      }
     },
     "L1": {
       "disposition": "PASS",
@@ -20,55 +31,86 @@
         "evidence/assets-3d/raw/validator/forge_gate.lod0.glb.json",
         "evidence/assets-3d/report.json",
         "games/windforge-expedition/assets/models/manifest.json"
-      ]
+      ],
+      "evidence_sha256": {
+        "evidence/assets-3d/raw/validator/forge_gate.lod0.glb.json": "1628681f08a4c6f82ac6a90730293979daf99acce8e15f6a07f1e2e5c20d9ffd",
+        "evidence/assets-3d/report.json": "bf585ccd3e08c34fb6d994e20c3332017dbb3e02277ab292b9d60e6faa6e18d6",
+        "games/windforge-expedition/assets/models/manifest.json": "71246b4883ae01335336e529115515d45aeef493e7336654941386525ba515f3"
+      }
     },
     "L2": {
       "disposition": "PASS",
       "evidence_refs": [
-        "evidence/windforge/renders/asset-lineup.png",
-        "evidence/assets-3d/palette-alpha-contact-sheet.png",
-        "evidence/windforge/pdqs/reviewer-A.json",
-        "evidence/windforge/pdqs/reviewer-B.json"
-      ]
+        "evidence/art-direction/report.json",
+        "evidence/golden-art/painted-frontier/index.json",
+        "evidence/golden-art/inked-myth/index.json"
+      ],
+      "evidence_sha256": {
+        "evidence/art-direction/report.json": "772089952f201510101657b087f6bd2e9f3036cce9c60ab487810ced7192b9c0",
+        "evidence/golden-art/inked-myth/index.json": "bb1417ceea5f5027ce96e8712443a832280dd472e6595d85072e9aba71e772ee",
+        "evidence/golden-art/painted-frontier/index.json": "a58abacad40e9b024edbb4011498dc1174222210234b6e11b28e52e7021bf212"
+      }
     },
     "L3": {
       "disposition": "PASS",
       "evidence_refs": [
-        "evidence/windforge/pdqs/discrepancy-review.json",
-        "evidence/windforge/pdqs-receipt.json"
-      ]
+        "evidence/windforge/pdqs/reviewer-A.json",
+        "evidence/windforge/pdqs/reviewer-B.json",
+        "evidence/windforge/pdqs/discrepancy-review.json"
+      ],
+      "evidence_sha256": {
+        "evidence/windforge/pdqs/discrepancy-review.json": "63554d9cf92aefe73a4f6bcdc84fb510bc0449a9922dc290dfa9a115a695d9aa",
+        "evidence/windforge/pdqs/reviewer-A.json": "2472785077b87656358b584b41f06e636c2291d88cfd157220c295a4d61e4c7d",
+        "evidence/windforge/pdqs/reviewer-B.json": "518aa0dfa26ef6f0e0633c15a60395675067bce384634fe5682f63e9225e57a3"
+      }
     },
     "L4": {
       "disposition": "PASS",
       "evidence_refs": [
-        "evidence/windforge/report.json",
-        "evidence/windforge/qa/pdqs-subject.json",
-        "evidence/windforge/journey-receipt.json"
-      ]
+        "evidence/render-capture/painted-frontier/report.json",
+        "evidence/render-capture/inked-myth/report.json",
+        "evidence/windforge/pdqs-receipt.json"
+      ],
+      "evidence_sha256": {
+        "evidence/render-capture/inked-myth/report.json": "4fa3e8d37e6487da87cd4d1246faef398429ea3df0a04b2e97e6c82d5031199f",
+        "evidence/render-capture/painted-frontier/report.json": "95fba1e759acb0102892e5fa86283b8e554b97d5b78413f466204bd8da516143",
+        "evidence/windforge/pdqs-receipt.json": "00551861ef5e8bdcdcef71b7ab5133ec1f4dc48c41de9d55b36514be70ea0abd"
+      }
     },
     "L5": {
       "disposition": "PASS",
       "evidence_refs": [
-        "evidence/toolchain-install/raw/ffmpeg-probe/stdout.txt",
-        "evidence/windforge/renders/arena-scene-preview.png",
-        "evidence/windforge/report.json"
-      ]
+        "evidence/render-capture/painted-frontier/keyframes/03-zone0-explore.png",
+        "evidence/render-capture/inked-myth/keyframes/03-zone0-explore.png",
+        "evidence/render-capture/painted-frontier/raw/journey-bridge.jsonl"
+      ],
+      "evidence_sha256": {
+        "evidence/render-capture/inked-myth/keyframes/03-zone0-explore.png": "b6754208d3b21cfff333df26712fa88380ade2b21faba51dc707173553c26658",
+        "evidence/render-capture/painted-frontier/keyframes/03-zone0-explore.png": "3fff48127f7b2490c87816dd1f7d817ff6ff00d30f8d7b5e61fb6099cbd2e422",
+        "evidence/render-capture/painted-frontier/raw/journey-bridge.jsonl": "3864ac95153a091c660033d78bf48c959044b2849b21922be6f1d41f9d8946f7"
+      }
     },
     "L6": {
       "disposition": "PASS",
       "evidence_refs": [
-        "evidence/windforge/pdqs/guard-result.json",
-        "evidence/windforge/pdqs/discrepancy-review.json",
-        "evidence/windforge/pdqs/reviewer-A.json",
-        "evidence/windforge/pdqs/reviewer-B.json"
-      ]
+        "evidence/windforge/pdqs-receipt.json",
+        "evidence/art-direction/report.json",
+        "evidence/windforge/owner-ruling-nonblocking.md"
+      ],
+      "evidence_sha256": {
+        "evidence/art-direction/report.json": "772089952f201510101657b087f6bd2e9f3036cce9c60ab487810ced7192b9c0",
+        "evidence/windforge/owner-ruling-nonblocking.md": "91b06a2d5a7b6b7efdc70a750c6577295bd4cda1654e4faca42b155b66a4829c",
+        "evidence/windforge/pdqs-receipt.json": "00551861ef5e8bdcdcef71b7ab5133ec1f4dc48c41de9d55b36514be70ea0abd"
+      }
     }
   },
-  "license_ref": "LicenseRef-CNPGP-Proprietary-Pending",
   "reference_id": "original-procedural-reference-v1:forge_gate",
-  "reviewer_model_version": "local subagents 2026-12-21 (Hegel; Volta)",
-  "reviewer_ref": "local-review-arm-A+local-review-arm-B",
-  "rubric_digest": "0bc60228475d202bce24386760d57945ee831965f20b3a8c3502e330b06e0f21",
+  "reviewer_arms": [
+    "fresh-local-review-arm-A2-2026-12-21-full-landing",
+    "fresh-local-review-arm-B2-2026-12-21-full-landing"
+  ],
+  "reviewer_ref": "fresh-local-review-arm-A2-2026-12-21-full-landing+fresh-local-review-arm-B2-2026-12-21-full-landing",
+  "rights_ref": "generators/reference-pack/art-bible.md",
   "schema_version": 1,
   "subject_digest": "0f3dab6fbf274760052f50fb084eb4a5bb9c062bc29eb2ad462b9bb3bbaaa48c",
   "verdict": "PASS"

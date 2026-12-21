@@ -1,6 +1,6 @@
 # CNPGP Task List
 
-> **Current AMBP r5（2026-12-21）：** 追加 `T-R5-00..T-R5-10`（sources/current truth/guards/Compiler 0.4.0/AES 0.9.0/r10 binding/docs/regression/manifest/push）；正式雙向追蹤在 `AMBP/r5/requirement-coverage.tsv` 與 `AMBP/bundle/dag.tsv`。以下 T01.. 及 AMBP r4 段為歷史保存；舊 `e749…` 是 r4 archive，不是 current。
+> **Current AMBP r6（2026-12-21）：** 追加 `T-R6-00..T-R6-10`（full-landing runtime、real render、dual art、Windforge 40 cases、AES per-WP E2E、SBB、execution-first QA、current truth、store kit、delivery/push/readback）；正式契約與追蹤見 `AMBP/sources.json`、`AMBP/bundle/dag.tsv`、`AMBP/r6/requirement-coverage.tsv`、`research/full-landing-2026-12-21-r1/TASKS.md`。以下 T01..、r4/r5 與 release 段落為歷史保存；`e749…`/`5869006a…` 是 r4/r5 archive，不是 current。
 
 狀態用語：`READY`、`RUNNING`、`VERIFIED_LOCAL`、`FAILED`、`OPTIONAL_NONBLOCKING`。本表由 Main 更新。
 

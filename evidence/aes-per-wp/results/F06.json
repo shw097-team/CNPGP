@@ -1,0 +1,30 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "completed_local_scope": [
+    "Painted Frontier/Inked Myth F2 switch same build; golden frames/contact sheets/reference packs; distinct rendered metrics"
+  ],
+  "evidence_hashes": {
+    "evidence/art-direction/report.json": "772089952f201510101657b087f6bd2e9f3036cce9c60ab487810ced7192b9c0",
+    "evidence/golden-art/inked-myth/index.json": "bb1417ceea5f5027ce96e8712443a832280dd472e6595d85072e9aba71e772ee",
+    "evidence/golden-art/painted-frontier/index.json": "a58abacad40e9b024edbb4011498dc1174222210234b6e11b28e52e7021bf212",
+    "games/windforge-expedition/scripts/art_direction.gd": "9fd367d9f28143c8aa19ce97535e12f5983e30d839a7c21143fe325cb3d16364",
+    "games/windforge-expedition/shaders/inked_myth.gdshader": "044dbd8219a9a311b14fd25b0d2dba6341d6831799857c58bc7f1f3cacab70ef",
+    "games/windforge-expedition/shaders/painted_frontier.gdshader": "daf5b1d876cc73dff04ae0172f8ee56d244746b24771df08ce18af180bb4240b"
+  },
+  "evidence_refs": {
+    "0": "games/windforge-expedition/scripts/art_direction.gd",
+    "1": "games/windforge-expedition/shaders/painted_frontier.gdshader",
+    "2": "games/windforge-expedition/shaders/inked_myth.gdshader",
+    "3": "evidence/art-direction/report.json",
+    "4": "evidence/golden-art/painted-frontier/index.json",
+    "5": "evidence/golden-art/inked-myth/index.json"
+  },
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "AES_TASK_RESULT_V1",
+  "producer": "main",
+  "schema_version": 1,
+  "status": "APPLIED_LOCAL",
+  "summary": "Dual art direction and Golden Art Library",
+  "task_id": "F06"
+}

@@ -1,0 +1,10 @@
+{
+  "checked_work_packages": 9,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "errors": [],
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "ok": true,
+  "required_work_packages": 9,
+  "status": "SBB_RUNTIME_VERIFIED_LOCAL"
+}

@@ -1,0 +1,15 @@
+{
+  "evidence_refs": [
+    "evidence/windforge/qa/pdqs-subject.json",
+    "evidence/toolchain-install/result.json"
+  ],
+  "evidence_sha256": {
+    "evidence/toolchain-install/result.json": "1acbdd99a4f93e731324bcb7298e7958d34c85b76c50461aa6fbc79bf096fd72",
+    "evidence/windforge/qa/pdqs-subject.json": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+  },
+  "gate_id": "HG15",
+  "local_scope": "TEST_ENV_ONLY; owner ruling external stamps/store optional/non-blocking",
+  "rule": "不存在偽造、缺失或過期的必要驗收證據",
+  "source_ref": "N1 L10149",
+  "verdict": "PASS"
+}

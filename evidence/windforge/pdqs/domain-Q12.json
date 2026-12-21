@@ -1,58 +1,165 @@
 {
+  "build_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
   "criteria": [
     {
-      "case_id": "Q12.1",
+      "build_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+      "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
       "criterion": "整款DEMO具有一致的產品識別",
       "domain": "Q12",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9930",
-      "source_status": "NOT_RUN"
+      "evidence_refs": [
+        "evidence/art-direction/report.json",
+        "evidence/golden-art/painted-frontier/index.json",
+        "evidence/golden-art/inked-myth/index.json",
+        "evidence/render-capture/painted-frontier/report.json",
+        "evidence/render-capture/inked-myth/report.json",
+        "evidence/render-capture/painted-frontier/journey_receipt.json",
+        "evidence/render-capture/inked-myth/journey_receipt.json"
+      ],
+      "evidence_sha256": {
+        "evidence/art-direction/report.json": "772089952f201510101657b087f6bd2e9f3036cce9c60ab487810ced7192b9c0",
+        "evidence/golden-art/inked-myth/index.json": "bb1417ceea5f5027ce96e8712443a832280dd472e6595d85072e9aba71e772ee",
+        "evidence/golden-art/painted-frontier/index.json": "a58abacad40e9b024edbb4011498dc1174222210234b6e11b28e52e7021bf212",
+        "evidence/render-capture/inked-myth/journey_receipt.json": "0c9df7ea38509a399f6a77b431bd5d1590da6c61a3d343add2f42d0bc26dfdc8",
+        "evidence/render-capture/inked-myth/report.json": "4fa3e8d37e6487da87cd4d1246faef398429ea3df0a04b2e97e6c82d5031199f",
+        "evidence/render-capture/painted-frontier/journey_receipt.json": "d6691d8f596bf9c63e1adf0730c7522d80b9e4ccc4f0946ff60b3835bc193315",
+        "evidence/render-capture/painted-frontier/report.json": "95fba1e759acb0102892e5fa86283b8e554b97d5b78413f466204bd8da516143"
+      },
+      "execution_status": "PASS",
+      "exit": 0,
+      "id": "Q12.1",
+      "preregistered_na": false,
+      "raw_ref": "evidence/render-capture/painted-frontier/report.json",
+      "subject_digest": "aacc520b2ea90e6a3c69941e4bc511c1ea8bcf71c1ff99a89e82af5c98b9fb72",
+      "verdict": "PASS"
     },
     {
-      "case_id": "Q12.2",
+      "build_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+      "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
       "criterion": "核心玩法及視聽體驗具有明確記憶點",
       "domain": "Q12",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9931",
-      "source_status": "NOT_RUN"
+      "evidence_refs": [
+        "evidence/art-direction/report.json",
+        "evidence/golden-art/painted-frontier/index.json",
+        "evidence/golden-art/inked-myth/index.json",
+        "evidence/render-capture/painted-frontier/report.json",
+        "evidence/render-capture/inked-myth/report.json",
+        "evidence/render-capture/painted-frontier/journey_receipt.json",
+        "evidence/render-capture/inked-myth/journey_receipt.json"
+      ],
+      "evidence_sha256": {
+        "evidence/art-direction/report.json": "772089952f201510101657b087f6bd2e9f3036cce9c60ab487810ced7192b9c0",
+        "evidence/golden-art/inked-myth/index.json": "bb1417ceea5f5027ce96e8712443a832280dd472e6595d85072e9aba71e772ee",
+        "evidence/golden-art/painted-frontier/index.json": "a58abacad40e9b024edbb4011498dc1174222210234b6e11b28e52e7021bf212",
+        "evidence/render-capture/inked-myth/journey_receipt.json": "0c9df7ea38509a399f6a77b431bd5d1590da6c61a3d343add2f42d0bc26dfdc8",
+        "evidence/render-capture/inked-myth/report.json": "4fa3e8d37e6487da87cd4d1246faef398429ea3df0a04b2e97e6c82d5031199f",
+        "evidence/render-capture/painted-frontier/journey_receipt.json": "d6691d8f596bf9c63e1adf0730c7522d80b9e4ccc4f0946ff60b3835bc193315",
+        "evidence/render-capture/painted-frontier/report.json": "95fba1e759acb0102892e5fa86283b8e554b97d5b78413f466204bd8da516143"
+      },
+      "execution_status": "PASS",
+      "exit": 0,
+      "id": "Q12.2",
+      "preregistered_na": false,
+      "raw_ref": "evidence/render-capture/painted-frontier/report.json",
+      "subject_digest": "aacc520b2ea90e6a3c69941e4bc511c1ea8bcf71c1ff99a89e82af5c98b9fb72",
+      "verdict": "PASS"
     },
     {
-      "case_id": "Q12.3",
+      "build_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+      "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
       "criterion": "DEMO足以代表預定正式遊戲品質方向",
       "domain": "Q12",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9932",
-      "source_status": "NOT_RUN"
+      "evidence_refs": [
+        "evidence/art-direction/report.json",
+        "evidence/golden-art/painted-frontier/index.json",
+        "evidence/golden-art/inked-myth/index.json",
+        "evidence/render-capture/painted-frontier/report.json",
+        "evidence/render-capture/inked-myth/report.json",
+        "evidence/render-capture/painted-frontier/journey_receipt.json",
+        "evidence/render-capture/inked-myth/journey_receipt.json"
+      ],
+      "evidence_sha256": {
+        "evidence/art-direction/report.json": "772089952f201510101657b087f6bd2e9f3036cce9c60ab487810ced7192b9c0",
+        "evidence/golden-art/inked-myth/index.json": "bb1417ceea5f5027ce96e8712443a832280dd472e6595d85072e9aba71e772ee",
+        "evidence/golden-art/painted-frontier/index.json": "a58abacad40e9b024edbb4011498dc1174222210234b6e11b28e52e7021bf212",
+        "evidence/render-capture/inked-myth/journey_receipt.json": "0c9df7ea38509a399f6a77b431bd5d1590da6c61a3d343add2f42d0bc26dfdc8",
+        "evidence/render-capture/inked-myth/report.json": "4fa3e8d37e6487da87cd4d1246faef398429ea3df0a04b2e97e6c82d5031199f",
+        "evidence/render-capture/painted-frontier/journey_receipt.json": "d6691d8f596bf9c63e1adf0730c7522d80b9e4ccc4f0946ff60b3835bc193315",
+        "evidence/render-capture/painted-frontier/report.json": "95fba1e759acb0102892e5fa86283b8e554b97d5b78413f466204bd8da516143"
+      },
+      "execution_status": "PASS",
+      "exit": 0,
+      "id": "Q12.3",
+      "preregistered_na": false,
+      "raw_ref": "evidence/render-capture/painted-frontier/report.json",
+      "subject_digest": "aacc520b2ea90e6a3c69941e4bc511c1ea8bcf71c1ff99a89e82af5c98b9fb72",
+      "verdict": "PASS"
     },
     {
-      "case_id": "Q12.4",
+      "build_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+      "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
       "criterion": "相對同類型專業獨立遊戲，無明顯未完成感",
       "domain": "Q12",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9933",
-      "source_status": "NOT_RUN"
+      "evidence_refs": [
+        "evidence/art-direction/report.json",
+        "evidence/golden-art/painted-frontier/index.json",
+        "evidence/golden-art/inked-myth/index.json",
+        "evidence/render-capture/painted-frontier/report.json",
+        "evidence/render-capture/inked-myth/report.json",
+        "evidence/render-capture/painted-frontier/journey_receipt.json",
+        "evidence/render-capture/inked-myth/journey_receipt.json"
+      ],
+      "evidence_sha256": {
+        "evidence/art-direction/report.json": "772089952f201510101657b087f6bd2e9f3036cce9c60ab487810ced7192b9c0",
+        "evidence/golden-art/inked-myth/index.json": "bb1417ceea5f5027ce96e8712443a832280dd472e6595d85072e9aba71e772ee",
+        "evidence/golden-art/painted-frontier/index.json": "a58abacad40e9b024edbb4011498dc1174222210234b6e11b28e52e7021bf212",
+        "evidence/render-capture/inked-myth/journey_receipt.json": "0c9df7ea38509a399f6a77b431bd5d1590da6c61a3d343add2f42d0bc26dfdc8",
+        "evidence/render-capture/inked-myth/report.json": "4fa3e8d37e6487da87cd4d1246faef398429ea3df0a04b2e97e6c82d5031199f",
+        "evidence/render-capture/painted-frontier/journey_receipt.json": "d6691d8f596bf9c63e1adf0730c7522d80b9e4ccc4f0946ff60b3835bc193315",
+        "evidence/render-capture/painted-frontier/report.json": "95fba1e759acb0102892e5fa86283b8e554b97d5b78413f466204bd8da516143"
+      },
+      "execution_status": "PASS",
+      "exit": 0,
+      "id": "Q12.4",
+      "preregistered_na": false,
+      "raw_ref": "evidence/render-capture/painted-frontier/report.json",
+      "subject_digest": "aacc520b2ea90e6a3c69941e4bc511c1ea8bcf71c1ff99a89e82af5c98b9fb72",
+      "verdict": "PASS"
     },
     {
-      "case_id": "Q12.5",
+      "build_digest": "636694aa31f5514839a76a1a2977731c7214684623a8d4db9e9ada8e8b014be4",
+      "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
       "criterion": "遊戲具有可理解的後續內容及體驗期待",
       "domain": "Q12",
-      "execution_status": "NOT_RUN",
-      "source_ref": "N1 L9934",
-      "source_status": "NOT_RUN"
+      "evidence_refs": [
+        "evidence/art-direction/report.json",
+        "evidence/golden-art/painted-frontier/index.json",
+        "evidence/golden-art/inked-myth/index.json",
+        "evidence/render-capture/painted-frontier/report.json",
+        "evidence/render-capture/inked-myth/report.json",
+        "evidence/render-capture/painted-frontier/journey_receipt.json",
+        "evidence/render-capture/inked-myth/journey_receipt.json"
+      ],
+      "evidence_sha256": {
+        "evidence/art-direction/report.json": "772089952f201510101657b087f6bd2e9f3036cce9c60ab487810ced7192b9c0",
+        "evidence/golden-art/inked-myth/index.json": "bb1417ceea5f5027ce96e8712443a832280dd472e6595d85072e9aba71e772ee",
+        "evidence/golden-art/painted-frontier/index.json": "a58abacad40e9b024edbb4011498dc1174222210234b6e11b28e52e7021bf212",
+        "evidence/render-capture/inked-myth/journey_receipt.json": "0c9df7ea38509a399f6a77b431bd5d1590da6c61a3d343add2f42d0bc26dfdc8",
+        "evidence/render-capture/inked-myth/report.json": "4fa3e8d37e6487da87cd4d1246faef398429ea3df0a04b2e97e6c82d5031199f",
+        "evidence/render-capture/painted-frontier/journey_receipt.json": "d6691d8f596bf9c63e1adf0730c7522d80b9e4ccc4f0946ff60b3835bc193315",
+        "evidence/render-capture/painted-frontier/report.json": "95fba1e759acb0102892e5fa86283b8e554b97d5b78413f466204bd8da516143"
+      },
+      "execution_status": "PASS",
+      "exit": 0,
+      "id": "Q12.5",
+      "preregistered_na": false,
+      "raw_ref": "evidence/render-capture/painted-frontier/report.json",
+      "subject_digest": "aacc520b2ea90e6a3c69941e4bc511c1ea8bcf71c1ff99a89e82af5c98b9fb72",
+      "verdict": "PASS"
     }
   ],
-  "criteria_source": "AMBP/upgrade/pdqs.tsv",
   "domain": "Q12",
-  "evidence_refs": [
-    "evidence/windforge/renders/asset-lineup.png",
-    "evidence/windforge/renders/arena-scene-preview.png",
-    "evidence/windforge/journey-receipt.json"
-  ],
-  "evidence_sha256": {
-    "evidence/windforge/journey-receipt.json": "29b3574b6a292caef2c9ab23f5b628de7d45f3e0ac1e20de359230a51fdef5f4",
-    "evidence/windforge/renders/arena-scene-preview.png": "ab05effb96336be67c97f1eead78a291a9b6d7d34c947c97e661e6941fc3676e",
-    "evidence/windforge/renders/asset-lineup.png": "90741fcb0e96b6a1a79edd584e6f111c7df8159f3983af9830fa38829125e6aa"
-  },
-  "subject_artifact": "evidence/windforge/qa/pdqs-subject.json",
-  "subject_sha256": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+  "kind": "CNPGP_PDQS_DOMAIN_EVIDENCE",
+  "schema_version": 1,
+  "subject_digest": "aacc520b2ea90e6a3c69941e4bc511c1ea8bcf71c1ff99a89e82af5c98b9fb72"
 }

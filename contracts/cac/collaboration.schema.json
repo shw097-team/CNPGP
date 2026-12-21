@@ -8,7 +8,7 @@
           "const": true
         },
         "revision": {
-          "const": "2026.12.21-r5"
+          "const": "2026.12.21-r6"
         },
         "scopeState": {
           "const": "OPEN"
@@ -142,6 +142,6 @@
     "claimCeiling",
     "state"
   ],
-  "title": "CNPGP AES Collaboration CAC r5",
+  "title": "CNPGP AES Collaboration CAC r6",
   "type": "object"
 }

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "formal_qualification_claimed": {
+      "const": false
+    },
+    "host_attestation_claimed": {
+      "const": false
+    },
+    "new_scheduler": {
+      "const": false
+    },
+    "optional_store_nonblocking": {
+      "const": true
+    },
+    "second_canonical_writer": {
+      "const": false
+    },
+    "second_task_store": {
+      "const": false
+    },
+    "single_owner": {
+      "const": true
+    }
+  },
+  "required": [
+    "single_owner",
+    "new_scheduler",
+    "second_task_store",
+    "second_canonical_writer",
+    "formal_qualification_claimed",
+    "host_attestation_claimed",
+    "optional_store_nonblocking"
+  ],
+  "title": "CNPGP Governance Budget r5",
+  "type": "object"
+}

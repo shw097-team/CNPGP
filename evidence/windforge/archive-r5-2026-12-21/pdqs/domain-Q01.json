@@ -1,0 +1,58 @@
+{
+  "criteria": [
+    {
+      "case_id": "Q01.1",
+      "criterion": "遊戲符合已確立的核心構想及設計支柱",
+      "domain": "Q01",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9808",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q01.2",
+      "criterion": "具備可明確辨識的核心遊戲特色",
+      "domain": "Q01",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9809",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q01.3",
+      "criterion": "玩家能透過實際遊玩理解遊戲的主要價值",
+      "domain": "Q01",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9810",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q01.4",
+      "criterion": "所有主要玩法共同支持核心體驗",
+      "domain": "Q01",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9811",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q01.5",
+      "criterion": "不依靠尚未實作的正式版功能才能成立",
+      "domain": "Q01",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9812",
+      "source_status": "NOT_RUN"
+    }
+  ],
+  "criteria_source": "AMBP/upgrade/pdqs.tsv",
+  "domain": "Q01",
+  "evidence_refs": [
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/windforge/journey-receipt.json"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/journey-receipt.json": "29b3574b6a292caef2c9ab23f5b628de7d45f3e0ac1e20de359230a51fdef5f4",
+    "games/windforge-expedition/contracts/slice.json": "f2a9251eeef88fe7012d295135ee7622398bb4a0febb7a18c8f347d5ad07e8a6",
+    "games/windforge-expedition/scripts/core/game_state.gd": "223e2ed33e95c02ae3e5a93ef0bd5b5cb78086ced11228e913ffc6c21cf929e5"
+  },
+  "subject_artifact": "evidence/windforge/qa/pdqs-subject.json",
+  "subject_sha256": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+}

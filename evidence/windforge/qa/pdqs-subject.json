@@ -1,17 +1,109 @@
 {
-  "asset_manifest_sha256": "71246b4883ae01335336e529115515d45aeef493e7336654941386525ba515f3",
-  "assets_report_sha256": "bf585ccd3e08c34fb6d994e20c3332017dbb3e02277ab292b9d60e6faa6e18d6",
-  "claim_scope": "TEST_ENV_ONLY_LOCAL_BUILD",
-  "delivery_report_sha256": "c17005bab70d77f9870d90e74f261d9688ae3fd7ea4a2d2157ea63448d563cc4",
-  "gut_log_sha256": "a33a3840eaf237121524f9677b2a9695afe1ebb27da8f1debf3c799198d87955",
-  "journey_receipt_sha256": "29b3574b6a292caef2c9ab23f5b628de7d45f3e0ac1e20de359230a51fdef5f4",
-  "kind": "CNPGP_WINDFORGE_QA_SUBJECT",
-  "owner_ruling_sha256": "91b06a2d5a7b6b7efdc70a750c6577295bd4cda1654e4faca42b155b66a4829c",
-  "renders": {
-    "arena-scene-preview.png": "ab05effb96336be67c97f1eead78a291a9b6d7d34c947c97e661e6941fc3676e",
-    "asset-lineup.png": "90741fcb0e96b6a1a79edd584e6f111c7df8159f3983af9830fa38829125e6aa"
+  "artifact_hashes": {
+    "evidence/ambp-upgrade-r5/aes-v090-doctor.json": {
+      "bytes": 1080,
+      "sha256": "4377d3e1fcf789ffcdfa9db12723af3450c33192bbc11e7e8d045d737fed143b"
+    },
+    "evidence/art-direction/report.json": {
+      "bytes": 3763,
+      "sha256": "772089952f201510101657b087f6bd2e9f3036cce9c60ab487810ced7192b9c0"
+    },
+    "evidence/assets-3d/report.json": {
+      "bytes": 18798,
+      "sha256": "bf585ccd3e08c34fb6d994e20c3332017dbb3e02277ab292b9d60e6faa6e18d6"
+    },
+    "evidence/delivery-fullstack/install-receipt.json": {
+      "bytes": 1622,
+      "sha256": "66baba32e2b9c6b26b4d50d67516b602edea38bb3044bc4635f729d9068f8ae8"
+    },
+    "evidence/delivery-fullstack/local-private-inventory.json": {
+      "bytes": 13321,
+      "sha256": "e20d9692b23db683a751593f9aab751dcffaf56315ea6da2c087797b42651775"
+    },
+    "evidence/delivery-fullstack/report.json": {
+      "bytes": 2938,
+      "sha256": "e35d1b7def71f884071b6b978cc9b47ae74bd4b747fa1b409d4162afbe50b1ee"
+    },
+    "evidence/full-landing-2026-12-21/render-capture/performance-budget.json": {
+      "bytes": 2134,
+      "sha256": "79d2c4581e0d207f067742a66cb347c5dbefc8db926e33337dbfd4512d275097"
+    },
+    "evidence/golden-art/inked-myth/index.json": {
+      "bytes": 7891,
+      "sha256": "bb1417ceea5f5027ce96e8712443a832280dd472e6595d85072e9aba71e772ee"
+    },
+    "evidence/golden-art/painted-frontier/index.json": {
+      "bytes": 8117,
+      "sha256": "a58abacad40e9b024edbb4011498dc1174222210234b6e11b28e52e7021bf212"
+    },
+    "evidence/render-capture/inked-myth/journey_receipt.json": {
+      "bytes": 2087,
+      "sha256": "0c9df7ea38509a399f6a77b431bd5d1590da6c61a3d343add2f42d0bc26dfdc8"
+    },
+    "evidence/render-capture/inked-myth/report.json": {
+      "bytes": 14010,
+      "sha256": "4fa3e8d37e6487da87cd4d1246faef398429ea3df0a04b2e97e6c82d5031199f"
+    },
+    "evidence/render-capture/painted-frontier/journey_receipt.json": {
+      "bytes": 2092,
+      "sha256": "d6691d8f596bf9c63e1adf0730c7522d80b9e4ccc4f0946ff60b3835bc193315"
+    },
+    "evidence/render-capture/painted-frontier/report.json": {
+      "bytes": 14197,
+      "sha256": "95fba1e759acb0102892e5fa86283b8e554b97d5b78413f466204bd8da516143"
+    },
+    "evidence/toolchain-install/result.json": {
+      "bytes": 49785,
+      "sha256": "1acbdd99a4f93e731324bcb7298e7958d34c85b76c50461aa6fbc79bf096fd72"
+    },
+    "evidence/windforge/gameplay-cases-results.json": {
+      "bytes": 5713,
+      "sha256": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7"
+    },
+    "evidence/windforge/gut.log": {
+      "bytes": 1276,
+      "sha256": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154"
+    },
+    "evidence/windforge/owner-ruling-nonblocking.md": {
+      "bytes": 1218,
+      "sha256": "91b06a2d5a7b6b7efdc70a750c6577295bd4cda1654e4faca42b155b66a4829c"
+    },
+    "games/windforge-expedition/contracts/gameplay-cases.json": {
+      "bytes": 4763,
+      "sha256": "ac86cc9e1c8637485a8f75ba4590e6fdde0c54c473319f2ef6db316a2be47acb"
+    },
+    "games/windforge-expedition/contracts/slice.json": {
+      "bytes": 1226,
+      "sha256": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784"
+    },
+    "games/windforge-expedition/scripts/art_direction.gd": {
+      "bytes": 6641,
+      "sha256": "9fd367d9f28143c8aa19ce97535e12f5983e30d839a7c21143fe325cb3d16364"
+    },
+    "games/windforge-expedition/scripts/core/game_state.gd": {
+      "bytes": 21663,
+      "sha256": "9a34324daad27f099d651edf6df9758dffecd07423712eafdc23c68b79924e65"
+    },
+    "games/windforge-expedition/scripts/main.gd": {
+      "bytes": 29006,
+      "sha256": "e29ff6f610f9e130814aff8e9efda3de8faaf4726411b722225b16fd1043ada6"
+    },
+    "games/windforge-expedition/shaders/inked_myth.gdshader": {
+      "bytes": 723,
+      "sha256": "044dbd8219a9a311b14fd25b0d2dba6341d6831799857c58bc7f1f3cacab70ef"
+    },
+    "games/windforge-expedition/shaders/painted_frontier.gdshader": {
+      "bytes": 727,
+      "sha256": "daf5b1d876cc73dff04ae0172f8ee56d244746b24771df08ce18af180bb4240b"
+    },
+    "verification/PERFORMANCE-BUDGET.json": {
+      "bytes": 968,
+      "sha256": "36bed47d1f892018abaaedd70823dc2a1d5fff3dfcef100812780e2f960f97fc"
+    }
   },
-  "schema_version": 1,
-  "settings_sha256": "f36f57b8b02a80e68f13f7c661f760ac60be91f67531c4a4273b1d7bf54d4c7e",
-  "windforge_report_sha256": "4af14c39e6f298ed2e5ddeebd7bade569756ec0b1e739b8ef7fad56c4f38264e"
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_WINDFORGE_FULL_LANDING_QA_SUBJECT",
+  "schema_version": 1
 }

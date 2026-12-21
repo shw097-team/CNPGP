@@ -1,0 +1,34 @@
+{
+  "actor": "main",
+  "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+  "created_at": "2026-12-21T14:51:12Z",
+  "digest": "baff6b3363ea2fcb1de103bf1e52590586bb8f42bbbc88db8bf719944fd89a79",
+  "goal_id": "goal-cnpgp-full-landing-2026-12-21-f03",
+  "kind": "PLAN_REVISION",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F03",
+  "plan_id": "plan-cnpgp-full-landing-2026-12-21-f03",
+  "revision": 1,
+  "schema_version": 1,
+  "status": "ACTIVE",
+  "tasks": [
+    {
+      "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+      "depends_on": [],
+      "expected": "Executable fail-closed runtime guards with positive/negative tests and real CLI receipts",
+      "input_digest": "06fc044f1e29c4e984efb2dd151057cad1b9667ab12d2d1a98e044d3bf82dc3c",
+      "lane_id": "lane-main-F03",
+      "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+      "task_id": "F03",
+      "write_scope": [
+        "src/cnpgp",
+        "contracts/domain",
+        "scripts/full_landing_runtime.py",
+        "scripts/ambp_full_landing_guard.py",
+        "scripts/aes_per_wp.py",
+        "tests/test_full_landing_runtime.py",
+        "tests/test_ambp_full_landing_guard.py"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "evidence_refs": [
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/windforge/journey-receipt.json"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/journey-receipt.json": "29b3574b6a292caef2c9ab23f5b628de7d45f3e0ac1e20de359230a51fdef5f4",
+    "games/windforge-expedition/scripts/core/game_state.gd": "223e2ed33e95c02ae3e5a93ef0bd5b5cb78086ced11228e913ffc6c21cf929e5"
+  },
+  "gate_id": "HG06",
+  "local_scope": "TEST_ENV_ONLY; owner ruling external stamps/store optional/non-blocking",
+  "rule": "核心遊戲特色已實際提供",
+  "source_ref": "N1 L10140",
+  "verdict": "PASS"
+}

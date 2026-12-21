@@ -1,0 +1,18 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D18",
+  "evidence_refs": [
+    "evidence/delivery-fullstack/report.json",
+    "evidence/delivery-fullstack/install-receipt.json",
+    "evidence/store-kit/store-metadata.json"
+  ],
+  "evidence_sha256": {
+    "evidence/delivery-fullstack/install-receipt.json": "66baba32e2b9c6b26b4d50d67516b602edea38bb3044bc4635f729d9068f8ae8",
+    "evidence/delivery-fullstack/report.json": "e35d1b7def71f884071b6b978cc9b47ae74bd4b747fa1b409d4162afbe50b1ee",
+    "evidence/store-kit/store-metadata.json": "b2d576cff55f31ffa4dbcaa73b31d5acfcfe9c3c05f86798419f1729bd666992"
+  },
+  "kind": "CNPGP_LIFECYCLE_DOMAIN_EVIDENCE",
+  "revision": "2026.12.21-r6",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

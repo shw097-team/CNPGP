@@ -1,0 +1,30 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "completed_local_scope": [
+    "24 real frames/profile, draw_calls 199/208, hidden/offscreen window audit background_only, local performance budget pass"
+  ],
+  "evidence_hashes": {
+    "evidence/full-landing-2026-12-21/render-capture/performance-budget.json": "79d2c4581e0d207f067742a66cb347c5dbefc8db926e33337dbfd4512d275097",
+    "evidence/render-capture/inked-myth/report.json": "4fa3e8d37e6487da87cd4d1246faef398429ea3df0a04b2e97e6c82d5031199f",
+    "evidence/render-capture/painted-frontier/report.json": "95fba1e759acb0102892e5fa86283b8e554b97d5b78413f466204bd8da516143",
+    "scripts/capture_window_audit.py": "4682d2c3d03c70b72a081b3ffc16f68b2c0fbc53e5ea9c62f4312e5e9b17d136",
+    "scripts/render_capture.py": "7facc1a950992186349a24ee92eef6280576511c3650738e13f3f736815d97a5",
+    "scripts/run_rendered_journey.py": "b93fbbecaf8b57f122501d84257c8dfb71ce8c4192261ddb8c5035112e37289a"
+  },
+  "evidence_refs": {
+    "0": "scripts/render_capture.py",
+    "1": "scripts/run_rendered_journey.py",
+    "2": "scripts/capture_window_audit.py",
+    "3": "evidence/render-capture/painted-frontier/report.json",
+    "4": "evidence/render-capture/inked-myth/report.json",
+    "5": "evidence/full-landing-2026-12-21/render-capture/performance-budget.json"
+  },
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "AES_TASK_RESULT_V1",
+  "producer": "main",
+  "schema_version": 1,
+  "status": "APPLIED_LOCAL",
+  "summary": "Background-only real GPU rendered capture",
+  "task_id": "F05"
+}

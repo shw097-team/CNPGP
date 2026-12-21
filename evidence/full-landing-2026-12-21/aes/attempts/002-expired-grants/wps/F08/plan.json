@@ -1,0 +1,29 @@
+{
+  "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+  "goal_id": "goal-cnpgp-full-landing-2026-12-21-f08",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F08",
+  "plan_id": "plan-cnpgp-full-landing-2026-12-21-f08",
+  "tasks": [
+    {
+      "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+      "depends_on": [],
+      "expected": "Semantically coherent 60 criteria / 15 gates / AD-VQA receipts tied to real execution raw and fresh local review",
+      "input_digest": "153de686b439ffaddceaf06d5ca4716915b5443c239bdbe7f6522e28693fabc2",
+      "lane_id": "lane-main-F08",
+      "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+      "task_id": "F08",
+      "write_scope": [
+        "scripts/build_windforge_qa.py",
+        "scripts/build_full_landing_qa.py",
+        "scripts/cnpgp_domain_guard.py",
+        "scripts/verify_fullstack.py",
+        "scripts/build_windforge_qa.py",
+        "evidence/windforge/qa",
+        "evidence/windforge/pdqs",
+        "evidence/windforge/ad-vqa",
+        "evidence/full-landing-2026-12-21/qa",
+        "tests/test_qa_semantics.py"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D04",
+  "evidence_refs": [
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "games/windforge-expedition/contracts/gameplay-cases.json",
+    "evidence/windforge/gameplay-cases-results.json"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "games/windforge-expedition/contracts/gameplay-cases.json": "ac86cc9e1c8637485a8f75ba4590e6fdde0c54c473319f2ef6db316a2be47acb",
+    "games/windforge-expedition/scripts/core/game_state.gd": "9a34324daad27f099d651edf6df9758dffecd07423712eafdc23c68b79924e65"
+  },
+  "kind": "CNPGP_LIFECYCLE_DOMAIN_EVIDENCE",
+  "revision": "2026.12.21-r6",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

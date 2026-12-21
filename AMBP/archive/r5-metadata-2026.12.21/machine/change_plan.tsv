@@ -1,0 +1,36 @@
+path	change_type	reason	task	gate	source
+AMBP/sources.json	REVISE	R22-R32/OIRP/source trace; compiler input	T-U02	G01	G4/N1
+AMBP/bundle/	GENERATE_ONLY	true PA Compiler output; no hand edits	T-U02	G01	G13
+AMBP/archive/	PRESERVE_LKG	r3 sources and bundle immutable rollback	T-U00	G01	G3
+AMBP/upgrade/	ADD_EXTRACTION	100 lifecycle + 60 PDQS + 15 HG + 33 U-T + provider matrix	T-U02	G01/G07	N1/N2
+contracts/cac/collaboration.json	ADDITIVE_MIGRATION	AES 0.6.0/r7 versioned compatibility; strict same-DB HOLD	T-U01	G00	G6/G8
+stack/toolchain.lock.json	VERSIONED_UPDATE	actual local digests/origin/rights/qualification fields; no zero hash	T-U01	G00/G09	G7/N2
+stack/provider-registry.json	ADD_PROJECTION	Named/Selected/Qualified/Active per named provider	T-U03	G00/G02	G7/N2
+contracts/domain/	ADDITIVE	work package/acquisition/provider/AD-VQA/PDQS schema projections	T-U02/T-U03	G01/G02	G4/N1
+profiles/production/godot-hybrid-3d.json	ADD_CANDIDATE	selected-not-qualified; null lock must hold	T-U04	G02	N1/W7
+profiles/toolchain-profiles.json	ADD_PROJECTION	four profiles without second runtime	T-U04	G00	N1
+scripts/cnpgp_domain_guard.py	ADD_CANDIDATE	stdlib auxiliary exact-domain guard; structural only	T-U08	G07	N1
+skills/cnpgp-*/SKILL.md	EXTEND_FUTURE	minimal domain projections of the eight existing skills	T-U02-T-U10	G01-G08	G1/N1
+src/cnpgp/adapters/	IMPLEMENT_FUTURE	provider call only under qualified lock + AES grant	T-U04/T-U05	G00/G03	G4/G6
+generators/	IMPLEMENT_FUTURE	3D AAF GLB/UV/rig/LOD/collision recipes + provenance	T-U06	G02	N1
+games/original-demo/	IMPLEMENT_FUTURE	Windforge vertical slice; do not alter two old games	T-U07	G04/G06	N1
+verification/	EXTEND_FUTURE	PDQS/HG/GPU/audio/fresh reviewer exact set	T-U08	G07	G5/N1
+evidence/ambp-upgrade-r4/	APPEND_ONLY	baseline/compile/CKRS/AES/AES receipts and failures	T-U00-T-U02	G07/G09	G4
+dist/	DEFER_NEW_VERSION	no new product release; v0.1.0 assets immutable	T-U09	G09	G4
+.github/workflows/	PROPOSED_ONLY	candidate CI; protected required check via separate CR	T-U11	G07/G09	G2/W13
+AES repo	NO_DIRECT_CHANGE	handoff B5/P8/CI CRs to AES authority	T-U01	G00	G2/G10
+games/spectrum-harbor;games/neon-tactics	PRESERVE_REGRESS	no forced conversion	T-U00	G04	G1/G5
+AMBP/archive/bundle-2026.12.21-r4/	PRESERVE_LKG	r4 bundle immutable rollback	T-R5-00	G01	current user R5
+AMBP/archive/sources-2026.12.21-r4.json	PRESERVE_LKG	r4 compiler input immutable rollback	T-R5-00	G01	current user R5
+AMBP/sources.json	REVISE	add R33-R44/turns/cases/DAG/contracts; keep R01-R32	T-R5-01	G01	RCA/R5
+AMBP/OIRP-ATOMS.jsonl/COVERAGE/CR	REVISE	R5 owner atoms, coverage, CR26-31	T-R5-01	G01	OIRP
+AMBP/current/	ADD_DERIVED	current truth overlay 100/33/60/15; immutable baseline	T-R5-02	G01/G07	RCA
+AMBP/r5/	ADD_CURRENT_REVISION	acceptance, requirement/tool coverage, semantic audit, stack binding	T-R5-01/T03	G01/G07	R5
+AMBP/r5/contracts/*.json	ADD_CONTRACTS	fail-closed r5 contracts; preserve contracts/domain tree for historical receipt hash	T-R5-03	G01/G07	R5
+scripts/ambp_r5_guard.py	ADD_GUARD	local structural semantic/RCA/control/render/governance guard	T-R5-03	G07	R5
+scripts/verify_ambp_upgrade.py	REVISE	r5 verifier plus r4 archive integrity	T-R5-05	G01/G07	R5
+contracts/cac/collaboration*	UPDATE_CURRENT	current r5/AES0.9 binding; historical r4 preserved	T-R5-06	G00	AES090
+stack/toolchain.lock.json/profiles/evidence rebind	VERSIONED_UPDATE	current binding hash sync, no zero digest	T-R5-06	G00/G09	AES090
+src/cnpgp/__init__.py	VERSION_READBACK_ONLY	AMBP_REVISION r5; product release stays 0.2.0	T-R5-06	G00	R5
+AMBP/MASTER-BLUEPRINT.md/README/HANDOFF-R5/docs	REVISE_CURRENT	single current entry; historical marked	T-R5-07	G01	R5
+DELIVERY-MANIFEST.json	REBUILD_CURRENT_MANIFEST	tracked current tree after r5	T-R5-09	G09	R5

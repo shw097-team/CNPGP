@@ -1,0 +1,22 @@
+[
+  {
+    "base_commit": "a67c564d484ade49830ead10b7f8fe1f711d43b2",
+    "canonical_writer": false,
+    "lane_id": "lane-main-F04",
+    "read_only": false,
+    "role": "implementer",
+    "single_lane_reason": "Single Main writer for this work package; all child lanes are read-only research/review.",
+    "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+    "write_scope": [
+      "games/windforge-expedition",
+      "generators/blender/aaf3d_generator.py",
+      "generators/recipes/windforge-aaf3d-v1.json",
+      "scripts/build_aaf3d.py",
+      "scripts/run_windforge_journey.py",
+      "scripts/deliver_windforge.py",
+      "evidence/windforge",
+      "evidence/assets-3d",
+      "evidence/delivery-fullstack"
+    ]
+  }
+]

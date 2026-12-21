@@ -1,0 +1,31 @@
+{
+  "attempt_id": "309aa3df5e581fade47bb72d9487ef4535f745d6fb7ebf26fd4b89382303cf15",
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "decision": "ALLOW",
+  "digest": "ca3fb98ff2aec86339e9e4a45479ea9ea89459a885cc87e5f1415890c4f81d37",
+  "exit_code": 0,
+  "fencing_token": "68c0c15d52562564da0a3a8f1c4248ce",
+  "grant_id": "grant-88719bc1f9f5149c",
+  "host_authenticity_verified": false,
+  "inputs_digest": "3c1ab8b79d226d7d916b35a55ddfdf1bdb577b679a5d077bfe741465bf408496",
+  "kind": "GRANT_VERIFICATION_RECEIPT",
+  "lane_id": "lane-main-F09",
+  "lease_id": "lease-d09632978910b6c1",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F09",
+  "ok": true,
+  "reasons": [],
+  "role": "implementer",
+  "schema_version": 1,
+  "state_revision": 40,
+  "task_id": "F09",
+  "verification_id": "gv-f1574a0f86d9bed1",
+  "verified_at": "2026-12-21T14:51:24Z",
+  "write_scope": [
+    "evidence/full-landing-2026-12-21",
+    "research/full-landing-2026-12-21-r1",
+    "scripts/secret_scan.py",
+    "scripts/verify_full_landing.py",
+    "tests",
+    "verification"
+  ]
+}

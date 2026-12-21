@@ -1,0 +1,49 @@
+{
+  "anti_reference_policy": "Reject external screenshots, copied characters, commercial logos, unlicensed textures, and palette collapse to Painted Frontier.",
+  "camera_profile": {
+    "follows_player": true,
+    "fov": 54.0,
+    "projection": "perspective",
+    "type": "fixed_topdown_three_quarter"
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER",
+  "display_name": "Inked Myth",
+  "golden_ids": [
+    "GOLDEN-inked-myth-00-title-start",
+    "GOLDEN-inked-myth-03-zone0-explore",
+    "GOLDEN-inked-myth-07-zone0-combat",
+    "GOLDEN-inked-myth-14-zone1-upgrade",
+    "GOLDEN-inked-myth-19-zone2-combat",
+    "GOLDEN-inked-myth-21-boss-defeated-extract",
+    "GOLDEN-inked-myth-23-end"
+  ],
+  "golden_library_ref": "evidence/golden-art/inked-myth/index.json",
+  "kind": "CNPGP_ART_REFERENCE_PACK",
+  "license": "LicenseRef-CNPGP-Proprietary-Pending",
+  "negative_constraints": [
+    "no purple-blue default wash that collapses Painted/Inked distinction",
+    "no external model, scan, image or branded design",
+    "no low-contrast boss silhouette against the arena floor"
+  ],
+  "palette": {
+    "accent": "#ebe0b8",
+    "fog": "#29060e",
+    "ground": "#09090d",
+    "horizon": "#3d0914",
+    "primary": "#171c2e",
+    "secondary": "#c72938",
+    "sky": "#040308"
+  },
+  "profile": "inked-myth",
+  "reviewer_claim_ceiling": "Local rule-based and fresh local reviewer arms only; no human preference or formal qualification claim.",
+  "schema_version": 1,
+  "shader_ref": "games/windforge-expedition/shaders/inked_myth.gdshader",
+  "shader_sha256": "044dbd8219a9a311b14fd25b0d2dba6341d6831799857c58bc7f1f3cacab70ef",
+  "source_policy": "100% original procedural meshes, shaders, colors, UI and audio recipes; no external assets or cloned game art",
+  "style_rules": [
+    "high-contrast obsidian ink blocks with crimson identity accents",
+    "crisp 3-value value grouping and luminous accent rim",
+    "shared meshes/rigs/animations with Painted Frontier; style is data",
+    "combat VFX must remain visible without hiding enemy tells"
+  ]
+}

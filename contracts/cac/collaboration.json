@@ -7,14 +7,14 @@
     "silentFallback": false
   },
   "amBp": {
-    "constructionApprovalAuthority": "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md",
+    "constructionApprovalAuthority": "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
     "currentProductRelease": "v0.2.0",
     "currentProductReleaseStatus": "MAIN_PRIMARY_RELEASED_V0_2_0",
     "historicalProductRelease": "v0.1.0",
     "newProductReleaseAuthorized": false,
     "releasePromotionAuthority": "AMBP/OWNER-AUTHORIZATION-2026-12-21-RELEASE-v0.2.0.md",
     "releaseSeparate": true,
-    "revision": "2026.12.21-r5",
+    "revision": "2026.12.21-r6",
     "scopeState": "OPEN",
     "status": "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION"
   },
@@ -152,7 +152,7 @@
   "publicReleaseAuthorized": true,
   "release": "separate-owner-approval",
   "schemaVersion": 1,
-  "state": "AMBP_APPROVED_FOR_CONSTRUCTION__R5_CURRENT_BASELINE__RUNTIME_LOCAL_CANDIDATE_ONLY_FORMAL_HOLD",
+  "state": "AMBP_APPROVED_FOR_CONSTRUCTION__R6_CURRENT_BASELINE__RUNTIME_LOCAL_VERIFIED_FORMAL_HOLD",
   "status": "AMBP_CURRENT_R5_CONSTRUCTION_BASELINE",
-  "version": "0.2.0-r5-construction"
+  "version": "0.2.0-r6-construction"
 }

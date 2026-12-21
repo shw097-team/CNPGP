@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "ACTIVE_GRANT_REQUIRED",
+    "message": "需要有效未過期 execution grant 與 active lane lease"
+  },
+  "ok": false
+}

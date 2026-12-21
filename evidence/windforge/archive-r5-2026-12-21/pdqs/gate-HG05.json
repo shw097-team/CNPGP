@@ -1,0 +1,17 @@
+{
+  "evidence_refs": [
+    "evidence/windforge/raw/corrupt-save-bridge.jsonl",
+    "evidence/windforge/save-stage2.json",
+    "evidence/windforge/report.json"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/raw/corrupt-save-bridge.jsonl": "eb356de71b8c1b6190aa251272de860f7c05606bba4ce67e35876b44250f84c7",
+    "evidence/windforge/report.json": "4af14c39e6f298ed2e5ddeebd7bade569756ec0b1e739b8ef7fad56c4f38264e",
+    "evidence/windforge/save-stage2.json": "e0b11a4575bf5cd17a6f2b79dc2441b937026cabf000544c7afd00570ee16ee0"
+  },
+  "gate_id": "HG05",
+  "local_scope": "TEST_ENV_ONLY; owner ruling external stamps/store optional/non-blocking",
+  "rule": "不存在重大存檔及資料損壞問題",
+  "source_ref": "N1 L10139",
+  "verdict": "PASS"
+}

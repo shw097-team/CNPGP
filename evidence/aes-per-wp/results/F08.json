@@ -1,0 +1,28 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "completed_local_scope": [
+    "60 criteria+15 gates execution-first chain, 2 fresh local review arms, local rubric 80.49 weighted, AD-VQA 6 assets L0-L6"
+  ],
+  "evidence_hashes": {
+    "evidence/windforge/ad-vqa/summary.json": "981576614f130c037cd8d14dccfb45083e31947bf75f4a1eec08fbbbcdac6b71",
+    "evidence/windforge/pdqs-receipt.json": "00551861ef5e8bdcdcef71b7ab5133ec1f4dc48c41de9d55b36514be70ea0abd",
+    "evidence/windforge/pdqs/guard-result.json": "50f1764b6aa679bdacfa60e68f1a0cee3fc618d06facd3bd5dee4384159df002",
+    "evidence/windforge/qa-disposition.json": "6de8b49aaa8d4fcef86bec2e15ebcd4e579200730296e9be8983864190f2d03e",
+    "evidence/windforge/qa/execution-records.json": "1d4e1558e95fdb6db7ea90a27dfd02fe44bd9b52b9244243c63017cc6610ae79"
+  },
+  "evidence_refs": {
+    "0": "evidence/windforge/pdqs-receipt.json",
+    "1": "evidence/windforge/qa-disposition.json",
+    "2": "evidence/windforge/qa/execution-records.json",
+    "3": "evidence/windforge/pdqs/guard-result.json",
+    "4": "evidence/windforge/ad-vqa/summary.json"
+  },
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "AES_TASK_RESULT_V1",
+  "producer": "main",
+  "schema_version": 1,
+  "status": "APPLIED_LOCAL",
+  "summary": "Execution-first QA 60/15/AD-VQA reconstructed",
+  "task_id": "F08"
+}

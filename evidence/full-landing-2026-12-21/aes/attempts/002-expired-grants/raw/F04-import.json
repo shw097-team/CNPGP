@@ -1,0 +1,57 @@
+{
+  "goal_binding": {
+    "bound_at": "2026-12-21T14:51:14Z",
+    "digest": "b950b3e58d13fb74bfcb4258c2587b8d46c22ab8fb7ccc848253fd45e0cfdb7f",
+    "goal_digest": "074b55578da845f5a47cff5eb6b6a5271612632ab4d9a1fba498b8690d32bb6d",
+    "goal_id": "goal-cnpgp-full-landing-2026-12-21-f04",
+    "goal_key": "7590fcf24950ee6a4171ef291d3cedf146781885ecf6a7c607c300329f639c2e",
+    "host_authenticity_verified": false,
+    "host_receipt_id": null,
+    "kind": "GOAL_BINDING",
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F04",
+    "native_goal_ref": null,
+    "objective_digest": "2d8156c60d3ec5fd3660ff35ce4b2e369f4427c7b8e3d93da77f1dfb35a34f18",
+    "ok": true,
+    "reused": false,
+    "schema_version": 1,
+    "source": "PORTABLE_GOAL"
+  },
+  "ok": true,
+  "plan_revision": {
+    "actor": "main",
+    "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+    "created_at": "2026-12-21T14:51:14Z",
+    "digest": "e1a297b5f372fd7b49baae5ea0d174e16b638e337cf847d40fede20931af1621",
+    "goal_id": "goal-cnpgp-full-landing-2026-12-21-f04",
+    "kind": "PLAN_REVISION",
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F04",
+    "plan_id": "plan-cnpgp-full-landing-2026-12-21-f04",
+    "revision": 1,
+    "schema_version": 1,
+    "status": "ACTIVE",
+    "tasks": [
+      {
+        "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+        "depends_on": [],
+        "expected": "Playable workshop-explore-gather-repair-combat-boss-extract loop, save/load, death/retry and 30+ exact prereg cases",
+        "input_digest": "931dd2376c929f732c71d5414f3878a9643561678423658b5e64f99d6f94f148",
+        "lane_id": "lane-main-F04",
+        "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+        "task_id": "F04",
+        "write_scope": [
+          "games/windforge-expedition",
+          "generators/blender/aaf3d_generator.py",
+          "generators/recipes/windforge-aaf3d-v1.json",
+          "scripts/build_aaf3d.py",
+          "scripts/run_windforge_journey.py",
+          "scripts/deliver_windforge.py",
+          "evidence/windforge",
+          "evidence/assets-3d",
+          "evidence/delivery-fullstack"
+        ]
+      }
+    ]
+  },
+  "reused": false
+}

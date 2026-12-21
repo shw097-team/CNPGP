@@ -1,0 +1,39 @@
+{
+  "calibration_note": "Local full-landing prototype profile frozen before final review; original 85/75/80 target is not claimed or replaced as external formal qualification.",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "critical_domains": [
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q06"
+  ],
+  "kind": "CNPGP_PDQS_RUBRIC",
+  "professional_demo_target_not_claimed": {
+    "critical_min": 80,
+    "domain_min": 75,
+    "overall_min": 85
+  },
+  "profile": "local_full_landing_prototype_v1",
+  "rubric_md": "evidence/windforge/pdqs/rubric.md",
+  "rubric_md_sha256": "82f75fed33ae247cb241c6350fcec892e1ccdbb64eb765055a165b80f8489d3e",
+  "schema_version": 1,
+  "thresholds": {
+    "critical_min": 70.0,
+    "domain_min": 65.0,
+    "overall_min": 75.0
+  },
+  "weights": {
+    "Q01": 8,
+    "Q02": 10,
+    "Q03": 16,
+    "Q04": 12,
+    "Q05": 8,
+    "Q06": 14,
+    "Q07": 7,
+    "Q08": 7,
+    "Q09": 6,
+    "Q10": 7,
+    "Q11": 2,
+    "Q12": 3
+  }
+}

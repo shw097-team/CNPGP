@@ -1,0 +1,25 @@
+{
+  "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+  "constraints": [
+    "Main is single canonical writer; subagents read-only review only",
+    "no fourth plugin, second scheduler, task store or writable Goal/Plan",
+    "TEST_ENV_ONLY_LOCAL_CONTROL_RECEIPTS; no host attestation/J5/formal qualification",
+    "background-only; no foreground window and no physical keyboard/mouse capture",
+    "preserve v0.1.0/v0.2.0 tags, Release assets and AMBP archive bytes"
+  ],
+  "goal_id": "goal-cnpgp-full-landing-2026-12-21-f10",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F10",
+  "objective": "Delivery build, manifest, release verifier, docs, handoff and remote readback — Rebuilt dist/plugin-dist/manifest, docs/handoff synchronized, secret scan 0, commit/push/remote readback",
+  "scope_ref": "scope:cnpgp-full-landing-2026-12-21:F10",
+  "source": "PORTABLE_GOAL",
+  "stop_conditions": [
+    "wrong scope, expired or replay grant -> DENY zero mutation",
+    "same root cause max 2 strategies; engineering iterations max 5",
+    "UNKNOWN effect reconciles before any retry"
+  ],
+  "verification": [
+    "real AES plan/activation/ticket/grant/verify-grant ALLOW and wrong-scope DENY",
+    "actual runtime/tests/evidence under declared write scope",
+    "fresh verifier and repo evidence manifest after completion"
+  ]
+}

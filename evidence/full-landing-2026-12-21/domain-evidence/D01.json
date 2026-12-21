@@ -1,0 +1,18 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain_id": "D01",
+  "evidence_refs": [
+    "AMBP/sources.json",
+    "AMBP/OIRP-ATOMS.jsonl",
+    "generators/reference-pack/art-bible.md"
+  ],
+  "evidence_sha256": {
+    "AMBP/OIRP-ATOMS.jsonl": "fbd4ed1d08f826c990fa45f9db2130a19d77ec8bfd7ca2667176c7dd603fae2b",
+    "AMBP/sources.json": "e9cd55e35ab94cc1167d04e71f402d34dd2280f1563706fc7d2d53bcf485a865",
+    "generators/reference-pack/art-bible.md": "3275c80b3c63037e50034cb1e99d6d3fa7a11b13b959c90587741922778c8b5f"
+  },
+  "kind": "CNPGP_LIFECYCLE_DOMAIN_EVIDENCE",
+  "revision": "2026.12.21-r6",
+  "schema_version": 1,
+  "status": "VERIFIED_LOCAL_FULL_LANDING"
+}

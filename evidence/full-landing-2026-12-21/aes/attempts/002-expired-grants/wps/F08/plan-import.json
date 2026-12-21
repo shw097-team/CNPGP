@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "goal_binding": {
+    "ok": true,
+    "schema_version": 1,
+    "kind": "GOAL_BINDING",
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F08",
+    "goal_key": "6defbd0fc7f9d73ad6a5631287b4b4008bba83534d15e545b0d2f8c1505d3cb3",
+    "goal_id": "goal-cnpgp-full-landing-2026-12-21-f08",
+    "goal_digest": "9b7d23c0e225e935efe3b3bbb05a94f07477f2fe35ad6240c68352f8379ffc3e",
+    "objective_digest": "c7ff06d9c02298d592504a54948c48f445bc4db7ec7f72fa2ea3ea98631b7ba5",
+    "native_goal_ref": null,
+    "source": "PORTABLE_GOAL",
+    "bound_at": "2026-12-21T14:51:21Z",
+    "host_receipt_id": null,
+    "host_authenticity_verified": false,
+    "digest": "b1152794e5c71c2f6faa0307a21ebc053e07de4eb84ccfc7a41d2f5cca5265d3",
+    "reused": false
+  },
+  "plan_revision": {
+    "schema_version": 1,
+    "kind": "PLAN_REVISION",
+    "plan_id": "plan-cnpgp-full-landing-2026-12-21-f08",
+    "revision": 1,
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F08",
+    "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "goal_id": "goal-cnpgp-full-landing-2026-12-21-f08",
+    "status": "ACTIVE",
+    "tasks": [
+      {
+        "task_id": "F08",
+        "depends_on": [],
+        "lane_id": "lane-main-F08",
+        "write_scope": [
+          "scripts/build_windforge_qa.py",
+          "scripts/build_full_landing_qa.py",
+          "scripts/cnpgp_domain_guard.py",
+          "scripts/verify_fullstack.py",
+          "scripts/build_windforge_qa.py",
+          "evidence/windforge/qa",
+          "evidence/windforge/pdqs",
+          "evidence/windforge/ad-vqa",
+          "evidence/full-landing-2026-12-21/qa",
+          "tests/test_qa_semantics.py"
+        ],
+        "expected": "Semantically coherent 60 criteria / 15 gates / AD-VQA receipts tied to real execution raw and fresh local review",
+        "input_digest": "153de686b439ffaddceaf06d5ca4716915b5443c239bdbe7f6522e28693fabc2",
+        "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+        "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md"
+      }
+    ],
+    "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+    "actor": "main",
+    "created_at": "2026-12-21T14:51:21Z",
+    "digest": "75f276e741e5e43bf765e04ed73fae8ad1b3e560ed12f439b0bbfe48b095356e"
+  },
+  "reused": false
+}

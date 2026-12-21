@@ -255,9 +255,61 @@
     {
       "expected": "Governance proportionality/coverage/overclaim — no new scheduler/store/canonical writer; formal/host/J5 claims rejected; optional remain nonblocking",
       "id": "CNPGP-R5-AC-12"
+    },
+    {
+      "expected": "F2 switches Painted Frontier/Inked Myth in same build; golden frames differ",
+      "id": "CNPGP-R6-AC-01"
+    },
+    {
+      "expected": "hidden/offscreen audit background_only; draw_calls>0; 24 captures per profile",
+      "id": "CNPGP-R6-AC-02"
+    },
+    {
+      "expected": "40/40 gameplay cases + GUT 10/10; real rendered journey reaches END",
+      "id": "CNPGP-R6-AC-03"
+    },
+    {
+      "expected": "60 criteria + 15 gates + 2 reviewers coherent; no PASS vs NOT_RUN",
+      "id": "CNPGP-R6-AC-04"
+    },
+    {
+      "expected": "9 WP tickets/grants/ALLOW/DENY/result receipts",
+      "id": "CNPGP-R6-AC-05"
+    },
+    {
+      "expected": "9 decisions valid; zero digest/latest/state confusion rejected",
+      "id": "CNPGP-R6-AC-06"
+    },
+    {
+      "expected": "golden frames/hash/metrics + original reference packs + L0-L6 AD-VQA",
+      "id": "CNPGP-R6-AC-07"
+    },
+    {
+      "expected": "100/33/60/15 exact-set local verified; r4/r5 history immutable",
+      "id": "CNPGP-R6-AC-08"
+    },
+    {
+      "expected": "no-progress/caps/unknown/publish negative tests fail closed",
+      "id": "CNPGP-R6-AC-09"
+    },
+    {
+      "expected": "game-local cannot be engine evolution; natural raw/control refs enforced",
+      "id": "CNPGP-R6-AC-10"
+    },
+    {
+      "expected": "9 real screenshots + keyframe trailer; no Steam claim",
+      "id": "CNPGP-R6-AC-11"
+    },
+    {
+      "expected": "pytest/Node/GUT/Oracle verifiers/secret scan/release pass",
+      "id": "CNPGP-R6-AC-12"
+    },
+    {
+      "expected": "commit/push/readback; tags and historical archive unchanged",
+      "id": "CNPGP-R6-AC-13"
     }
   ],
-  "acceptance_ref": "AMBP/r5/acceptance-cases.tsv",
+  "acceptance_ref": "AMBP/r6/acceptance-cases.tsv",
   "attachments": [
     {
       "bytes": 77013,
@@ -306,9 +358,15 @@
       "id": "SRC-OWNER-AMBP-R5",
       "name": "OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md",
       "sha256": "d18c31b0654a85f3aa8784af1843bdfa29555df8f61352cd06a461f861257048"
+    },
+    {
+      "bytes": 2569,
+      "id": "SRC-OWNER-AMBP-R6",
+      "name": "OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
+      "sha256": "01f80ccb60586a362304d18e501fdc752e64a1c5cd1a0e2dfc2a4e0c17c426b0"
     }
   ],
-  "base_ref": "AMBP/bundle@2026.12.21-r4#e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e",
+  "base_ref": "AMBP/archive/bundle-2026.12.21-r5#5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018",
   "components": [
     {
       "name": "cnpgp.preflight",
@@ -389,6 +447,30 @@
     {
       "name": "AES 0.9.0 FSC control plane",
       "role": "doctor/closures/tools/capability/EDL；不新增第四 runtime/scheduler"
+    },
+    {
+      "name": "cnpgp.full_landing runtime",
+      "role": "SBB/per-WP grant/unattended/QA/RCA fail-closed runtime + CLI"
+    },
+    {
+      "name": "Windforge full action-workshop runtime",
+      "role": "三區探索/採集/修復/戰鬥/Boss/撤返/retry/save-load，40 gameplay cases"
+    },
+    {
+      "name": "Background real render capture harness",
+      "role": "隱藏/離屏 Godot ANGLE GPU frame 捕獲 + OS window audit + bridge input"
+    },
+    {
+      "name": "Dual-art director and Golden library",
+      "role": "Painted Frontier/Inked Myth shaders + real-frame goldens + reference packs"
+    },
+    {
+      "name": "Execution-first QA builder/guard",
+      "role": "PDQS 60/HG15/AD-VQA semantic chain + 2 review arms"
+    },
+    {
+      "name": "Per-WP AES 0.9 E2E driver",
+      "role": "9 個 M1 單任務 mission 的真實 ticket/grant/ALLOW/DENY/result"
     }
   ],
   "contracts": [
@@ -495,6 +577,34 @@
     {
       "name": "governance_proportion",
       "rule": "不新增 scheduler/task store/DB/第四 plugin；重用 AES/CKRS/PA；optional/store/external 不阻斷；僅 scope 真變更問 Owner。"
+    },
+    {
+      "name": "full_landing_runtime",
+      "rule": "src/cnpgp/full_landing.py 執行期 fail-closed SBB/per-WP grant/unattended/QA/RCA；CLI 與 negative tests 必須真跑。"
+    },
+    {
+      "name": "real_render_capture",
+      "rule": "hidden/offscreen 真實 GPU frame；OS window audit background_only、draw_calls>0、24 frames/profile；headless/Blender preview 拒絕。"
+    },
+    {
+      "name": "golden_art_delivery",
+      "rule": "Reference Pack + Golden Art Library + L0-L6 逐資產真 frame/rights/reviewer；profiles 同 build F2 可切換且影像 hash 不同。"
+    },
+    {
+      "name": "qa_execution_first",
+      "rule": "PDQS 60/HG15 每條 execution status/raw/build digest 一致；PASS≠NOT_RUN；N/A 需 prereg authority；兩 fresh review arms 取保守最小值。"
+    },
+    {
+      "name": "aes_per_wp_e2e",
+      "rule": "F02-F10 各自 mission/ticket/grant/lease/verify ALLOW/DENY/result；不以傘狀票覆蓋；Main 單一 writer。"
+    },
+    {
+      "name": "sbb_runtime_gate",
+      "rule": "每 WP AcquisitionDecision exact provider pin/digest/license/rights/smoke/rollback/TTL；Selected/Installed/Qualified/Active 分離。"
+    },
+    {
+      "name": "local_store_kit_boundary",
+      "rule": "真實 rendered screenshots/local copy/trailer 可作 store readiness；不得虛構 AppID、提交或宣稱平台審核。"
     }
   ],
   "dag": [
@@ -707,6 +817,72 @@
       "expected": "Main commit, safe credential-helper push, remote main readback equals HEAD; tags unchanged",
       "task_id": "T-R5-10",
       "write_scope": ".git,evidence/ambp-upgrade-r5"
+    },
+    {
+      "depends_on": "T-R5-10",
+      "expected": "Freeze r5 archive and authorize r6 full landing",
+      "task_id": "T-R6-00",
+      "write_scope": "AMBP/archive,AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+    },
+    {
+      "depends_on": "T-R6-00",
+      "expected": "Add R45-R57, R6 acceptance, OIRP atoms and r6 metadata; true Compiler compile",
+      "task_id": "T-R6-01",
+      "write_scope": "AMBP/sources.json,AMBP/OIRP-*,AMBP/r6"
+    },
+    {
+      "depends_on": "T-R6-01",
+      "expected": "Implement SBB/per-WP grant/unattended/QA/RCA runtime gates",
+      "task_id": "T-R6-02",
+      "write_scope": "src/cnpgp/full_landing.py,src/cnpgp/cli.py,scripts/full_landing_runtime.py,tests"
+    },
+    {
+      "depends_on": "T-R6-01",
+      "expected": "Implement full Windforge loop, 40 cases, GUT and real rendered journey",
+      "task_id": "T-R6-03",
+      "write_scope": "games/windforge-expedition,scripts/run_rendered_journey.py"
+    },
+    {
+      "depends_on": "T-R6-03",
+      "expected": "Hidden/offscreen real GPU capture, 24 frames x2 profiles, window audit",
+      "task_id": "T-R6-04",
+      "write_scope": "scripts/render_capture.py,scripts/run_rendered_journey.py,evidence/render-capture"
+    },
+    {
+      "depends_on": "T-R6-03,T-R6-04",
+      "expected": "Dual art profiles, Reference Pack, Golden Art Library, AD-VQA",
+      "task_id": "T-R6-05",
+      "write_scope": "games/windforge-expedition/shaders,scripts/build_art_direction.py,evidence/golden-art"
+    },
+    {
+      "depends_on": "T-R6-01,T-R6-02",
+      "expected": "Per-WP AES 0.9/r10 E2E and SBB decisions",
+      "task_id": "T-R6-06",
+      "write_scope": "scripts/aes_per_wp.py,evidence/full-landing-2026-12-21/aes,evidence/sbb-runtime"
+    },
+    {
+      "depends_on": "T-R6-03,T-R6-04,T-R6-05",
+      "expected": "Execution-first PDQS60/HG15/AD-VQA receipt and guard",
+      "task_id": "T-R6-07",
+      "write_scope": "scripts/build_full_landing_qa.py,scripts/cnpgp_domain_guard.py,evidence/windforge"
+    },
+    {
+      "depends_on": "T-R6-06,T-R6-07",
+      "expected": "Full regression, destructive tests, drift/coverage verification",
+      "task_id": "T-R6-08",
+      "write_scope": "tests,scripts/verify_full_landing.py,AMBP/current,verification"
+    },
+    {
+      "depends_on": "T-R6-08",
+      "expected": "Store kit, full build, manifest, docs and handoff",
+      "task_id": "T-R6-09",
+      "write_scope": "evidence/store-kit,dist,plugin-dist,DELIVERY-MANIFEST.json,docs"
+    },
+    {
+      "depends_on": "T-R6-09",
+      "expected": "Commit, safe push, remote readback, tags immutable",
+      "task_id": "T-R6-10",
+      "write_scope": ".git,evidence/full-landing-2026-12-21/remote-readback.json"
     }
   ],
   "domain_terms": [
@@ -789,6 +965,18 @@
     {
       "meaning": "把 current AMBP 綁到精確 AES/CKRS/Compiler/FDE 版本、tree 與 doctor receipt；歷史 pin 保留但不冒充 current。",
       "term": "Stack binding"
+    },
+    {
+      "meaning": "本輪 local scope 的 AMBP/藍圖設計原意已落為可執行實作與 same-build 收據；非正式 qualification 或平台發布。",
+      "term": "Full landing"
+    },
+    {
+      "meaning": "先有 current execution record 與 raw，再由 reviewer 評分；不得由 preregistration 表或文件硬編碼 PASS。",
+      "term": "Execution-first QA"
+    },
+    {
+      "meaning": "由實際 rendered frames 鎖 hash、metrics、影像與 rights 的原創視覺 golden 集合。",
+      "term": "Golden Art Library"
     }
   ],
   "hosts": [
@@ -846,6 +1034,16 @@
       "host": "GitHub shw097-team/CNPGP",
       "role": "main push and remote readback for AMBP r5; no new product release",
       "state": "OWNER_AUTHORIZED_PUSH__NO_TAG_OR_RELEASE"
+    },
+    {
+      "host": "Windows hidden/offscreen Godot 4.8 ANGLE OpenGL3 (NVIDIA GeForce GTX 1080)",
+      "role": "real rendered frame capture for Painted Frontier and Inked Myth",
+      "state": "VERIFIED_LOCAL_RENDER"
+    },
+    {
+      "host": "GitHub shw097-team/CNPGP",
+      "role": "AMBP r6 full-landing push/readback; no new tag/release",
+      "state": "OWNER_AUTHORIZED_PUSH__NO_TAG_OR_RELEASE"
     }
   ],
   "mission_id": "CNPGP-E2E-DOGFOOD",
@@ -864,7 +1062,9 @@
     "不把測試清單、研究報告、bundle digest 或工具的 Selected 狀態冒充目標遊戲/目標硬體的 runtime PASS。",
     "不以 r5 AMBP structural baseline 冒充新遊戲版本、GPU 品質、Steam store kit 或 formal qualification。",
     "不把 r4 historical baseline 的 PENDING_IMPLEMENTATION/NOT_RUN 直接回寫成 PASS；改由 current overlay 標示現況。",
-    "不以 R5 acceptance structural PASS 代表全部目標遊戲功能已實作；目標實作仍需後續 WP 與 granted execution。"
+    "不以 R5 acceptance structural PASS 代表全部目標遊戲功能已實作；目標實作仍需後續 WP 與 granted execution。",
+    "不以 r6 local full landing 冒充新產品 tag/release、Steam AppID/提交、host attestation、J5、formal qualification、人類偏好或 OSS license 選擇。",
+    "不修改 v0.1.0/v0.2.0 tag/Release/assets、r4/r5 archive 或保護 CI/ruleset。"
   ],
   "requirements": [
     {
@@ -1042,10 +1242,62 @@
     {
       "id": "CNPGP-R44",
       "text": "治理比例與完整覆蓋：保留 346 個工具矩陣列、267 個正規化 provider 名稱、12 Selected/255 Named/0 新增 Qualified/0 新增 Active 與所有具名工具/技術/工作流/OSS 防降級規則；增補 current local tool realization 不得改變上述名冊；不新增第四 plugin、第二 scheduler/task store/DB 或重複控制面；optional/store/external/J5/license 維持非阻斷，只有 scope 真變更才要求 Owner 決策。"
+    },
+    {
+      "id": "CNPGP-R45",
+      "text": "Dual art direction：同一 build 可切換 Painted Frontier 與 Inked Myth 兩個原創 profile；共享 mesh/UV/rig/animation，分離 shader/material/palette/light/UI palette，真實 rendered frames 顯示可量測差異且可由 F2 切換。"
+    },
+    {
+      "id": "CNPGP-R46",
+      "text": "Background-only 真實 rendered capture：不送實體鍵鼠、不搶前景；遮蔽/離屏視窗經 OS window audit 證明可見前景=false；Godot 實際 GPU frame 捕獲、draw_calls>0、frame/audio/timing/process refs、same-build digest；headless/Blender preview 不可冒充。"
+    },
+    {
+      "id": "CNPGP-R47",
+      "text": "Windforge 完整核心循環：可駕駛行動工坊探索三區、scrap/aether/gear 採集、workshop 三級修復、戰鬥、三次 boon、Boss、撤返 lift、死亡重試、save/load/corrupt reject；預註冊至少 30 個 gameplay/negative cases 且全部真跑。"
+    },
+    {
+      "id": "CNPGP-R48",
+      "text": "Execution-first QA semantics：PDQS 60 criteria 與 HG15 每條綁 current execution record（command/exit/raw_ref/subject/build digest）與兩個 fresh local review arms；PASS 不得對 NOT_RUN、N/A 僅限 preregistered authority、缺證 fail-closed。"
+    },
+    {
+      "id": "CNPGP-R49",
+      "text": "Per-WP AES E2E：以 AES 0.9.0/r10 真實 CLI 對 F02–F10 每個工作包建立 mission/GoalBinding/PlanRevision/activation/ticket/grant/lease、verify-grant ALLOW 與 wrong-scope DENY、record-result；不得用單一 umbrella ticket 覆蓋。"
+    },
+    {
+      "id": "CNPGP-R50",
+      "text": "SBB acquisition runtime：每個 WP 有 schema-valid AcquisitionDecision（Reuse/Adapt/Build Delta/Defer/Reject、R0–R3），exact provider pin/version/digest/schema/license/rights/smoke/rollback/TTL；缺 decision、UNRESOLVED/latest/zero digest、Selected 冒 Qualified/Active 必拒。"
+    },
+    {
+      "id": "CNPGP-R51",
+      "text": "Golden Art Library 與 Reference Pack：Painted Frontier/Inked Myth 各有原創 reference pack、negative constraints、Golden Art Library entries 與 contact sheets；每個資產 L0–L6 AD-VQA 收據引用真實 rendered goldens、rights 與 reviewer arms。"
+    },
+    {
+      "id": "CNPGP-R52",
+      "text": "Single Current Truth completion：AMBP r6 current overlay 對 100 lifecycle、33 upgrade cases、60 PDQS、15 HG 逐列 exact-set、具 evidence/hash/claim ceiling；歷史 r4/r5 immutable；本輪不再留 target HOLD/PLANNED/candidate runtime 缺口（外部平台提交除外並明列）。"
+    },
+    {
+      "id": "CNPGP-R53",
+      "text": "Unattended bounded autonomy runtime：可執行 no-progress/livelock detector、策略上限 2、delivery 3、engineering 5、active children≤3、UNKNOWN 先 reconcile、缺權/超支/自動發布一律 HOLD 並產 machine-readable Owner decision request。"
+    },
+    {
+      "id": "CNPGP-R54",
+      "text": "RCA/Loop B fail-closed：分類由 changed_paths 與控制鏈決定；game-local 修補固定 B0_GAME_LOCAL_REPAIR，B2/B3 需 shared/core path 與 candidate/admission/activation/resume refs；自然首次觀察缺 raw 必 UNVERIFIED。"
+    },
+    {
+      "id": "CNPGP-R55",
+      "text": "Local store-kit readiness：以真實 rendered frames 產生 local copy/metadata/9 screenshots/keyframe trailer；不虛構 Steam AppID、不提交商店、不宣稱平台審核；外部提交保持 Owner/platform 權限。"
+    },
+    {
+      "id": "CNPGP-R56",
+      "text": "全量回歸與交付：pytest/Node/GUT/Godot headless+rendered journeys/QA guard/domain guard/MBP verifier/secret scan/release manifest 全綠；既有兩款 Web games、Frost Lantern holdout、asset/toolchain/delivery 證據保留並重驗。"
+    },
+    {
+      "id": "CNPGP-R57",
+      "text": "Remote handoff／immutability：r6 current 文件/單一入口/readback 與 AMBP/HANDOFF-AMBP-R6 一致；v0.1.0/v0.2.0 tags/Release/assets 與 r4/r5 archive bytes 不改寫；commit/push main/readback。"
     }
   ],
-  "revision": "2026.12.21-r5",
-  "scope_ref": "scope:cnpgp-global-upgrade-construction-baseline-r5",
+  "revision": "2026.12.21-r6",
+  "scope_ref": "scope:cnpgp-full-landing-construction-baseline-r6",
   "target_ref": "refs/heads/main",
   "turns": [
     {
@@ -1310,6 +1562,47 @@
       "role": "rejected",
       "speaker": "Owner",
       "text": "拒絕：假造 AES ticket/grant/host attestation/formal qualification；把 Selected、Installed、Qualified、Active 互換；把 history r4 或 v0.1.0/v0.2.0 tag/assets 改寫；以 headless 或離線 Blender 預覽冒充真實 rendered gameplay；以 game-local B0 修補冒充共用引擎 Loop B；建立第二 scheduler/task store/canonical writer；未授權公開發布。"
+    },
+    {
+      "id": "OWNER-FULL-LANDING-2026-12-21",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "以 AES 全棧 0.9.0/r10 與原生多子代理，將 CNPGP AMBP、CNPGP × AES 全域升級藍圖及全部相關設計原意完整全量落地；整合前輪 RCA 與 v0.2.0 鑑定缺口，不留候選、未實作、PLANNED、runtime 缺口或 HOLD。"
+    },
+    {
+      "id": "OWNER-FULL-LANDING-PREAUTH",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+      ],
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "授權使用指定本地 GitHub 憑證把執行過程、證據、產物和交付推送到執行目標 repo，供外部 AI 與工程團隊後續開發。"
+    },
+    {
+      "id": "R6-DELEGATION-MAIN-WRITER",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md"
+      ],
+      "role": "delegation",
+      "speaker": "Main",
+      "text": "Main 唯一 canonical/merge writer；子代理只讀研究/review；所有實質工作包先取得 AES 0.9.0 ticket/grant 並於 effect 前 verify-grant，不新增第二 scheduler/task store/writer。"
+    },
+    {
+      "conflict_id": "AMBP-R6-NO-LEFTOVER",
+      "id": "R6-STRICT-NO-LEFTOVER",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
+        "AMBP/current/current-status.json"
+      ],
+      "role": "conflict",
+      "speaker": "Main",
+      "supersedes": [
+        "r5 current target HOLD/PLANNED/candidate runtime gaps for this local scope"
+      ],
+      "text": "本輪 r6 以真實執行證據消除本 local scope 的候選/PLANNED/runtime 缺口；外部平台提交、host/J5/formal 與 OSS 授權仍只能依其權限誠實標示，不冒充完成。"
     }
   ]
 }

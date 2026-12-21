@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "claim_scope": {
+      "const": "TEST_ENV_ONLY_LOCAL_STRUCTURAL"
+    },
+    "denominators": {
+      "type": "object"
+    },
+    "kind": {
+      "const": "CNPGP_AMBP_CURRENT_STATUS"
+    },
+    "revision": {
+      "const": "2026.12.21-r5"
+    },
+    "scope_state": {
+      "const": "OPEN"
+    },
+    "status": {
+      "const": "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION"
+    }
+  },
+  "required": [
+    "schema_version",
+    "kind",
+    "revision",
+    "status",
+    "scope_state",
+    "claim_scope",
+    "denominators"
+  ],
+  "title": "CNPGP Current Status Overlay r5",
+  "type": "object"
+}

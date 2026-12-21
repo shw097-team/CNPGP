@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "GRANT_VERIFICATION_RECEIPT",
+  "verification_id": "gv-18354ef94e6c2076",
+  "grant_id": "grant-361b3bac26445399",
+  "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F03",
+  "lease_id": "lease-ee97c3310a6b1584",
+  "attempt_id": "d7aa51cde8970b62c0692bca9f8c809d9661987f8146a75b0a5dda5581bb5814",
+  "fencing_token": "320ceec18b00e7980b0922ca805f0371",
+  "role": "implementer",
+  "verified_at": "2026-12-21T14:51:13Z",
+  "state_revision": 10,
+  "inputs_digest": "d04201a08aba23f9aa4d3de6000d1cb7dbaa708b29cf4a05df458237c576884d",
+  "decision": "ALLOW",
+  "reasons": [],
+  "task_id": "F03",
+  "lane_id": "lane-main-F03",
+  "write_scope": [
+    "contracts/domain",
+    "scripts/aes_per_wp.py",
+    "scripts/ambp_full_landing_guard.py",
+    "scripts/full_landing_runtime.py",
+    "src/cnpgp",
+    "tests/test_ambp_full_landing_guard.py",
+    "tests/test_full_landing_runtime.py"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "host_authenticity_verified": false,
+  "digest": "94d4f546729a9d35349dd96731ea3c11fde2e4490d92f98ac629989bdac419d7",
+  "ok": true,
+  "exit_code": 0
+}

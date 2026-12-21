@@ -36,6 +36,7 @@ PROTECTED_PREFIXES = (
     "verification/oracles",
     "verification/required-checks.json",
     "verification/AMBP-R4-ACCEPTANCE.md",
+    "verification/AMBP-R5-ACCEPTANCE.md",
     ".github/workflows",
     "profiles/gates",
     "profiles/production/godot-hybrid-3d.json",
@@ -45,12 +46,19 @@ PROTECTED_PREFIXES = (
     "AMBP/sources.json",
     "AMBP/OIRP-ATOMS.jsonl",
     "AMBP/OIRP-COVERAGE.json",
+    "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R5.md",
+    "AMBP/current",
+    "AMBP/r5",
+    "AMBP/archive",
     "contracts/cac",
     "contracts/domain",
     "scripts/cnpgp_domain_guard.py",
+    "scripts/ambp_r5_guard.py",
+    "scripts/build_ambp_r5.py",
     "scripts/verify_ambp_upgrade.py",
     "scripts/secret_scan.py",
     "stack/toolchain.lock.json",
+    "evidence/ambp-upgrade-r5",
 )
 RESUME_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$")
 

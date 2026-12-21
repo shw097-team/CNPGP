@@ -1,0 +1,56 @@
+{
+  "criteria": [
+    {
+      "case_id": "Q05.1",
+      "criterion": "DEMO具有完整的開始、發展及結束",
+      "domain": "Q05",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9854",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q05.2",
+      "criterion": "內容量足以展示遊戲核心特色",
+      "domain": "Q05",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9855",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q05.3",
+      "criterion": "遭遇、事件及挑戰具有合理變化",
+      "domain": "Q05",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9856",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q05.4",
+      "criterion": "不以重複內容或空白時間刻意延長遊玩時間",
+      "domain": "Q05",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9857",
+      "source_status": "NOT_RUN"
+    },
+    {
+      "case_id": "Q05.5",
+      "criterion": "結束時具有適當的完成感及後續期待",
+      "domain": "Q05",
+      "execution_status": "NOT_RUN",
+      "source_ref": "N1 L9858",
+      "source_status": "NOT_RUN"
+    }
+  ],
+  "criteria_source": "AMBP/upgrade/pdqs.tsv",
+  "domain": "Q05",
+  "evidence_refs": [
+    "games/windforge-expedition/contracts/slice.json",
+    "evidence/windforge/journey-receipt.json"
+  ],
+  "evidence_sha256": {
+    "evidence/windforge/journey-receipt.json": "29b3574b6a292caef2c9ab23f5b628de7d45f3e0ac1e20de359230a51fdef5f4",
+    "games/windforge-expedition/contracts/slice.json": "f2a9251eeef88fe7012d295135ee7622398bb4a0febb7a18c8f347d5ad07e8a6"
+  },
+  "subject_artifact": "evidence/windforge/qa/pdqs-subject.json",
+  "subject_sha256": "9aa7c2db7adea68846c404cec134a6e1ca0fedd86b606562ccc1fc5341f847a4"
+}

@@ -1,0 +1,121 @@
+{
+  "anti_downgrade": {
+    "directory_schema_digest_allowed": false,
+    "installed_is_qualified": false,
+    "latest_or_unresolved_version_allowed": false,
+    "qualified_is_active": false,
+    "requires_exact_pin": true,
+    "requires_license_and_rights": true,
+    "requires_positive_and_negative_smoke": true,
+    "requires_rollback_LKG": true,
+    "requires_ttl_and_grant": true,
+    "selected_is_installed": false,
+    "zero_hash_qualified_allowed": false
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "kind": "CNPGP_R5_TOOL_AND_PROVIDER_COVERAGE",
+  "local_tool_receipt_count": 16,
+  "local_tools": {
+    "CN-TL-BLENDER": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "5.3.1"
+    },
+    "CN-TL-CYCLONEDX": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "cyclonedx-bom 9.0.2 / cyclonedx-python-lib 11.14.0"
+    },
+    "CN-TL-FFMPEG": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "8.1-full_build-www.gyan.dev"
+    },
+    "CN-TL-GLTF-VALIDATOR": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "2.0.0-dev.3.10"
+    },
+    "CN-TL-GODOGEN": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL_SELECTED_SKILLS_ONLY",
+      "version": "git-07eaa1d11e82dc15bfdee1fcda994ec09cb6d965"
+    },
+    "CN-TL-GODOGEN-ASSETS": {
+      "installed": false,
+      "status": "DO_NOT_INSTALL_GATED_OFF",
+      "version": null
+    },
+    "CN-TL-GODOT-AGENT-KIT": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "0.2.0"
+    },
+    "CN-TL-GODOT-EDITOR": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "4.8.stable.official.6b1d9928d"
+    },
+    "CN-TL-GODOT-EXPORT-TEMPLATES": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "4.8.stable"
+    },
+    "CN-TL-GUT": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "9.6.1"
+    },
+    "CN-TL-OSV-SCANNER": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "2.8.0"
+    },
+    "CN-TL-PILLOW": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "13.0.0"
+    },
+    "CN-TL-REUSE-TOOL": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "6.3.0"
+    },
+    "CN-TL-SLSA": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "2.7.1"
+    },
+    "CN-TL-SPDX": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "spdx-tools 0.8.5"
+    },
+    "CN-TL-TRIMESH": {
+      "installed": true,
+      "status": "VERIFIED_LOCAL",
+      "version": "5.2.5"
+    }
+  },
+  "local_tools_gated_off": 1,
+  "local_tools_verified": 15,
+  "lock_formal_admission": false,
+  "lock_provider_count": 17,
+  "matrix_by_layer": {
+    "B1": 225,
+    "B2_LEGACY": 72,
+    "B3_SHARED_SUPPLEMENT": 49
+  },
+  "matrix_rows": 346,
+  "normalized_provider_names": 267,
+  "not_a_qualification": true,
+  "registry_counts": {
+    "active_new": 0,
+    "named": 255,
+    "qualified": 0,
+    "selected": 12,
+    "unique_provider_names": 267
+  },
+  "schema_version": 1,
+  "status": "NAMED_AND_LOCAL_REALIZATION_COVERED__NO_NEW_FORMAL_QUALIFIED"
+}

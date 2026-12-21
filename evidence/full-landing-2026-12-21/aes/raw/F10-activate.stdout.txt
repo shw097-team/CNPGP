@@ -1,0 +1,59 @@
+{
+  "ok": true,
+  "activation": {
+    "schema_version": 1,
+    "kind": "AES_ACTIVATION_RECEIPT_V2",
+    "ok": true,
+    "status": "LOCAL_TEST_ENV_ONLY",
+    "activation_id": "act2-36a5e7e620a35b0e",
+    "profile": "aes-joint",
+    "mission_id": "CNPGP-FULL-LANDING-2026-12-21-F10",
+    "mode": "M1",
+    "goal_binding_digest": "54febce7bfeb1eac760f83f88ce7c9472c459ec0b3ada4ff52b99d3695203e1c",
+    "goal_digest": "7e3b27b227eb80ecd5440ab1877dfbf86cb95a704303e29ab31de15c737c7b40",
+    "plan_id": "plan-cnpgp-full-landing-2026-12-21-f10",
+    "plan_revision": 1,
+    "plan_digest": "3bd0bd91baa772b1c4430407d7c048974070d4f31f29720b81edbe5300dabcf8",
+    "lane_matrix_digest": "76c81965661d570d13b123143532fff071f4ce5811b9c65ed6253d75bd420154",
+    "host_capability_digest": null,
+    "ckrs_binding_digest": null,
+    "lanes": [
+      {
+        "base_commit": "a67c564d484ade49830ead10b7f8fe1f711d43b2",
+        "canonical_writer": false,
+        "lane_id": "lane-main-F10",
+        "read_only": false,
+        "role": "implementer",
+        "single_lane_reason": "Single Main writer for this work package; all child lanes are read-only research/review.",
+        "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+        "write_scope": [
+          "dist",
+          "plugin-dist",
+          "DELIVERY-MANIFEST.json",
+          "README.md",
+          "AGENTS.md",
+          "HANDOFF.md",
+          "GOAL.md",
+          "PLAN.md",
+          "TASKS.md",
+          "docs",
+          "verification",
+          "scripts/build_dist.py",
+          "scripts/build_delivery_manifest.py",
+          "scripts/verify_release.py",
+          "evidence/full-landing-2026-12-21/delivery",
+          "evidence/full-landing-2026-12-21/remote-readback.json"
+        ]
+      }
+    ],
+    "lane_waves": [
+      1
+    ],
+    "authorized_by": "main",
+    "host_authenticity_verified": false,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "created_at": "2026-12-21T15:47:23Z",
+    "digest": "0d12b6a817fdc8a05428375609706c9ab811db7c0373805b53fc36ac0557fc47"
+  },
+  "reused": false
+}

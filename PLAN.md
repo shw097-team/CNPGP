@@ -1,6 +1,6 @@
 # CNPGP Execution Plan（JIT / 動態 DAG）
 
-> **Current AMBP r5（2026-12-21）：** 本檔保留原產品施工歷史投影；AMBP r5 的現行施工契約見 `AMBP/MASTER-BLUEPRINT.md`、`AMBP/bundle/dag.tsv`、`AMBP/r5/requirement-coverage.tsv`、`AMBP/current/current-status.json`。r5 綁 AES 0.9.0/r10；舊 r4/AES 0.6.0/r7 與中途 0.7/r8、0.8/r9 不是 current。
+> **Current AMBP r6（2026-12-21）：** 本檔保留原產品施工歷史投影；AMBP r6 的現行施工契約見 `AMBP/MASTER-BLUEPRINT.md`、`AMBP/bundle/dag.tsv`、`AMBP/r6/requirement-coverage.tsv`、`AMBP/current/current-status.json`、`research/full-landing-2026-12-21-r1/PLAN.md`。r6 綁 AES 0.9.0/r10；舊 r4/AES 0.6.0/r7、中途 0.7/r8、0.8/r9 與 r5 target HOLD 段落不是 current。
 
 本計畫是 Native Goal/Plan 的可讀投影；施工狀態以 `TASKS.md` 與 AES ledger 為準。只有前置驗收通過且 write scope 不重疊的節點可以被 materialize；任何 requirement/oracle/build 變更都使受影響下游證據 stale。
 
