@@ -1,12 +1,13 @@
 # CNPGP — Code-Native Procedural Game Production
 
-**泛用版 AI Agent 全自動化遊戲製作引擎（工程候選 `0.1.0`）**
+**泛用版 AI Agent 全自動化遊戲製作引擎（Main Primary Release `v0.1.0`）**
 
 CNPGP 把任何經授權的原創遊戲構想，接成「意圖 → GDD → 真 PA-ASES AMBP → AAF-CN 資產 recipe → playable runtime → 真瀏覽器/玩家旅程 → Multi-Oracle 證據 → 受管 LOOP B 演化」的工程管線。
 
-GitHub（依 2026-12-21 使用者明示授權設為 public source visibility；仍是 engineering candidate，非 product release／formal qualification）：<https://github.com/shw097-team/CNPGP>
+GitHub（Owner 2026-12-21 明示授權公開、升格主用並發布 `v0.1.0`）：<https://github.com/shw097-team/CNPGP>  
+Release notes：[`RELEASE-v0.1.0.md`](RELEASE-v0.1.0.md)｜GitHub Release：<https://github.com/shw097-team/CNPGP/releases/tag/v0.1.0>
 
-> **重要邊界：** 本 repo 是 `ENGINEERING_CANDIDATE_TEST_ENV_ONLY`。它可安裝、可實跑、有真測試與原始證據；但不是 host attestation、不是 PA-ASES J5、不是 formal qualification，也不是公開發布授權。`LicenseRef-CNPGP-Proprietary-Pending`。
+> **重要邊界：** 本 repo 已由 Owner 授權升格 `MAIN_PRIMARY_RELEASED_V0_1_0` 並發布。技術證據仍為 `TEST_ENV_ONLY_LOCAL_STRUCTURAL`，不是 host attestation、不是 PA-ASES J5、不是 formal qualification；授權來源為 `LicenseRef-CNPGP-Proprietary-Pending`，未選定 OSS license。
 
 ## 為何是泛用引擎，而不是單一遊戲工具
 
@@ -21,16 +22,16 @@ GitHub（依 2026-12-21 使用者明示授權設為 public source visibility；�
 
 | 維度 | 狀態 |
 |---|---|
-| package release | `ENGINEERING_CANDIDATE_LOCAL_PACKAGED`（wheel / plugin ZIP / full ZIP；非公開發布） |
+| package release | `MAIN_PRIMARY_RELEASED_V0_1_0`（owner-authorized main integration / tag `v0.1.0` / GitHub Release；wheel / plugin ZIP / full ZIP） |
 | host authenticity | `NOT_VERIFIED`（`host_authenticity_verified=false`） |
 | AES native E2E | `LOCAL_M1_TEST_ENV_ONLY`（真 AES CLI 收據；M3 strict/J5 HOLD） |
 | cnpgp engine | `LOCAL_CANDIDATE_IMPLEMENTED_TESTED`（54 Python tests + 12 Node tests + Edge CDP E2E） |
 | game R1 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
 | game R2 | `PLAYABLE_LOCAL_DEMO`（真瀏覽器 journey PASS；人評 NOT_RUN） |
 | nested DOGFOOD | `NATURAL_B3_RESUME_BINDING_OBSERVED_LOCAL / GLOBAL_HOLD` |
-| global promotion | `NOT_AUTHORIZED` |
+| global promotion | `MAIN_PRIMARY_RELEASED_V0_1_0`（Owner-authorized release；technical global evidence remains LIMITED） |
 | qualification | `NOT_ACHIEVED`（PA-ASES J5 / formal provider lock pending） |
-| public release | `NOT_AUTHORIZED` |
+| public release | `PUBLISHED_BY_OWNER_2026_12_21`（GitHub Release `v0.1.0`） |
 
 完整 Gate/NL/F 矩陣見 [`verification/ACCEPTANCE.md`](verification/ACCEPTANCE.md)。
 
@@ -148,14 +149,14 @@ dist/                  wheel + plugin ZIP + full source ZIP + hashes
 ## 已知限制 / HOLD
 
 - `host_authenticity_verified=false`；無 protected host attestation、PA-ASES J5、formal verifier、protected CI required check。
-- `LicenseRef-Proprietary-Pending`；不可視為 OSS；公開發布不在本輪授權。
+- `LicenseRef-CNPGP-Proprietary-Pending`；不可視為 OSS；Owner 已授權 source/release publication，但未授予 OSS 或再授權條款。
 - 自然 B3 DOGFOOD 已在本地結構範圍成立；仍無獨立 unseen-game holdout，G08/GLOBAL 正式 promotion 保持 HOLD。
 - 本地 journal/pointer/checkpoint/bundle 是未簽章 self-digest；可抵抗 stale/偽造 checkpoint、單邊改寫與 partial rollback，但不能抵抗同一 root attacker 同時任意重寫全部狀態；外部 host anchor 仍缺。
 - 視覺/音訊/「好玩」無獨立人評；headless frame sample 只作本地 advisory。
 - 第三方遊戲引擎（Three.js/Blender）與外部 provider 未安裝/未准入；本候選用零依賴 Python + Canvas + Edge CDP。
-- PA-ASES J5、formal provider admission、protected release 仍由原權面決定；本 repo 不放寬任何 HOLD。
+- PA-ASES J5、formal provider admission、formal qualification 仍由原權面決定；本 repo 不放寬任何正式資格 HOLD。
 
 ## License
 
-`LicenseRef-CNPGP-Proprietary-Pending` — 見 [`LICENSE-PENDING.md`](LICENSE-PENDING.md)。不得散布、再授權或商業發布，直到 Owner/權利人另有書面決定。
+`LicenseRef-CNPGP-Proprietary-Pending` — 見 [`LICENSE-PENDING.md`](LICENSE-PENDING.md)。Owner 已授權 public GitHub source 與 `v0.1.0` main-primary release；仍未選定 OSS 或授予商業再授權，權利狀態保持 PENDING。
 

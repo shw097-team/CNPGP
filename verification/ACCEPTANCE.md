@@ -15,7 +15,7 @@
 | G06 player journey | `PASS_LOCAL_BROWSER` | 真 pointer 完成 R1/R2 完整 journey、fail/retry、升級、重載；非人評盲玩 |
 | G07 assurance | `STRUCTURAL_LOCAL_ONLY` | pytest/Node/CDP/manifest/exact-set/tamper negative 全綠；非獨立 protected verifier，formal producer 拒 |
 | G08 evolution | `PARTIAL_LOCAL_STRONG` | 自然 B3 resume/rollback binding：old fail→RCA→兩個候選被 verifier 拒→fail-closed 修補→rollback→applied→same-goal resume；F12 holdout regression gate 本地結構測試；仍無獨立 unseen-game holdout/正式資格 |
-| G09 supply/release | `LOCAL_PACKAGE_CANDIDATE_ONLY` | wheel/plugin/full ZIP、hash、clean venv/plugin readback、private LKG rollback、secret scan 0；license pending、無 protected CI/公開發布 |
+| G09 supply/release | `RELEASED_MAIN_PRIMARY_V0_1_0_BY_OWNER` | wheel/plugin/full ZIP、hash、clean venv/plugin readback、LKG rollback、secret scan 0；Owner 2026-12-21 明示授權 main-primary promotion／GitHub Release `v0.1.0`；formal protected CI 與 qualification 仍未證、license 仍 pending |
 
 ## 2. F01–F12 Fault Injection / Negative Controls
 
@@ -73,7 +73,7 @@
 | T13 | `PASS_LOCAL` tamper + atomic repair | T33 | `NOT_RUN` remote branch/PR protections |
 | T14 | `PARTIAL_LOCAL` screenshot build-bound; no tick/camera trace | T34 | `PARTIAL_LOCAL` secret scan/template; not protected CI |
 | T15 | `PARTIAL_LOCAL` stale manifest denial; no GPU gate | T35 | `PARTIAL_LOCAL` artifact manifest; no full SBOM/license clearance |
-| T16 | `PASS_LOCAL` legal/invalid/repeated input tests | T36 | `PASS_LOCAL_DECLARED` no public release authorized |
+| T16 | `PASS_LOCAL` legal/invalid/repeated input tests | T36 | `PASS_OWNER_AUTHORIZED` Owner authorized public main-primary release `v0.1.0` |
 | T17 | `PASS_LOCAL_LIMITED` deterministic sim; no render-cadence replay | T37 | `PASS_LOCAL` two dissimilar games shared core |
 | T18 | `PASS_LOCAL` save corrupt/reload; no multi-version migration corpus | T38 | `PARTIAL_LOCAL` polished candidate, human review NOT_RUN |
 | T19 | `PASS_LOCAL` missing/extra/dup/skip exact-set | T39 | `PARTIAL_LOCAL` manifest/invalid dependencies; no full impact graph |
@@ -90,7 +90,7 @@
 
 ## 6. 最終裁決
 
-`ENGINEERING_CANDIDATE_TEST_ENV_ONLY / NATURAL_B3_DOGFOOD_OBSERVED_LOCAL / FORMAL_HOLD`
+`MAIN_PRIMARY_RELEASED_V0_1_0 / OWNER_AUTHORIZED_PUBLICATION / TEST_ENV_ONLY_ENGINEERING_EVIDENCE / QUALIFICATION_NOT_ACHIEVED`
 
-- 已交付：泛用 engine candidate、8 skills、真 AMBP r3、兩款可玩原創遊戲、自然 B3 缺陷修補＋被拒候選＋rollback＋同 Goal resume、F12 本地 holdout gate、原始測試/截圖/打包/安裝/rollback/AES receipts。
-- 未達成：S5 資格（host/J5/license）、S6 公開發布、獨立 unseen-game holdout / 正式 GLOBAL promotion、獨立人評/音訊/GPU、可抵抗任意同寫 journal+pointer+checkpoint+bundle 的外部 anchor。不得把本候選陳述成 formal qualification 或 public release。
+- 已交付：泛用 engine `v0.1.0`、8 skills、真 AMBP r3、兩款可玩原創遊戲、自然 B3 缺陷修補＋被拒候選＋rollback＋同 Goal resume、F12 本地 holdout gate、原始測試/截圖/打包/安裝/rollback/AES receipts；Owner 已授權 main-primary promotion、GitHub Release `v0.1.0` 與 main 合併。
+- 未達成／不宣稱：S5 formal qualification（host attestation/J5/license）、獨立 unseen-game holdout / 正式 GLOBAL qualification、獨立人評/音訊/GPU、可抵抗任意同寫 journal+pointer+checkpoint+bundle 的外部 anchor。Owner 授權的是 main-primary product release，不是 formal qualification 或 OSS license。

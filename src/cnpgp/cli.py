@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from . import __version__
+from . import RELEASE_STATUS, __version__
 from .assets import build_assets, verify_assets
 from .canon import CnpgpError, atomic_write_json, load_json
 from .checkpoint import restore_checkpoint, seal_checkpoint, verify_checkpoint
@@ -194,8 +194,12 @@ def run(args: argparse.Namespace) -> Any:
             "ok": True,
             "name": "cnpgp",
             "version": __version__,
-            "status": "ENGINEERING_CANDIDATE_TEST_ENV_ONLY",
-            "publicReleaseAuthorized": False,
+            "status": "MAIN_PRIMARY_RELEASED_V0_1_0_TEST_ENV_ONLY",
+            "releaseStatus": RELEASE_STATUS,
+            "evidenceScope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+            "publicReleaseAuthorized": True,
+            "formalQualification": False,
+            "hostAuthenticityVerified": False,
         }
     if args.group == "core-manifest":
         return core_manifest()

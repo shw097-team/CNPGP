@@ -1,3 +1,3 @@
-f26c0fcfdb9bb805ceb9091898cdab8c083387372017b15d05e4bf5fe351b137  dist/wheel/cnpgp-0.1.0-py3-none-any.whl
-8d4965b98fca90791b8b7833ce0f4d7239e45d34fcf2d925a8a759d7e45b4e59  dist/cnpgp-0.1.0-plugin.zip
-839ae107c7d9708966c89b8df17aa029b52ddda7958bbc688700c71553a12b85  dist/cnpgp-0.1.0-engineering-candidate-full.zip
+9e64b892382e002c98c850bde5558a0442afbb83860d913925bdfd480d2739aa  dist/wheel/cnpgp-0.1.0-py3-none-any.whl
+7495cbd2dad1d6e40c8b0d44e9f9541489533ae8b211a1f5f1a1bfc8f8591cfa  dist/cnpgp-0.1.0-plugin.zip
+7785eec3ab8fd7247adda72251c0b7aa439933ff81aed37255ee5e856cf4b0f8  dist/cnpgp-0.1.0-full.zip

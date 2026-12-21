@@ -6,7 +6,7 @@ import subprocess
 from pathlib import Path
 from typing import Any
 
-from . import __version__
+from . import RELEASE_STATUS, STATUS, __version__
 from .canon import CnpgpError, sha256_file
 
 
@@ -40,7 +40,11 @@ def core_manifest() -> dict[str, Any]:
         "kind": "CNPGP_CORE_MANIFEST",
         "name": "cnpgp",
         "version": __version__,
-        "status": "ENGINEERING_CANDIDATE_TEST_ENV_ONLY",
+        "status": STATUS,
+        "release_status": RELEASE_STATUS,
+        "evidence_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+        "formal_qualification": False,
+        "host_authenticity_verified": False,
         "game_specific_rules": False,
         "files": files,
         "core_digest": h.hexdigest(),

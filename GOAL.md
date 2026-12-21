@@ -1,8 +1,8 @@
 # CNPGP × AES 工程 Goal
 
-> 狀態：ACTIVE  
-> 目標版本：`CNPGP 0.1.0-engineering-candidate`  
-> 證據等級：`TEST_ENV_ONLY`；不是宿主認證、不是 J5、不是公開發布授權。
+> 狀態：`MAIN_PRIMARY_RELEASED_V0_1_0`（Owner 2026-12-21 授權升格、發布並併入 main）  
+> 目標版本：`CNPGP 0.1.0`  
+> 證據等級：`TEST_ENV_ONLY`；不是宿主認證、不是 J5、不是 formal qualification。
 
 ## Objective
 
@@ -31,7 +31,7 @@
 - 不把 `TEST_ENV_ONLY` 寫成正式 qualification；不把 game-specific 規則放進通用 core。
 - 秘密不入 repo、log、argv、文件或 manifest；GitHub 憑證只由本機 push helper 讀取。
 - CNPGP 必須是**泛用 AI Agent 全自動化遊戲製作引擎**；不檢視、不依賴「口牙爭霸」或任何單一遊戲資料，不把特定題材、規則、關卡或世界觀寫入 core。兩款原創 reference games 只用於證明異質泛用性。
-- 對外 repo 的新建與 push 是使用者本輪明示授權；due date 外的正式 release 仍分離。
+- 對外 repo 的新建、改 public、push、main-primary promotion 與 `v0.1.0` 發布是 Owner 明示授權；license 仍未選定 OSS，formal qualification 仍分離。
 
 ## Stop conditions
 

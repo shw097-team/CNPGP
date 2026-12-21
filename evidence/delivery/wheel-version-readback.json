@@ -2,6 +2,10 @@
   "ok": true,
   "name": "cnpgp",
   "version": "0.1.0",
-  "status": "ENGINEERING_CANDIDATE_TEST_ENV_ONLY",
-  "publicReleaseAuthorized": false
+  "status": "MAIN_PRIMARY_RELEASED_V0_1_0_TEST_ENV_ONLY",
+  "releaseStatus": "MAIN_PRIMARY_RELEASED_V0_1_0",
+  "evidenceScope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "publicReleaseAuthorized": true,
+  "formalQualification": false,
+  "hostAuthenticityVerified": false
 }

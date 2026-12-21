@@ -15,5 +15,6 @@
 | T09 AES control-plane dogfood | VERIFIED_LOCAL_M1 | M1 receipts、effect reconcile、round drills；B5 CR-16 HOLD |
 | T10 real browser E2E | VERIFIED_LOCAL_BROWSER | 15 screenshots、console/runtime/HTTP error 0 |
 | T11 assurance/fault/RCA | VERIFIED_LOCAL | 自然 B3 resume/rollback DOGFOOD（strategy1/2a 被拒並回滾；strategy2-final VERIFIED_LOCAL）；F12 local holdout gate；NL02/06/09 實證 |
-| T12 delivery/GitHub | VERIFIED_PUBLIC_SOURCE_VISIBILITY | rebuilt artifacts、final manifest、natural B3 DOGFOOD exports；repo 依 Owner 授權改 public，未構成 formal/public product release |
+| T12 delivery/GitHub | VERIFIED_PUBLIC_SOURCE_VISIBILITY | rebuilt artifacts、final manifest、natural B3 DOGFOOD exports；repo 依 Owner 授權改 public |
+| T13 Owner release/promotion | VERIFIED_MAIN_PRIMARY_RELEASED_V0_1_0 | Owner 2026-12-21 升格主用、發布 `v0.1.0`、併入 main、tag/GitHub Release/資產讀回；`RELEASE-v0.1.0.md`、`AMBP/OWNER-AUTHORIZATION-2026-12-21-RELEASE-v0.1.0.md` |
 

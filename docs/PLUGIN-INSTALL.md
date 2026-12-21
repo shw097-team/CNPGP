@@ -4,8 +4,10 @@
 
 - `dist/wheel/cnpgp-0.1.0-py3-none-any.whl`
 - `dist/cnpgp-0.1.0-plugin.zip`（archive root = `cnpgp/`，含 8 skills、CLI、contracts、profiles、games）
-- `dist/cnpgp-0.1.0-engineering-candidate-full.zip`
+- `dist/cnpgp-0.1.0-full.zip`
 - 校驗：`dist/SHA256SUMS.txt` / `dist/ARTIFACTS.json`
+
+Owner 已授權 `v0.1.0` 為 main-primary release；同一組檔案亦附於 GitHub Release `v0.1.0`。安裝仍是本機安裝，不變更 formal qualification 狀態。
 
 ## 本地 Codex plugin 目錄
 

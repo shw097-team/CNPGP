@@ -22,6 +22,8 @@ from cnpgp.canon import object_digest, safe_relpath, sha256_file  # noqa: E402
 from cnpgp.identity import core_manifest  # noqa: E402
 
 VERSION = "0.1.0"
+RELEASE_STATUS = "MAIN_PRIMARY_RELEASED_V0_1_0"
+EVIDENCE_SCOPE = "TEST_ENV_ONLY_LOCAL_STRUCTURAL"
 DIST = ROOT / "dist"
 PLUGIN_DIST = ROOT / "plugin-dist" / "cnpgp"
 IGNORE = shutil.ignore_patterns("__pycache__", "*.pyc", ".pytest_cache", ".tmp")
@@ -114,7 +116,10 @@ def main() -> int:
         "schema_version": 1,
         "kind": "CNPGP_PLUGIN_TREE_MANIFEST",
         "version": VERSION,
-        "status": "ENGINEERING_CANDIDATE_TEST_ENV_ONLY",
+        "status": RELEASE_STATUS,
+        "evidence_scope": EVIDENCE_SCOPE,
+        "formal_qualification": False,
+        "host_authenticity_verified": False,
         "skills": [s.parent.name for s in skills],
         "files": entries,
     }
@@ -144,7 +149,7 @@ def main() -> int:
         raise RuntimeError("wheel not found")
 
     plugin_zip = DIST / f"cnpgp-{VERSION}-plugin.zip"
-    full_zip = DIST / f"cnpgp-{VERSION}-engineering-candidate-full.zip"
+    full_zip = DIST / f"cnpgp-{VERSION}-full.zip"
     make_zip(plugin_zip, PLUGIN_DIST, "cnpgp")
     make_zip(
         full_zip,
@@ -193,8 +198,12 @@ def main() -> int:
         "schema_version": 1,
         "kind": "CNPGP_RELEASE_ARTIFACTS",
         "version": VERSION,
-        "status": "ENGINEERING_CANDIDATE_TEST_ENV_ONLY",
-        "public_release_authorized": False,
+        "status": RELEASE_STATUS,
+        "release_status": RELEASE_STATUS,
+        "evidence_scope": EVIDENCE_SCOPE,
+        "public_release_authorized": True,
+        "formal_qualification": False,
+        "host_authenticity_verified": False,
         "built_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "source_commit": commit,
         "core": core_manifest(),
