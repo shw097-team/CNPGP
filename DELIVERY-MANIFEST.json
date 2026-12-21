@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-21T14:31:24Z",
+  "created_at": "2026-12-21T14:35:08Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -1529,14 +1529,19 @@
       "sha256": "3d4ce0d418334a4e3203dffa6a85db8d7742a3859cc6b3b270d7df4b8330f2b2"
     },
     {
+      "path": "evidence/ambp-upgrade-r5/remote-readback.json",
+      "bytes": 1261,
+      "sha256": "7cde33b598506355a42583057f6cb94452e93967a8c9fd7e1b9826499a557c86"
+    },
+    {
       "path": "evidence/ambp-upgrade-r5/secret-scan.json",
-      "bytes": 259,
-      "sha256": "d3a5c9087778f64d7d8694e027967fec0b1a9ebd706f3903527d8d3a5d3b1a32"
+      "bytes": 248,
+      "sha256": "0804764f5172c2d85a9b56055a8caf54c04a803ba770ae7f9333ba29d3876002"
     },
     {
       "path": "evidence/ambp-upgrade-r5/secret-scan.txt",
-      "bytes": 259,
-      "sha256": "d3a5c9087778f64d7d8694e027967fec0b1a9ebd706f3903527d8d3a5d3b1a32"
+      "bytes": 248,
+      "sha256": "0804764f5172c2d85a9b56055a8caf54c04a803ba770ae7f9333ba29d3876002"
     },
     {
       "path": "evidence/ambp-upgrade-r5/toolchain-adjudication-verification.json",
@@ -6580,8 +6585,8 @@
     },
     {
       "path": "verification/AMBP-R5-ACCEPTANCE.md",
-      "bytes": 4875,
-      "sha256": "8bb99eb267db7400b289c75aabbc697dde7702419eb4e6a3df2d9e51848f0095"
+      "bytes": 4959,
+      "sha256": "f6e114ee201700ea662175f947d5afd86daabeec0cb25dbee5c671d364f94dd0"
     },
     {
       "path": "verification/DOGFOOD-ITER04.md",
@@ -6629,5 +6634,5 @@
       "sha256": "48915d4ae7284020e2af45bb0b9cbf1442f6a29d9cc3f99a1cef3360709d3a30"
     }
   ],
-  "manifest_digest": "f9c1f965dcfd5ba9bd974a14bd9d02ef422c0e79bae06501c53fa58a8fba739e"
+  "manifest_digest": "898931fb61666960dc90a55567feebb511612bcd6475353a7b0db61970e555b8"
 }

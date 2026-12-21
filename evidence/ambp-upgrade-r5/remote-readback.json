@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "main_matches_pushed_commit": true,
+    "tags_not_moved": true,
+    "v010_tag_commit_unchanged": true,
+    "v020_tag_commit_unchanged": true
+  },
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "content_commit": "690e8469002590fe5e0ac66cb4f9cf912d1ef7ee",
+  "follow_up_note": "This file records the remote main readback for the pushed r5 content commit 690e8469002590fe5e0ac66cb4f9cf912d1ef7ee; the follow-up documentation commit containing this evidence will advance main while v0.1.0/v0.2.0 tags, Releases and assets remain unchanged.",
+  "immutable_releases": {
+    "v0.1.0": {
+      "commit": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+      "tag_object": "8905ccc6fa647c8ae6bdb734a821bc99b037fe51",
+      "unchanged": true
+    },
+    "v0.2.0": {
+      "commit": "c1011d9db434d4f435d05bf7bdd2951c48d6bf39",
+      "tag_object": "0dd911cd1e5db19f7c0d9c80e148831db9980089",
+      "unchanged": true
+    }
+  },
+  "kind": "CNPGP_AMBP_R5_REMOTE_READBACK",
+  "pushed_from": "0c98a369facd8aceb09b22926059633bb18b7fd4",
+  "remote_main": "690e8469002590fe5e0ac66cb4f9cf912d1ef7ee",
+  "repo": "https://github.com/shw097-team/CNPGP",
+  "schema_version": 1,
+  "status": "REMOTE_READBACK_VERIFIED",
+  "verified_at": "2026-12-21T22:33:51+08:00"
+}

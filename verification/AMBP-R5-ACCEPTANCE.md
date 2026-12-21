@@ -19,8 +19,8 @@
 | Render/dual-art/unattended/governance guard | PASS_LOCAL_STRUCTURAL：foreground/physical/draw0/offline preview 拒；雙美術 L0–L6 缺層拒；auto_publish/cap 超限/新 scheduler/formal overclaim 拒 | `tests/test_ambp_r5_guard.py` |
 | AES 0.9.0/r10 + CKRS matching tree | PASS_LOCAL_STRUCTURAL：固定 `v0.9.0` snapshot doctor ok；CKRS tree `6ec12a4d…`；舊 tree `df2423…` 不符 | `evidence/ambp-upgrade-r5/aes-v090-doctor.json`、`ckrs-v060-version.json` |
 | `verify_ambp_upgrade.py` | PASS_LOCAL：`STRUCTURAL_OK_NOT_FORMAL`、errors=[]；source/bundle/OIRP/acceptance/archive/current/guards/stack/tool 全檢 | `evidence/ambp-upgrade-r5/verification.json` |
-| Python/Node/existing verifiers | PASS_LOCAL：Python **102 passed**（40.27s，含 r5 guard/verifier destructive 負測）；R1 Node 5/5、R2 Node 7/7；toolchain adjudication verifier、fullstack verifier exit 0；secret scan 979 scanned/0 findings（bounded） | `evidence/ambp-upgrade-r5/pytest.txt`、`node.txt`、`toolchain-adjudication-verification.json`、`fullstack-verification.json`、`secret-scan.json` |
-| Tag/release immutability | `v0.1.0` commit `6b82f2c…`、`v0.2.0` commit `c1011d9…` 未移動；不改 tag/assets | verifier git checks、remote readback |
+| Python/Node/existing verifiers | PASS_LOCAL：Python **102 passed**（40.27s，含 r5 guard/verifier destructive 負測）；R1 Node 5/5、R2 Node 7/7；toolchain adjudication verifier、fullstack verifier exit 0；secret scan 980 scanned/0 findings（bounded） | `evidence/ambp-upgrade-r5/pytest.txt`、`node.txt`、`toolchain-adjudication-verification.json`、`fullstack-verification.json`、`secret-scan.json` |
+| Tag/release immutability | `v0.1.0` commit `6b82f2c…`、`v0.2.0` commit `c1011d9…` 未移動；不改 tag/assets；r5 content commit `690e846…` 已推送並讀回 | verifier git checks、`evidence/ambp-upgrade-r5/remote-readback.json` |
 
 ## 2. 破壞性缺漏測試（R5-NEG-01..12 對應）
 
