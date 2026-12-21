@@ -8,8 +8,7 @@
   "pending_or_hold_nodes": [
     "L06",
     "L08",
-    "L09",
-    "L10"
+    "L09"
   ],
   "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
   "formal_qualification": false,

@@ -19,6 +19,7 @@
 - 回歸：Python 95 passed（含 `tests/test_fullstack.py` negative）、R1 Node 5/5、R2 Node 7/7、AMBP r4 verifier、initial adjudication verifier 通過；local preflight exit 0，formal preflight exit 2 fail-closed。
 - AES M1：真 AES 0.6.0 CLI 對 `L01` 有 goal/plan/activation/ticket/grant/verify-grant ALLOW + wrong-scope DENY + result receipt；record-result 後 `orchestrate next` 仍回 waiting（B5 seam），後續 slices 用 workspace 證據，不偽造 ticket。
 - CKRS：`research/fullstack-2026-12-21/` brief/JIT O0–O8 COMPLETE/report-audit strict ok；18 locators、source coverage 0.7143。AES M1 raw：`aes-dogfood/fullstack-2026-12-21/`。
+- Remote readback：content commit `46427a2ec742d8aa59af9dc4ad6b223907a128e4` 已推送 `shw097-team/CNPGP` main 並以 `git ls-remote` 讀回；見 `evidence/loops/2026-12-21-fullstack/remote-readback.json`。其後本文 closeout/docs commit 為同一 main 的後續 docs commit，不改寫歷史 `v0.1.0`。
 
 ## 2. 新 SESSION 先讀
 

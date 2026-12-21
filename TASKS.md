@@ -48,5 +48,5 @@
 | L07 / T-U09 | VERIFIED_LOCAL_PRIVATE_SUPPLY_BLOCKED | TG-INSTALL-03 BLOCKED；Windows export/private install/LKG/local inventory 通過，非 formal SBOM/release |
 | L08 / T-U10 | PARTIAL_LOCAL_HOLD | 舊兩遊戲回歸 PASS_LOCAL；自然 incident/unseen holdout 未觀察/HOLD |
 | L09 / T-U11 | HOLD_PROTECTED_AUTHORITY | protected CI/required-check/formal 權限缺口；不自簽 |
-| L10 | PENDING | fresh independent review、CKRS audit、secret scan、manifest、commit/push/remote readback |
+| L10 | VERIFIED_LOCAL_FINAL_PUSH_READBACK | fresh independent review LIMITED→已修 verifier/狀態/rollback；CKRS JIT COMPLETE；95 pytest；secret scan 0 findings；commit `46427a2` push readback 證據在 `evidence/loops/2026-12-21-fullstack/remote-readback.json` |
 

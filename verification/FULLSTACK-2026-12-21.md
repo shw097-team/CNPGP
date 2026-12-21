@@ -27,6 +27,8 @@ Release, assets, old two Web games and r4 baseline evidence remain immutable.
 | Preflight | local candidate exit 0 `LOCAL_CANDIDATE_ONLY`; formal exit 2 `FORMAL_LOCK_NOT_ADMITTED` | `evidence/fullstack-regression/preflight-local.stdout.txt`, `preflight-formal.stdout.txt` |
 | AES M1 | REAL receipts for L01 (goal/plan/activation/ticket/grant/verify-grant ALLOW + wrong-scope DENY + result); B5 waiting seam recorded, no fake downstream tickets | `aes-dogfood/fullstack-2026-12-21/summary.json`, raw files |
 | CKRS research | `report-audit` strict: ok, missing_dimensions=[], 18 locators, source coverage 0.7143; JIT O0–O8 COMPLETE | `research/fullstack-2026-12-21/` |
+| Independent review | Fresh read-only subagent LIMITED on first cut; verifier/status/rollback/numbering fixes applied; residuals kept HOLD | `research/fullstack-2026-12-21/subagent-review-summary.md` |
+| Remote readback | commit `46427a2ec742d8aa59af9dc4ad6b223907a128e4` pushed to `shw097-team/CNPGP` main and read back | `evidence/loops/2026-12-21-fullstack/remote-readback.json` |
 
 ## Current Case Disposition (additive to r4 ledger)
 
