@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_AMBP_R7_REMOTE_READBACK",
+  "status": "REMOTE_READBACK_VERIFIED",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "repo": "https://github.com/shw097-team/CNPGP",
+  "remote": "origin",
+  "branch": "main",
+  "pushed_from": "729c4f6058b9b53d05e89fde2743d48bd131890f",
+  "pushed_to": "c994625cd7c7b9a95aa2b1ab410989ea5c9fa0b5",
+  "remote_main": "c994625cd7c7b9a95aa2b1ab410989ea5c9fa0b5",
+  "checks": {
+    "main_matches_pushed_commit": true,
+    "tags_not_moved": true,
+    "v010_tag_commit_unchanged": true,
+    "v020_tag_commit_unchanged": true
+  },
+  "immutable_releases": {
+    "v0.1.0": {
+      "tag_object": "8905ccc6fa647c8ae6bdb734a821bc99b037fe51",
+      "commit": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+      "unchanged": true
+    },
+    "v0.2.0": {
+      "tag_object": "0dd911cd1e5db19f7c0d9c80e148831db9980089",
+      "commit": "c1011d9db434d4f435d05bf7bdd2951c48d6bf39",
+      "unchanged": true
+    }
+  },
+  "verified_at": "2026-12-22T02:33:00+08:00",
+  "follow_up_note": "This records remote readback for main at r7 content commit c994625cd7c7b9a95aa2b1ab410989ea5c9fa0b5. A follow-up documentation commit restores the three historical v0.1.0 dist files removed by build_dist and adds this readback; it advances main while v0.1.0/v0.2.0 tags, Releases and assets remain unchanged."
+}

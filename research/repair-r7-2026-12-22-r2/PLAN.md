@@ -1,6 +1,6 @@
 # CNPGP AMBP r7 — Continuation Plan (Audit-Gap Closure R2)
 
-> Status: `COMPLETED_LOCAL_VERIFIED_R7`（C00–C08 完成；C09 commit/push/readback 進行中）；JIT orchestration + HARNESS + LOOP + dynamic DAG
+> Status: `COMPLETED_LOCAL_VERIFIED_AND_PUSHED_R7`（C00–C09 完成；內容 commit `c994625…` 已推送並 readback；follow-up doc commit 還原 v0.1.0 dist 並保存 readback）；JIT orchestration + HARNESS + LOOP + dynamic DAG
 > Inputs: B4 fresh reviewer findings (`fresh-local-review-arm-B4-2026-12-22-r7`) + remaining r7 tasks.
 > Stack: AES 0.9.0/r10, CKRS 0.6.0, PA Blueprint Compiler 0.4.0, FDE Stack 0.2.0.
 > Single canonical writer: Main; subagents read-only review.
