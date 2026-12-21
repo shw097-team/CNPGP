@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_REPOSITORY_VISIBILITY_CHANGE",
+  "repository": "shw097-team/CNPGP",
+  "html_url": "https://github.com/shw097-team/CNPGP",
+  "authorized_by": "explicit user instruction in current session: CNPGP REPO 改為公開",
+  "before": {
+    "private": true,
+    "visibility": "private"
+  },
+  "after": {
+    "private": false,
+    "visibility": "public"
+  },
+  "remote_main_sha_at_change": "3e94891bc947c783cf7bf7b31d05179f7dfa5394",
+  "unauthenticated_readback": {
+    "ok": true,
+    "repository": "shw097-team/CNPGP",
+    "private": false,
+    "visibility": "public",
+    "default_branch": "main",
+    "main_sha": "3e94891bc947c783cf7bf7b31d05179f7dfa5394"
+  },
+  "limitations": [
+    "Public source visibility is not formal qualification, product public release, or an OSS license grant.",
+    "Prior readback receipts with private=true remain historical evidence of the earlier visibility state.",
+    "No GitHub credential or local API-key path content is included in the repository."
+  ]
+}

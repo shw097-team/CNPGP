@@ -135,6 +135,11 @@
       "sha256": "6bc9b8911b276a0d476a6e54bc12ad9695bec1ac4f49a99ef4d745853021d346"
     },
     {
+      "path": "docs/REPOSITORY-VISIBILITY.md",
+      "bytes": 1512,
+      "sha256": "a234e875a3d22fde4d885177c4b437c8854d370190bd59f1c4b2abb7b40ddf21"
+    },
+    {
       "path": "docs/SCOPE-GENERIC.md",
       "bytes": 941,
       "sha256": "375947b0e7c092af9b6a82fd9f5523004ca2f4f47adb64868eba636d990263a5"
@@ -321,8 +326,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10643,
-      "sha256": "480e5f854ac030adad10387cb6bdb5cf2d414ca264ae2f81bd97bc9e312d7eff"
+      "bytes": 10736,
+      "sha256": "79f402fa2a4a106455d45118a5e6dee28efb7e0e4231365d0df22f44e57a2b8f"
     },
     {
       "path": "requirements.txt",
@@ -445,5 +450,5 @@
       "sha256": "102f3d4c3ae5e9b19fcb6502b39553086d5aeb1360e212b35b25b93476558ab1"
     }
   ],
-  "tree_digest": "65b2c5e5522eae16b329e6e65f85062dc3569f056c2a2b07c5a65dc54d97c037"
+  "tree_digest": "3efbd9552c1597d0c6b5fb2588bfdcd0b1bc6646e7a7c28635e8d5ec287a5e24"
 }

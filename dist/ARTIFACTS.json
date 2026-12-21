@@ -4,8 +4,8 @@
   "version": "0.1.0",
   "status": "ENGINEERING_CANDIDATE_TEST_ENV_ONLY",
   "public_release_authorized": false,
-  "built_at": "2026-12-20T19:21:57Z",
-  "source_commit": "641f5c388d5d5fb5792c6bc986857dcd1c32b7cf",
+  "built_at": "2026-12-21T00:57:57Z",
+  "source_commit": "3e94891bc947c783cf7bf7b31d05179f7dfa5394",
   "core": {
     "schema_version": 1,
     "kind": "CNPGP_CORE_MANIFEST",
@@ -72,7 +72,7 @@
     ],
     "core_digest": "60d069a6c87a43a5c8ff4d59e23f8a04875fa242de608c526a5d023f5c71e1c7"
   },
-  "plugin_tree_digest": "65b2c5e5522eae16b329e6e65f85062dc3569f056c2a2b07c5a65dc54d97c037",
+  "plugin_tree_digest": "3efbd9552c1597d0c6b5fb2588bfdcd0b1bc6646e7a7c28635e8d5ec287a5e24",
   "skills": [
     "cnpgp",
     "cnpgp-ambp-domain",
@@ -86,18 +86,18 @@
   "artifacts": [
     {
       "path": "dist/wheel/cnpgp-0.1.0-py3-none-any.whl",
-      "bytes": 43042,
-      "sha256": "3cc938a8116f84fb0cfa1dd2b64a30a1ff9c4096bedd48c5b59685412623d5b2"
+      "bytes": 43084,
+      "sha256": "f26c0fcfdb9bb805ceb9091898cdab8c083387372017b15d05e4bf5fe351b137"
     },
     {
       "path": "dist/cnpgp-0.1.0-plugin.zip",
-      "bytes": 159462,
-      "sha256": "91fae0bb8459b5f6468bfaa156b154d8c1eb9f354906b23b7abfed373fe5aee6"
+      "bytes": 160529,
+      "sha256": "8d4965b98fca90791b8b7833ce0f4d7239e45d34fcf2d925a8a759d7e45b4e59"
     },
     {
       "path": "dist/cnpgp-0.1.0-engineering-candidate-full.zip",
-      "bytes": 9706223,
-      "sha256": "297ff53ec59c26a69d7c2890b4339d02ab572d7568b3169548accf38f04f2816"
+      "bytes": 9718939,
+      "sha256": "839ae107c7d9708966c89b8df17aa029b52ddda7958bbc688700c71553a12b85"
     }
   ]
 }

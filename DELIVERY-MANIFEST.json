@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-20T19:25:48Z",
+  "created_at": "2026-12-21T00:58:25Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -100,13 +100,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 10643,
-      "sha256": "480e5f854ac030adad10387cb6bdb5cf2d414ca264ae2f81bd97bc9e312d7eff"
+      "bytes": 10736,
+      "sha256": "79f402fa2a4a106455d45118a5e6dee28efb7e0e4231365d0df22f44e57a2b8f"
     },
     {
       "path": "TASKS.md",
-      "bytes": 1568,
-      "sha256": "53033689b446cf99529525b6518da66422a1d8feef271cfff51b0bf85a2ea642"
+      "bytes": 1632,
+      "sha256": "0a24d3bfee63b673dcb9211b16b3a94beb2b2c576e5b16864e63a88580eea523"
     },
     {
       "path": "aes-dogfood/AES-SEAM-FINDING.md",
@@ -291,32 +291,32 @@
     {
       "path": "dist/ARTIFACTS.json",
       "bytes": 3255,
-      "sha256": "a56d03baf975874bac24d00dfc4feac37ba24b5c84aa152a607b4618022b9ec3"
+      "sha256": "8eb80d48bc238ad47cd519dc4bb620396e2f8f52356d52d7d69023de6af4af2e"
     },
     {
       "path": "dist/SHA256SUMS.txt",
       "bytes": 317,
-      "sha256": "7bb1f997b0c24b34c2bb7a50636b5b9ec93ddaf82c0555b895bfcd57cc9395ca"
+      "sha256": "d0e00a4836ac1d7f6a21b7fe13d2afbd69614b2da65bf13b78a8056f9a4b911c"
     },
     {
       "path": "dist/cnpgp-0.1.0-engineering-candidate-full.zip",
-      "bytes": 9706223,
-      "sha256": "297ff53ec59c26a69d7c2890b4339d02ab572d7568b3169548accf38f04f2816"
+      "bytes": 9718939,
+      "sha256": "839ae107c7d9708966c89b8df17aa029b52ddda7958bbc688700c71553a12b85"
     },
     {
       "path": "dist/cnpgp-0.1.0-plugin.zip",
-      "bytes": 159462,
-      "sha256": "91fae0bb8459b5f6468bfaa156b154d8c1eb9f354906b23b7abfed373fe5aee6"
+      "bytes": 160529,
+      "sha256": "8d4965b98fca90791b8b7833ce0f4d7239e45d34fcf2d925a8a759d7e45b4e59"
     },
     {
       "path": "dist/wheel-build.log",
       "bytes": 767,
-      "sha256": "9be053c6c279fa9e3d0cdc0690ad1c6e49ffc01736952bc152f4316e1126ecab"
+      "sha256": "97138333c503ed6a7f1515e61f200b316b0e6c5b99c5b5b3845151c47bb3b5ae"
     },
     {
       "path": "dist/wheel/cnpgp-0.1.0-py3-none-any.whl",
-      "bytes": 43042,
-      "sha256": "3cc938a8116f84fb0cfa1dd2b64a30a1ff9c4096bedd48c5b59685412623d5b2"
+      "bytes": 43084,
+      "sha256": "f26c0fcfdb9bb805ceb9091898cdab8c083387372017b15d05e4bf5fe351b137"
     },
     {
       "path": "docs/ARCHITECTURE.md",
@@ -327,6 +327,11 @@
       "path": "docs/PLUGIN-INSTALL.md",
       "bytes": 1539,
       "sha256": "6bc9b8911b276a0d476a6e54bc12ad9695bec1ac4f49a99ef4d745853021d346"
+    },
+    {
+      "path": "docs/REPOSITORY-VISIBILITY.md",
+      "bytes": 1512,
+      "sha256": "a234e875a3d22fde4d885177c4b437c8854d370190bd59f1c4b2abb7b40ddf21"
     },
     {
       "path": "docs/SCOPE-GENERIC.md",
@@ -436,7 +441,7 @@
     {
       "path": "evidence/delivery/build-dist.log",
       "bytes": 714,
-      "sha256": "bcf9d02c638db9a79bd73d94dfcb35d731676e455ddf56c57b9d712c353c055a"
+      "sha256": "440d2709852182b3474f7274a640af43cbd5a6b7c83cb73ed9a21d67fff9880e"
     },
     {
       "path": "evidence/delivery/install-1-receipt.json",
@@ -446,12 +451,12 @@
     {
       "path": "evidence/delivery/install-1.log",
       "bytes": 430,
-      "sha256": "88e9df4d84e675037700eab2dd638ea233e3d86d5c39c3b753a3692dcd977586"
+      "sha256": "041032d723b48c6d0ea6ae5a60cd641accce4621b19dd84de3795bd4adfdcaac"
     },
     {
       "path": "evidence/delivery/install-2.log",
       "bytes": 430,
-      "sha256": "0d8209e2da2cd7becc9e6b597e140f9b10f691590b226422fe72a8f57435e361"
+      "sha256": "f794a47b54023da964c093eb7c3973806ce15955ca5ff41ef30bced1be27fb3b"
     },
     {
       "path": "evidence/delivery/plugin-preflight-readback.json",
@@ -466,12 +471,17 @@
     {
       "path": "evidence/delivery/reinstall-receipt.json",
       "bytes": 430,
-      "sha256": "26ee87906d1e06a7266bab29ddec9686e1380965f71efa8822c9d73889dd8b0c"
+      "sha256": "2bf43cc030660b84d85b86e2bbe9e8da063a5ca4b96ae45d68436afed92e0bb3"
     },
     {
       "path": "evidence/delivery/remote-readback.json",
       "bytes": 2711,
       "sha256": "dce92bf024c195bab80ff3e65d073daddc8d85e2dbb0ba5bb346a46db3083db7"
+    },
+    {
+      "path": "evidence/delivery/repository-visibility-change.json",
+      "bytes": 1029,
+      "sha256": "dc4ea3e44f5881e85a754a1032e04762263891e996911b5f0c5a23ef1843e4cc"
     },
     {
       "path": "evidence/delivery/restore-instructions.md",
@@ -481,17 +491,17 @@
     {
       "path": "evidence/delivery/rollback-receipt.json",
       "bytes": 327,
-      "sha256": "f863ceda7aaf7f712a5455ec7340915c73a75c748970e74dd5050ec7ae45aebd"
+      "sha256": "c14be2ce75460002f6f292be818f115380f9c786aa71cca5b33b31af6e7d4f32"
     },
     {
       "path": "evidence/delivery/secret-scan.json",
       "bytes": 258,
-      "sha256": "8f2e49df62fef49a94c49faddf3399345d63d31a56d07c9dd9e873a03b242287"
+      "sha256": "26d140ce7d1a530fac0b5c9c3e5a94027977fab5a07901cebe1f1eefed88ee91"
     },
     {
       "path": "evidence/delivery/secret-scan.stdout.json",
       "bytes": 258,
-      "sha256": "8f2e49df62fef49a94c49faddf3399345d63d31a56d07c9dd9e873a03b242287"
+      "sha256": "26d140ce7d1a530fac0b5c9c3e5a94027977fab5a07901cebe1f1eefed88ee91"
     },
     {
       "path": "evidence/delivery/venv-create.log",
@@ -501,17 +511,17 @@
     {
       "path": "evidence/delivery/verify-1.json",
       "bytes": 209,
-      "sha256": "589b49211c28dfc08c8ccb1ff71a14457172aabe836f9ea85f5e6dac455d2b83"
+      "sha256": "b9e312f1d5d9255986d2fc00e11bc5b61b7e6c468c5db9182b3ed67997670fba"
     },
     {
       "path": "evidence/delivery/verify-after-rollback.json",
       "bytes": 209,
-      "sha256": "589b49211c28dfc08c8ccb1ff71a14457172aabe836f9ea85f5e6dac455d2b83"
+      "sha256": "b9e312f1d5d9255986d2fc00e11bc5b61b7e6c468c5db9182b3ed67997670fba"
     },
     {
       "path": "evidence/delivery/verify-final.json",
       "bytes": 209,
-      "sha256": "589b49211c28dfc08c8ccb1ff71a14457172aabe836f9ea85f5e6dac455d2b83"
+      "sha256": "b9e312f1d5d9255986d2fc00e11bc5b61b7e6c468c5db9182b3ed67997670fba"
     },
     {
       "path": "evidence/delivery/wheel-install.log",
@@ -1755,13 +1765,13 @@
     },
     {
       "path": "plugin-dist/cnpgp/PLUGIN-MANIFEST.json",
-      "bytes": 15140,
-      "sha256": "1edf548629a47d6196bbc77168d9dba9d3e571857039ca1291c42c08103978c8"
+      "bytes": 15309,
+      "sha256": "2a13a57fe55a400c59bd72bd38962b6bcfc46edf6b100f4c3b3841120a7e13a2"
     },
     {
       "path": "plugin-dist/cnpgp/README.md",
-      "bytes": 10643,
-      "sha256": "480e5f854ac030adad10387cb6bdb5cf2d414ca264ae2f81bd97bc9e312d7eff"
+      "bytes": 10736,
+      "sha256": "79f402fa2a4a106455d45118a5e6dee28efb7e0e4231365d0df22f44e57a2b8f"
     },
     {
       "path": "plugin-dist/cnpgp/contracts/cac/collaboration.json",
@@ -1817,6 +1827,11 @@
       "path": "plugin-dist/cnpgp/docs/PLUGIN-INSTALL.md",
       "bytes": 1539,
       "sha256": "6bc9b8911b276a0d476a6e54bc12ad9695bec1ac4f49a99ef4d745853021d346"
+    },
+    {
+      "path": "plugin-dist/cnpgp/docs/REPOSITORY-VISIBILITY.md",
+      "bytes": 1512,
+      "sha256": "a234e875a3d22fde4d885177c4b437c8854d370190bd59f1c4b2abb7b40ddf21"
     },
     {
       "path": "plugin-dist/cnpgp/docs/SCOPE-GENERIC.md",
@@ -2599,5 +2614,5 @@
       "sha256": "58437298b80212c59014186ca9ea4e787ec76ffc7e6ed6295bca7278ff00377c"
     }
   ],
-  "manifest_digest": "eebaff41fa50418e83fb47101b1d15c3795af1c664a309c8b4d1ff5d666dc11f"
+  "manifest_digest": "d733c799bcdc0740691a5522df3136c50cd4f7c77c4f55cf4b11b5cb053ea4cc"
 }

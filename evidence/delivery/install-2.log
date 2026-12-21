@@ -3,10 +3,10 @@
   "kind": "CNPGP_INSTALL_RECEIPT",
   "version": "0.1.0",
   "status": "LOCAL_PRIVATE_CANDIDATE",
-  "installed_at": "2026-12-20T19:22:09Z",
-  "source_digest": "e30b956c4364040d0410a07ddc3bfe0b59c07eaadae52885ec015e8ddc0df6ac",
-  "tree_digest": "e30b956c4364040d0410a07ddc3bfe0b59c07eaadae52885ec015e8ddc0df6ac",
-  "file_count": 87,
+  "installed_at": "2026-12-21T00:58:07Z",
+  "source_digest": "5bfa29963f443f7fd649a23b1b1917dbb1a0885e5c9de6e2113bd475d7257e59",
+  "tree_digest": "5bfa29963f443f7fd649a23b1b1917dbb1a0885e5c9de6e2113bd475d7257e59",
+  "file_count": 88,
   "lkg_created": true,
   "destination": ".tmp/private/cnpgp"
 }
