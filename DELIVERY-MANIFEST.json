@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-22T11:51:21Z",
+  "created_at": "2026-12-22T11:56:45Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -1927,6 +1927,11 @@
       "path": "CLOSEOUT-v0.2.1-2026-12-22.md",
       "bytes": 8626,
       "sha256": "39278938f1a9298fa7363c4e268bf2047ba30d60fb9af95f2709cd38ac672048"
+    },
+    {
+      "path": "CLOSEOUT-v0.2.2-2026-12-22.md",
+      "bytes": 7696,
+      "sha256": "7492be59d1125168ea4cb4e080d6e24ada89e65718eb7c0b4fd95a7bc5acef18"
     },
     {
       "path": "CLOSEOUT.md",
@@ -11229,6 +11234,26 @@
       "sha256": "0716e5e13245892bf7bb5022af70103637441fdd99db77f968256d4bb4b51958"
     },
     {
+      "path": "evidence/release-v0.2.2/procedure/create_release_v022.py",
+      "bytes": 3450,
+      "sha256": "49830a63a2eb4553a0ced16bfa595a3e83823cbcd0b7c3c476747a0e2c128948"
+    },
+    {
+      "path": "evidence/release-v0.2.2/procedure/note_v022_remote.py",
+      "bytes": 1066,
+      "sha256": "20beff14d41eb6fbe9aac26d18bc46551f864c77c6d10e2edcc277fd3ee8ae14"
+    },
+    {
+      "path": "evidence/release-v0.2.2/procedure/promote_v022.py",
+      "bytes": 6404,
+      "sha256": "dfe1e2f2d89599809597ab10c84d4e96ed8ec1598871e1e4a2aff8a1d730aaa3"
+    },
+    {
+      "path": "evidence/release-v0.2.2/procedure/README.md",
+      "bytes": 1236,
+      "sha256": "ec458b9de19c37c2921f276ab35951dbe35f1f8fb3e34e94387c9bf78fdd39a1"
+    },
+    {
       "path": "evidence/release-v0.2.2/pytest.txt",
       "bytes": 182,
       "sha256": "d474ed8eb573a8b9f5386b28eca20f66270530943f7b8545a269539c336f188b"
@@ -11245,8 +11270,8 @@
     },
     {
       "path": "evidence/release-v0.2.2/remote-readback.json",
-      "bytes": 1307,
-      "sha256": "cb928a96336060cda72bef9ba6ad49e3763f27fa011d66cd9b9d2bac5c783ef3"
+      "bytes": 1388,
+      "sha256": "01e0520017724d8f2f4eb3219487d2296af6bec120698e5def0216478392d214"
     },
     {
       "path": "evidence/release-v0.2.2/secret-scan.json",
@@ -13920,8 +13945,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 24809,
-      "sha256": "287edfcdf1727ad41fa8953b9ecdc522fb244868250dea2bc28fe1900642edb3"
+      "bytes": 29283,
+      "sha256": "f5fdc7a9510a4dfbda2460420ec0c1a82772e84dc21828b1bc468a43ec0d11f9"
     },
     {
       "path": "LICENSE-PENDING.md",
@@ -15770,8 +15795,8 @@
     },
     {
       "path": "plugin-dist/cnpgp/PLUGIN-MANIFEST.json",
-      "bytes": 95173,
-      "sha256": "5cc86d4e8d68ae705ef8e84039c19bda46ec234b7d84f88ca98af00b27cd7ece"
+      "bytes": 73968,
+      "sha256": "378ec9727f62a338c4e670c4ebe435985a897e122ee798aca5076e5e2b8c4c21"
     },
     {
       "path": "plugin-dist/cnpgp/plugin.json",
@@ -16885,8 +16910,8 @@
     },
     {
       "path": "TASKS.md",
-      "bytes": 14912,
-      "sha256": "14482ae908e78ee562c0e3a0de1651e8e36199080abb7b7c431427297cde46a9"
+      "bytes": 15136,
+      "sha256": "e71bdc0014801ea3745797b5877d12e8541a331c8feffba50643ade8827ce6ca"
     },
     {
       "path": "tests/conftest.py",
@@ -17044,5 +17069,5 @@
       "sha256": "ae8ded381fee682727935ab644ea5987d6c5e1d76f438df035e5e26e66c7a36c"
     }
   ],
-  "manifest_digest": "52c30b14d6745d40f00a28fc179ca4dda8c8ce1233ad1267672e855a5882d2d4"
+  "manifest_digest": "519b2f823676b1daf56c0768af707f478c3a72113b2989ee6b764000695612d8"
 }

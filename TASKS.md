@@ -101,3 +101,4 @@
 - 授權：`AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.2.md`；Release notes：`RELEASE-v0.2.2.md`；證據：`evidence/release-v0.2.2/`。
 - 遠端發布（2026-12-22）：release commit `556dec3a5c22a6a988dc3b4b75423ff95ae80a9a`；annotated tag `v0.2.2` object `7b5bfff7503a46999a6fd022cb178517529efece`；GitHub Release id `492747830` <https://github.com/shw097-team/CNPGP/releases/tag/v0.2.2>；wheel/plugin ZIP/full ZIP/SHA256SUMS/ARTIFACTS/DELIVERY-MANIFEST 共 6 assets 已上傳；`git ls-remote` 讀回 main `556dec3…`、歷史 v0.1.0/v0.2.0/v0.2.1 tags 未變；見 `evidence/release-v0.2.2/remote-readback.json`。
 - 殘留：`research/audit-v021-2026-12-22/findings.json` 的 OPEN_BLOCKING/RECORDED 項維持明列，不冒充全域完成或 formal qualification。
+- Closeout／hygiene（2026-12-22）：`CLOSEOUT-v0.2.2-2026-12-22.md`；已刪 `.tmp`（1,553 files／24,095,239 bytes）、`.godot` caches；procedure 腳本歸位 `evidence/release-v0.2.2/procedure/`；工作樹 clean。

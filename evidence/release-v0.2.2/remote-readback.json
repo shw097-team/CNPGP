@@ -5,6 +5,7 @@
   "repo": "https://github.com/shw097-team/CNPGP.git",
   "release_commit": "556dec3a5c22a6a988dc3b4b75423ff95ae80a9a",
   "remote_main": "556dec3a5c22a6a988dc3b4b75423ff95ae80a9a",
+  "remote_main_after_evidence_push": "1d4a0e82492f3c6766c1cb66d4ad146f4e02bbcb",
   "tag": "v0.2.2",
   "tag_object": "7b5bfff7503a46999a6fd022cb178517529efece",
   "tag_peeled_commit": "556dec3a5c22a6a988dc3b4b75423ff95ae80a9a",
