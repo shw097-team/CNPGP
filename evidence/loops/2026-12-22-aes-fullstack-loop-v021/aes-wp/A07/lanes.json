@@ -13,7 +13,7 @@
     "read_only": false,
     "canonical_writer": false,
     "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
-    "base_commit": "c54983911a7c13a5d5daf80afc118275113c3e5c",
+    "base_commit": "12811fd8fdd1792f4df3bca607fc49c134863e45",
     "single_lane_reason": "M1 local control receipt for this audit node; subagents read-only."
   }
 ]

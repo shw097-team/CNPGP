@@ -11,10 +11,10 @@
     "objective_digest": "7544f525d9dc476e9737be28449632ab91984d673dd55e310c94e5f40776ebba",
     "native_goal_ref": null,
     "source": "PORTABLE_GOAL",
-    "bound_at": "2026-12-22T10:43:26Z",
+    "bound_at": "2026-12-22T11:08:38Z",
     "host_receipt_id": null,
     "host_authenticity_verified": false,
-    "digest": "d981a32191a95e2e1e20190106ff93144d38134c82c8a6748136bf2494fb4b1f",
+    "digest": "f1de12bcbc60c823e08b14d28f5c323d442a7f25b9dd9e102b66e9872ed330fe",
     "reused": false
   },
   "plan_revision": {
@@ -47,8 +47,8 @@
     ],
     "change_reason": "Single-task M1 mission for this audit-loop node (AES M1 next is single-ticket).",
     "actor": "main",
-    "created_at": "2026-12-22T10:43:27Z",
-    "digest": "7f2342dea2831f799cad3e132a50426cd613f13891ab071808dfe8a47eef2334"
+    "created_at": "2026-12-22T11:08:38Z",
+    "digest": "763a483573f66695f90574951a6f9b83cc8d12af45e326d26099b43d2b96955a"
   },
   "reused": false
 }

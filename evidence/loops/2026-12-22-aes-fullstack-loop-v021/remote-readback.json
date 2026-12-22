@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_V021_AES_LOOP_REMOTE_READBACK",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "repo": "https://github.com/shw097-team/CNPGP.git",
+  "pushed_commits": [
+    "abcb3c3 fix(v0.2.1): post-release AES-fullstack audit repair (truth drift, capability registry, historical dist restore)",
+    "12811fd docs(v0.2.1): record AES-fullstack audit push-pending status"
+  ],
+  "remote_main_after_push": "12811fd8fdd1792f4df3bca607fc49c134863e45",
+  "remote_tags": {
+    "v0.1.0": "8905ccc6fa647c8ae6bdb734a821bc99b037fe51",
+    "v0.2.0": "0dd911cd1e5db19f7c0d9c80e148831db9980089",
+    "v0.2.1": "97cfff9a1b4ca37fb81f5c01c76e2bb7f7498c0c"
+  },
+  "tags_rewritten": false,
+  "release_assets_rewritten": false,
+  "readback_command": "git ls-remote origin refs/heads/main refs/tags/v0.2.1 refs/tags/v0.2.0 refs/tags/v0.1.0",
+  "user_approval": "explicit approval in this session to push the 2 commits to main without rewriting tags/Releases"
+}

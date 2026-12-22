@@ -3,16 +3,16 @@
   "kind": "AES_ACTIVATION_RECEIPT_V2",
   "ok": true,
   "status": "LOCAL_TEST_ENV_ONLY",
-  "activation_id": "act2-7ade9a0a2a8b417b",
+  "activation_id": "act2-3c17f4914dfbc1ec",
   "profile": "aes-joint",
   "mission_id": "CNPGP-V021-AES-LOOP-A07-2026-12-22",
   "mode": "M1",
-  "goal_binding_digest": "d981a32191a95e2e1e20190106ff93144d38134c82c8a6748136bf2494fb4b1f",
+  "goal_binding_digest": "f1de12bcbc60c823e08b14d28f5c323d442a7f25b9dd9e102b66e9872ed330fe",
   "goal_digest": "f9a24e4aac8963055bc62b5bb9d060c7e87f447d9444d0732ef8df4f7c10834d",
   "plan_id": "plan-cnpgp-v021-loop-a07-2026-12-22",
   "plan_revision": 1,
-  "plan_digest": "7f2342dea2831f799cad3e132a50426cd613f13891ab071808dfe8a47eef2334",
-  "lane_matrix_digest": "297ee7e8ff71f0b77910236fa22b200f35cb777f235053853a2250c53797a88b",
+  "plan_digest": "763a483573f66695f90574951a6f9b83cc8d12af45e326d26099b43d2b96955a",
+  "lane_matrix_digest": "3249d56cb9d9a0faeb0343658ab978f05f6d6dc9fdab4a7c738e3028fba1eedf",
   "host_capability_digest": null,
   "ckrs_binding_digest": null,
   "lanes": [
@@ -30,7 +30,7 @@
       "read_only": false,
       "canonical_writer": false,
       "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
-      "base_commit": "c54983911a7c13a5d5daf80afc118275113c3e5c",
+      "base_commit": "12811fd8fdd1792f4df3bca607fc49c134863e45",
       "single_lane_reason": "M1 local control receipt for this audit node; subagents read-only."
     }
   ],
@@ -40,6 +40,6 @@
   "authorized_by": "main",
   "host_authenticity_verified": false,
   "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
-  "created_at": "2026-12-22T10:43:27Z",
-  "digest": "bd97c3e88049ede80388f438bd20816811e45d46e3fe39df2ac3fde4c54b27bd"
+  "created_at": "2026-12-22T11:08:39Z",
+  "digest": "8bdbe5b0e99a8b81e14958b56956f902e4eff9fd194e9933b915f917c92ae476"
 }

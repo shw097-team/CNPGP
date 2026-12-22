@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "kind": "GRANT_VERIFICATION_RECEIPT",
-  "verification_id": "gv-483ad480cc35a211",
-  "grant_id": "grant-f8c66882a1f0d154",
+  "verification_id": "gv-ad8b635631c7354c",
+  "grant_id": "grant-fec533f8422d4269",
   "mission_id": "CNPGP-V021-AES-LOOP-A07-2026-12-22",
-  "lease_id": "lease-aecc07abc9243068",
-  "attempt_id": "fde3bda290e8f1b621d669f7c61558350e25e017423698c55537e6af806d425c",
-  "fencing_token": "a5cc6ded84e905a2bffb019bf7f8d22e",
+  "lease_id": "lease-0342ecc9344ae205",
+  "attempt_id": "9c12e68ff7215ec3bdbd4e92665038bdb3a47ed289f36f8cabbe121f8b2c33c9",
+  "fencing_token": "b35963077f32588ed231b2518d54db4d",
   "role": "implementer",
-  "verified_at": "2026-12-22T10:43:28Z",
+  "verified_at": "2026-12-22T11:08:40Z",
   "state_revision": 5,
-  "inputs_digest": "516f181477e36a64830fa263d55d812aa7cc4e11831169c8ffd35817910e9115",
+  "inputs_digest": "e488639accce54c91ae953304258fa4f258fafd918b85869a6b9d23dbbf12e8c",
   "decision": "DENY",
   "reasons": [
     "WRONG_WRITE_SCOPE"
@@ -22,7 +22,7 @@
   ],
   "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
   "host_authenticity_verified": false,
-  "digest": "7dff8a25f47c1bcfe0f34ca5795fbd08b265b89ab334bd595e8e7b1a64aa26e9",
+  "digest": "fc29c2ce95dd02313259908b0843cb5a18b5a25011f6ecfafef4615ff0f967c1",
   "ok": false,
   "exit_code": 2
 }

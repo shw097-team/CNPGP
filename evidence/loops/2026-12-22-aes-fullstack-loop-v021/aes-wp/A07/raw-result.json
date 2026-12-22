@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "kind": "AES_TASK_RESULT_V1",
+  "task_id": "A07",
+  "status": "APPLIED_LOCAL",
+  "producer": "main",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_CONTROL_RECEIPTS",
+  "summary": "Pushed commits abcb3c3, 12811fd to origin/main after explicit user approval; ls-remote readback main=12811fd8..., tags unchanged; remote-readback.json written.",
+  "evidence_refs": [
+    "evidence/loops/2026-12-22-aes-fullstack-loop-v021/remote-readback.json",
+    "evidence/loops/2026-12-22-aes-fullstack-loop-v021/acceptance.json"
+  ]
+}
