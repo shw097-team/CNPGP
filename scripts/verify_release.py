@@ -33,6 +33,24 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
+def source_tree_digest(root: Path) -> str:
+    """Digest src/cnpgp/*.py using the declared cnpgp-local-engine basis."""
+    rows = []
+    for path in sorted((root / "src" / "cnpgp").glob("*.py")):
+        rows.append(
+            {
+                "path": path.name,
+                "bytes": path.stat().st_size,
+                "sha256": sha256_file(path),
+            }
+        )
+    rows.sort(key=lambda item: item["path"])
+    payload = json.dumps(
+        rows, ensure_ascii=False, sort_keys=True, separators=(",", ":")
+    ).encode("utf-8")
+    return hashlib.sha256(payload).hexdigest()
+
+
 def read_json(path: Path, errors: list[str]) -> Any:
     if not path.is_file():
         errors.append(f"missing {path}")
@@ -160,6 +178,50 @@ def validate(root: Path, version: str) -> dict[str, Any]:
             if token not in text:
                 errors.append(f"{rel} missing token {token}")
 
+    binding_error_start = len(errors)
+    lock_path = root / "stack" / "toolchain.lock.json"
+    active_profile_path = root / "profiles" / "production" / "godot-hybrid-3d-active.json"
+    lock_update_path = root / "evidence" / "toolchain-install" / "lock-profile-update.json"
+    lock = read_json(lock_path, errors)
+    active_profile = read_json(active_profile_path, errors)
+    lock_update = read_json(lock_update_path, errors)
+    expected_engine_digest = source_tree_digest(root)
+    lock_sha = sha256_file(lock_path) if lock_path.is_file() else None
+    profile_sha = sha256_file(active_profile_path) if active_profile_path.is_file() else None
+    if isinstance(lock, dict):
+        engine = next(
+            (
+                provider
+                for provider in lock.get("providers", [])
+                if isinstance(provider, dict) and provider.get("id") == "cnpgp-local-engine"
+            ),
+            None,
+        )
+        if not isinstance(engine, dict):
+            errors.append("toolchain.lock missing cnpgp-local-engine")
+        else:
+            if engine.get("version") != version:
+                errors.append("cnpgp-local-engine version mismatch")
+            if engine.get("digest") != expected_engine_digest:
+                errors.append("cnpgp-local-engine digest does not match source tree basis")
+    if isinstance(active_profile, dict) and lock_sha is not None:
+        if active_profile.get("lock_digest") != lock_sha:
+            errors.append("active profile lock_digest does not match toolchain.lock")
+    if isinstance(lock_update, dict):
+        if lock_sha is not None and lock_update.get("lock_sha256") != lock_sha:
+            errors.append("lock-profile-update lock_sha256 does not match toolchain.lock")
+        if profile_sha is not None and lock_update.get("active_profile_sha256") != profile_sha:
+            errors.append("lock-profile-update active_profile_sha256 mismatch")
+        rebind = lock_update.get("version_rebind")
+        if not isinstance(rebind, dict):
+            errors.append("lock-profile-update missing version_rebind")
+        else:
+            if rebind.get("to_version") != version:
+                errors.append("version_rebind to_version mismatch")
+            if rebind.get("current_src_tree_digest") != expected_engine_digest:
+                errors.append("version_rebind current_src_tree_digest mismatch")
+    toolchain_bindings_ok = len(errors) == binding_error_start
+
     manifest_path = root / "DELIVERY-MANIFEST.json"
     if manifest_path.is_file():
         manifest = read_json(manifest_path, errors)
@@ -200,6 +262,7 @@ def validate(root: Path, version: str) -> dict[str, Any]:
             "plugin_tree_manifest": True,
             "zip_hygiene": True,
             "release_docs": True,
+            "toolchain_bindings": toolchain_bindings_ok,
             "delivery_manifest": True,
         },
         "errors": errors,

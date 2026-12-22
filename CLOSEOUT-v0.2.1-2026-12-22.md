@@ -2,8 +2,7 @@
 
 > **結案日期：** 2026-12-22（Asia/Taipei）  
 > **Product／main-primary：** `CNPGP 0.2.1` / `MAIN_PRIMARY_RELEASED_V0_2_1`  
-> **Release commit：** `08bf5a7223fcdd48366e0cc5646650681a6f5b08`  
-> **Annotated tag `v0.2.1` object：** `b668447589321428b53102e74d3276f73b06ff2b`  
+> **Release identity：** 以 `evidence/release-v0.2.1/remote-readback.json` 為準（tag `v0.2.1`；本次 audit 修補後重新推送）
 > **GitHub Release：** id `492059356`，<https://github.com/shw097-team/CNPGP/releases/tag/v0.2.1>  
 > **證據上限：** `TEST_ENV_ONLY_LOCAL_STRUCTURAL`；`formal_qualification=false`、`host_authenticity_verified=false`。
 
@@ -12,8 +11,8 @@
 | 項目 | 結論 | 證據 |
 |---|---|---|
 | 套件／CLI／plugin 版本 | 已升格並讀回 `0.2.1` / `MAIN_PRIMARY_RELEASED_V0_2_1` | `dist/ARTIFACTS.json`、`evidence/release-v0.2.1/*version-readback.json` |
-| HTTP／git 遠端合併 | `main` 與 tag `v0.2.1` 已推送；tag peeled commit 為 `08bf5a7…` | `evidence/release-v0.2.1/remote-readback.json` |
-| GitHub Release／assets | Release id `492059356`；6 assets 的 size 與 SHA-256 全部讀回一致 | `evidence/release-v0.2.1/github-release.json`、`remote-readback.json` |
+| HTTP／git 遠端合併 | `main` 與 tag `v0.2.1` 已推送；release commit／tag object 以遠端讀回為準 | `evidence/release-v0.2.1/remote-readback.json` |
+| GitHub Release／assets | Release id `492059356`；6 assets 的 size 與 SHA-256 全部讀回一致（audit 修補後重新上傳） | `evidence/release-v0.2.1/github-release.json`、`remote-readback.json` |
 | 首頁／Agents 重構 | `README.md`、`AGENTS.md` 已按 v0.2.1、AMBP r7 與 Owner 邊界重構 | `README.md`、`AGENTS.md`、`RELEASE-v0.2.1.md` |
 | 歷史 immutable | `v0.1.0` tag object `8905ccc…`、`v0.2.0` tag object `0dd911c…` 未改寫；歷史 dist 保留 | `remote-readback.json`、`dist/` |
 | AMBP current | r7 `2026.12.22-r7`、bundle digest `141aac46…d159`、`scope_state=OPEN` 未變 | `AMBP/current/current-status.json`、`verification/AMBP-R7-ACCEPTANCE.md` |
@@ -41,7 +40,7 @@
 
 ## 3. Manifest 與回滾
 
-- Release 上傳的 `DELIVERY-MANIFEST.json` 是 tag commit `08bf5a7…` 的發布快照；後續 readback／closeout 文件提交只更新 `main` 的 manifest／evidence，不回寫已發布 tag、Release 或 assets。
+- Release 上傳的 `DELIVERY-MANIFEST.json` 是 tag commit 當下的發布快照；後續 readback／closeout 文件提交只更新 `main` 的 manifest／evidence，不回寫已發布 tag、Release 或 assets。
 - 產品回滾：歷史 tag／Release `v0.2.0`、`v0.1.0`（immutable）。
 - AMBP 回滾：`AMBP/archive/sources-2026.12.21-r6.json` + `AMBP/archive/bundle-2026.12.21-r6/`（或更早 archive）。
 - Private delivery 回滾：`evidence/release-v0.2.1/lkg-rollback.json`。

@@ -82,6 +82,7 @@ physical mouse/keyboard input was used.
 | AMBP upgrade verifier | PASS (`STRUCTURAL_OK_NOT_FORMAL`) | `evidence/release-v0.2.1/ambp-verification.json` |
 | Full-landing verifier | PASS (`CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`) | `evidence/release-v0.2.1/full-landing-verification.json` |
 | Toolchain adjudication verifier | PASS | `evidence/release-v0.2.1/toolchain-adjudication-verification.json` |
+| Toolchain lock/profile/update bindings | `toolchain_bindings=true`；engine source-tree digest、lock raw SHA-256、active-profile SHA-256 與 `version_rebind` 一致 | `evidence/release-v0.2.1/release-verification.json` |
 | Full-stack structural verifier | `FULLSTACK_LOCAL_VERIFIED_COMPLETE`, `completion=true` | `evidence/release-v0.2.1/fullstack-verification.json` |
 | Release artifact/manifest verifier | `RELEASE_VERIFIED_LOCAL_STRUCTURAL`, `errors=[]` | `evidence/release-v0.2.1/release-verification.json` |
 | Clean wheel / plugin readback | version `0.2.1`, release status `MAIN_PRIMARY_RELEASED_V0_2_1` | `evidence/release-v0.2.1/wheel-version-readback.json`, `plugin-version-readback.json` |
