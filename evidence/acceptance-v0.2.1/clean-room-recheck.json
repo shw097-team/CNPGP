@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_ACCEPTANCE_EXE_CLEAN_ROOM_RECHECK",
+  "ok": true,
+  "verified_at": "2026-12-22T10:06:55Z",
+  "clean_dir_files": [
+    "WindforgeExpedition-v0.2.1-win64.exe"
+  ],
+  "external_pck_present": false,
+  "sha256": "41776b6be3714e0269090e105af0e0cc52aa8261b7a6baf6d09634ab931127aa",
+  "exit": 0,
+  "stdout_contains_ready": true,
+  "stdout": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nWINDFORGE_READY phase=TITLE version=0.2.1 art_profile=painted-frontier\n",
+  "stderr": "WARNING: 2 ObjectDB instances were leaked at exit (run with `--verbose` for details).\n   at: cleanup (core/object/object.cpp:2609)\nERROR: 1 resources still in use at exit (run with --verbose for details).\n   at: clear (core/io/resource.cpp:822)\n",
+  "visible_window_used": false,
+  "physical_input_used": false
+}

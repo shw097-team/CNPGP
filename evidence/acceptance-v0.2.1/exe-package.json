@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_WINDFORGE_ACCEPTANCE_EXE_PACKAGE",
+  "status": "PACKAGED_AND_HEADLESS_SMOKE_VERIFIED",
+  "ok": true,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "created_at": "2026-12-22T10:05:54Z",
+  "product_version": "0.2.1",
+  "game": "Windforge Expedition",
+  "platform": "Windows x64",
+  "godot_version": "4.8.stable",
+  "export_mode": "release",
+  "embedded_pck": true,
+  "single_executable": true,
+  "import_mode": "sealed-import-cache",
+  "project_source": "games/windforge-expedition",
+  "project_version_override_in_build_copy": "0.2.1",
+  "delivery_exe": {
+    "path": ".toolchain/delivery/acceptance-v0.2.1/WindforgeExpedition-v0.2.1-win64.exe",
+    "name": "WindforgeExpedition-v0.2.1-win64.exe",
+    "bytes": 105157232,
+    "sha256": "41776b6be3714e0269090e105af0e0cc52aa8261b7a6baf6d09634ab931127aa"
+  },
+  "staging_files": [
+    "WindforgeExpedition-v0.2.1-win64.exe"
+  ],
+  "export_exit": 0,
+  "standalone_clean_dir": {
+    "only_file_in_dir": [
+      "WindforgeExpedition-v0.2.1-win64.exe"
+    ],
+    "external_pck_present": false,
+    "exit": 0,
+    "stdout_contains_ready": true,
+    "ready_token": "WINDFORGE_READY phase=TITLE version=0.2.1",
+    "script_errors": [],
+    "visible_window_used": false,
+    "physical_input_used": false
+  },
+  "artifacts": [
+    "README-ACCEPTANCE.txt",
+    "SHA256SUMS.txt",
+    "BUILD-INFO.json"
+  ],
+  "errors": [],
+  "limitations": [
+    "Background/headless packaging and smoke verification only; no foreground Godot window or physical input was used.",
+    "Visual play, audio playback and human acceptance remain for the user to perform.",
+    "Not host attestation, PA-ASES J5, formal qualification, OSS license grant, or Steam/store submission."
+  ]
+}

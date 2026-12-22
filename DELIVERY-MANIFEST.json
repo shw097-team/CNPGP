@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-22T01:04:25Z",
+  "created_at": "2026-12-22T10:08:00Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -17,6 +17,11 @@
       "path": ".gitignore",
       "bytes": 134,
       "sha256": "c26d7d74cebde08757cc676069fe0ef9066aedaec8e7f235551102e22bad8e82"
+    },
+    {
+      "path": "ACCEPTANCE-v0.2.1-WINDFORGE-EXE.md",
+      "bytes": 2258,
+      "sha256": "5d410a1e65095f66335d101dfa96630a23eaa215fa3604c8c516fa673cb2dd93"
     },
     {
       "path": "aes-dogfood/AES-SEAM-FINDING.md",
@@ -1915,8 +1920,8 @@
     },
     {
       "path": "CLOSEOUT-v0.2.1-2026-12-22.md",
-      "bytes": 7680,
-      "sha256": "4e88579df9828d41d41a46770b540da61ddae461806fa0f2006abc2d004e2022"
+      "bytes": 8626,
+      "sha256": "39278938f1a9298fa7363c4e268bf2047ba30d60fb9af95f2709cd38ac672048"
     },
     {
       "path": "CLOSEOUT.md",
@@ -2112,6 +2117,51 @@
       "path": "docs/SESSION-AUDIT-2026-12-21.md",
       "bytes": 2092,
       "sha256": "781668f69c578377aba5bf51c1f599d876034fa4cfb7ff7b980706bde33c35ae"
+    },
+    {
+      "path": "evidence/acceptance-v0.2.1/clean-room-recheck.json",
+      "bytes": 854,
+      "sha256": "8ea26c10a4b22c93fcd12540a5d2029880f8c77537c261614ca59b642f536c3d"
+    },
+    {
+      "path": "evidence/acceptance-v0.2.1/exe-package.json",
+      "bytes": 1819,
+      "sha256": "7da6c1a70d5c8e07f5fe0f89bdaf850e26219bb922817a2136ba542a324ab46a"
+    },
+    {
+      "path": "evidence/acceptance-v0.2.1/export.stderr.txt",
+      "bytes": 371,
+      "sha256": "c52125813b8633b224b89164b12244b970ae0bf8167f185d2d2ec9ca8b141a95"
+    },
+    {
+      "path": "evidence/acceptance-v0.2.1/export.stdout.txt",
+      "bytes": 9973,
+      "sha256": "57dc1ba8e3c8f61ae5911d66e57ec91fd23e07f6d19cb04b26ee1d80b5247e5e"
+    },
+    {
+      "path": "evidence/acceptance-v0.2.1/file-version-info.json",
+      "bytes": 611,
+      "sha256": "a4707807a115d5aa3ee88f2b9af2abb9ede4738fc7513e5c82bc28e76eb63791"
+    },
+    {
+      "path": "evidence/acceptance-v0.2.1/secret-scan.json",
+      "bytes": 260,
+      "sha256": "d22e789351d2e353fe1a4c91e48c8739f66ee1ff0f01ba2e0405b9a6dadcd5d5"
+    },
+    {
+      "path": "evidence/acceptance-v0.2.1/secret-scan.log",
+      "bytes": 260,
+      "sha256": "d22e789351d2e353fe1a4c91e48c8739f66ee1ff0f01ba2e0405b9a6dadcd5d5"
+    },
+    {
+      "path": "evidence/acceptance-v0.2.1/standalone-smoke.stderr.txt",
+      "bytes": 249,
+      "sha256": "269121e9cc7c476787eb1a2088b2594b8b5289dd0fc2930277cbb3db2e6bd7ec"
+    },
+    {
+      "path": "evidence/acceptance-v0.2.1/standalone-smoke.stdout.txt",
+      "bytes": 145,
+      "sha256": "61c127c73ca94ba644365cbea14d86ccff56d37e138bd8ca871c70e8d2c7a83a"
     },
     {
       "path": "evidence/aes-per-wp/results/F02.json",
@@ -11575,8 +11625,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 20930,
-      "sha256": "34157eaa05bd75eec0fb6a7558d4bc20dbb26801fdb886f59127b183a90b6167"
+      "bytes": 21390,
+      "sha256": "055d1222a4dd264d16321717ea89de4c69064d148bda3b29777c1342f6e346b5"
     },
     {
       "path": "LICENSE-PENDING.md",
@@ -14239,6 +14289,11 @@
       "sha256": "266e49f38e66985f249f4b514af9051c54c9d0747e10a404620fbeb8ea99b61c"
     },
     {
+      "path": "scripts/package_windforge_exe.py",
+      "bytes": 15451,
+      "sha256": "0b3c8e8f78f22eab881a567284d7cb0ab85c60a89b1d3da3bacc265d81048142"
+    },
+    {
       "path": "scripts/qa_execution_runner.py",
       "bytes": 20488,
       "sha256": "f9bc5d01cfd5e974d9966c1fbfe22517a572a011860dd17230add950f356383c"
@@ -14465,8 +14520,8 @@
     },
     {
       "path": "TASKS.md",
-      "bytes": 11300,
-      "sha256": "125dfed17dfd2d8da856d0582a5e7f0b6ce2c2ae28867e66392280ec86297488"
+      "bytes": 11645,
+      "sha256": "d9e63ae7526dba222bdf71ccf18099961bbed6aa64485951bdf96e62f4af38e4"
     },
     {
       "path": "tests/conftest.py",
@@ -14619,5 +14674,5 @@
       "sha256": "ae8ded381fee682727935ab644ea5987d6c5e1d76f438df035e5e26e66c7a36c"
     }
   ],
-  "manifest_digest": "797045489fe4e9828afc97c2c589dd280c3744fc462c47a5008ad56f5e3fd8f7"
+  "manifest_digest": "0145b89951ec6a845eb06fadb5121a5c549a3647800cd43ba6efa56c3556b7ee"
 }

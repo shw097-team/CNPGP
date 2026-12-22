@@ -82,4 +82,5 @@
 | R08 Remote readback／evidence push | VERIFIED_REMOTE | `evidence/release-v0.2.1/remote-readback.json`：main/tag peeled commit `cf42873…`、Release/assets 全讀回；`v0.1.0`、`v0.2.0` tags 未變 |
 | R09 Session closeout／hygiene／handoff | VERIFIED_LOCAL | `CLOSEOUT-v0.2.1-2026-12-22.md`、`HANDOFF.md`、`evidence/release-v0.2.1/closeout-audit.json`；`.tmp` 與 `__pycache__` 清理、helper 移除、worktree clean |
 | R10 Post-release audit／toolchain binding repair／hygiene | VERIFIED_LOCAL | 修復 `stack/toolchain.lock.json` engine digest basis `abd48c59…`、`profiles` lock_digest／`lock-profile-update` SHA-256 `ebaf51fe…`／`bd32610a…`／version_rebind `0.2.1`；`verify_release.py` 強制 `toolchain_bindings=true`；證據見 `evidence/release-v0.2.1/audit-remediation.json` |
+| A01 Windows final-acceptance EXE（Windforge Expedition） | VERIFIED_LOCAL_HEADLESS | `scripts/package_windforge_exe.py`、`.toolchain/delivery/acceptance-v0.2.1/WindforgeExpedition-v0.2.1-win64.exe`、`ACCEPTANCE-v0.2.1-WINDFORGE-EXE.md`、`evidence/acceptance-v0.2.1/exe-package.json`；單檔 clean-dir headless 啟動 PASS、PE 0.2.1.0 |
 

@@ -64,6 +64,13 @@
 - 已保留歷史 `dist/*0.1.0*`、`dist/*0.2.0*` 產物；v0.1.0／v0.2.0 tags／Releases／assets 未改寫。
 - 暫存 credential helper 位於 repo 外的 `AES_Workspace/research/cnpgp-v021-release-recut-tmp`，已於最後 push 後刪除；secret scan 0 findings。
 
+### 3.2 Windforge Expedition Windows 最終驗收 EXE
+
+- 交付檔：`.toolchain/delivery/acceptance-v0.2.1/WindforgeExpedition-v0.2.1-win64.exe`（105,157,232 bytes；SHA-256 `41776b6be3714e0269090e105af0e0cc52aa8261b7a6baf6d09634ab931127aa`）。
+- 由 `scripts/package_windforge_exe.py` 以背景 headless Godot 4.8 匯出，單一 EXE 內嵌 PCK；`binary_format/embed_pck=true`、`application/modify_resources=true`；PE metadata 為 `FileVersion 0.2.1.0` / `ProductVersion 0.2.1` / `ProductName Windforge Expedition`。
+- 乾淨目錄只放此單一 EXE 後執行 `--headless --quit-after 6`：exit 0、stdout `WINDFORGE_READY phase=TITLE version=0.2.1 art_profile=painted-frontier`、無外部 `.pck`。實際視覺／音訊／手感由使用者雙擊 EXE 做最終驗收。
+- 說明與證據：`ACCEPTANCE-v0.2.1-WINDFORGE-EXE.md`、`evidence/acceptance-v0.2.1/exe-package.json`、`clean-room-recheck.json`、`file-version-info.json`。
+
 ## 4. 限制與非阻斷可選項
 
 - 全部證據為 `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`／`TEST_ENV_ONLY_LOCAL_STRUCTURAL`，不是 host attestation、PA-ASES J5、formal qualification、人類偏好、Steam/store 上架或 OSS 授權。

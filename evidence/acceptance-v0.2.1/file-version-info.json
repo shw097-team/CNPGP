@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_ACCEPTANCE_EXE_FILE_INFO",
+  "path": ".toolchain/delivery/acceptance-v0.2.1/WindforgeExpedition-v0.2.1-win64.exe",
+  "bytes": 105157232,
+  "sha256": "41776b6be3714e0269090e105af0e0cc52aa8261b7a6baf6d09634ab931127aa",
+  "pe": {
+    "file_version": "0.2.1.0",
+    "product_version": "0.2.1",
+    "product_name": "Windforge Expedition",
+    "file_description": "Original Painted Frontier 3D vertical slice",
+    "company_name": "CNPGP Original Games",
+    "legal_copyright": "Original procedural code and assets; LicenseRef-CNPGP-Proprietary-Pending"
+  }
+}
