@@ -1,0 +1,59 @@
+{
+  "ok": true,
+  "activation": {
+    "schema_version": 1,
+    "kind": "AES_ACTIVATION_RECEIPT_V2",
+    "ok": true,
+    "status": "LOCAL_TEST_ENV_ONLY",
+    "activation_id": "act2-c3b79c76af866fe5",
+    "profile": "aes-joint",
+    "mission_id": "CNPGP-V021-AES-LOOP-A04-2026-12-22",
+    "mode": "M1",
+    "goal_binding_digest": "33b1755d5fd1d87e4472caf9707a9bdf123cbd042fd3e823aaf884c71bcb65c2",
+    "goal_digest": "f5c425d6a74c78a9159caf88e4d95b7d0be46b7397415250dbbce06ed96c3a4a",
+    "plan_id": "plan-cnpgp-v021-loop-a04-2026-12-22",
+    "plan_revision": 1,
+    "plan_digest": "3d7825000e29d0ffad75dd8d9209b2e77bbff1c8cf4c9af803ca37ed305e6b64",
+    "lane_matrix_digest": "674ec07bc87e631051414a78c01cbe9e4ac12eb661e9edf3a22b9b8a510e2a4a",
+    "host_capability_digest": null,
+    "ckrs_binding_digest": null,
+    "lanes": [
+      {
+        "lane_id": "lane-main",
+        "role": "implementer",
+        "write_scope": [
+          "AMBP",
+          "stack",
+          "contracts",
+          "scripts",
+          "tests",
+          "research",
+          "evidence",
+          "dist",
+          "README.md",
+          "AGENTS.md",
+          "HANDOFF.md",
+          "GOAL.md",
+          "PLAN.md",
+          "TASKS.md",
+          "RELEASE-v0.2.1.md",
+          "verification"
+        ],
+        "read_only": false,
+        "canonical_writer": false,
+        "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+        "base_commit": "c54983911a7c13a5d5daf80afc118275113c3e5c",
+        "single_lane_reason": "M1 local control receipt for this audit node; subagents read-only."
+      }
+    ],
+    "lane_waves": [
+      1
+    ],
+    "authorized_by": "main",
+    "host_authenticity_verified": false,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "created_at": "2026-12-22T10:34:05Z",
+    "digest": "6ea63b62ca873f9b290c460d7e4555fc21b69b39d40dfd6e23ab20f05ced7962"
+  },
+  "reused": false
+}

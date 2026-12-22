@@ -131,3 +131,7 @@ physical mouse/keyboard input was used.
 - AMBP rollback: `AMBP/archive/sources-2026.12.21-r6.json` +
   `AMBP/archive/bundle-2026.12.21-r6/` (or earlier archived revisions).
 - Toolchain rollback: `evidence/toolchain-install/ROLLBACK.md`.
+
+## Post-release amendment (2026-12-22 main)
+
+The v0.2.1 tag/Release assets remain immutable at the published snapshot (pre-amendment r7 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`).  A post-release audit-loop repair fixed stale glossary/host/non-goal text in `AMBP/sources.json`, recompiled with the real Compiler 0.4.0, and current main now carries AMBP r7 bundle digest `393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50`.  See `research/audit-v021-2026-12-22/AUDIT-REPORT.md` and `evidence/loops/2026-12-22-aes-fullstack-loop-v021/`.

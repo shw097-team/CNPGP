@@ -1,0 +1,8 @@
+{
+  "objective": "Cross-session read v0.2.1 HANDOFF and record current truth snapshot",
+  "scope": [
+    "evidence/loops/2026-12-22-aes-fullstack-loop-v021",
+    "HANDOFF.md"
+  ],
+  "expected": "v0.2.1 HANDOFF, current-status, semantic-audit, verification baselines read and recorded"
+}

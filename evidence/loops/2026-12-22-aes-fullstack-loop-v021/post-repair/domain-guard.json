@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_DOMAIN_QA_SEMANTIC_GUARD",
+  "status": "STRUCTURAL_OK_NOT_FORMAL",
+  "ok": true,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "receipt": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\evidence\\windforge\\pdqs-receipt.json",
+  "subject_digest": "89a6e7d6e3a4e1f3c8ebeaf6289db1a760a6c6d2a784466fd91178f901a961c1",
+  "checks": {
+    "criteria_exact_60": true,
+    "hard_gates_exact_15": true,
+    "two_review_arms": true,
+    "semantic_chain_errors": 0
+  },
+  "errors": []
+}

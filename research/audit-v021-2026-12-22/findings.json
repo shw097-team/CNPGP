@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_V021_AES_FULLSTACK_AUDIT_FINDINGS",
+  "audited_revision": "2026.12.22-r7",
+  "audited_product": "0.2.1",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "final_verdict": "V021_AUDIT_REPAIRED_WITH_RECORDED_RESIDUALS",
+  "responses": [
+    {"id": "D1", "severity": "P0", "status": "REPAIRED", "short": "MASTER-BLUEPRINT stale digest/thresholds/R58-R63/duplicate addendum", "repair": "AMBP/MASTER-BLUEPRINT.md rewritten"},
+    {"id": "D2", "severity": "P1", "status": "REPAIRED", "short": "sources.json stale glossary/pins/DAG future/non_goals/hosts", "repair": "AMBP/sources.json fixed and real Compiler 0.4.0 recompiled; bundle digest 141aac46 -> 393f3241"},
+    {"id": "D3", "severity": "P1", "status": "REPAIRED", "short": "AMBP/README.md old state/digest/entry points", "repair": "rewritten for r7/v0.2.1"},
+    {"id": "D4", "severity": "P1", "status": "REPAIRED", "short": "dist/cnpgp-0.2.0-* on main no longer matched v0.2.0 tag", "repair": "restored original bytes from git tag v0.2.0"},
+    {"id": "D5", "severity": "P1", "status": "REPAIRED", "short": "machine_summary open_cr CR-01..31, pa_product_hold, cnpgp 0.2.0, Godot profile stale", "repair": "AMBP/machine/machine_summary.json updated"},
+    {"id": "D6", "severity": "P1", "status": "REPAIRED", "short": "OIRP-ATOMS current statuses still OPEN/HOLD/CANDIDATE", "repair": "status RESOLVED_PROVENANCE_R7 with historical_status preserved"},
+    {"id": "D7", "severity": "P1", "status": "REPAIRED", "short": "requirement-coverage atom_ids mismatched OIRP atoms", "repair": "rebuilt atom_ids from OIRP-ATOMS mapped_requirements; 42/63 mapped, 21 marked NO_OIRP_ATOM_PRE_R4_HISTORICAL"},
+    {"id": "D8", "severity": "P2", "status": "REPAIRED", "short": "semantic-audit input_latency_ms_mean 0.28 vs evidence 0.178/0.212", "repair": "set 0.195 with basis ref"},
+    {"id": "D9", "severity": "P2", "status": "REPAIRED", "short": "r7 metadata kind R6 and owner-decision-request r6 path", "repair": "r7 kinds and AMBP/r7/owner-decision-request.json"},
+    {"id": "D10", "severity": "P1", "status": "REPAIRED", "short": "GPCR 23 capabilities / capability-level registry / RFCC gates missing", "repair": "stack/capability-registry.json + schema + verifier + 7 tests + verification evidence"},
+    {"id": "D11", "severity": "P1", "status": "REPAIRED", "short": "lock provider id vs provider-registry identity alias mismatch", "repair": "stack/provider-identity-crosswalk.json"},
+    {"id": "R-A1", "severity": "P0", "status": "OPEN_BLOCKING", "short": "33 U-T current PASS rows cite execution-records.json that has no U-T records; r7 acceptance table marks them HISTORICAL_BASELINE_NOT_R7_EXECUTION"},
+    {"id": "R-A2", "severity": "P0", "status": "OPEN_BLOCKING", "short": "requirement-coverage r7_case_ids/task_ids still templated (9/56 DAG tasks referenced); 52/83 acceptance oracle text differs from sources expected"},
+    {"id": "R-A3", "severity": "P1", "status": "OPEN_BLOCKING", "short": "64/83 acceptance cases are HISTORICAL_BASELINE_NOT_R7_EXECUTION; only 19/83 r7 re-verified"},
+    {"id": "R-B1", "severity": "P1", "status": "OPEN_BLOCKING", "short": "9 SBB decisions fail contracts/domain/acquisition-decision.schema.json; provider_state Qualified conflicts registry 0 Qualified; digest/rights refs inconsistent"},
+    {"id": "R-B2", "severity": "P1", "status": "OPEN_BLOCKING", "short": "provider-registry (267) and toolchain.lock (17) do not validate against provider.schema.json; capability_ids has no backing taxonomy"},
+    {"id": "R-B3", "severity": "P1", "status": "OPEN_RECORDED", "short": "capability registry license_coverage 63.64% (aes-pa-ases, blender-python, git, python missing license); 3 capabilities DEFER with reactivation_condition; matrix 72 normalized duplicate names"},
+    {"id": "R-C1", "severity": "P2", "status": "OPEN_RECORDED", "short": "100 lifecycle receipts mechanically hash-valid but templated (8 detail templates, 45 share 3 refs)"},
+    {"id": "R-D1", "severity": "P1", "status": "OPEN_RECORDED", "short": "AMBP/machine/checkrun_contract.tsv still carries old NOT_RUN/HOLD rows"},
+    {"id": "R-D2", "severity": "P2", "status": "OPEN_RECORDED", "short": "release docs old verifier-state wording; GitHub release created_at after published_at; skills legacy refs"}
+  ],
+  "verified_passes": {
+    "pytest": "90 passed",
+    "node_r1": "5/5",
+    "node_r2": "7/7",
+    "verify_full_landing": "CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7 errors=[]",
+    "verify_release": "RELEASE_VERIFIED_LOCAL_STRUCTURAL",
+    "capability_registry": "CAPABILITY_REGISTRY_STRUCTURAL_OK rfcc_gates 9/10",
+    "secret_scan": "0 findings"
+  }
+}

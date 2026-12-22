@@ -4,7 +4,7 @@
 
 - **Product release：** `CNPGP 0.2.1`／`MAIN_PRIMARY_RELEASED_V0_2_1`／`MAIN_PRIMARY_RELEASED_V0_2_1_TEST_ENV_ONLY`；本次 Owner 明確授權正式升格 `v0.2.1`，建立 annotated tag 與 GitHub Release `v0.2.1`，併入 `main` 並上傳 6 個 release assets。
 - **授權與 release 文件：** `AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md`、`RELEASE-v0.2.1.md`、`README.md`、`AGENTS.md`、`GOAL.md`、`PLAN.md`、`TASKS.md`、`docs/PLUGIN-INSTALL.md`。
-- **內容：** 將已 compile 與本地驗收的 **AMBP r7 audit-gap full remediation** 升格為產品 `0.2.1`：r7 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`、63 requirements／83 acceptance cases／56 DAG tasks／24 OIRP atoms；PDQS 85/75/80 強制；A7/B7 保守加權 `85.20`、domain min `82`、critical min `84`、HG `15/15 PASS`；75 條真 QA command/raw；WASAPI audio sync skew `0`；input latency mean `0.18–0.21ms`；100 item-specific lifecycle receipts；GUT `10/10`（313 asserts）；gameplay `40/40`；R1 Node `5/5`；R2 Node `7/7`。
+- **內容：** 將已 compile 與本地驗收的 **AMBP r7 audit-gap full remediation** 升格為產品 `0.2.1`：r7 bundle digest `393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50`、63 requirements／83 acceptance cases／56 DAG tasks／24 OIRP atoms；PDQS 85/75/80 強制；A7/B7 保守加權 `85.20`、domain min `82`、critical min `84`、HG `15/15 PASS`；75 條真 QA command/raw；WASAPI audio sync skew `0`；input latency mean `0.18–0.21ms`；100 item-specific lifecycle receipts；GUT `10/10`（313 asserts）；gameplay `40/40`；R1 Node `5/5`；R2 Node `7/7`。
 - **Release 產物：** `dist/wheel/cnpgp-0.2.1-py3-none-any.whl`、`dist/cnpgp-0.2.1-plugin.zip`、`dist/cnpgp-0.2.1-full.zip`、`dist/SHA256SUMS.txt`、`dist/ARTIFACTS.json`、`DELIVERY-MANIFEST.json`；`plugin-dist/` 已重建為 `0.2.1`。
 - **Release commit／tag：** release commit `cf42873c02f329c26ac2ff73071e0bc7afa51fac`；annotated tag `v0.2.1` object `97cfff9a1b4ca37fb81f5c01c76e2bb7f7498c0c`；GitHub Release id `492059356`（<https://github.com/shw097-team/CNPGP/releases/tag/v0.2.1>）；wheel、plugin ZIP、full ZIP、`SHA256SUMS.txt`、`ARTIFACTS.json`、`DELIVERY-MANIFEST.json` 共 6 assets 已上傳且 size／SHA-256 讀回一致（audit 修補後替換上傳）。
 - **遠端讀回：** `evidence/release-v0.2.1/remote-readback.json` 確認 release 當時 `main` 與 tag peeled commit 同為 `cf42873…`、6 assets 與歷史 `v0.1.0`／`v0.2.0` tags 未變；後續 readback/closeout 文件提交只推進 `main`，不回寫 tag 或 Release assets。
@@ -18,7 +18,7 @@
 
 ## 0.0 現行 AMBP r7 Audit-Gap Remediation（2026-12-22；new session 請先讀）
 
-- **AMBP current：** `2026.12.22-r7`／`MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`／`scope_state=OPEN`／`CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`；Compiler 0.4.0 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`。
+- **AMBP current：** `2026.12.22-r7`／`MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`／`scope_state=OPEN`／`CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`；Compiler 0.4.0 bundle digest `393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50`。
 - **先讀：** `AMBP/MASTER-BLUEPRINT.md` → `AMBP/current/current-status.json` → `AMBP/r7/semantic-audit.json` → `AMBP/HANDOFF-AMBP-R7.md` → `verification/AMBP-R7-ACCEPTANCE.md` → `evidence/repair-r7-2026-12-22/verification.json`。
 - **核心證據：** PDQS thresholds 85/75/80 enforced；A7/B7 reviewers both bind current subject/build，conservative weighted **85.20**，domain min **82**，critical min **84**，15/15 HG PASS；75 real QA command records + raw argv/exit/hash；WASAPI audio sync event-driven 0-frame；input latency p95 ~0.12ms；mean frame 18.2–18.4ms/p95 16.666ms/~54fps；100 item-specific lifecycle receipts；OIRP unresolved_cr=[]；r6 archive preserved immutable。
 - **邊界：** 全部 local `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`；v0.1.0/v0.2.0 tags/Release/assets 不改；無 host attestation/J5/formal/Steam/human preference/OSS license claim。
@@ -68,7 +68,7 @@
 ## 4. 權威、Owner ruling 與回滾
 
 - 現行權威：Owner 2026-12-22 `v0.2.1` 明確發布授權（`AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md`）與 current r7 授權 > AES 0.9.0（AMBP `2026.12.21-r10`）／CKRS 0.6.0 matching tree／Compiler 0.4.0／FDE Stack 0.2.0 > CNPGP AMBP r7 current baseline > 歷史 r4/r5/r6 與一般 docs。
-- CNPGP 主藍圖目前是 **AMBP r7**（`2026.12.22-r7`、`scope_state=OPEN`、bundle digest `141aac46…d159`）；由真 Compiler 0.4.0 編譯。r4/r5/r6 封存在 `AMBP/archive/`，只作歷史，不得冒充 current；`AMBP/bundle/` 不手改。
+- CNPGP 主藍圖目前是 **AMBP r7**（`2026.12.22-r7`、`scope_state=OPEN`、bundle digest `393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50`）；由真 Compiler 0.4.0 編譯。r4/r5/r6 封存在 `AMBP/archive/`，只作歷史，不得冒充 current；`AMBP/bundle/` 不手改。
 - 作品授權維持現狀（全部權利保留、`LicenseRef-CNPGP-Proprietary-Pending`）；外部獨立評測不使用；J5／宿主簽章維持可選待簽；store／Steam 不在 local scope；以上皆非阻斷、無須重複提醒。`godogen_assets=DO_NOT_INSTALL_GATED_OFF`。
 - 回滾入口：產品歷史 tag／Release `v0.2.0`／`v0.1.0`；AMBP r6 `AMBP/archive/sources-2026.12.21-r6.json` + `AMBP/archive/bundle-2026.12.21-r6/`；工具鏈 `evidence/toolchain-install/ROLLBACK.md`；private delivery `evidence/release-v0.2.1/lkg-rollback.json`；release artifacts 用 `dist/ARTIFACTS.json` + `dist/SHA256SUMS.txt` 驗證。
 
@@ -167,3 +167,12 @@ python -B scripts\build_windforge_qa.py
 ## 5. 目前狀態字串
 
 `AMBP_R4_HISTORICAL_BASELINE / FULLSTACK_LOCAL_VERIFIED_COMPLETE / TG_INSTALL_01_PASS_LOCAL / TG_INSTALL_02_PASS_LOCAL_CR25_OFF / TG_INSTALL_03_PASS_LOCAL_SUPPLY_TOOLS / WINDFORGE_HEADLESS_ENGINE_INPUT_JOURNEY_PASS / PDQS_HG_ADVQA_LOCAL_QA_PASS / PRIVATE_WINDOWS_DELIVERY_DISTINCT_LKG_ROLLBACK_PASS / FROST_LANTERN_THIRD_GAME_HOLDOUT_PASS / AUTOMATED_TESTS_PASS_RULES_UNCHANGED / PRODUCT_V0_1_0_IMMUTABLE / BACKGROUND_ONLY`
+
+## Active Additive LOOP — 2026-12-22 AES 全棧 v0.2.1 稽核與修補
+
+- Mission：`CNPGP-V021-AES-FULLSTACK-LOOP-2026-12-22`（AES 0.9.0/r10 M1 local receipts、4 個唯讀子代理並行、JIT 動態 DAG）。
+- 結果：`V021_AUDIT_REPAIRED_WITH_RECORDED_RESIDUALS`；報告 `research/audit-v021-2026-12-22/AUDIT-REPORT.md`、`findings.json`；收據 `evidence/loops/2026-12-22-aes-fullstack-loop-v021/`。
+- 修補：D1–D11（MASTER-BLUEPRINT/README/sources 漂移、真 Compiler 0.4.0 重編 AMBP r7 bundle digest `393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50`、還原 main 上被改寫的 `dist/cnpgp-0.2.0-*` 歷史 bytes、machine_summary/OIRP/coverage atoms/semantic-audit 修正、GPCR 23-capability registry + crosswalk + verifier + 7 tests）。
+- 回歸：pytest 90 passed；Node R1 5/5、R2 7/7；full-landing/guard/release/ambp/fullstack/adjudication/domain/capability verifiers PASS；secret scan 0。
+- 未關閉殘留（OPEN_BLOCKING／RECORDED，見 findings.json）：R-A1 33 U-T 無獨立 raw 證據、R-A2 case/task 級追溯模板化、R-A3 64/83 acceptance 為歷史 baseline、R-B1 SBB decisions 不合 domain schema／provider_state 衝突、R-B2 provider schema 未被驗證、R-B3 license coverage 63.64% + 3 DEFER、R-C1 lifecycle 模板、R-D1 checkrun_contract 舊 HOLD、R-D2 文件/時間戳/skills 殘留。
+- 邊界：v0.2.1 tag/Release/assets 不改寫；本輪為 main 上 post-release 修補；`TEST_ENV_ONLY_LOCAL_STRUCTURAL`，不宣稱 formal qualification/J5/host/Steam/OSS。

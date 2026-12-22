@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_AES_LOOP_WP_COMPLETE",
+  "task_id": "A06",
+  "aes": "0.9.0/r10",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_CONTROL_RECEIPTS",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "mission_id": "CNPGP-V021-AES-LOOP-A06-2026-12-22",
+  "ticket_id": "tkt-fa4d4b0b33e3354d",
+  "grant_id": "grant-a0b808f3c646607f",
+  "verify_allow": true,
+  "verify_deny_wrong_scope": true,
+  "result_receipt_ref": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/result-receipt.json"
+}

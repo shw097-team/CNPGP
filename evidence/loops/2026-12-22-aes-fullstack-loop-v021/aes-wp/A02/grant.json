@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "kind": "EXECUTION_GRANT",
+  "activation_id": "act2-21c8340062b4e817",
+  "activation_digest": "cf4e78d7f310724dc7b84e6af1fc0f910abd3ac645276ceba97036b924466085",
+  "mission_id": "CNPGP-V021-AES-LOOP-A02-2026-12-22",
+  "goal_digest": "053ad338ef3067396862c5bc090abf6dddb1bff46b4c11b29ad513daf2fd79d1",
+  "plan_id": "plan-cnpgp-v021-loop-a02-2026-12-22",
+  "plan_revision": 1,
+  "plan_digest": "3945d08611f9f916eef3a78680d15df7aaa2b0be78071d661e0187d1c643e85e",
+  "task_id": "A02",
+  "lane_id": "lane-main",
+  "role": "implementer",
+  "write_scope": [
+    "evidence/loops/2026-12-22-aes-fullstack-loop-v021",
+    "research/audit-v021-2026-12-22"
+  ],
+  "profile": "aes-joint",
+  "mode": "M1",
+  "ticket_id": "tkt-f724ee713e551527",
+  "attempt_id": "55d0a6b9c3261bad330cbfdfc5e63c1ff2770a075f342a65fa56a6084f648089",
+  "issuer": "aes-local-test-env",
+  "lease_id": "lease-a78d71ca9578c206",
+  "fencing_token": "2db8f46683ba8ab79349d72daeb68514",
+  "aes_state_db": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\evidence\\loops\\2026-12-22-aes-fullstack-loop-v021\\aes-wp\\A02\\state.db",
+  "issued_at": "2026-12-22T10:34:00Z",
+  "expires_at": 1797935939.9464371,
+  "state": "ACTIVE",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "grant_id": "grant-44f8da844c00e3fc",
+  "digest": "99e174f108e788ed1dc61f3c37d8dbce0e1b982471fd362ab512466bdf540d85"
+}

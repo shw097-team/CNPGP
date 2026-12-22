@@ -222,6 +222,7 @@ def validate(root: Path, version: str) -> dict[str, Any]:
                 errors.append("version_rebind current_src_tree_digest mismatch")
     toolchain_bindings_ok = len(errors) == binding_error_start
 
+    manifest_error_start = len(errors)
     manifest_path = root / "DELIVERY-MANIFEST.json"
     if manifest_path.is_file():
         manifest = read_json(manifest_path, errors)
@@ -245,6 +246,7 @@ def validate(root: Path, version: str) -> dict[str, Any]:
                     errors.append(f"DELIVERY-MANIFEST hash mismatch {rel}")
     else:
         errors.append("missing DELIVERY-MANIFEST.json")
+    delivery_manifest_ok = len(errors) == manifest_error_start
 
     return {
         "schema_version": 1,
@@ -263,7 +265,7 @@ def validate(root: Path, version: str) -> dict[str, Any]:
             "zip_hygiene": True,
             "release_docs": True,
             "toolchain_bindings": toolchain_bindings_ok,
-            "delivery_manifest": True,
+            "delivery_manifest": delivery_manifest_ok,
         },
         "errors": errors,
     }

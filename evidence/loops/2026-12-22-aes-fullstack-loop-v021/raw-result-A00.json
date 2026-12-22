@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "kind": "AES_TASK_RESULT_V1",
+  "task_id": "A00",
+  "status": "APPLIED_LOCAL",
+  "producer": "main",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_CONTROL_RECEIPTS",
+  "summary": "AES 0.9.0/r10 與 CKRS 0.7.0 plugin CLI version/doctor 已實跑；Compiler 0.4.0 compile 可重現 r7 content_digest；loop goal/plan/activation 建立。",
+  "evidence_refs": [
+    "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/00-version.json",
+    "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/01-doctor.json"
+  ]
+}

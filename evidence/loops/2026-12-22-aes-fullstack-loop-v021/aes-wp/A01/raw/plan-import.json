@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "goal_binding": {
+    "ok": true,
+    "schema_version": 1,
+    "kind": "GOAL_BINDING",
+    "mission_id": "CNPGP-V021-AES-LOOP-A01-2026-12-22",
+    "goal_key": "d1a7d7f1323d75d4fbdef929ce2ee4a800c6acad183eca899f805f808e582d28",
+    "goal_id": "goal-cnpgp-v021-loop-a01-2026-12-22",
+    "goal_digest": "d1a7d7f1323d75d4fbdef929ce2ee4a800c6acad183eca899f805f808e582d28",
+    "objective_digest": "12ca90aee3511b73e73eee9025ec296f41aa4d31f431f7f5770819b33524458b",
+    "native_goal_ref": null,
+    "source": "PORTABLE_GOAL",
+    "bound_at": "2026-12-22T10:33:56Z",
+    "host_receipt_id": null,
+    "host_authenticity_verified": false,
+    "digest": "21382c897fd2e642303eda7a038157deb96a364013e3b3b57e072ff0e0dd3856",
+    "reused": false
+  },
+  "plan_revision": {
+    "schema_version": 1,
+    "kind": "PLAN_REVISION",
+    "plan_id": "plan-cnpgp-v021-loop-a01-2026-12-22",
+    "revision": 1,
+    "mission_id": "CNPGP-V021-AES-LOOP-A01-2026-12-22",
+    "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "goal_id": "goal-cnpgp-v021-loop-a01-2026-12-22",
+    "status": "ACTIVE",
+    "tasks": [
+      {
+        "task_id": "A01",
+        "depends_on": [],
+        "lane_id": "lane-main",
+        "write_scope": [
+          "evidence/loops/2026-12-22-aes-fullstack-loop-v021",
+          "handoff.md"
+        ],
+        "expected": "v0.2.1 HANDOFF, current-status, semantic-audit, verification baselines read and recorded",
+        "input_digest": "5d7c721511533988847390fa8ec20559e97b7585c11b75993e448591ba304b6c",
+        "acceptance_ref": "AMBP/acceptance/cases.tsv",
+        "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+      }
+    ],
+    "change_reason": "Single-task M1 mission for this audit-loop node (AES M1 next is single-ticket).",
+    "actor": "main",
+    "created_at": "2026-12-22T10:33:56Z",
+    "digest": "4ccb54684ab08ed9d82a6af68fc145703495a7640af51cfb9db157646142fe91"
+  },
+  "reused": false
+}

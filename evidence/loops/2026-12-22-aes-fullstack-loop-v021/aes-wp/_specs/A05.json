@@ -1,0 +1,8 @@
+{
+  "objective": "Regression after repair: pytest, Node, all verifiers, secret scan, manifest rebuild",
+  "scope": [
+    "evidence/loops/2026-12-22-aes-fullstack-loop-v021",
+    "DELIVERY-MANIFEST.json"
+  ],
+  "expected": "pytest 90 passed, Node 5/5+7/7, verifiers PASS, secret scan 0"
+}

@@ -2,7 +2,7 @@
 
 > **Status:** `CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`
 > **Claim scope:** `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`; `formal_qualification=false`; `host_authenticity_verified=false`
-> **Revision:** `2026.12.22-r7`; **True Compiler 0.4.0 bundle digest:** `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`
+> **Revision:** `2026.12.22-r7`; **True Compiler 0.4.0 bundle digest:** `393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50`
 > **Stack:** AES 0.9.0 / AMBP 2026.12.21-r10; AES-CKRS 0.6.0 tree `6ec12a4d…`; PA Blueprint Compiler 0.4.0; FDE Stack 0.2.0
 
 ## Main checks

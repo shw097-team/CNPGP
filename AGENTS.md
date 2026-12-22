@@ -6,11 +6,11 @@
 
 - **Product release：** `0.2.1` / `MAIN_PRIMARY_RELEASED_V0_2_1`；GitHub tag／Release `v0.2.1`。
 - **歷史 immutable：** `v0.1.0`、`v0.2.0` 的 tags／GitHub Releases／assets 與 `AMBP/archive/`（r4/r5/r6）不得改寫。
-- **AMBP current：** `2026.12.22-r7`、`MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`、`scope_state=OPEN`、`CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`；真 Compiler 0.4.0 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`。
+- **AMBP current：** `2026.12.22-r7`、`MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`、`scope_state=OPEN`、`CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`；真 Compiler 0.4.0 bundle digest `393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50`。
 - **Current truth：** `AMBP/current/current-status.json/.tsv`、`AMBP/r7/`、`verification/AMBP-R7-ACCEPTANCE.md`、`evidence/repair-r7-2026-12-22/verification.json` 是唯一現行入口；`AMBP/archive/` 只作歷史 provenance。
 - **Current stack：** AES `0.9.0` / AMBP `2026.12.21-r10`、AES-CKRS `0.6.0` tree `6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1`、PA Blueprint Compiler `0.4.0`、FDE Stack `0.2.0`。
 - **PDQS/QA：** 85/75/80 強制門檻；A7/B7 保守加權 `85.20`、最低域 `82`、關鍵域最低 `84`、HG `15/15 PASS`；60 criteria + 15 gates 共 75 條真命令；Q11.1–11.5 為 Owner ruling N/A。
-- **回歸：** pytest `83 passed`、GUT `10/10`（313 asserts）、gameplay `40/40`、R1 Node `5/5`、R2 Node `7/7`、private Windows delivery/install rollback PASS、secret scan 0 findings。
+- **回歸：** pytest `90 passed`（v0.2.1 release 快照 83 + post-release capability-registry 7）、GUT `10/10`（313 asserts）、gameplay `40/40`、R1 Node `5/5`、R2 Node `7/7`、private Windows delivery/install rollback PASS、secret scan 0 findings。
 - **渲染／音訊：** background-only hidden ANGLE GPU、WASAPI；雙 art profile 各 24 張 1280×720 frames；audio sync skew 0；mean frame `18.2–18.4ms`、p95 `16.666ms`、約 `54fps`。
 - **Reward／Evidence ceiling：** `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`／`TEST_ENV_ONLY_LOCAL_STRUCTURAL`；`host_authenticity_verified=false`、`formal_qualification=false`。
 - **License：** `LicenseRef-CNPGP-Proprietary-Pending`（全部權利保留）。

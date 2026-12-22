@@ -51,9 +51,9 @@
 - 把特定遊戲角色、規則、關卡或世界觀寫入 game-neutral core
 - 擷取商業遊戲角色、圖像、音樂或關卡
 - 未經 Owner 公開發布或宣稱 formal qualification
-- 不把 AMBP r4 升格偷渡為 CNPGP 0.2.0 或新 GitHub Release/tag；v0.1.0 tag 與 release assets 保持 immutable。
+- v0.1.0/v0.2.0 歷史 tag、Release、assets 保持 immutable；新版本發布只依 Owner 明確授權，歷史 archive 不改寫。
 - PDQS 是 CNPGP 內部候選品質協議，不是 Valve 官方規格、不證明人類偏好、玩家喜好或購買意願，也不執行問卷/訪談。
-- 不建立新的 OIRP/AIKD/SBB/CEE/RCA/CI runtime；P8 未落地前只記 advisory/shadow 契約投影，正式啟用須 AES 原權面。
+- 不建立第二套 OIRP/AIKD/SBB/CEE/RCA/CI runtime 或第二 scheduler/task store；本地受管 runtime 與契約投影不得冒充 AES 原權面或 formal qualification。
 - 不把測試清單、研究報告、bundle digest 或工具的 Selected 狀態冒充目標遊戲/目標硬體的 runtime PASS。
 - 不以 r5 AMBP structural baseline 冒充新遊戲版本、GPU 品質、Steam store kit 或 formal qualification。
 - 不把 r4 historical baseline 的 PENDING_IMPLEMENTATION/NOT_RUN 直接回寫成 PASS；改由 current overlay 標示現況。

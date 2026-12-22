@@ -2,7 +2,7 @@
   "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
   "formal_qualification": false,
   "historical_r5_ref": "AMBP/archive/r5-metadata-2026.12.21/r5/tool-coverage.json",
-  "kind": "CNPGP_R6_TOOL_COVERAGE",
+  "kind": "CNPGP_R7_TOOL_COVERAGE",
   "local_tool_receipts": 16,
   "local_tools_gated_off": 1,
   "local_tools_verified": 15,

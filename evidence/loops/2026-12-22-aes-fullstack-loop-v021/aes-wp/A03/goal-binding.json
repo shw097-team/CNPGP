@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "kind": "GOAL_BINDING",
+  "mission_id": "CNPGP-V021-AES-LOOP-A03-2026-12-22",
+  "goal_key": "1972468e3f161798b759bfa79dd574ef96826c1656c96009155351dffaaa0805",
+  "goal_id": "goal-cnpgp-v021-loop-a03-2026-12-22",
+  "goal_digest": "1972468e3f161798b759bfa79dd574ef96826c1656c96009155351dffaaa0805",
+  "objective_digest": "f58e19c6e6ecc781501e6c71ef0147dc9c96d620d21c4559110664c2193bfc7c",
+  "native_goal_ref": null,
+  "source": "PORTABLE_GOAL",
+  "bound_at": "2026-12-22T10:34:01Z",
+  "host_receipt_id": null,
+  "host_authenticity_verified": false,
+  "digest": "896958445088304cd24ab9c0489d552c05d3b38f0c578acad67f4039f793ec16",
+  "reused": false
+}

@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "done": false,
+  "ticket": {
+    "schema_version": 1,
+    "kind": "DISPATCH_TICKET",
+    "mission_id": "CNPGP-V021-AES-LOOP-A03-2026-12-22",
+    "plan_id": "plan-cnpgp-v021-loop-a03-2026-12-22",
+    "plan_revision": 1,
+    "plan_digest": "56a8059121f61a9f557df19f7f82fb0d43ceead8635bd3529b2f12fd03255529",
+    "activation_id": "act2-667cc49b171edbee",
+    "task_id": "A03",
+    "lane_id": "lane-main",
+    "role": "implementer",
+    "write_scope": [
+      "research/audit-v021-2026-12-22"
+    ],
+    "base_commit": "c54983911a7c13a5d5daf80afc118275113c3e5c",
+    "expected_output_schema": "AES_TASK_RESULT_V1",
+    "single_use_nonce": "00549514e9fc8aa041430b31c6293880",
+    "issued_by": "main",
+    "issued_at": "2026-12-22T10:34:02Z",
+    "expires_at": 1797935942.6432245,
+    "state": "ISSUED",
+    "host_authenticity_verified": false,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "ticket_id": "tkt-dee1e5c8c3212de1",
+    "digest": "8ff7afefef898d19770f48e103b5d07bf74aecaf428d35384e6b9fe385efd464"
+  }
+}

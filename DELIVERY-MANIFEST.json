@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-22T10:08:00Z",
+  "created_at": "2026-12-22T10:43:43Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -770,8 +770,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 7243,
-      "sha256": "fd9bab39af424f238b02e917ea2c538d8b50ff3d3ec2a690c5a4a524966f35d2"
+      "bytes": 7310,
+      "sha256": "1ec2061e1bffc06dfdc3eae9dfeffd8cf909e74d224ea89c03554cb3751f39c1"
     },
     {
       "path": "AMBP/acceptance/cases.tsv",
@@ -1416,12 +1416,12 @@
     {
       "path": "AMBP/bundle/bundle.json",
       "bytes": 4087,
-      "sha256": "46017ca4c1232995207cfe140bbbbef5605a592e4d113f79b613397bb8b8a64c"
+      "sha256": "7d2827bd682ee02367c86b0fda7ffd5b1d0ae40b0b9cc70a82129a7b1e07b8ef"
     },
     {
       "path": "AMBP/bundle/dag.tsv",
-      "bytes": 6949,
-      "sha256": "3923c602285549a733a03911cae40bde15b71415fffab1db09ec050a0218b61a"
+      "bytes": 7061,
+      "sha256": "452dd16ec6aaf594da5c2dd79fa3d4ddd346bb64221f1fa53e6481faee50a802"
     },
     {
       "path": "AMBP/bundle/discovery.json",
@@ -1430,23 +1430,23 @@
     },
     {
       "path": "AMBP/bundle/packs/01-intent-outcomes.md",
-      "bytes": 13564,
-      "sha256": "3592ae75cb964aac5ca119334857933aeca272afa280166bf7f754bbeda34b92"
+      "bytes": 13615,
+      "sha256": "135e36ec1e721f78b80c6555ae58cde20c87a295f1f21c6361ab70a9ab90fe67"
     },
     {
       "path": "AMBP/bundle/packs/02-domain-requirements.md",
-      "bytes": 19030,
-      "sha256": "e062fdbd04d02c40ed8dad79106351ffa3b070b47d2b69cb7fbf410b43e03849"
+      "bytes": 19477,
+      "sha256": "30c332fb1614a624276242e01755b92c65fe44a9abaac39f7f0ba6f4f5cad32d"
     },
     {
       "path": "AMBP/bundle/packs/03-architecture-contracts.md",
-      "bytes": 11083,
-      "sha256": "11ee1e91eb7a770a1795d047f07cde2de8329600e830978905d43a43109e2b56"
+      "bytes": 11209,
+      "sha256": "54d44efd60a76e11c4fd8a869b3f9df1284f8a795e8f7173f3da603b0c344cd4"
     },
     {
       "path": "AMBP/bundle/packs/04-implementation-verification.md",
-      "bytes": 14775,
-      "sha256": "59d4d0823236049d17889eb725884cc9a6c6bea9473f6130c3be73f215260d7b"
+      "bytes": 14887,
+      "sha256": "ec5deeb99226b3c7f6858b7b19999bae43bfcaf2fb19734f7b36004227f44dad"
     },
     {
       "path": "AMBP/current/current-status.json",
@@ -1515,18 +1515,18 @@
     },
     {
       "path": "AMBP/machine/machine_summary.json",
-      "bytes": 7110,
-      "sha256": "8cff945a832b42c7cdea598a226165141c914a4898ece9b8b15edd7dd1268de8"
+      "bytes": 7326,
+      "sha256": "40676147296b106cf1f9be8eab4a1d476d497fecfb5eb5041bde341ff4c37ba5"
     },
     {
       "path": "AMBP/MASTER-BLUEPRINT.md",
-      "bytes": 12798,
-      "sha256": "ed1d26adf66b1739e80f75cb580ff03cd472270e1db800f42e08b7ef09797fce"
+      "bytes": 10766,
+      "sha256": "564fc827007880306afc29c89bab5146284bb980e36a9a8fd953a3cacc2d4330"
     },
     {
       "path": "AMBP/OIRP-ATOMS.jsonl",
-      "bytes": 11232,
-      "sha256": "8ace9d02f01fd2bca750cf2cc3420d87c210cefa8dab5d0152e46df480d40304"
+      "bytes": 11537,
+      "sha256": "14bc9a7bc64de6e30aa1e24747136db4f92d2068807de5c9f659ad6f8140b626"
     },
     {
       "path": "AMBP/OIRP-COVERAGE.json",
@@ -1801,7 +1801,7 @@
     {
       "path": "AMBP/r7/governance-budget.json",
       "bytes": 557,
-      "sha256": "9698a79b4ebb286a457d929b71e52910636ca91a7dae7adc9bd128ceb139c646"
+      "sha256": "0766ea1c3dce8cb6ea9685ab92e4483face6f888156283bb0ab7bdc100a0b4ef"
     },
     {
       "path": "AMBP/r7/owner-decision-request.json",
@@ -1815,13 +1815,13 @@
     },
     {
       "path": "AMBP/r7/requirement-coverage.tsv",
-      "bytes": 14730,
-      "sha256": "23d8fe9b449ae2b36ca774d38caa7d0f49abdffab5edc6878f50a82fb213212c"
+      "bytes": 14410,
+      "sha256": "ce67d195fb709eed03fd28c5e1ebfe0a1642a07d7da22bdffc4b69e5054a545a"
     },
     {
       "path": "AMBP/r7/semantic-audit.json",
-      "bytes": 1592,
-      "sha256": "9208d5a34f458cf501610a1612da3362247c9ae7b20db03daf70949b8d8b599c"
+      "bytes": 1728,
+      "sha256": "8616bd29906d89b7a05c222880d34b66c85cd422eb29fc9fb0937b48b219a459"
     },
     {
       "path": "AMBP/r7/stack-binding.json",
@@ -1831,22 +1831,22 @@
     {
       "path": "AMBP/r7/tool-coverage.json",
       "bytes": 797,
-      "sha256": "01006608168d08fd05df87b7ecbb776368f88af216e4a91c10dd2de0486d8ff5"
+      "sha256": "59cbfca0bb88c617638714734f9d6343dfc7821cc4588ba288275e94765ca006"
     },
     {
       "path": "AMBP/r7/unattended-policy.json",
       "bytes": 644,
-      "sha256": "94619fc04c412f451a221d0a37f9dea73627b1a251fe89192ee802d3c71cc296"
+      "sha256": "c1c75101fe191f9766438fed5fd2ea356b85fd05a546e316aa9607e1e1ee6668"
     },
     {
       "path": "AMBP/README.md",
-      "bytes": 3767,
-      "sha256": "953a35f851437e15234990735d55afbe1310c01e470df88cfab08d1bfbe5396f"
+      "bytes": 4116,
+      "sha256": "f97eba23581dd3c7bac7f29642fa63e1d2d5670796e08a4ca97e52ea34936d24"
     },
     {
       "path": "AMBP/sources.json",
-      "bytes": 84982,
-      "sha256": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4"
+      "bytes": 85718,
+      "sha256": "7f004aab2574f39bc310c983585c5d4db45ec3f60a47d9895558118379a980f8"
     },
     {
       "path": "AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md",
@@ -1974,6 +1974,11 @@
       "sha256": "2a04eae4d61c01519c57baf7e0b1a766389feac364484aaa61ae9a7c3a693edd"
     },
     {
+      "path": "contracts/domain/capability-registry.schema.json",
+      "bytes": 1946,
+      "sha256": "9031f836402ae00c13bb183917f7e2fefd4d3960b2478b58e8f3dec6794182fc"
+    },
+    {
       "path": "contracts/domain/checkpoint.schema.json",
       "bytes": 1742,
       "sha256": "f35fc267a5604f9cca0d26da8d422a135083a69be2896a5d2a519ccc4842e28c"
@@ -2025,13 +2030,13 @@
     },
     {
       "path": "dist/cnpgp-0.2.0-full.zip",
-      "bytes": 68804174,
-      "sha256": "6d84d0d6f9db1d994287fcf85f92c720139f28fe54b9798058c3b16fe60cab9e"
+      "bytes": 21870000,
+      "sha256": "7cbed0cc2dbd8eac0df6e5ed600c7af8ef87a2bbc4c8c5d9dc8975ade0b3ff99"
     },
     {
       "path": "dist/cnpgp-0.2.0-plugin.zip",
-      "bytes": 2271295,
-      "sha256": "b1c9313809dd917ac3115da3a09e150b16de9821ec444f82d8485e1e4d1448be"
+      "bytes": 1023318,
+      "sha256": "26e2def53f57ea156a103a910519be28ffab3f45a43163052b0f65c0ca6d358f"
     },
     {
       "path": "dist/cnpgp-0.2.1-full.zip",
@@ -2055,8 +2060,8 @@
     },
     {
       "path": "dist/wheel/cnpgp-0.2.0-py3-none-any.whl",
-      "bytes": 57162,
-      "sha256": "33b7bbad1efe9e4eed4fcb66518c60171ed0b86a2577c0d710900cd87b97f5e7"
+      "bytes": 45944,
+      "sha256": "2784d2786dfd697daa9d605858b3e973d2a88790e32b6cebb300bf9ac79c2987"
     },
     {
       "path": "dist/wheel/cnpgp-0.2.1-py3-none-any.whl",
@@ -2697,6 +2702,11 @@
       "path": "evidence/browser-r4/screenshots/r2-08-mobile-menu.png",
       "bytes": 215987,
       "sha256": "a5c7c6891ebe273077b259f3f1b567fc4eff87591e9a2397f336bdc3dffa58b5"
+    },
+    {
+      "path": "evidence/capability-registry/verification.json",
+      "bytes": 1445,
+      "sha256": "1cc376fba3c7c5aa8c7e52e94703f594e69a31545ff178aa6c01d8a304731a7a"
     },
     {
       "path": "evidence/delivery/build-dist.log",
@@ -8439,6 +8449,2101 @@
       "sha256": "250bee39a13073de59e50a686ae1ab55b0ec9d4eb072c4513e152f54f1f88572"
     },
     {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/acceptance.json",
+      "bytes": 1922,
+      "sha256": "42a1ba9b77bf33e4942a9d912594e45a701dd57ad55d0a01e08a583a5c682004"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/activation.json",
+      "bytes": 1791,
+      "sha256": "ae24211c3b6ee3500e0b8773ead63765aebb786b88e947e85c9f48484a28f6ba"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/00-version.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/00-version.json",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/00-version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/00-version.stdout.txt",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/01-doctor.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/01-doctor.json",
+      "bytes": 759,
+      "sha256": "66e19fea0e832bcbb879c793dc33630864efebaf2b07e25a782b5caea3c94ae4"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/01-doctor.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/01-doctor.stdout.txt",
+      "bytes": 759,
+      "sha256": "66e19fea0e832bcbb879c793dc33630864efebaf2b07e25a782b5caea3c94ae4"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/02-host-probe.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/02-host-probe.json",
+      "bytes": 3571,
+      "sha256": "01f23d526cf6ab08d6389a2d2245bc5235cbf69747620aca32df96c5a2f40d4a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/02-host-probe.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/02-host-probe.stdout.txt",
+      "bytes": 3571,
+      "sha256": "01f23d526cf6ab08d6389a2d2245bc5235cbf69747620aca32df96c5a2f40d4a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/03-plan-import-native.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/03-plan-import-native.json",
+      "bytes": 6062,
+      "sha256": "0dafa0499edfd47ce435af7e85bf77ed43ff47c3f82fed212858a260d09fef53"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/03-plan-import-native.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/03-plan-import-native.stdout.txt",
+      "bytes": 6062,
+      "sha256": "0dafa0499edfd47ce435af7e85bf77ed43ff47c3f82fed212858a260d09fef53"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/04-activate.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/04-activate.json",
+      "bytes": 1952,
+      "sha256": "58f57a2b723989ee01ed492ff82928e824ee82a75ad8ffc23180a81e9cd76783"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/04-activate.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/04-activate.stdout.txt",
+      "bytes": 1952,
+      "sha256": "58f57a2b723989ee01ed492ff82928e824ee82a75ad8ffc23180a81e9cd76783"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/05-next-A02.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/05-next-A02.json",
+      "bytes": 1107,
+      "sha256": "b58750671ea5147a9929892ddc2835bccccc472db329007b987e0a5d10c6b6eb"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/05-next-A02.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/05-next-A02.stdout.txt",
+      "bytes": 1107,
+      "sha256": "b58750671ea5147a9929892ddc2835bccccc472db329007b987e0a5d10c6b6eb"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-grant.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-grant.json",
+      "bytes": 2150,
+      "sha256": "e99d252c3e23542ec5ef4126b70a34a41879b11cd00712537ac053aa41bbb1d0"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-grant.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-grant.stdout.txt",
+      "bytes": 2150,
+      "sha256": "e99d252c3e23542ec5ef4126b70a34a41879b11cd00712537ac053aa41bbb1d0"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-next.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-next.json",
+      "bytes": 138,
+      "sha256": "7fd6e6cc62f48ceb7348abaa008610864fa985fa7f8068d88df7f3abcb2d91f2"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-next.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-next.stdout.txt",
+      "bytes": 138,
+      "sha256": "7fd6e6cc62f48ceb7348abaa008610864fa985fa7f8068d88df7f3abcb2d91f2"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-record-result.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-record-result.json",
+      "bytes": 735,
+      "sha256": "014929159aa3e05a750a65701983dc3e7a2d991a5610f2fb10b9e8051b94fd6c"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-record-result.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-record-result.stdout.txt",
+      "bytes": 735,
+      "sha256": "014929159aa3e05a750a65701983dc3e7a2d991a5610f2fb10b9e8051b94fd6c"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-verify-allow.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-verify-allow.json",
+      "bytes": 960,
+      "sha256": "5e8163b8b8ad8e3ea46f688c2631bb5bc7b3aee9f83bcf7fcc41784b3912236f"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-verify-allow.out.json",
+      "bytes": 960,
+      "sha256": "5e8163b8b8ad8e3ea46f688c2631bb5bc7b3aee9f83bcf7fcc41784b3912236f"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-verify-allow.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-verify-allow.stdout.txt",
+      "bytes": 960,
+      "sha256": "5e8163b8b8ad8e3ea46f688c2631bb5bc7b3aee9f83bcf7fcc41784b3912236f"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-verify-deny.exit.txt",
+      "bytes": 3,
+      "sha256": "df4e26a04a444901b95afef44e4a96cfae34690fff2ad2c66389c70079cdff2b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-verify-deny.json",
+      "bytes": 963,
+      "sha256": "20a7658ac064df4cbf3a0b58a3049b31f66bde9adca8387d52d0d788c38ec754"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-verify-deny.out.json",
+      "bytes": 963,
+      "sha256": "20a7658ac064df4cbf3a0b58a3049b31f66bde9adca8387d52d0d788c38ec754"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-verify-deny.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/A00-verify-deny.stdout.txt",
+      "bytes": 963,
+      "sha256": "20a7658ac064df4cbf3a0b58a3049b31f66bde9adca8387d52d0d788c38ec754"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/host-probe.json",
+      "bytes": 3571,
+      "sha256": "01f23d526cf6ab08d6389a2d2245bc5235cbf69747620aca32df96c5a2f40d4a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-raw/plan-import.json",
+      "bytes": 6062,
+      "sha256": "0dafa0499edfd47ce435af7e85bf77ed43ff47c3f82fed212858a260d09fef53"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-state.db",
+      "bytes": 184320,
+      "sha256": "29a6b5f1fb25b521f4e5362cd29ebc107a2350be7444e526ee3c327134f26bee"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/_specs/A01.json",
+      "bytes": 293,
+      "sha256": "b05fec40ee5673cc6d445903f3584a7392a30a34bca45a5f4ab02ab1eb3c0974"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/_specs/A02.json",
+      "bytes": 327,
+      "sha256": "16b2676f8a14a5d383991513f4198b32348f4d01ed2268527b3403140250c31f"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/_specs/A03.json",
+      "bytes": 193,
+      "sha256": "8fe3a4bf9f2e08bc2253baf4618718661c234475681da10f24133089faa8c60f"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/_specs/A04.json",
+      "bytes": 514,
+      "sha256": "25c7698960df5fd1c655dcca65f503cd11fe0aba624aa0f49082c7791fad32f8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/_specs/A05.json",
+      "bytes": 294,
+      "sha256": "8582bb9ecbfa26be125d4b555f026683b4d98443b7e207862bb7e842a1fd9373"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/_specs/A06.json",
+      "bytes": 237,
+      "sha256": "013b52d5ff2ea8deacce46a2ad9b4733638885d2b1df0095b903fe16c463a57c"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/_specs/A07.json",
+      "bytes": 328,
+      "sha256": "79f68336f274b4f65a03b5f68df9f44943ab976f0f0474f708ccb759c84b7bb3"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/activation.json",
+      "bytes": 1548,
+      "sha256": "bb73cb92511afd3627334e7319fc58b0adf1b18cd518da703d278dd9105a3900"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/finished.json",
+      "bytes": 552,
+      "sha256": "f0c499a675de146b54997f6c30594f335972c81c9862583c11e47bfd58f8569a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/goal-binding.json",
+      "bytes": 705,
+      "sha256": "c15b068ffe56effce60b3d9705d8e4f715d6f2dac41080d0b009189d560f0c65"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/goal-card.json",
+      "bytes": 732,
+      "sha256": "19cd7073bbf0e48bc4c77ee736fade418e7517ec76cee3f24ebffd6e8d2d61f9"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/grant.json",
+      "bytes": 1435,
+      "sha256": "1e4cfc14534356202d195019ec6aa018824ba5acec991ad9a4d61b1fb4006d76"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/lanes.json",
+      "bytes": 467,
+      "sha256": "b2260e8850f1d8db53bf5dfd76b7b77f27438711057cf41e6dbcc09ef93f054f"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/plan-revision-1.json",
+      "bytes": 1143,
+      "sha256": "c401e5bf25f1db959b2ca428b014966415df23f313661398b097e85b38c36ed1"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/plan.json",
+      "bytes": 767,
+      "sha256": "020c0b0dba9b22129f1a4d7f37612bbc1365b99d8e1098614ae221d61d88e13e"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/00-version.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/00-version.json",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/00-version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/00-version.stdout.txt",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/01-plan-import-native.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/01-plan-import-native.json",
+      "bytes": 2015,
+      "sha256": "0164a63065a5fd0850a298ed497dee713daf7c1a546d2e082c187a9daca41cf1"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/01-plan-import-native.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/01-plan-import-native.stdout.txt",
+      "bytes": 2015,
+      "sha256": "0164a63065a5fd0850a298ed497dee713daf7c1a546d2e082c187a9daca41cf1"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/02-activate.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/02-activate.json",
+      "bytes": 1685,
+      "sha256": "99afa261029888e2e625f3dd4e6c502d3fa6cc4f5e11da1b8c76fcf974721d71"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/02-activate.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/02-activate.stdout.txt",
+      "bytes": 1685,
+      "sha256": "99afa261029888e2e625f3dd4e6c502d3fa6cc4f5e11da1b8c76fcf974721d71"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/03-next.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/03-next.json",
+      "bytes": 1109,
+      "sha256": "0c9b4c41cfb8b67eed45df93133f6abe55fcc537981398a17049b44c08c3d390"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/03-next.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/03-next.stdout.txt",
+      "bytes": 1109,
+      "sha256": "0c9b4c41cfb8b67eed45df93133f6abe55fcc537981398a17049b44c08c3d390"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/04-grant.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/04-grant.json",
+      "bytes": 2156,
+      "sha256": "a0623cf45adef827e9cbffdcd4b40c8820bee44672f94f9c6bf525bb2d167485"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/04-grant.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/04-grant.stdout.txt",
+      "bytes": 2156,
+      "sha256": "a0623cf45adef827e9cbffdcd4b40c8820bee44672f94f9c6bf525bb2d167485"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/05-verify-allow.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/05-verify-allow.json",
+      "bytes": 973,
+      "sha256": "e87b73534b576e41556bdf3e421777f37621186f09aa1995d85dcd4a53a5c949"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/05-verify-allow.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/05-verify-allow.stdout.txt",
+      "bytes": 973,
+      "sha256": "e87b73534b576e41556bdf3e421777f37621186f09aa1995d85dcd4a53a5c949"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/06-verify-deny.exit.txt",
+      "bytes": 3,
+      "sha256": "df4e26a04a444901b95afef44e4a96cfae34690fff2ad2c66389c70079cdff2b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/06-verify-deny.json",
+      "bytes": 957,
+      "sha256": "6186c73e7babf8355523f87b518f2d5e20edb20158e4afcf9cc0a0b19fc9e2af"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/06-verify-deny.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/06-verify-deny.stdout.txt",
+      "bytes": 957,
+      "sha256": "6186c73e7babf8355523f87b518f2d5e20edb20158e4afcf9cc0a0b19fc9e2af"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/07-record-result.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/07-record-result.json",
+      "bytes": 738,
+      "sha256": "1ffb87720e615ee53d011a5f305300db2cfad6b7ceb78b6dea176da12a43eca9"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/07-record-result.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/07-record-result.stdout.txt",
+      "bytes": 738,
+      "sha256": "1ffb87720e615ee53d011a5f305300db2cfad6b7ceb78b6dea176da12a43eca9"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw/plan-import.json",
+      "bytes": 2015,
+      "sha256": "0164a63065a5fd0850a298ed497dee713daf7c1a546d2e082c187a9daca41cf1"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/raw-result.json",
+      "bytes": 425,
+      "sha256": "6d5f1c306bc41fea35c46f450c52d411357c928ef4ea4950d5a55a2f00ea8d12"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/result-receipt.json",
+      "bytes": 738,
+      "sha256": "1ffb87720e615ee53d011a5f305300db2cfad6b7ceb78b6dea176da12a43eca9"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/state.db",
+      "bytes": 180224,
+      "sha256": "d2ad05ad1ef7b800f3788e447d7b925162f13cac53a00937310ed5432e9a17ea"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/ticket.json",
+      "bytes": 1006,
+      "sha256": "64c11514bdac162749236f9146f31083586f5bde786f261b11790243ccff20d0"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/verify-grant-allow.json",
+      "bytes": 973,
+      "sha256": "e87b73534b576e41556bdf3e421777f37621186f09aa1995d85dcd4a53a5c949"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A01/verify-grant-deny.json",
+      "bytes": 957,
+      "sha256": "6186c73e7babf8355523f87b518f2d5e20edb20158e4afcf9cc0a0b19fc9e2af"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/activation.json",
+      "bytes": 1568,
+      "sha256": "cf78a643a31913c9c998ba1bf3d7b93a6bb057b555f38ad2288c3f670ac75b7a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/finished.json",
+      "bytes": 552,
+      "sha256": "fcea8fac4142f0841664f1824ee03391db77d8ee0731fecc142d74f335f0d852"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/goal-binding.json",
+      "bytes": 705,
+      "sha256": "943cf8dcece1a73370837cfc3a8491cff2cae6983f74ffe98a6b2846f1d292c6"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/goal-card.json",
+      "bytes": 782,
+      "sha256": "c19280eb8991b4d9e1991cc7b4c66ae426c132b7f16829f4d871f67c44afefe0"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/grant.json",
+      "bytes": 1455,
+      "sha256": "bb8885c7a80f987b8435d51c9f2b922c58b310a3f28ef59f1686a333484a8a39"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/lanes.json",
+      "bytes": 487,
+      "sha256": "e54c06372b44610a1a521a3cbe70d9ac416ae288cf15b649362f818a60aa779b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/plan-revision-1.json",
+      "bytes": 1127,
+      "sha256": "5d7bdcdc498c6c0f36d6bc3d64f255afaed0fb7c909e75712acc70fc3924af0d"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/plan.json",
+      "bytes": 751,
+      "sha256": "4d6ccebca4762d5c7c566deb8b44b69e47cbdc15828b939134d6d5eaa61b5128"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/00-version.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/00-version.json",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/00-version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/00-version.stdout.txt",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/01-plan-import-native.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/01-plan-import-native.json",
+      "bytes": 1999,
+      "sha256": "54bef9549157c5846c22f7a9c6bbbaedf200961031a13486a01883aab00fe4e8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/01-plan-import-native.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/01-plan-import-native.stdout.txt",
+      "bytes": 1999,
+      "sha256": "54bef9549157c5846c22f7a9c6bbbaedf200961031a13486a01883aab00fe4e8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/02-activate.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/02-activate.json",
+      "bytes": 1705,
+      "sha256": "a197d677c152099441a5058ededd1fda87c35941a62de27f7f8d7f18bb155857"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/02-activate.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/02-activate.stdout.txt",
+      "bytes": 1705,
+      "sha256": "a197d677c152099441a5058ededd1fda87c35941a62de27f7f8d7f18bb155857"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/03-next.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/03-next.json",
+      "bytes": 1129,
+      "sha256": "cd09ebfb9c0e427680382a0032166fb63beabf68395f07a7d311dbc3078bda2f"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/03-next.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/03-next.stdout.txt",
+      "bytes": 1129,
+      "sha256": "cd09ebfb9c0e427680382a0032166fb63beabf68395f07a7d311dbc3078bda2f"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/04-grant.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/04-grant.json",
+      "bytes": 2176,
+      "sha256": "6a421c4dbcc966c74235cd320eb25fe47bc2f3912223ff1e1bba97e83e4d78e7"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/04-grant.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/04-grant.stdout.txt",
+      "bytes": 2176,
+      "sha256": "6a421c4dbcc966c74235cd320eb25fe47bc2f3912223ff1e1bba97e83e4d78e7"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/05-verify-allow.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/05-verify-allow.json",
+      "bytes": 993,
+      "sha256": "fae50cd27f175b29e83d9b687ec779fba7dfe53718b46e0b6ccef3a9431edddb"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/05-verify-allow.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/05-verify-allow.stdout.txt",
+      "bytes": 993,
+      "sha256": "fae50cd27f175b29e83d9b687ec779fba7dfe53718b46e0b6ccef3a9431edddb"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/06-verify-deny.exit.txt",
+      "bytes": 3,
+      "sha256": "df4e26a04a444901b95afef44e4a96cfae34690fff2ad2c66389c70079cdff2b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/06-verify-deny.json",
+      "bytes": 957,
+      "sha256": "813032f7351fbc99c60baf3dbe4cf8918cb9ff1dcdc5033b47bf2a34c9bf90e9"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/06-verify-deny.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/06-verify-deny.stdout.txt",
+      "bytes": 957,
+      "sha256": "813032f7351fbc99c60baf3dbe4cf8918cb9ff1dcdc5033b47bf2a34c9bf90e9"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/07-record-result.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/07-record-result.json",
+      "bytes": 738,
+      "sha256": "e0588afb422a6db296b836016afcc76dea2d1f7522d61da2d0378862bbe440af"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/07-record-result.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/07-record-result.stdout.txt",
+      "bytes": 738,
+      "sha256": "e0588afb422a6db296b836016afcc76dea2d1f7522d61da2d0378862bbe440af"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw/plan-import.json",
+      "bytes": 1999,
+      "sha256": "54bef9549157c5846c22f7a9c6bbbaedf200961031a13486a01883aab00fe4e8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/raw-result.json",
+      "bytes": 430,
+      "sha256": "8df0cca0457f45939c7c9baae93fa09136e527e1b0444005774a8e6254d3e5f9"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/result-receipt.json",
+      "bytes": 738,
+      "sha256": "e0588afb422a6db296b836016afcc76dea2d1f7522d61da2d0378862bbe440af"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/state.db",
+      "bytes": 180224,
+      "sha256": "d6f706ea9e8e466689f253f96d7b5ddf5809ecbfdf53652042350bbf6446cb0e"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/ticket.json",
+      "bytes": 1026,
+      "sha256": "8069b10090872b2606a37b6df6cad251ca06464dea5079446cbc152716067ca7"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/verify-grant-allow.json",
+      "bytes": 993,
+      "sha256": "fae50cd27f175b29e83d9b687ec779fba7dfe53718b46e0b6ccef3a9431edddb"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A02/verify-grant-deny.json",
+      "bytes": 957,
+      "sha256": "813032f7351fbc99c60baf3dbe4cf8918cb9ff1dcdc5033b47bf2a34c9bf90e9"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/activation.json",
+      "bytes": 1506,
+      "sha256": "cd38fc75f78c3885c4fb2d26fd531d073657594b71538bd0bfb5a6205f7c563a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/finished.json",
+      "bytes": 552,
+      "sha256": "f5f9ded8b9cb504b88ed1f97ecb31931ceeddeadfc4dfb93cef4b33637e07934"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/goal-binding.json",
+      "bytes": 705,
+      "sha256": "a0e6c12ed855490b00ff7294b84f7d23ceb23476f88de9a635b94eb13f613397"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/goal-card.json",
+      "bytes": 700,
+      "sha256": "599f359e956a37dd835db6dadfe5e2080a7947d49b5393b23b3b4cd3d275e262"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/grant.json",
+      "bytes": 1397,
+      "sha256": "740521ef7b2a8debb50b7ab2350135c543d59bd9d6f92762e5c2688910b42781"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/lanes.json",
+      "bytes": 427,
+      "sha256": "b7e5a86f0926dc024e9f498018f24e3922ab8fc49e680b0cfb92cc4f2dc34002"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/plan-revision-1.json",
+      "bytes": 1071,
+      "sha256": "a4048ff4ef82a436e8de31d25de801d78799329a6f6bb7f9a362b9db32318138"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/plan.json",
+      "bytes": 695,
+      "sha256": "09fbae6284b24a22c5204b56c0206538fce31b0d293865f95fe796aaec6fa499"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/00-version.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/00-version.json",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/00-version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/00-version.stdout.txt",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/01-plan-import-native.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/01-plan-import-native.json",
+      "bytes": 1941,
+      "sha256": "02c4b63530eed78d86b48f89632d12861aece4eb460ab82aa54a9641c67703e5"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/01-plan-import-native.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/01-plan-import-native.stdout.txt",
+      "bytes": 1941,
+      "sha256": "02c4b63530eed78d86b48f89632d12861aece4eb460ab82aa54a9641c67703e5"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/02-activate.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/02-activate.json",
+      "bytes": 1641,
+      "sha256": "a893e80efed4d951f07326580d781c91bef565625170df31d1e657b4c20d9a06"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/02-activate.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/02-activate.stdout.txt",
+      "bytes": 1641,
+      "sha256": "a893e80efed4d951f07326580d781c91bef565625170df31d1e657b4c20d9a06"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/03-next.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/03-next.json",
+      "bytes": 1069,
+      "sha256": "48843bfb5414fd7f7578af91bc3cbf964b9fcbd6deae77837653a103434a9a93"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/03-next.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/03-next.stdout.txt",
+      "bytes": 1069,
+      "sha256": "48843bfb5414fd7f7578af91bc3cbf964b9fcbd6deae77837653a103434a9a93"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/04-grant.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/04-grant.json",
+      "bytes": 2116,
+      "sha256": "00d63ab29c4ee0adb4d74a5c6ba9bddb391b1b2254f6abc189826c24b5d740c6"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/04-grant.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/04-grant.stdout.txt",
+      "bytes": 2116,
+      "sha256": "00d63ab29c4ee0adb4d74a5c6ba9bddb391b1b2254f6abc189826c24b5d740c6"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/05-verify-allow.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/05-verify-allow.json",
+      "bytes": 935,
+      "sha256": "12d68a76e9c65e25380b57e5b917380da951a78013fed595dc9c0a8b89fec51d"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/05-verify-allow.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/05-verify-allow.stdout.txt",
+      "bytes": 935,
+      "sha256": "12d68a76e9c65e25380b57e5b917380da951a78013fed595dc9c0a8b89fec51d"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/06-verify-deny.exit.txt",
+      "bytes": 3,
+      "sha256": "df4e26a04a444901b95afef44e4a96cfae34690fff2ad2c66389c70079cdff2b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/06-verify-deny.json",
+      "bytes": 957,
+      "sha256": "29820f42f9f18685c35f12d79626dd71d1c6494767c1166b99c4228a39a03e19"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/06-verify-deny.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/06-verify-deny.stdout.txt",
+      "bytes": 957,
+      "sha256": "29820f42f9f18685c35f12d79626dd71d1c6494767c1166b99c4228a39a03e19"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/07-record-result.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/07-record-result.json",
+      "bytes": 738,
+      "sha256": "afb223f1018ff6cd6cbd9dc603dc0c6f53086841b38c753739e0bfcebe264a65"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/07-record-result.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/07-record-result.stdout.txt",
+      "bytes": 738,
+      "sha256": "afb223f1018ff6cd6cbd9dc603dc0c6f53086841b38c753739e0bfcebe264a65"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw/plan-import.json",
+      "bytes": 1941,
+      "sha256": "02c4b63530eed78d86b48f89632d12861aece4eb460ab82aa54a9641c67703e5"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/raw-result.json",
+      "bytes": 410,
+      "sha256": "287fce4e01609cda78fcea7843eee712b0172564eef9a14dd111ed104d16d5a1"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/result-receipt.json",
+      "bytes": 738,
+      "sha256": "afb223f1018ff6cd6cbd9dc603dc0c6f53086841b38c753739e0bfcebe264a65"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/state.db",
+      "bytes": 180224,
+      "sha256": "9d3633b76a246eea36b03cb8fe6843235071117068191c551b97ba1bde8ebdee"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/ticket.json",
+      "bytes": 968,
+      "sha256": "345cf170ea2cd98a0d0d62ca72751c081b1ac8b40f7bc69a2cbdda4c6149db22"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/verify-grant-allow.json",
+      "bytes": 935,
+      "sha256": "12d68a76e9c65e25380b57e5b917380da951a78013fed595dc9c0a8b89fec51d"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A03/verify-grant-deny.json",
+      "bytes": 957,
+      "sha256": "29820f42f9f18685c35f12d79626dd71d1c6494767c1166b99c4228a39a03e19"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/activation.json",
+      "bytes": 1800,
+      "sha256": "808f6de0e9e482d136f023a9ac6983a543d1f3a74676fe8345faa3136203257a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/finished.json",
+      "bytes": 552,
+      "sha256": "108da1ffd013f83440174a8e7b99a86f297f4d43808d4fe92fe9d6c7b34209ff"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/goal-binding.json",
+      "bytes": 705,
+      "sha256": "5131a4b5069f7ba09e98ace52dbadcaaf41aaf90ccec4dbbf994b87055a7f1ef"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/goal-card.json",
+      "bytes": 759,
+      "sha256": "07526e54e97a86ba12fc64a7265a125100abd3f0e6d167428906c6d1b7236012"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/grant.json",
+      "bytes": 1630,
+      "sha256": "2251545ce58ddb0f98a51c496e2e1ac09e6a86dc8578eb524cec03d7d08de88c"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/lanes.json",
+      "bytes": 691,
+      "sha256": "355317eafa94838afbc69a9362151b549900f145d0e6624faf06dde7158096b7"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/plan-revision-1.json",
+      "bytes": 1393,
+      "sha256": "9f0f532b4468691f95f93301c3e3741707422b8fe977c594fa26cf68c3ff3322"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/plan.json",
+      "bytes": 1017,
+      "sha256": "1773ece06926e7cd70bda463e0472a03bc710c39e7b7ef2a73d13ef521c28ea4"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/00-version.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/00-version.json",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/00-version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/00-version.stdout.txt",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/01-plan-import-native.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/01-plan-import-native.json",
+      "bytes": 2293,
+      "sha256": "7dee38934d4135e0272f7bba842bf778e00d80580cbae19d23a2cff13a0a48d7"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/01-plan-import-native.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/01-plan-import-native.stdout.txt",
+      "bytes": 2293,
+      "sha256": "7dee38934d4135e0272f7bba842bf778e00d80580cbae19d23a2cff13a0a48d7"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/02-activate.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/02-activate.json",
+      "bytes": 1965,
+      "sha256": "94b5302945385d1086edcc21326dc4770fb2d019454d548383f2a4716829f575"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/02-activate.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/02-activate.stdout.txt",
+      "bytes": 1965,
+      "sha256": "94b5302945385d1086edcc21326dc4770fb2d019454d548383f2a4716829f575"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/03-next.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/03-next.json",
+      "bytes": 1332,
+      "sha256": "f2471ba256672e0836dab64af2985548198698720caf1c753ba330045500e11c"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/03-next.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/03-next.stdout.txt",
+      "bytes": 1332,
+      "sha256": "f2471ba256672e0836dab64af2985548198698720caf1c753ba330045500e11c"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/04-grant.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/04-grant.json",
+      "bytes": 2378,
+      "sha256": "728385b3303b5d3857c1151e214e412733c7388952e330d09d829570994735ed"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/04-grant.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/04-grant.stdout.txt",
+      "bytes": 2378,
+      "sha256": "728385b3303b5d3857c1151e214e412733c7388952e330d09d829570994735ed"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/05-verify-allow.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/05-verify-allow.json",
+      "bytes": 1169,
+      "sha256": "b0a25344a184e05b443f462b22e2ffd2bf5793254212343784793a54f758fe22"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/05-verify-allow.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/05-verify-allow.stdout.txt",
+      "bytes": 1169,
+      "sha256": "b0a25344a184e05b443f462b22e2ffd2bf5793254212343784793a54f758fe22"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/06-verify-deny.exit.txt",
+      "bytes": 3,
+      "sha256": "df4e26a04a444901b95afef44e4a96cfae34690fff2ad2c66389c70079cdff2b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/06-verify-deny.json",
+      "bytes": 957,
+      "sha256": "43fbe3128690c3eca7aee7a8f21158cfac31735e549303de3e49d1e2c183ffd8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/06-verify-deny.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/06-verify-deny.stdout.txt",
+      "bytes": 957,
+      "sha256": "43fbe3128690c3eca7aee7a8f21158cfac31735e549303de3e49d1e2c183ffd8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/07-record-result.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/07-record-result.json",
+      "bytes": 738,
+      "sha256": "bb0275bd0c05383381e0e1b1dfd436587879f8950575a56333d5fd9b8e17975b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/07-record-result.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/07-record-result.stdout.txt",
+      "bytes": 738,
+      "sha256": "bb0275bd0c05383381e0e1b1dfd436587879f8950575a56333d5fd9b8e17975b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw/plan-import.json",
+      "bytes": 2293,
+      "sha256": "7dee38934d4135e0272f7bba842bf778e00d80580cbae19d23a2cff13a0a48d7"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/raw-result.json",
+      "bytes": 651,
+      "sha256": "1d073cbe411bbbf18b4d667b19a3ce3888907b70e0889716f1854933ea329cff"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/result-receipt.json",
+      "bytes": 738,
+      "sha256": "bb0275bd0c05383381e0e1b1dfd436587879f8950575a56333d5fd9b8e17975b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/state.db",
+      "bytes": 180224,
+      "sha256": "6b70e3775544ba592338fde8e1337c30e0d64f59679a0dbb602bc85afd8d4464"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/ticket.json",
+      "bytes": 1201,
+      "sha256": "0a77e6c158b38272057fce8776f421f8d2db4975bec67aa07ff57e691ba71c45"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/verify-grant-allow.json",
+      "bytes": 1169,
+      "sha256": "b0a25344a184e05b443f462b22e2ffd2bf5793254212343784793a54f758fe22"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A04/verify-grant-deny.json",
+      "bytes": 957,
+      "sha256": "43fbe3128690c3eca7aee7a8f21158cfac31735e549303de3e49d1e2c183ffd8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/activation.json",
+      "bytes": 1560,
+      "sha256": "cfa3c6ddc178920e4f3e765c0cc7afd6ea9536b165f8ce0c102e620f60b08f83"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/finished.json",
+      "bytes": 552,
+      "sha256": "340cbd6e62c9b1ea2c3207702852a8d5369a56aed322a65f316d743cb56ce69a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/goal-binding.json",
+      "bytes": 705,
+      "sha256": "5bc76cbfdb5a87341cb1e169ef245602bfd7ee5060036e6c629ca9e2c3ee9cfa"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/goal-card.json",
+      "bytes": 748,
+      "sha256": "14f6bd3f7eef32a932de20641a88dae2c46fe56d5a370f821abd8537bda9e1bd"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/grant.json",
+      "bytes": 1446,
+      "sha256": "d737504be57bdf6222d88f244648e914875a881672bdf0fdcaf1b363e328fef1"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/lanes.json",
+      "bytes": 479,
+      "sha256": "c727f022e6fa67b5d45b6aaf4ed0ba4ba01945b4f85039c9206ec4556d4972fc"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/plan-revision-1.json",
+      "bytes": 1128,
+      "sha256": "2949e5b6835721b70664d15cca9df1a0919d15f29997d5e7740f2746c349b156"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/plan.json",
+      "bytes": 752,
+      "sha256": "451f36ea3a6c3acfd5f56ae54a0726a8dac5d072c8379ad2425e1c3bdfd5e105"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/00-version.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/00-version.json",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/00-version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/00-version.stdout.txt",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/01-plan-import-native.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/01-plan-import-native.json",
+      "bytes": 2000,
+      "sha256": "0e14c017efd143a045d3cfc20a89fecec9f5032fcea34f31d42d50f60cd8b793"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/01-plan-import-native.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/01-plan-import-native.stdout.txt",
+      "bytes": 2000,
+      "sha256": "0e14c017efd143a045d3cfc20a89fecec9f5032fcea34f31d42d50f60cd8b793"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/02-activate.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/02-activate.json",
+      "bytes": 1697,
+      "sha256": "e89e65f5c0bf856946a05399ce6b9da565e311c64aaab166438b1936c4ede4db"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/02-activate.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/02-activate.stdout.txt",
+      "bytes": 1697,
+      "sha256": "e89e65f5c0bf856946a05399ce6b9da565e311c64aaab166438b1936c4ede4db"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/03-next.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/03-next.json",
+      "bytes": 1120,
+      "sha256": "538eca46f7d6f580b74df8c1cbffb18726b9a8f1c7d1c8b4f3cdf2118c190e7b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/03-next.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/03-next.stdout.txt",
+      "bytes": 1120,
+      "sha256": "538eca46f7d6f580b74df8c1cbffb18726b9a8f1c7d1c8b4f3cdf2118c190e7b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/04-grant.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/04-grant.json",
+      "bytes": 2166,
+      "sha256": "bac511c8d3e8089ef129f1265a35faf8f09fb7855e9149ce058ab65a3375ac7f"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/04-grant.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/04-grant.stdout.txt",
+      "bytes": 2166,
+      "sha256": "bac511c8d3e8089ef129f1265a35faf8f09fb7855e9149ce058ab65a3375ac7f"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/05-verify-allow.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/05-verify-allow.json",
+      "bytes": 985,
+      "sha256": "2b61d11ddc3248b091a1e1b1a517bad7d7318d7e8cc4f11576b1e130ecc5e3c6"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/05-verify-allow.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/05-verify-allow.stdout.txt",
+      "bytes": 985,
+      "sha256": "2b61d11ddc3248b091a1e1b1a517bad7d7318d7e8cc4f11576b1e130ecc5e3c6"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/06-verify-deny.exit.txt",
+      "bytes": 3,
+      "sha256": "df4e26a04a444901b95afef44e4a96cfae34690fff2ad2c66389c70079cdff2b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/06-verify-deny.json",
+      "bytes": 957,
+      "sha256": "4076b6a3569435868b057dbcc31864eb50d1db9f7af85e7cff430d2a90e71d86"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/06-verify-deny.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/06-verify-deny.stdout.txt",
+      "bytes": 957,
+      "sha256": "4076b6a3569435868b057dbcc31864eb50d1db9f7af85e7cff430d2a90e71d86"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/07-record-result.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/07-record-result.json",
+      "bytes": 738,
+      "sha256": "e39e5a461da406a2612eb2120cfbf2bda15b58052f229032259e1bb9104d755b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/07-record-result.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/07-record-result.stdout.txt",
+      "bytes": 738,
+      "sha256": "e39e5a461da406a2612eb2120cfbf2bda15b58052f229032259e1bb9104d755b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw/plan-import.json",
+      "bytes": 2000,
+      "sha256": "0e14c017efd143a045d3cfc20a89fecec9f5032fcea34f31d42d50f60cd8b793"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/raw-result.json",
+      "bytes": 599,
+      "sha256": "ca289bf4ee1b7dd3152441785b07b976fdf1325468004a6c590fc002b4c2939c"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/result-receipt.json",
+      "bytes": 738,
+      "sha256": "e39e5a461da406a2612eb2120cfbf2bda15b58052f229032259e1bb9104d755b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/state.db",
+      "bytes": 180224,
+      "sha256": "3ec4265b7a6e2fd8347a6dd9d5ab8a792acd27a8f2b275d2236f6545282d912b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/ticket.json",
+      "bytes": 1017,
+      "sha256": "1468e20f13a79f26858b465b1e182e028c1b47843259a0f8efda6896cb5cb65c"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/verify-grant-allow.json",
+      "bytes": 985,
+      "sha256": "2b61d11ddc3248b091a1e1b1a517bad7d7318d7e8cc4f11576b1e130ecc5e3c6"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A05/verify-grant-deny.json",
+      "bytes": 957,
+      "sha256": "4076b6a3569435868b057dbcc31864eb50d1db9f7af85e7cff430d2a90e71d86"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/activation.json",
+      "bytes": 1525,
+      "sha256": "3f7a3a912fbe89d592e7b766f5aebbbdcb584c273eed39f16b4fb6e43aa54b0d"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/finished.json",
+      "bytes": 552,
+      "sha256": "65983042f0ef98f94d2fbd02542afea7a0b5b15731057633970e6c7a9c2fb150"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/goal-binding.json",
+      "bytes": 705,
+      "sha256": "0679815cdf08ce6e0f12f21cc029add99c73ee54166e931a72c74f75930e19fc"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/goal-card.json",
+      "bytes": 718,
+      "sha256": "a71125e655a0b0aa363155e673aba4604fd1451a34043134d4daf2af97570129"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/grant.json",
+      "bytes": 1416,
+      "sha256": "b5613283c800c4eaf371848247eb8da8276cd9f215f7da3b6b8bb618ef6a6455"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/lanes.json",
+      "bytes": 446,
+      "sha256": "fa96877bd3fba0b8f9d4256a8c75f9a5cece7f6823cb6c0113fa5ada157f29ca"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/plan-revision-1.json",
+      "bytes": 1097,
+      "sha256": "6cd088525781474af228d729e1b8d868858fdfddd74c62348ac1b990a40654a6"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/plan.json",
+      "bytes": 721,
+      "sha256": "112c09c79d43449bca9d56c131f0ff93f15d8ac36a10d7998baf0d53fd27c1e3"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/00-version.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/00-version.json",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/00-version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/00-version.stdout.txt",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/01-plan-import-native.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/01-plan-import-native.json",
+      "bytes": 1967,
+      "sha256": "891680f7a4d2d69351368ac745201888773a2de3bf3d53a774ca6d07d92e5ffc"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/01-plan-import-native.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/01-plan-import-native.stdout.txt",
+      "bytes": 1967,
+      "sha256": "891680f7a4d2d69351368ac745201888773a2de3bf3d53a774ca6d07d92e5ffc"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/02-activate.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/02-activate.json",
+      "bytes": 1660,
+      "sha256": "29b0b872bc520aebb36f25e8354f5ed7fad30e5345ee2407a101c96e3c7c4661"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/02-activate.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/02-activate.stdout.txt",
+      "bytes": 1660,
+      "sha256": "29b0b872bc520aebb36f25e8354f5ed7fad30e5345ee2407a101c96e3c7c4661"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/03-next.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/03-next.json",
+      "bytes": 1088,
+      "sha256": "14a0e24672f56e6d92e93a1034d11baeba01e3287ac6f77cf1046adbcaee4e9b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/03-next.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/03-next.stdout.txt",
+      "bytes": 1088,
+      "sha256": "14a0e24672f56e6d92e93a1034d11baeba01e3287ac6f77cf1046adbcaee4e9b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/04-grant.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/04-grant.json",
+      "bytes": 2135,
+      "sha256": "57f35166d6ca3407ceee78b93bd1a2538d2641d8aebf5267780f28afa8e11941"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/04-grant.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/04-grant.stdout.txt",
+      "bytes": 2135,
+      "sha256": "57f35166d6ca3407ceee78b93bd1a2538d2641d8aebf5267780f28afa8e11941"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/05-verify-allow.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/05-verify-allow.json",
+      "bytes": 954,
+      "sha256": "078357d522f4cf1e3294607cf8159d07e94d5b497e7e3e91ffd7acccd8cfd830"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/05-verify-allow.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/05-verify-allow.stdout.txt",
+      "bytes": 954,
+      "sha256": "078357d522f4cf1e3294607cf8159d07e94d5b497e7e3e91ffd7acccd8cfd830"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/06-verify-deny.exit.txt",
+      "bytes": 3,
+      "sha256": "df4e26a04a444901b95afef44e4a96cfae34690fff2ad2c66389c70079cdff2b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/06-verify-deny.json",
+      "bytes": 957,
+      "sha256": "fbcf34ba97fc1994717f868539aaf9911f42ada3b6ce45e101a58d8eb1835a4b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/06-verify-deny.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/06-verify-deny.stdout.txt",
+      "bytes": 957,
+      "sha256": "fbcf34ba97fc1994717f868539aaf9911f42ada3b6ce45e101a58d8eb1835a4b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/07-record-result.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/07-record-result.json",
+      "bytes": 738,
+      "sha256": "b21b1e291d4cf6112f64263405eb187299be88c9bbe27611171d8481348e3f67"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/07-record-result.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/07-record-result.stdout.txt",
+      "bytes": 738,
+      "sha256": "b21b1e291d4cf6112f64263405eb187299be88c9bbe27611171d8481348e3f67"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw/plan-import.json",
+      "bytes": 1967,
+      "sha256": "891680f7a4d2d69351368ac745201888773a2de3bf3d53a774ca6d07d92e5ffc"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/raw-result.json",
+      "bytes": 591,
+      "sha256": "a22d5fa707f0d3640164eea7ba17bbfe343ca7c76f7d7fccd9293dfdce5daa43"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/result-receipt.json",
+      "bytes": 738,
+      "sha256": "b21b1e291d4cf6112f64263405eb187299be88c9bbe27611171d8481348e3f67"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/state.db",
+      "bytes": 180224,
+      "sha256": "1cfbf6d378cd0a61f587640504de5131e76235de128a45a3c77667db98db4c13"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/ticket.json",
+      "bytes": 987,
+      "sha256": "ad9a8234ac258dae62dab9a6f1b3d5b187062491f80d8167fefdaa7644a030ae"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/verify-grant-allow.json",
+      "bytes": 954,
+      "sha256": "078357d522f4cf1e3294607cf8159d07e94d5b497e7e3e91ffd7acccd8cfd830"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A06/verify-grant-deny.json",
+      "bytes": 957,
+      "sha256": "fbcf34ba97fc1994717f868539aaf9911f42ada3b6ce45e101a58d8eb1835a4b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/activation.json",
+      "bytes": 1644,
+      "sha256": "5c3ed7d14062c7aa3f2c53b45d176a134a09b821e64bca8ff70d85774538d5fd"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/goal-binding.json",
+      "bytes": 705,
+      "sha256": "f6bf0e5ed4a8bb1c7cf05d7d19971d4d4177fd13acc71546ad836cc033e445d6"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/goal-card.json",
+      "bytes": 729,
+      "sha256": "9488f45d34ff418c34e242e32858b8ab59f0d038b553ec5fe9e9e560829b8c9a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/grant.json",
+      "bytes": 1515,
+      "sha256": "d861ae7be3ac3dc9b400b58f5df75da0170eaa57e17d9bf4be605500f5cfa3a4"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/lanes.json",
+      "bytes": 555,
+      "sha256": "df0c8a4cb90c73f7f03eeb7e7ca12461ba82d771bef8c4f07e4a7cb3eddbd292"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/plan-revision-1.json",
+      "bytes": 1197,
+      "sha256": "12db891ba5449c2f208ccfe79c44461a20bf62091d1eb0c18a61e2ed2e85cb96"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/plan.json",
+      "bytes": 821,
+      "sha256": "68322cfe4ce80633cf11790017a5451d78fd3c7b36a1b6fb4695b600cd6951c2"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/00-version.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/00-version.json",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/00-version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/00-version.stdout.txt",
+      "bytes": 152,
+      "sha256": "32f5e510072f73c787e9f65646d40bf87ffd0cbf2b0d942478b1a9e2014d43b8"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/01-plan-import-native.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/01-plan-import-native.json",
+      "bytes": 2077,
+      "sha256": "0c803ff127638c32a74751404396d4afa852414a1496de9c74d303a57535987a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/01-plan-import-native.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/01-plan-import-native.stdout.txt",
+      "bytes": 2077,
+      "sha256": "0c803ff127638c32a74751404396d4afa852414a1496de9c74d303a57535987a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/02-activate.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/02-activate.json",
+      "bytes": 1789,
+      "sha256": "4fe04fd590594c3ad1ceec974c5f38dc3321bf491ae4b45cb632efd721101600"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/02-activate.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/02-activate.stdout.txt",
+      "bytes": 1789,
+      "sha256": "4fe04fd590594c3ad1ceec974c5f38dc3321bf491ae4b45cb632efd721101600"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/03-next.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/03-next.json",
+      "bytes": 1197,
+      "sha256": "5521c0f76407f77928c8c22675e49d62b97bad2ced4ad389f39ea8deffb65909"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/03-next.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/03-next.stdout.txt",
+      "bytes": 1197,
+      "sha256": "5521c0f76407f77928c8c22675e49d62b97bad2ced4ad389f39ea8deffb65909"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/04-grant.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/04-grant.json",
+      "bytes": 2244,
+      "sha256": "fd69a9820894228034fadb8a5ff79fa9604e002fed93b4291e5b224cee655b83"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/04-grant.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/04-grant.stdout.txt",
+      "bytes": 2244,
+      "sha256": "fd69a9820894228034fadb8a5ff79fa9604e002fed93b4291e5b224cee655b83"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/05-verify-allow.exit.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/05-verify-allow.json",
+      "bytes": 1053,
+      "sha256": "9a4e0ea4fd0f206e11d7f2afd0b68fdcaa928beaca606b2725d408f4f147b2eb"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/05-verify-allow.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/05-verify-allow.stdout.txt",
+      "bytes": 1053,
+      "sha256": "9a4e0ea4fd0f206e11d7f2afd0b68fdcaa928beaca606b2725d408f4f147b2eb"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/06-verify-deny.exit.txt",
+      "bytes": 3,
+      "sha256": "df4e26a04a444901b95afef44e4a96cfae34690fff2ad2c66389c70079cdff2b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/06-verify-deny.json",
+      "bytes": 957,
+      "sha256": "befed0d04b085c5a2d36fd21aaf6aeae8ecce4b7732d3929f586d0c5b54ff7f1"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/06-verify-deny.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/06-verify-deny.stdout.txt",
+      "bytes": 957,
+      "sha256": "befed0d04b085c5a2d36fd21aaf6aeae8ecce4b7732d3929f586d0c5b54ff7f1"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/raw/plan-import.json",
+      "bytes": 2077,
+      "sha256": "0c803ff127638c32a74751404396d4afa852414a1496de9c74d303a57535987a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/state.db",
+      "bytes": 180224,
+      "sha256": "cf738c30773c8f26e0eb77a7dfa2b6ac7edf7358cf675646a8b1c198d779648d"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/ticket.json",
+      "bytes": 1086,
+      "sha256": "a1bc6dd440282c54e7dd553bf00a964c77a2b4120b77479c5d2f745e0debc21f"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/verify-grant-allow.json",
+      "bytes": 1053,
+      "sha256": "9a4e0ea4fd0f206e11d7f2afd0b68fdcaa928beaca606b2725d408f4f147b2eb"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/aes-wp/A07/verify-grant-deny.json",
+      "bytes": 957,
+      "sha256": "befed0d04b085c5a2d36fd21aaf6aeae8ecce4b7732d3929f586d0c5b54ff7f1"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/audit-lanes.json",
+      "bytes": 1128,
+      "sha256": "a9797830dc0847294d45cbdf93f045e1d536a826787708063235b68a2f1cb5a5"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/baseline/adjudication.json",
+      "bytes": 924,
+      "sha256": "1aaf3f2175998822b691c36eb55f780ba5fc33b6b8c08f9dfeb18f22aa5e1d8c"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/baseline/ambp.json",
+      "bytes": 4123,
+      "sha256": "845aeaab7162441094a5f86db6d152cdd36b650b8b0e2e7e81af4b7730c100be"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/baseline/domain-guard.json",
+      "bytes": 605,
+      "sha256": "a2991b398fa6c2cc1cc6bd46ba74f731b692ee8c118a48c56a9828b877e1c3ea"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/baseline/full-landing.json",
+      "bytes": 4123,
+      "sha256": "845aeaab7162441094a5f86db6d152cdd36b650b8b0e2e7e81af4b7730c100be"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/baseline/fullstack.json",
+      "bytes": 4123,
+      "sha256": "845aeaab7162441094a5f86db6d152cdd36b650b8b0e2e7e81af4b7730c100be"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/baseline/guard.json",
+      "bytes": 5318,
+      "sha256": "02e92e325e5fae02e8132c8573d4cd68547f144572ce51f13be057fbb48ff46d"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/baseline/release.json",
+      "bytes": 577,
+      "sha256": "064f2f35e721b6fd9f0e39d47d20eda16a7796ea17d27f98aed8a172610b752b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/baseline/secret-scan.json",
+      "bytes": 260,
+      "sha256": "778d834c0a06fe781c3b09be4a7db031179a7183ec9272cbe936e0d8801f567e"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/goal-binding.json",
+      "bytes": 722,
+      "sha256": "c1c86f3d01a0fe228d8a5239c87a3fb2aaf3e3ea6d95adac90d4fa4853247807"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/GOAL.md",
+      "bytes": 1209,
+      "sha256": "c4eedefa94acc57e72591cd1f1939a66900986eb1ca701b3ee05a9bdd664fa9f"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/grant-A00.json",
+      "bytes": 1426,
+      "sha256": "8a3b73bc2d46a067e4a1f40f1d47baa8b960632db7d00b9b99246fe6aaed3c9e"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/inputs/goal-card.json",
+      "bytes": 1956,
+      "sha256": "9f4728e9bf9848241093cc25143c48b4f3ed313db929ee125da1b472bb6ad003"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/inputs/host-tools.json",
+      "bytes": 211,
+      "sha256": "9c59b787e3b1c5497d647247ee0a471437f18b9988bc3cf10e380f8b6af1b063"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/inputs/lanes.json",
+      "bytes": 666,
+      "sha256": "6e981f7c857b9b7d8d06c7ddc37768007695daa5cbf1f0e6492efed8595a80dc"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/inputs/plan.json",
+      "bytes": 4579,
+      "sha256": "03c9d1597e67345abe510fc6ea646567640d411c648c6b257cdad9a785e77061"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/plan-revision-1.json",
+      "bytes": 4961,
+      "sha256": "57b4a54b9580fbd0f3db1efaceab38e0d0b7375adf4eb8e0de62389b77401d70"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/PLAN.md",
+      "bytes": 1274,
+      "sha256": "16edb5b0839167af588dee2999cb4208a911592122da0970c32f6649679eb39a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/adjudication.json",
+      "bytes": 924,
+      "sha256": "1aaf3f2175998822b691c36eb55f780ba5fc33b6b8c08f9dfeb18f22aa5e1d8c"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/adjudication.log",
+      "bytes": 849,
+      "sha256": "2da0bc0bdc2e46e1da76a000a0b2160991a70fe9cb91beca570f1ef9fe4b1d6b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/ambp.json",
+      "bytes": 4123,
+      "sha256": "5276ce4a63667398eae10504c34e7da02f18049ee5c84d82eb4ff8c883b6e319"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/ambp.log",
+      "bytes": 3140,
+      "sha256": "dd96c61e75268cc5f79f0b010be9ba43d9e52288877cf4e70b92caf43bb8854a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/capability-registry.json",
+      "bytes": 1445,
+      "sha256": "1cc376fba3c7c5aa8c7e52e94703f594e69a31545ff178aa6c01d8a304731a7a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/capability-registry.log",
+      "bytes": 1186,
+      "sha256": "a62203cf971f08c6dd30c8d180fcb4004b6020c5cb9e5fa08f18d1d923243563"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/domain-guard.json",
+      "bytes": 605,
+      "sha256": "a2991b398fa6c2cc1cc6bd46ba74f731b692ee8c118a48c56a9828b877e1c3ea"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/domain-guard.log",
+      "bytes": 562,
+      "sha256": "e8f04ab1746e3a23fca9b68dbaa90be97a5ace115287b186e455249ca2a6fc15"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/full-landing.json",
+      "bytes": 4123,
+      "sha256": "5276ce4a63667398eae10504c34e7da02f18049ee5c84d82eb4ff8c883b6e319"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/full-landing.log",
+      "bytes": 3140,
+      "sha256": "dd96c61e75268cc5f79f0b010be9ba43d9e52288877cf4e70b92caf43bb8854a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/fullstack.json",
+      "bytes": 4123,
+      "sha256": "5276ce4a63667398eae10504c34e7da02f18049ee5c84d82eb4ff8c883b6e319"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/fullstack.log",
+      "bytes": 3140,
+      "sha256": "dd96c61e75268cc5f79f0b010be9ba43d9e52288877cf4e70b92caf43bb8854a"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/guard.json",
+      "bytes": 5318,
+      "sha256": "bd5cecc29c104648693d4f60b2921c0619b99ebba27f5af14583c298892d370d"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/guard.log",
+      "bytes": 62,
+      "sha256": "6a4b933c5f8500a677ed3b3fac5734b368988fc9016c77a4f85cba54f6adfe9b"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/node-r1.txt",
+      "bytes": 510,
+      "sha256": "f5ac26387d4c6f503ca63c94f9ae98537d77916d4fa69f50e86e53030ee8c921"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/node-r2.txt",
+      "bytes": 670,
+      "sha256": "4e9d8374aec2820d89722994f295fe45d91d8d4dbe64192d14d8ecab4e34f608"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/pytest.txt",
+      "bytes": 182,
+      "sha256": "d2c3eed689c952a3a35a6655d4745cabc8576d0f33fe055ab0055847fcfa1c3c"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/raw-result-A00.json",
+      "bytes": 555,
+      "sha256": "1eb5aa3d4c7ebc00277b376d75a0b4aa47cde732f33e36689ba18fe0660d0994"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/result-A00.json",
+      "bytes": 735,
+      "sha256": "014929159aa3e05a750a65701983dc3e7a2d991a5610f2fb10b9e8051b94fd6c"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/TASKS.md",
+      "bytes": 1050,
+      "sha256": "c0985e7bf45dc2a6b3a9e0072fad975c406d1e3aa99789d7cbca711d52f8f476"
+    },
+    {
+      "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/ticket-A00.json",
+      "bytes": 1006,
+      "sha256": "1aa97bb0dc4601c09f6cb7734d08e7c03f9c5492dd0c9de638f65dcaa78a6d37"
+    },
+    {
       "path": "evidence/loops/iter01-python-tests.log",
       "bytes": 80,
       "sha256": "8876c9830608f9c64826246c16b2934e04138061819f176caaad11a1cf8ba140"
@@ -11620,13 +13725,13 @@
     },
     {
       "path": "GOAL.md",
-      "bytes": 9494,
-      "sha256": "01346a8b914bd49f4f14acf9efdd2fe50fc489049753201f62588ac50099b874"
+      "bytes": 11039,
+      "sha256": "88104ebce81244ab8509b7640cb554d02ddba6289cf89604cfb4da6787e13d1a"
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 21390,
-      "sha256": "055d1222a4dd264d16321717ea89de4c69064d148bda3b29777c1342f6e346b5"
+      "bytes": 22985,
+      "sha256": "85de9e211cc05a7220bbd5d147a3ce7cfb25c6b058ec79bca35329d1eddbf2fc"
     },
     {
       "path": "LICENSE-PENDING.md",
@@ -11635,8 +13740,8 @@
     },
     {
       "path": "PLAN.md",
-      "bytes": 12698,
-      "sha256": "aa963e6fb4a0db99e4dbe4e84b85ab41d0db44d9e5173f9b9339dfdd32f07f83"
+      "bytes": 14243,
+      "sha256": "39a6447ab85f04bab59f7eca3326de6118147cef3950d61a81e76390175ee97d"
     },
     {
       "path": "plugin-dist/cnpgp/.codex-plugin/plugin.json",
@@ -13690,8 +15795,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9730,
-      "sha256": "3d253b34ba3af4488a9e49eabab74f19249d8d94df32209a7e873d381e355aeb"
+      "bytes": 9837,
+      "sha256": "587b71c6febb4983a472dca310fcd962d79aa98696e4fc4ab14c382fe92a93b2"
     },
     {
       "path": "RELEASE-v0.1.0.md",
@@ -13705,8 +15810,8 @@
     },
     {
       "path": "RELEASE-v0.2.1.md",
-      "bytes": 8144,
-      "sha256": "d8fbea7f7d8d4697c6f7f2ba7de026d77913267756d1acc243f5b26fd50c9c53"
+      "bytes": 8871,
+      "sha256": "6366edd8c4dd3e2c99df50d8bd25b5d6682c5d47bfe96e9e6f1dd115ce185f9d"
     },
     {
       "path": "requirements.txt",
@@ -13857,6 +15962,16 @@
       "path": "research/audit-r6-2026-12-22/findings.json",
       "bytes": 6196,
       "sha256": "1b874e7703dc346bdca65f4983b381a14cdc96c5f942673377af31bbbfb3d86f"
+    },
+    {
+      "path": "research/audit-v021-2026-12-22/AUDIT-REPORT.md",
+      "bytes": 11966,
+      "sha256": "810d37e4993e065fa8e8df8b794c5d94b5c1fb016467e32920f22fe56a0c7fea"
+    },
+    {
+      "path": "research/audit-v021-2026-12-22/findings.json",
+      "bytes": 4668,
+      "sha256": "a65dfc27664b4c18b2f1c863742bfe3a7b37d41f700222c49b11121eedf6eb33"
     },
     {
       "path": "research/cnpgp-e2e/authorized-registry.json",
@@ -14159,6 +16274,21 @@
       "sha256": "f5949049865babc84f93258bfc501e2fef7decb1a9882b7f7f4b31c61d796a84"
     },
     {
+      "path": "scripts/aes_loop_audit_v021.py",
+      "bytes": 13793,
+      "sha256": "967768a537b0bab7260a0dfa4ec82fdf799a493ddacf1dea6c47e3bc7f64924f"
+    },
+    {
+      "path": "scripts/aes_loop_step.py",
+      "bytes": 4734,
+      "sha256": "9feff2323243f33be68159c92dc662b8753449bc2faae189f22ec2b54d167735"
+    },
+    {
+      "path": "scripts/aes_loop_wp.py",
+      "bytes": 9659,
+      "sha256": "774c26043a50907fe10ac90ad8a325f6265dfc0d6b4417185ad9d4caa95a240a"
+    },
+    {
       "path": "scripts/aes_per_wp.py",
       "bytes": 17175,
       "sha256": "484b945250e6475a36d0a70e080e883c823ea83b414231932069d0c3b8705777"
@@ -14299,6 +16429,11 @@
       "sha256": "f9bc5d01cfd5e974d9966c1fbfe22517a572a011860dd17230add950f356383c"
     },
     {
+      "path": "scripts/r7_postrelease_truth_repair.py",
+      "bytes": 10378,
+      "sha256": "59730eaad138470744311d44a173522fcef3c30785fa772750668d577f1ae2f7"
+    },
+    {
       "path": "scripts/render_capture.py",
       "bytes": 6399,
       "sha256": "604dcab5afb6b6a7632f4698a700848f43cfc4cb0d9a51496b758b82f2e3faf7"
@@ -14344,6 +16479,11 @@
       "sha256": "eef92ffb5008da00ebddc0b1ba765fc591822f130138908fe9a3ef49db3d12d9"
     },
     {
+      "path": "scripts/verify_capability_registry.py",
+      "bytes": 10651,
+      "sha256": "526fbe8ad464753bc8c630a1294f88c4abf172148e6af80588b5852b1a4ae682"
+    },
+    {
       "path": "scripts/verify_full_landing.py",
       "bytes": 28493,
       "sha256": "8a81b62a46b1a0fa8d5423c6f29fa6de1168f324c55d897bf0540b7859c92d5e"
@@ -14355,8 +16495,8 @@
     },
     {
       "path": "scripts/verify_release.py",
-      "bytes": 12795,
-      "sha256": "b6321b15e550923f0bb93cd0348017423c9d1cf5c89c3400a19bcd1559093a5d"
+      "bytes": 12913,
+      "sha256": "db7b7e69652cf64c2e44713ae896bb11503d5133572b4fb45f8e8c92baf26e8e"
     },
     {
       "path": "scripts/verify_toolchain_install_adjudication.py",
@@ -14509,9 +16649,19 @@
       "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
     },
     {
+      "path": "stack/capability-registry.json",
+      "bytes": 11142,
+      "sha256": "012d357ce1f5951627428c996ad75a8b4ae563110ac5446da0420f6949f56dcd"
+    },
+    {
+      "path": "stack/provider-identity-crosswalk.json",
+      "bytes": 1242,
+      "sha256": "dae6075386167ebfd789ca90a0d10ac3458ce4cec59331a09dce00845979e4e0"
+    },
+    {
       "path": "stack/provider-registry.json",
-      "bytes": 181363,
-      "sha256": "71116ca94fba8d3351718d904be7bec0dac35945ea0c047fe7e685516bb02874"
+      "bytes": 187743,
+      "sha256": "ffa749d1eeab5cf4d15fbb0321cb7dc6cd1854a95f1b7caf2e6db4a26b666511"
     },
     {
       "path": "stack/toolchain.lock.json",
@@ -14520,8 +16670,8 @@
     },
     {
       "path": "TASKS.md",
-      "bytes": 11645,
-      "sha256": "d9e63ae7526dba222bdf71ccf18099961bbed6aa64485951bdf96e62f4af38e4"
+      "bytes": 13190,
+      "sha256": "d9c08938a80d25189d9cd50b4287ef33b0842d82033e2e7883318c03c898b10e"
     },
     {
       "path": "tests/conftest.py",
@@ -14532,6 +16682,11 @@
       "path": "tests/test_assets.py",
       "bytes": 3869,
       "sha256": "eb459b131b650c769f5fe5956d3dfe0ee115f15b673971989084bb0101ad3d1a"
+    },
+    {
+      "path": "tests/test_capability_registry.py",
+      "bytes": 4538,
+      "sha256": "63cf7c29fe566b5cdcf12d38699ca5604d44c8fc51c78386af098f711aa15986"
     },
     {
       "path": "tests/test_evolution.py",
@@ -14615,8 +16770,8 @@
     },
     {
       "path": "verification/AMBP-R7-ACCEPTANCE.md",
-      "bytes": 3462,
-      "sha256": "894afebf7011d85fba83984cc34b6723c7bae138a73ab0b90c22b6965dfcfd03"
+      "bytes": 3489,
+      "sha256": "e35bb61297efa0fcca31c3c86795c4a7f05197196a1832a0e0043c5f7f365dbe"
     },
     {
       "path": "verification/DOGFOOD-ITER04.md",
@@ -14674,5 +16829,5 @@
       "sha256": "ae8ded381fee682727935ab644ea5987d6c5e1d76f438df035e5e26e66c7a36c"
     }
   ],
-  "manifest_digest": "0145b89951ec6a845eb06fadb5121a5c549a3647800cd43ba6efa56c3556b7ee"
+  "manifest_digest": "e04be8599ceadc1dee21ce35849e5485ca74335e010a935d697e1acfc71b76d8"
 }

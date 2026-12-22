@@ -1,0 +1,20 @@
+{
+  "plan_id": "plan-cnpgp-v021-loop-a01-2026-12-22",
+  "goal_id": "goal-cnpgp-v021-loop-a01-2026-12-22",
+  "change_reason": "Single-task M1 mission for this audit-loop node (AES M1 next is single-ticket).",
+  "tasks": [
+    {
+      "task_id": "A01",
+      "depends_on": [],
+      "lane_id": "lane-main",
+      "write_scope": [
+        "evidence/loops/2026-12-22-aes-fullstack-loop-v021",
+        "HANDOFF.md"
+      ],
+      "expected": "v0.2.1 HANDOFF, current-status, semantic-audit, verification baselines read and recorded",
+      "input_digest": "5d7c721511533988847390fa8ec20559e97b7585c11b75993e448591ba304b6c",
+      "acceptance_ref": "AMBP/acceptance/cases.tsv",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+    }
+  ]
+}

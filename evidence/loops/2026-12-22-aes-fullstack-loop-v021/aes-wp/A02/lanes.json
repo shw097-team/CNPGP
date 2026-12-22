@@ -1,0 +1,15 @@
+[
+  {
+    "lane_id": "lane-main",
+    "role": "implementer",
+    "write_scope": [
+      "evidence/loops/2026-12-22-aes-fullstack-loop-v021",
+      "research/audit-v021-2026-12-22"
+    ],
+    "read_only": false,
+    "canonical_writer": false,
+    "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+    "base_commit": "c54983911a7c13a5d5daf80afc118275113c3e5c",
+    "single_lane_reason": "M1 local control receipt for this audit node; subagents read-only."
+  }
+]

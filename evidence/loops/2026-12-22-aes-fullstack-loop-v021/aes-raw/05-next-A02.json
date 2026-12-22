@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "done": false,
+  "ticket": {
+    "schema_version": 1,
+    "kind": "DISPATCH_TICKET",
+    "mission_id": "CNPGP-V021-AES-FULLSTACK-LOOP-2026-12-22",
+    "plan_id": "plan-cnpgp-v021-aes-fullstack-audit-2026-12-22-r1",
+    "plan_revision": 1,
+    "plan_digest": "7a561976cb8a19dae7a9eea59bcd4abd6fb15e28de01e553c5f14c36f4594011",
+    "activation_id": "act2-3dce3c9a5e85a9f2",
+    "task_id": "A00",
+    "lane_id": "lane-main",
+    "role": "implementer",
+    "write_scope": [
+      "evidence/loops/2026-12-22-aes-fullstack-loop-v021"
+    ],
+    "base_commit": "c54983911a7c13a5d5daf80afc118275113c3e5c",
+    "expected_output_schema": "AES_TASK_RESULT_V1",
+    "single_use_nonce": "44592c7c30cd0e9405f026803a0a5fed",
+    "issued_by": "main",
+    "issued_at": "2026-12-22T10:14:14Z",
+    "expires_at": 1797934754.439699,
+    "state": "ISSUED",
+    "host_authenticity_verified": false,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "ticket_id": "tkt-daab55bf06761e25",
+    "digest": "8bd76966333c4240f3e69bac8e6185f7479573295c4e358bb1e051236ce0a6d3"
+  }
+}

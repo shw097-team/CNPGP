@@ -1,0 +1,22 @@
+{
+  "objective": "Repair confirmed gaps: doc drift, sources recompile, restored v0.2.0 dist, capability registry",
+  "scope": [
+    "AMBP",
+    "stack",
+    "contracts",
+    "scripts",
+    "tests",
+    "research",
+    "evidence",
+    "dist",
+    "README.md",
+    "AGENTS.md",
+    "HANDOFF.md",
+    "GOAL.md",
+    "PLAN.md",
+    "TASKS.md",
+    "RELEASE-v0.2.1.md",
+    "verification"
+  ],
+  "expected": "new bundle digest 393f3241..., capability registry structural OK, dist v0.2.0 restored"
+}

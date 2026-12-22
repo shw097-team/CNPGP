@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "grant": {
+    "schema_version": 1,
+    "kind": "EXECUTION_GRANT",
+    "activation_id": "act2-22395dc2f444dec2",
+    "activation_digest": "be1bfb7142d944ac6118ab109c21a0896f758663e6a8a9cc491a588e7f8feac9",
+    "mission_id": "CNPGP-V021-AES-LOOP-A06-2026-12-22",
+    "goal_digest": "f971f3fea6b880d0e572957551e6eb45ed836eaa7b76fd979bac94a91978a8b1",
+    "plan_id": "plan-cnpgp-v021-loop-a06-2026-12-22",
+    "plan_revision": 1,
+    "plan_digest": "15a48574d4af1fd4e86e88ec8a701f8cb3d4af9922524e4547da05404aa2fc0b",
+    "task_id": "A06",
+    "lane_id": "lane-main",
+    "role": "implementer",
+    "write_scope": [
+      "evidence/loops/2026-12-22-aes-fullstack-loop-v021"
+    ],
+    "profile": "aes-joint",
+    "mode": "M1",
+    "ticket_id": "tkt-fa4d4b0b33e3354d",
+    "attempt_id": "5b63c2c3108a059c333e00b7f10755f1ce7494e175674fcdea8b2e8106e70857",
+    "issuer": "aes-local-test-env",
+    "lease_id": "lease-7380502c06d0ed17",
+    "fencing_token": "625f33ba7d360ff291dfe6b9cbd8f6d0",
+    "aes_state_db": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\evidence\\loops\\2026-12-22-aes-fullstack-loop-v021\\aes-wp\\A06\\state.db",
+    "issued_at": "2026-12-22T10:43:25Z",
+    "expires_at": 1797936505.4490385,
+    "state": "ACTIVE",
+    "host_authenticity_verified": false,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "grant_id": "grant-a0b808f3c646607f",
+    "digest": "e6280e1d91624ef755a95b9215503ef7d7b755f80379d4c7a3cc8780d76649d1"
+  },
+  "lease": {
+    "schema_version": 1,
+    "kind": "LANE_LEASE",
+    "lease_id": "lease-7380502c06d0ed17",
+    "lane_id": "lane-main",
+    "mission_id": "CNPGP-V021-AES-LOOP-A06-2026-12-22",
+    "grant_id": "grant-a0b808f3c646607f",
+    "agent_id": "aes-local-test-env",
+    "fencing_token": "625f33ba7d360ff291dfe6b9cbd8f6d0",
+    "expiry": 1797936505.4490385,
+    "heartbeat_at": "2026-12-22T10:43:25Z",
+    "state": "ACTIVE",
+    "host_authenticity_verified": false,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "digest": "c89e92e448cff3fec171cdbc65d26ffa04f46461f01edb11134fc4e48979fc15"
+  }
+}

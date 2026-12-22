@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "kind": "GRANT_VERIFICATION_RECEIPT",
+  "verification_id": "gv-483ad480cc35a211",
+  "grant_id": "grant-f8c66882a1f0d154",
+  "mission_id": "CNPGP-V021-AES-LOOP-A07-2026-12-22",
+  "lease_id": "lease-aecc07abc9243068",
+  "attempt_id": "fde3bda290e8f1b621d669f7c61558350e25e017423698c55537e6af806d425c",
+  "fencing_token": "a5cc6ded84e905a2bffb019bf7f8d22e",
+  "role": "implementer",
+  "verified_at": "2026-12-22T10:43:28Z",
+  "state_revision": 5,
+  "inputs_digest": "516f181477e36a64830fa263d55d812aa7cc4e11831169c8ffd35817910e9115",
+  "decision": "DENY",
+  "reasons": [
+    "WRONG_WRITE_SCOPE"
+  ],
+  "task_id": "A07",
+  "lane_id": "lane-main",
+  "write_scope": [
+    "forbidden/outside-scope"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "host_authenticity_verified": false,
+  "digest": "7dff8a25f47c1bcfe0f34ca5795fbd08b265b89ab334bd595e8e7b1a64aa26e9",
+  "ok": false,
+  "exit_code": 2
+}

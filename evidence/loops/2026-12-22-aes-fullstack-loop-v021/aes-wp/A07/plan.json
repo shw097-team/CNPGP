@@ -1,0 +1,24 @@
+{
+  "plan_id": "plan-cnpgp-v021-loop-a07-2026-12-22",
+  "goal_id": "goal-cnpgp-v021-loop-a07-2026-12-22",
+  "change_reason": "Single-task M1 mission for this audit-loop node (AES M1 next is single-ticket).",
+  "tasks": [
+    {
+      "task_id": "A07",
+      "depends_on": [],
+      "lane_id": "lane-main",
+      "write_scope": [
+        "HANDOFF.md",
+        "TASKS.md",
+        "GOAL.md",
+        "PLAN.md",
+        "evidence/loops/2026-12-22-aes-fullstack-loop-v021",
+        "DELIVERY-MANIFEST.json"
+      ],
+      "expected": "pushed main commit and remote readback receipt",
+      "input_digest": "ba51a567a5f8f4dca0f2f5ae0bbd736f3636921eebe015b6b81fd533993fc903",
+      "acceptance_ref": "AMBP/acceptance/cases.tsv",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+    }
+  ]
+}

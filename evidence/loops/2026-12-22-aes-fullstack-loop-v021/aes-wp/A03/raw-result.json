@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "kind": "AES_TASK_RESULT_V1",
+  "task_id": "A03",
+  "status": "APPLIED_LOCAL",
+  "producer": "main",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_CONTROL_RECEIPTS",
+  "summary": "RCA classified D1-D11 repaired and R-A1..R-D2 recorded residuals.",
+  "evidence_refs": [
+    "research/audit-v021-2026-12-22/AUDIT-REPORT.md",
+    "research/audit-v021-2026-12-22/findings.json"
+  ]
+}

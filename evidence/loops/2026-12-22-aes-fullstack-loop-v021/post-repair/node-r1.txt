@@ -1,0 +1,13 @@
+✔ every level has a valid size and is solvable by its independent solution (0.9754ms)
+✔ toggle is self-inverse and respects board boundaries (1.3334ms)
+✔ move budget, time formatting and star thresholds (0.1692ms)
+✔ corrupt or foreign save is normalized to a safe default without throwing (0.4001ms)
+✔ win recording unlocks next level and only improves best score (0.2769ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 87.4901

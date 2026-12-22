@@ -1,0 +1,8 @@
+{
+  "objective": "Run four parallel read-only audit lanes (requirements, tool anti-downgrade, destructive/negative, drift/immutability)",
+  "scope": [
+    "evidence/loops/2026-12-22-aes-fullstack-loop-v021",
+    "research/audit-v021-2026-12-22"
+  ],
+  "expected": "audit-lanes.json and findings with severity/evidence"
+}

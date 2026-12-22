@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "kind": "AES_ACTIVATION_RECEIPT_V2",
+  "ok": true,
+  "status": "LOCAL_TEST_ENV_ONLY",
+  "activation_id": "act2-3dce3c9a5e85a9f2",
+  "profile": "aes-joint",
+  "mission_id": "CNPGP-V021-AES-FULLSTACK-LOOP-2026-12-22",
+  "mode": "M1",
+  "goal_binding_digest": "01993bfa0586949544ee204f89cba05a423ce7dc973b9ec1e2acae9c2b827691",
+  "goal_digest": "258520db64d8589300888b8885328ea938bf9a911fdd2cb0086b023f5a791b36",
+  "plan_id": "plan-cnpgp-v021-aes-fullstack-audit-2026-12-22-r1",
+  "plan_revision": 1,
+  "plan_digest": "7a561976cb8a19dae7a9eea59bcd4abd6fb15e28de01e553c5f14c36f4594011",
+  "lane_matrix_digest": "5b8a62b378dad9eff2c13214cee93da3ec48e65b36c1d3979e06b3a0686e526a",
+  "host_capability_digest": null,
+  "ckrs_binding_digest": null,
+  "lanes": [
+    {
+      "lane_id": "lane-main",
+      "role": "implementer",
+      "write_scope": [
+        "evidence",
+        "research",
+        "AMBP",
+        "stack",
+        "contracts",
+        "scripts",
+        "tests",
+        "docs",
+        "verification",
+        "HANDOFF.md",
+        "TASKS.md",
+        "GOAL.md",
+        "PLAN.md",
+        "DELIVERY-MANIFEST.json"
+      ],
+      "read_only": false,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+      "base_commit": "c54983911a7c13a5d5daf80afc118275113c3e5c",
+      "single_lane_reason": "M1 portable control receipts; subagents remain read-only audit/review lanes."
+    }
+  ],
+  "lane_waves": [
+    1
+  ],
+  "authorized_by": "main",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "created_at": "2026-12-22T10:14:14Z",
+  "digest": "ecd150bc0fda6b6e0b351c5d1c2b2f2f4deb2d78833243b4f79b9cb57a2504f7"
+}

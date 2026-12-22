@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_V021_AES_FULLSTACK_AUDIT_LANES",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "lanes": [
+    {"lane": "A", "agent": "Harvey", "scope": "requirement coverage/traceability/OIRP/lifecycle/acceptance", "mode": "read_only", "status": "COMPLETED", "findings": ["R-A1", "R-A2", "R-A3", "D1", "D2", "D5", "D6", "D7", "D8", "D9", "R-C1", "R-D1", "R-D2"]},
+    {"lane": "B", "agent": "Meitner", "scope": "tool/tech selection coverage, anti-downgrade, GPCR/RFCC", "mode": "read_only", "status": "COMPLETED", "findings": ["D10", "D11", "R-B1", "R-B2", "R-B3"]},
+    {"lane": "C", "agent": "Linnaeus", "scope": "destructive/negative verification and regression", "mode": "read_only", "status": "COMPLETED", "findings": ["verify all PASS", "83 pytest before repair", "75 QA raw sha match", "negative controls present"]},
+    {"lane": "D", "agent": "James", "scope": "current-truth drift, docs consistency, immutability", "mode": "read_only", "status": "COMPLETED", "findings": ["D1", "D2", "D3", "D4", "D5", "D6", "D8", "D9", "R-D2"]}
+  ],
+  "main_writer": "Main only; subagents read-only"
+}

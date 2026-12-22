@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "done": false,
+  "waiting": true,
+  "ticket": null,
+  "mission_id": "CNPGP-V021-AES-FULLSTACK-LOOP-2026-12-22"
+}

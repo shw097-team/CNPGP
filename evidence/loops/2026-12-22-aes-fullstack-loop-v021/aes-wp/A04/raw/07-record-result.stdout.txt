@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "AES_RESULT_RECEIPT",
+  "ok": true,
+  "mission_id": "CNPGP-V021-AES-LOOP-A04-2026-12-22",
+  "task_id": "A04",
+  "ticket_id": "tkt-0992b08f6fbb932e",
+  "grant_id": "grant-c4a39c9758fa97c7",
+  "result_digest": "1d073cbe411bbbf18b4d667b19a3ce3888907b70e0889716f1854933ea329cff",
+  "raw_result_ref": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\evidence\\loops\\2026-12-22-aes-fullstack-loop-v021\\aes-wp\\A04\\raw-result.json",
+  "reused": false,
+  "recorded_by": "main",
+  "recorded_at": "2026-12-22T10:34:06Z",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "digest": "9dee9fe4592ccea79e7400f0184035e1eee2e32b7937d60e8ce88b5e8ad900f4"
+}

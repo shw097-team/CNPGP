@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "kind": "AES_TASK_RESULT_V1",
+  "task_id": "A01",
+  "status": "APPLIED_LOCAL",
+  "producer": "main",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_CONTROL_RECEIPTS",
+  "summary": "Read HANDOFF.md v0.2.1, AMBP current-status r7, semantic-audit, release/acceptance evidence.",
+  "evidence_refs": [
+    "HANDOFF.md",
+    "AMBP/current/current-status.json",
+    "AMBP/r7/semantic-audit.json"
+  ]
+}

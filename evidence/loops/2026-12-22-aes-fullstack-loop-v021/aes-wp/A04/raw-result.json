@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "kind": "AES_TASK_RESULT_V1",
+  "task_id": "A04",
+  "status": "APPLIED_LOCAL",
+  "producer": "main",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_CONTROL_RECEIPTS",
+  "summary": "Truth repair applied: MASTER-BLUEPRINT/README rewritten, sources fixed and genuinely recompiled (digest 393f3241...), v0.2.0 dist restored from tag, capability registry + crosswalk + verifier + 7 tests added.",
+  "evidence_refs": [
+    "AMBP/bundle/bundle.json",
+    "stack/capability-registry.json",
+    "stack/provider-identity-crosswalk.json",
+    "scripts/verify_capability_registry.py",
+    "tests/test_capability_registry.py"
+  ]
+}

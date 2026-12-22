@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "kind": "AES_TASK_RESULT_V1",
+  "task_id": "A05",
+  "status": "APPLIED_LOCAL",
+  "producer": "main",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_CONTROL_RECEIPTS",
+  "summary": "Post-repair regression: pytest 90 passed, Node R1 5/5 R2 7/7, all verifiers exit 0, secret scan 0.",
+  "evidence_refs": [
+    "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/pytest.txt",
+    "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/full-landing.json",
+    "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/capability-registry.json"
+  ]
+}

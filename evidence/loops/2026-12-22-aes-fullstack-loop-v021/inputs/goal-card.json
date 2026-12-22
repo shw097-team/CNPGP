@@ -1,0 +1,30 @@
+{
+  "goal_id": "goal-cnpgp-v021-aes-fullstack-audit-2026-12-22",
+  "mission_id": "CNPGP-V021-AES-FULLSTACK-LOOP-2026-12-22",
+  "objective": "以 AES 0.9.0/r10 M1 local receipts 記錄 CNPGP v0.2.1 的 AES 全棧 LOOP：跨 session 讀取 v0.2.1 HANDOFF，以《CNPGP x AES_全域升級藍圖》為主角度，整合 v0.2.0 鑑定報告全部缺口與《CNPGP 藍圖外部工具整合_討論》，對 v0.2.1 進行需求覆蓋、工具選型防降級、破壞性負向測試、漂移與不可變稽核，對缺口做最小修補、回歸與驗收並上推證據。",
+  "constraints": [
+    "AES/CKRS/PA upstream read-only; no second scheduler, task store or fourth plugin",
+    "Main is the single canonical writer; subagents are read-only audit/review lanes",
+    "TEST_ENV_ONLY; no host attestation, J5, formal qualification, human preference or Store claim",
+    "No foreground window or physical input; background/headless only",
+    "No secrets in repo/log/argv; gated credentials read outside repo only",
+    "v0.1.0/v0.2.0 tags/releases/assets and AMBP r4/r5/r6 archives immutable",
+    "Owner ruling: license/external evaluation/J5-host stamp/store remain non-blocking optional"
+  ],
+  "verification": [
+    "aes version/doctor and ckrs version/plugins receipts recorded",
+    "four read-only audit lanes (requirements, tool coverage, destructive/negative, drift/immutability)",
+    "independent verifiers and tests re-run after repair",
+    "secret scan 0 findings and manifest rebuild",
+    "remote readback of pushed main commit"
+  ],
+  "stop_conditions": [
+    "max 5 engineering iterations",
+    "max 2 strategies per root cause",
+    "UNKNOWN effect blocks until reconcile",
+    "owner-ruled optional items remain non-blocking and are not dispatched as blockers"
+  ],
+  "acceptance_ref": "AMBP/acceptance/cases.tsv",
+  "scope_ref": "scope:cnpgp-v021-aes-fullstack-audit-2026-12-22",
+  "source": "PORTABLE_GOAL"
+}

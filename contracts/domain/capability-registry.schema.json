@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CNPGP Game Production Capability Registry",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "kind",
+    "revision",
+    "claim_scope",
+    "formal_qualification",
+    "disposition_values",
+    "gates",
+    "capabilities"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "kind": {"const": "CNPGP_GAME_PRODUCTION_CAPABILITY_REGISTRY"},
+    "revision": {"type": "string", "minLength": 1},
+    "claim_scope": {"type": "string", "minLength": 1},
+    "formal_qualification": {"const": false},
+    "disposition_values": {
+      "type": "array",
+      "items": {"enum": ["REUSE", "ADAPT", "BUILD_DELTA", "DEFER", "NA"]},
+      "minItems": 5,
+      "maxItems": 5
+    },
+    "gates": {"type": "array", "minItems": 10, "items": {"type": "string", "minLength": 1}},
+    "capabilities": {
+      "type": "array",
+      "minItems": 23,
+      "maxItems": 23,
+      "items": {
+        "type": "object",
+        "required": [
+          "capability_id", "domain", "disposition", "scope_class",
+          "provider_refs", "evidence_refs", "rationale"
+        ],
+        "properties": {
+          "capability_id": {"type": "string", "pattern": "^[a-z][a-z0-9_.]*$"},
+          "domain": {"type": "string", "minLength": 1},
+          "disposition": {"enum": ["REUSE", "ADAPT", "BUILD_DELTA", "DEFER", "NA"]},
+          "scope_class": {"enum": ["CURRENT_LOCAL_SCOPE", "DEFERRED_FUTURE_SCOPE"]},
+          "provider_refs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+          "evidence_refs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+          "rationale": {"type": "string", "minLength": 12},
+          "build_justification": {"type": ["string", "null"]},
+          "reactivation_condition": {"type": ["string", "null"]}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": true
+}

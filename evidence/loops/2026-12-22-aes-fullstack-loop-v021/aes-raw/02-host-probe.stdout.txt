@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "kind": "AES_HOST_CAPABILITY_RECEIPT",
+  "created_at": "2026-12-22T10:14:13Z",
+  "ok": true,
+  "status": "AVAILABLE",
+  "evidence_class": "LOCAL_PROCESS_PROBE",
+  "observed_available": true,
+  "observed_commands": {
+    "git": "C:\\Program Files\\Git\\cmd\\git.EXE",
+    "codex": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.CMD",
+    "git_worktree": "C:\\Program Files\\Git\\cmd\\git.EXE"
+  },
+  "command_paths": {
+    "git": "C:\\Program Files\\Git\\cmd\\git.EXE",
+    "codex": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.CMD",
+    "git_worktree": "C:\\Program Files\\Git\\cmd\\git.EXE"
+  },
+  "observed": {
+    "evidence_class": "LOCAL_PROCESS_PROBE",
+    "observed_available": true,
+    "checks": {
+      "git": {
+        "available": true,
+        "command": "C:\\Program Files\\Git\\cmd\\git.EXE",
+        "version": "git version 2.53.0.windows.1",
+        "returncode": 0,
+        "error": null
+      },
+      "codex": {
+        "available": true,
+        "command": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.CMD",
+        "version": "codex-cli 0.164.0",
+        "returncode": 0,
+        "error": null
+      },
+      "git_worktree": {
+        "available": true,
+        "command": "C:\\Program Files\\Git\\cmd\\git.EXE",
+        "returncode": 0,
+        "worktree_count": 1,
+        "error": null
+      }
+    },
+    "git": {
+      "available": true,
+      "command": "C:\\Program Files\\Git\\cmd\\git.EXE",
+      "version": "git version 2.53.0.windows.1",
+      "returncode": 0,
+      "error": null
+    },
+    "codex": {
+      "available": true,
+      "command": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.CMD",
+      "version": "codex-cli 0.164.0",
+      "returncode": 0,
+      "error": null
+    },
+    "git_worktree": {
+      "available": true,
+      "command": "C:\\Program Files\\Git\\cmd\\git.EXE",
+      "returncode": 0,
+      "worktree_count": 1,
+      "error": null
+    },
+    "missing": [],
+    "command_paths": {
+      "git": "C:\\Program Files\\Git\\cmd\\git.EXE",
+      "codex": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.CMD",
+      "git_worktree": "C:\\Program Files\\Git\\cmd\\git.EXE"
+    },
+    "host_authenticity_verified": false,
+    "limitations": [
+      "LOCAL_PROCESS_PROBE observes local PATH command presence/version and git worktree output only.",
+      "Not a cryptographic host signature or formal host attestation."
+    ]
+  },
+  "observed_missing": [],
+  "caller_tools_complete": true,
+  "tools": [
+    "goals__create_goal",
+    "goals__get_goal",
+    "goals__update_goal",
+    "multi_agent_v1__close_agent",
+    "multi_agent_v1__send_input",
+    "multi_agent_v1__spawn_agent",
+    "multi_agent_v1__wait_agent"
+  ],
+  "goal_available": true,
+  "plan_available": false,
+  "plan_mode": "portable_execplan_fallback",
+  "spawn_available": true,
+  "send_available": true,
+  "wait_available": true,
+  "close_available": true,
+  "required_tool_groups": [
+    "goal",
+    "spawn",
+    "send",
+    "wait",
+    "close"
+  ],
+  "missing": [],
+  "missing_tool_groups": [],
+  "portable_plan_fallback": "PORTABLE_EXECPLAN_FALLBACK_REQUIRED",
+  "strict_native_plan_claim": "BLOCKED_LIMITED_PORTABLE_FALLBACK",
+  "host_authenticity_verified": false,
+  "limitations": [
+    "Observed caller-supplied tool surface plus LOCAL_PROCESS_PROBE (git/codex/worktree); not a host authenticity proof.",
+    "Missing native plan => portable ExecPlan fallback is LIMITED; never claim native plan E2E."
+  ]
+}

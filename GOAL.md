@@ -1,6 +1,6 @@
 # CNPGP × AES 工程 Goal
 
-> **Current AMBP（2026-12-22）：** `2026.12.22-r7` / `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION` / `scope_state=OPEN` / `CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`；Compiler 0.4.0 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`；current stack AES 0.9.0/r10、CKRS 0.6.0 tree `6ec12a4d…`、Compiler 0.4.0、FDE 0.2.0。r4/r5/r6 已封存為歷史；現行狀態見 `AMBP/current/current-status.json`、`AMBP/r7/` 與 `verification/AMBP-R7-ACCEPTANCE.md`。PDQS 85/75/80 已恢復強制並由 A7/B7 保守加權 85.20 通過；以下舊 release 段為歷史保存，不代表 AMBP current。
+> **Current AMBP（2026-12-22）：** `2026.12.22-r7` / `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION` / `scope_state=OPEN` / `CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`；Compiler 0.4.0 bundle digest `393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50`；current stack AES 0.9.0/r10、CKRS 0.6.0 tree `6ec12a4d…`、Compiler 0.4.0、FDE 0.2.0。r4/r5/r6 已封存為歷史；現行狀態見 `AMBP/current/current-status.json`、`AMBP/r7/` 與 `verification/AMBP-R7-ACCEPTANCE.md`。PDQS 85/75/80 已恢復強制並由 A7/B7 保守加權 85.20 通過；以下舊 release 段為歷史保存，不代表 AMBP current。
 
 > 狀態：`MAIN_PRIMARY_RELEASED_V0_2_1`（Owner 2026-12-22 授權將 r7 全量修補版本升格、發布並併入 main）
 > 目標版本：`CNPGP 0.2.1`
@@ -93,3 +93,11 @@
 - Owner 裁決（2026-12-21 追加）：作品授權先維持現狀（全部權利保留）；自動跑檢查/新功能只跑自動測試、不改規則、不影響已發布版本；外部獨立評測不需要（個人與社群使用）；外部蓋章 J5/宿主簽章待簽但不阻斷日常使用；上述全部列非阻斷 optional 待辦，之後不再提醒。
 - 完成條件（已達成）：工具鏈 TG-INSTALL-01/02/03、Godot adapter/graybox、原創 3D AAF、Windforge slice、PDQS 60/HG15/AD-VQA 6 資產、private Windows export/install/LKG/distinct rollback、supply-chain SBOM/OSV/REUSE/SPDX/SLSA smoke、自然 defect RCA、舊 games 回歸、第三款 Frost Lantern sealed holdout、headless journey/death-retry/settings/save-load、verifier/tests/CI-compatible checks、secret scan、commit/push/remote readback 全數有真實 raw/exit/digest/receipt。
 
+## Active Additive LOOP — 2026-12-22 AES 全棧 v0.2.1 稽核與修補
+
+- Mission：`CNPGP-V021-AES-FULLSTACK-LOOP-2026-12-22`（AES 0.9.0/r10 M1 local receipts、4 個唯讀子代理並行、JIT 動態 DAG）。
+- 結果：`V021_AUDIT_REPAIRED_WITH_RECORDED_RESIDUALS`；報告 `research/audit-v021-2026-12-22/AUDIT-REPORT.md`、`findings.json`；收據 `evidence/loops/2026-12-22-aes-fullstack-loop-v021/`。
+- 修補：D1–D11（MASTER-BLUEPRINT/README/sources 漂移、真 Compiler 0.4.0 重編 AMBP r7 bundle digest `393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50`、還原 main 上被改寫的 `dist/cnpgp-0.2.0-*` 歷史 bytes、machine_summary/OIRP/coverage atoms/semantic-audit 修正、GPCR 23-capability registry + crosswalk + verifier + 7 tests）。
+- 回歸：pytest 90 passed；Node R1 5/5、R2 7/7；full-landing/guard/release/ambp/fullstack/adjudication/domain/capability verifiers PASS；secret scan 0。
+- 未關閉殘留（OPEN_BLOCKING／RECORDED，見 findings.json）：R-A1 33 U-T 無獨立 raw 證據、R-A2 case/task 級追溯模板化、R-A3 64/83 acceptance 為歷史 baseline、R-B1 SBB decisions 不合 domain schema／provider_state 衝突、R-B2 provider schema 未被驗證、R-B3 license coverage 63.64% + 3 DEFER、R-C1 lifecycle 模板、R-D1 checkrun_contract 舊 HOLD、R-D2 文件/時間戳/skills 殘留。
+- 邊界：v0.2.1 tag/Release/assets 不改寫；本輪為 main 上 post-release 修補；`TEST_ENV_ONLY_LOCAL_STRUCTURAL`，不宣稱 formal qualification/J5/host/Steam/OSS。

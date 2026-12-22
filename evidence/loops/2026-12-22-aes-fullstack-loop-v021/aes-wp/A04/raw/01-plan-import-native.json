@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "goal_binding": {
+    "ok": true,
+    "schema_version": 1,
+    "kind": "GOAL_BINDING",
+    "mission_id": "CNPGP-V021-AES-LOOP-A04-2026-12-22",
+    "goal_key": "f5c425d6a74c78a9159caf88e4d95b7d0be46b7397415250dbbce06ed96c3a4a",
+    "goal_id": "goal-cnpgp-v021-loop-a04-2026-12-22",
+    "goal_digest": "f5c425d6a74c78a9159caf88e4d95b7d0be46b7397415250dbbce06ed96c3a4a",
+    "objective_digest": "1fa1d33e558c6527377ca6ac866846897cbb13c188009920a410a02308d485e3",
+    "native_goal_ref": null,
+    "source": "PORTABLE_GOAL",
+    "bound_at": "2026-12-22T10:34:04Z",
+    "host_receipt_id": null,
+    "host_authenticity_verified": false,
+    "digest": "33b1755d5fd1d87e4472caf9707a9bdf123cbd042fd3e823aaf884c71bcb65c2",
+    "reused": false
+  },
+  "plan_revision": {
+    "schema_version": 1,
+    "kind": "PLAN_REVISION",
+    "plan_id": "plan-cnpgp-v021-loop-a04-2026-12-22",
+    "revision": 1,
+    "mission_id": "CNPGP-V021-AES-LOOP-A04-2026-12-22",
+    "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "goal_id": "goal-cnpgp-v021-loop-a04-2026-12-22",
+    "status": "ACTIVE",
+    "tasks": [
+      {
+        "task_id": "A04",
+        "depends_on": [],
+        "lane_id": "lane-main",
+        "write_scope": [
+          "ambp",
+          "stack",
+          "contracts",
+          "scripts",
+          "tests",
+          "research",
+          "evidence",
+          "dist",
+          "readme.md",
+          "agents.md",
+          "handoff.md",
+          "goal.md",
+          "plan.md",
+          "tasks.md",
+          "release-v0.2.1.md",
+          "verification"
+        ],
+        "expected": "new bundle digest 393f3241..., capability registry structural OK, dist v0.2.0 restored",
+        "input_digest": "d66a7a5e7eecdeec52616267e7df3302dfd155e404809eef2ee9013e1bbad949",
+        "acceptance_ref": "AMBP/acceptance/cases.tsv",
+        "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+      }
+    ],
+    "change_reason": "Single-task M1 mission for this audit-loop node (AES M1 next is single-ticket).",
+    "actor": "main",
+    "created_at": "2026-12-22T10:34:04Z",
+    "digest": "3d7825000e29d0ffad75dd8d9209b2e77bbff1c8cf4c9af803ca37ed305e6b64"
+  },
+  "reused": false
+}

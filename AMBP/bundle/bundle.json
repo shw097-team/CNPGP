@@ -141,27 +141,27 @@
     {
       "path": "packs/01-intent-outcomes.md",
       "role": "pack01",
-      "sha256": "3592ae75cb964aac5ca119334857933aeca272afa280166bf7f754bbeda34b92"
+      "sha256": "135e36ec1e721f78b80c6555ae58cde20c87a295f1f21c6361ab70a9ab90fe67"
     },
     {
       "path": "packs/02-domain-requirements.md",
       "role": "pack02",
-      "sha256": "e062fdbd04d02c40ed8dad79106351ffa3b070b47d2b69cb7fbf410b43e03849"
+      "sha256": "30c332fb1614a624276242e01755b92c65fe44a9abaac39f7f0ba6f4f5cad32d"
     },
     {
       "path": "packs/03-architecture-contracts.md",
       "role": "pack03",
-      "sha256": "11ee1e91eb7a770a1795d047f07cde2de8329600e830978905d43a43109e2b56"
+      "sha256": "54d44efd60a76e11c4fd8a869b3f9df1284f8a795e8f7173f3da603b0c344cd4"
     },
     {
       "path": "packs/04-implementation-verification.md",
       "role": "pack04",
-      "sha256": "59d4d0823236049d17889eb725884cc9a6c6bea9473f6130c3be73f215260d7b"
+      "sha256": "ec5deeb99226b3c7f6858b7b19999bae43bfcaf2fb19734f7b36004227f44dad"
     },
     {
       "path": "dag.tsv",
       "role": "dag",
-      "sha256": "3923c602285549a733a03911cae40bde15b71415fffab1db09ec050a0218b61a"
+      "sha256": "452dd16ec6aaf594da5c2dd79fa3d4ddd346bb64221f1fa53e6481faee50a802"
     },
     {
       "path": "discovery.json",
@@ -169,7 +169,7 @@
       "sha256": "7ea6d3a2396af9f834db9c6300b8d508e564496826135279361e65f1ec16912e"
     }
   ],
-  "created_at": "2026-12-22T02:30:12+0800",
-  "content_digest": "00a699afd6f5becc956ae5dd5a8ee797a841a4fa0fda57eb47f379b3ce240def",
-  "bundle_digest": "141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159"
+  "created_at": "2026-12-22T18:28:38+0800",
+  "content_digest": "b997fcf636110f0783fe1094e889755e40f5e745ffe0bc148fe30997addb7ebc",
+  "bundle_digest": "393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50"
 }

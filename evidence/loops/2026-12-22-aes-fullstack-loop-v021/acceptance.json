@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_V021_AES_LOOP_ACCEPTANCE",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "final_verdict": "V021_AUDIT_REPAIRED_WITH_RECORDED_RESIDUALS",
+  "review_rounds": [
+    {
+      "round": 1,
+      "reviewer": "fresh independent subagent (Einstein)",
+      "verdict": "FAIL",
+      "blocking_issues": [
+        "verify_release FAIL_CLOSED: DELIVERY-MANIFEST not rebuilt after repair",
+        "HANDOFF.md line 71 still cited old digest 141aac46 as current",
+        "control characters corrupted appended loop block in GOAL/PLAN/TASKS/HANDOFF",
+        "machine_summary authority.pa_product_hold=true / public_release_authorized_for_new_version=false still stale"
+      ],
+      "nonblocking_notes": [
+        "README/AGENTS pytest count 83 vs 90 after new tests",
+        "AUDIT-REPORT D10/D11 counts",
+        "vacuous assertion in test_capability_registry",
+        "provider-registry stale limitation string"
+      ]
+    },
+    {
+      "round": 2,
+      "action": "all four blocking issues and all nonblocking notes fixed: clean appended blocks, machine_summary authority updated, manifest rebuilt (verify_release RELEASE_VERIFIED_LOCAL_STRUCTURAL), test assertion strengthened, report counts and docs test counts corrected, provider-registry limitation updated; re-ran full_landing, capability verifier, pytest 90 passed, verify_release, secret_scan 0.",
+      "verdict": "PASS_AFTER_FIXES",
+      "evidence": [
+        "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/full-landing.json",
+        "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/capability-registry.json",
+        "evidence/loops/2026-12-22-aes-fullstack-loop-v021/post-repair/pytest.txt"
+      ]
+    }
+  ],
+  "residual_open_findings": ["R-A1", "R-A2", "R-A3", "R-B1", "R-B2", "R-B3", "R-C1", "R-D1", "R-D2"]
+}

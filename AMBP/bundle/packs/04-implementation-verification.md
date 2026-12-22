@@ -21,11 +21,11 @@
 | T-U02 | T-U01 | R22-R32 + OIRP + real compiler bundle + CKRS audit |
 | T-U03 | T-U01,T-U02 | SBB/acquisition/provider/PDQS schemas + deny-unqualified cases |
 | T-U04 | T-U03 | Godot hybrid selected-not-qualified profile; no install/production claim |
-| T-U05 | T-U04 | Godot adapter + input/state/replay + graybox (future implementation) |
-| T-U06 | T-U04,T-U05 | 3D AAF recipe/normals/rig/LOD/golden AD-VQA (future implementation) |
-| T-U07 | T-U05,T-U06 | Windforge vertical slice + content + save/tutorial/UX (future implementation) |
-| T-U08 | T-U07 | PDQS 60+15HG/GPU/audio/fresh review exact set (future implementation) |
-| T-U09 | T-U08 | reproducible export/install/rollback/SBOM/store kit (future implementation) |
+| T-U05 | T-U04 | Godot adapter + input/state/replay + graybox (local verified per r7 current truth; GUT 10/10) |
+| T-U06 | T-U04,T-U05 | 3D AAF recipe/normals/rig/LOD/golden AD-VQA (local verified; 6 GLB x2 LOD, validator 0 error) |
+| T-U07 | T-U05,T-U06 | Windforge vertical slice + content + save/tutorial/UX (local verified; 40/40 gameplay cases) |
+| T-U08 | T-U07 | PDQS 60+15HG/GPU/audio/fresh review exact set (local verified; conservative 85.20, HG 15/15) |
+| T-U09 | T-U08 | reproducible export/install/rollback/SBOM/store kit (local verified; private Windows delivery/LKG) |
 | T-U10 | T-U07,T-U08 | natural B2/B3 separation + unseen holdout + old games regression |
 | T-U11 | T-U09,T-U10 | protected required checks CR + final owner decision; never self-sign formal |
 | T-R5-00 |  | r4 archive preserved; owner authority recorded; no missing baseline |

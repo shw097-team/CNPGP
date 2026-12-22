@@ -10,7 +10,7 @@
 
 > **版本與證據邊界**
 > - Product status：`MAIN_PRIMARY_RELEASED_V0_2_1`；產品版本 `0.2.1`。此版本把 r7 audit-gap full remediation 升格為主用產品發布，並保留 `v0.1.0`、`v0.2.0` 歷史 tag／Release／assets 不改寫。
-> - 現行 AMBP construction baseline：`2026.12.22-r7`（`MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`、`scope_state=OPEN`、`CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`）；真 PA-ASES Compiler 0.4.0 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`。
+> - 現行 AMBP construction baseline：`2026.12.22-r7`（`MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`、`scope_state=OPEN`、`CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`）；真 PA-ASES Compiler 0.4.0 bundle digest `393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50`。
 > - 證據上限：全部本地結果為 `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`／`TEST_ENV_ONLY_LOCAL_STRUCTURAL`；`host_authenticity_verified=false`、`formal_qualification=false`。
 > - 作品授權維持 `LicenseRef-CNPGP-Proprietary-Pending`（全部權利保留），未選定 OSS license。
 > - 外部獨立評測、J5／宿主簽章、Steam/store 提交與 protected CI 變更屬外部或 Owner 保留範圍，本版不宣稱完成。
@@ -26,7 +26,7 @@
 - **原創遊戲與資產升級**：6 原創 GLB 資產 × 2 LOD；角色／敵人 LOD0 820–1512 triangles，具 `Idle / Attack / Walk / Death` 4 動畫；兩張程序貼圖、雙 shader、2-split shadow、三區專屬場景、HUD bars／選單 overlay、New Expedition replay、pickup/gate/boss 音效。
 - **100 lifecycle item-specific evidence**：100/100 列各綁 `evidence/lifecycle/<id>.json`，含 item-specific check、唯一 detail 與證據 SHA-256，不再以通用檔重複填充。
 - **Current truth 對齊**：R01–R63 requirement coverage、83 acceptance cases、OIRP unresolved_cr=`[]`（CR-01..31 僅歷史 provenance）、machine summary／rubric thresholds 全為 85/75/80。
-- **可重現回歸**：pytest 83 passed、GUT 10/10（313 asserts）、gameplay 40/40、R1 Node 5/5、R2 Node 7/7、secret scan 0 findings、release verifier PASS、private Windows delivery/install rollback PASS。
+- **可重現回歸**：pytest 90 passed（v0.2.1 release 快照 83 + post-release capability-registry 7）、GUT 10/10（313 asserts）、gameplay 40/40、R1 Node 5/5、R2 Node 7/7、secret scan 0 findings、release verifier PASS、private Windows delivery/install rollback PASS。
 
 ## 架構與能力
 
@@ -50,10 +50,10 @@ CNPGP 將授權的原創遊戲構想接成可施工、可驗證、可回滾的�
 | package release | `MAIN_PRIMARY_RELEASED_V0_2_1`；tag／GitHub Release `v0.2.1`；wheel + plugin ZIP + full ZIP |
 | 前版歷史 | `v0.1.0`、`v0.2.0` tags／Releases／assets immutable；`dist/*0.1.0*` 歷史 dist 保留 |
 | AMBP current | `2026.12.22-r7`／`MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`／`CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7` |
-| AMBP bundle | Compiler 0.4.0，digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159` |
+| AMBP bundle | Compiler 0.4.0，digest `393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50` |
 | current stack | AES 0.9.0 / AMBP 2026.12.21-r10；CKRS 0.6.0 tree `6ec12a4d…`；Compiler 0.4.0；FDE Stack 0.2.0 |
 | PDQS / HG | conservative weighted `85.20`；domain min `82`；critical min `84`；HG `15/15 PASS` |
-| 回歸 | Python `83 passed`；GUT `10/10`（313 asserts）；gameplay `40/40`；R1 Node `5/5`；R2 Node `7/7` |
+| 回歸 | Python `90 passed`（release 快照 83 + post-release 7）；GUT `10/10`（313 asserts）；gameplay `40/40`；R1 Node `5/5`；R2 Node `7/7` |
 | render / audio | hidden ANGLE GPU + WASAPI；每 profile 24 frames；audio sync skew `0`；input latency mean `<0.25ms` |
 | 交付證據 | `evidence/release-v0.2.1/`、`evidence/repair-r7-2026-12-22/`、`evidence/store-kit/`、`evidence/golden-art/` |
 | 外部資格 | host attestation／J5／formal qualification／人類偏好／Steam 提交：`NOT_CLAIMED` |

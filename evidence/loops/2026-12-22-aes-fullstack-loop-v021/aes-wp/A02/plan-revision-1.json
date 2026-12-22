@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "kind": "PLAN_REVISION",
+  "plan_id": "plan-cnpgp-v021-loop-a02-2026-12-22",
+  "revision": 1,
+  "mission_id": "CNPGP-V021-AES-LOOP-A02-2026-12-22",
+  "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "goal_id": "goal-cnpgp-v021-loop-a02-2026-12-22",
+  "status": "ACTIVE",
+  "tasks": [
+    {
+      "task_id": "A02",
+      "depends_on": [],
+      "lane_id": "lane-main",
+      "write_scope": [
+        "evidence/loops/2026-12-22-aes-fullstack-loop-v021",
+        "research/audit-v021-2026-12-22"
+      ],
+      "expected": "audit-lanes.json and findings with severity/evidence",
+      "input_digest": "7ca4cb71fe8b66b5199214bfab4451fdce413fa51f70535a25d795cae50a6afd",
+      "acceptance_ref": "AMBP/acceptance/cases.tsv",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md"
+    }
+  ],
+  "change_reason": "Single-task M1 mission for this audit-loop node (AES M1 next is single-ticket).",
+  "actor": "main",
+  "created_at": "2026-12-22T10:33:59Z",
+  "digest": "3945d08611f9f916eef3a78680d15df7aaa2b0be78071d661e0187d1c643e85e"
+}

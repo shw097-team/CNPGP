@@ -1,0 +1,7 @@
+{
+  "objective": "RCA and classify all audit findings",
+  "scope": [
+    "research/audit-v021-2026-12-22"
+  ],
+  "expected": "AUDIT-REPORT.md and findings.json with repair dispositions"
+}

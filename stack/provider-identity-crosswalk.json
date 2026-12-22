@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_PROVIDER_IDENTITY_CROSSWALK",
+  "revision": "2026.12.22-r7",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "note": "Canonical identity crosswalk between stack/toolchain.lock.json provider ids and stack/provider-registry.json provider_id names (fixes the 6+ alias mismatches found by the v0.2.1 audit loop). Does not promote any provider to Qualified/Active.",
+  "mappings": [
+    {"lock_provider_id": "godot-editor", "registry_provider_id": "godot"},
+    {"lock_provider_id": "blender", "registry_provider_id": "blender-cli", "aliases": ["blender-org", "blender-python"]},
+    {"lock_provider_id": "godogen-skills", "registry_provider_id": "godogen"},
+    {"lock_provider_id": "cyclonedx-bom", "registry_provider_id": "cyclonedx"},
+    {"lock_provider_id": "slsa-verifier", "registry_provider_id": "slsa"},
+    {"lock_provider_id": "spdx-tools", "registry_provider_id": "spdx"},
+    {"lock_provider_id": "edge-cdp-local", "registry_provider_id": "chromium-edge"}
+  ],
+  "exact_id_matches": [
+    "gltf-validator", "godot-export-templates", "godot-agent-kit", "gut", "ffmpeg",
+    "pillow", "trimesh", "osv-scanner", "reuse-tool"
+  ],
+  "internal_only_lock_providers": ["cnpgp-local-engine"]
+}

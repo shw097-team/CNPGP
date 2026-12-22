@@ -1,0 +1,20 @@
+{
+  "goal_id": "goal-cnpgp-v021-loop-a06-2026-12-22",
+  "mission_id": "CNPGP-V021-AES-LOOP-A06-2026-12-22",
+  "objective": "Fresh independent review and acceptance of the repair",
+  "constraints": [
+    "Main single canonical writer; read-only subagent audit lanes",
+    "TEST_ENV_ONLY local control receipts; no host/J5/formal/human/Store claim",
+    "No secrets in repo/log/argv; no history rewrite"
+  ],
+  "verification": [
+    "evidence file hashes and verifier receipts"
+  ],
+  "stop_conditions": [
+    "max 5 iterations",
+    "max 2 strategies per root cause"
+  ],
+  "acceptance_ref": "AMBP/acceptance/cases.tsv",
+  "scope_ref": "scope:cnpgp-v021-aes-loop:A06",
+  "source": "PORTABLE_GOAL"
+}

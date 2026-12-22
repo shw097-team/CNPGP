@@ -1,0 +1,20 @@
+{
+  "goal_id": "goal-cnpgp-v021-loop-a04-2026-12-22",
+  "mission_id": "CNPGP-V021-AES-LOOP-A04-2026-12-22",
+  "objective": "Repair confirmed gaps: doc drift, sources recompile, restored v0.2.0 dist, capability registry",
+  "constraints": [
+    "Main single canonical writer; read-only subagent audit lanes",
+    "TEST_ENV_ONLY local control receipts; no host/J5/formal/human/Store claim",
+    "No secrets in repo/log/argv; no history rewrite"
+  ],
+  "verification": [
+    "evidence file hashes and verifier receipts"
+  ],
+  "stop_conditions": [
+    "max 5 iterations",
+    "max 2 strategies per root cause"
+  ],
+  "acceptance_ref": "AMBP/acceptance/cases.tsv",
+  "scope_ref": "scope:cnpgp-v021-aes-loop:A04",
+  "source": "PORTABLE_GOAL"
+}
