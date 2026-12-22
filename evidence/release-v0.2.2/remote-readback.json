@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_RELEASE_REMOTE_READBACK",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "repo": "https://github.com/shw097-team/CNPGP.git",
+  "release_commit": "556dec3a5c22a6a988dc3b4b75423ff95ae80a9a",
+  "remote_main": "556dec3a5c22a6a988dc3b4b75423ff95ae80a9a",
+  "tag": "v0.2.2",
+  "tag_object": "7b5bfff7503a46999a6fd022cb178517529efece",
+  "tag_peeled_commit": "556dec3a5c22a6a988dc3b4b75423ff95ae80a9a",
+  "historical_tags": {
+    "v0.1.0": "8905ccc6fa647c8ae6bdb734a821bc99b037fe51",
+    "v0.2.0": "0dd911cd1e5db19f7c0d9c80e148831db9980089",
+    "v0.2.1": "97cfff9a1b4ca37fb81f5c01c76e2bb7f7498c0c"
+  },
+  "github_release": {
+    "id": 492747830,
+    "html_url": "https://github.com/shw097-team/CNPGP/releases/tag/v0.2.2",
+    "assets_count": 6,
+    "assets": [
+      {"name": "cnpgp-0.2.2-py3-none-any.whl", "size": 55512},
+      {"name": "cnpgp-0.2.2-plugin.zip", "size": 2278084},
+      {"name": "cnpgp-0.2.2-full.zip", "size": 69261467},
+      {"name": "SHA256SUMS.txt", "size": 295},
+      {"name": "ARTIFACTS.json", "size": 3772},
+      {"name": "DELIVERY-MANIFEST.json", "size": 668384}
+    ]
+  },
+  "readback_command": "git ls-remote origin refs/heads/main refs/tags/v0.2.2 refs/tags/v0.2.1 refs/tags/v0.2.0 refs/tags/v0.1.0",
+  "history_rewritten": false
+}

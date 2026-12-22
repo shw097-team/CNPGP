@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-22T11:48:32Z",
+  "created_at": "2026-12-22T11:51:21Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -11199,6 +11199,11 @@
       "sha256": "dd96c61e75268cc5f79f0b010be9ba43d9e52288877cf4e70b92caf43bb8854a"
     },
     {
+      "path": "evidence/release-v0.2.2/github-release.json",
+      "bytes": 667,
+      "sha256": "3dd7ebd0501779474f5ed3d551b7063512b9f195488990322eee767bc06a2e6b"
+    },
+    {
       "path": "evidence/release-v0.2.2/node-r1.txt",
       "bytes": 511,
       "sha256": "bf695874a5c04d165a10bd7818bd83ae32ee6839619f8d8fa84d0b1ecfd1d46f"
@@ -11237,6 +11242,11 @@
       "path": "evidence/release-v0.2.2/release-verification.log",
       "bytes": 522,
       "sha256": "bd53e17a42bb3c39b607f817d42862403e4d51ef2e2f7d12e2c36b75c7e03ffe"
+    },
+    {
+      "path": "evidence/release-v0.2.2/remote-readback.json",
+      "bytes": 1307,
+      "sha256": "cb928a96336060cda72bef9ba6ad49e3763f27fa011d66cd9b9d2bac5c783ef3"
     },
     {
       "path": "evidence/release-v0.2.2/secret-scan.json",
@@ -13905,13 +13915,13 @@
     },
     {
       "path": "GOAL.md",
-      "bytes": 12273,
-      "sha256": "a511aab88448772a0013fc0fd0fec487cab6a9ef0a4bbf783a89d9d7117e6570"
+      "bytes": 12761,
+      "sha256": "627bb52567810081e9a3211ae2169ef8c3c6e59b03be1630cecc15ddb7903bfe"
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 24321,
-      "sha256": "765d2f7842d3884d95ccb855494861e95c5135eb78b7f8ba6cfb9066b45c88ef"
+      "bytes": 24809,
+      "sha256": "287edfcdf1727ad41fa8953b9ecdc522fb244868250dea2bc28fe1900642edb3"
     },
     {
       "path": "LICENSE-PENDING.md",
@@ -13920,8 +13930,8 @@
     },
     {
       "path": "PLAN.md",
-      "bytes": 15477,
-      "sha256": "2a7d29fccb5f3eadba51697fcdcc332c29686d34396f62df8efca78be4ae539e"
+      "bytes": 15965,
+      "sha256": "3aee3e82d267e107bd9b82903c0a6cbcfd07103ab9ebaaa6c3026e82faea9dc1"
     },
     {
       "path": "plugin-dist/cnpgp/.codex-plugin/plugin.json",
@@ -16875,8 +16885,8 @@
     },
     {
       "path": "TASKS.md",
-      "bytes": 14424,
-      "sha256": "55b928ce24cb0fbf744a9c0a68b2510c3ebeca5deeba0d6fcaa6e6d6307feca3"
+      "bytes": 14912,
+      "sha256": "14482ae908e78ee562c0e3a0de1651e8e36199080abb7b7c431427297cde46a9"
     },
     {
       "path": "tests/conftest.py",
@@ -17034,5 +17044,5 @@
       "sha256": "ae8ded381fee682727935ab644ea5987d6c5e1d76f438df035e5e26e66c7a36c"
     }
   ],
-  "manifest_digest": "bdf7c0cc65e5db17e8c87d311db22a347107cc02215dfdffcde1049e2d661284"
+  "manifest_digest": "52c30b14d6745d40f00a28fc179ca4dda8c8ce1233ad1267672e855a5882d2d4"
 }

@@ -1,0 +1,15 @@
+{
+  "id": 492747830,
+  "tag_name": "v0.2.2",
+  "html_url": "https://github.com/shw097-team/CNPGP/releases/tag/v0.2.2",
+  "created_at": "2026-12-22T11:49:16Z",
+  "published_at": "2026-12-22T11:50:03Z",
+  "assets": [
+    {"name": "cnpgp-0.2.2-py3-none-any.whl", "size": 55512, "state": "uploaded"},
+    {"name": "cnpgp-0.2.2-plugin.zip", "size": 2278084, "state": "uploaded"},
+    {"name": "cnpgp-0.2.2-full.zip", "size": 69261467, "state": "uploaded"},
+    {"name": "SHA256SUMS.txt", "size": 295, "state": "uploaded"},
+    {"name": "ARTIFACTS.json", "size": 3772, "state": "uploaded"},
+    {"name": "DELIVERY-MANIFEST.json", "size": 668384, "state": "uploaded"}
+  ]
+}
