@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-22T10:43:43Z",
+  "created_at": "2026-12-22T10:45:16Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -10535,8 +10535,8 @@
     },
     {
       "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/TASKS.md",
-      "bytes": 1050,
-      "sha256": "c0985e7bf45dc2a6b3a9e0072fad975c406d1e3aa99789d7cbca711d52f8f476"
+      "bytes": 1163,
+      "sha256": "fe43bd3b49fe2228242d1457c2117e62068833a7ef27131c5de12a361b3b257e"
     },
     {
       "path": "evidence/loops/2026-12-22-aes-fullstack-loop-v021/ticket-A00.json",
@@ -13730,8 +13730,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 22985,
-      "sha256": "85de9e211cc05a7220bbd5d147a3ce7cfb25c6b058ec79bca35329d1eddbf2fc"
+      "bytes": 23017,
+      "sha256": "8a2d405aa283f82376ebf77cf4391e73fd4a91f9787d6faa98510fe7a6dcf1d0"
     },
     {
       "path": "LICENSE-PENDING.md",
@@ -16829,5 +16829,5 @@
       "sha256": "ae8ded381fee682727935ab644ea5987d6c5e1d76f438df035e5e26e66c7a36c"
     }
   ],
-  "manifest_digest": "e04be8599ceadc1dee21ce35849e5485ca74335e010a935d697e1acfc71b76d8"
+  "manifest_digest": "7c89111da5a4f10727aecce938851cd7a2a75bd941aeb60d5b960361d3d45db0"
 }
