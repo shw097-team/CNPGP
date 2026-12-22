@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_SESSION_CLOSEOUT_AUDIT",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "closed_at": "2026-12-22T01:03:36Z",
+  "product_version": "0.2.1",
+  "product_release_status": "MAIN_PRIMARY_RELEASED_V0_2_1",
+  "release_commit": "cf42873c02f329c26ac2ff73071e0bc7afa51fac",
+  "tag": "v0.2.1",
+  "tag_object": "97cfff9a1b4ca37fb81f5c01c76e2bb7f7498c0c",
+  "main_commit_before_closeout_commit": "cf42873c02f329c26ac2ff73071e0bc7afa51fac",
+  "github_release_id": 492059356,
+  "github_release_url": "https://github.com/shw097-team/CNPGP/releases/tag/v0.2.1",
+  "release_assets": [
+    {
+      "name": "cnpgp-0.2.1-py3-none-any.whl",
+      "sha256": "3a1476c77f92bf68ea672237c897e5729cd04dfe1111fc5a625c12ce017e4f6f"
+    },
+    {
+      "name": "cnpgp-0.2.1-plugin.zip",
+      "sha256": "5733f0a3a841fcdc1bbbe89bcbab65f7835de0967e86910dd3e4c04a094e2179"
+    },
+    {
+      "name": "cnpgp-0.2.1-full.zip",
+      "sha256": "75b54450e5abe966ae4ab87ac0a5c3e83c938bcbb48c2d97fd2f9cb13d62780e"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "sha256": "00ead3746203982e8b638ecfe735212cf1b6130297787c98c4b5c337ae6133b9"
+    },
+    {
+      "name": "ARTIFACTS.json",
+      "sha256": "6f311381eda7cf1a114181d21d8d249eb6b0015581de93983daa32522d71a171"
+    },
+    {
+      "name": "DELIVERY-MANIFEST.json",
+      "sha256": "a7abb21824bfcf2ea29d042a821c70961c07cf16fb58cdd1eab6f50ab4b71c7a"
+    }
+  ],
+  "historical_v0_1_0": {
+    "tag_object": "8905ccc6fa647c8ae6bdb734a821bc99b037fe51",
+    "commit": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+    "unchanged": true
+  },
+  "historical_v0_2_0": {
+    "tag_object": "0dd911cd1e5db19f7c0d9c80e148831db9980089",
+    "commit": "c1011d9db434d4f435d05bf7bdd2951c48d6bf39",
+    "unchanged": true
+  },
+  "ambp_r7": {
+    "revision": "2026.12.22-r7",
+    "bundle_digest": "141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159",
+    "unchanged": true
+  },
+  "audit_finding_closed": true,
+  "toolchain_binding_audit": {
+    "engine_digest": "abd48c59034107a16b5619fe19ff477decf1c531a02124bb44fd68dba2c79715",
+    "lock_sha256": "ebaf51fe00664092ac327b585c5dfbbaadfd57c1621ad97c4ea526a4fd9fae70",
+    "active_profile_sha256": "bd32610a59ed4ce56a2f6d3d7d90b3e71661cf24b9fa2156e3a71ad975f01f3c",
+    "version_rebind_to_version": "0.2.1",
+    "verify_release_toolchain_bindings": true
+  },
+  "local_hygiene": {
+    "workspace": "C:/Projects/Agent_Workspace/CNPGP_Workspace",
+    "removed": [
+      {
+        "path": ".tmp",
+        "entries": 96,
+        "files": 13020,
+        "bytes_approx_mb": 1794.99
+      },
+      {
+        "path": "scripts/__pycache__",
+        "pyc_files": 3
+      },
+      {
+        "path": "src/cnpgp/__pycache__",
+        "pyc_files": 2
+      }
+    ],
+    "retained": [
+      {
+        "path": ".toolchain/installed",
+        "files": 13891,
+        "bytes_approx_mb": 1983.17
+      },
+      {
+        "path": ".toolchain/delivery",
+        "files": 96,
+        "bytes_approx_mb": 703.35
+      }
+    ],
+    "historical_dist_preserved": true,
+    "credential_helper_outside_repo": true,
+    "credential_helper_removed_after_final_push": true,
+    "ignored_binaries_in_git": false,
+    "temporary_credentials_in_repo_or_logs": false
+  },
+  "candidate_or_disposable_layer_audit": {
+    "current_product_in_candidate_layer": false,
+    "product_version": "0.2.1",
+    "product_release_status": "MAIN_PRIMARY_RELEASED_V0_2_1",
+    "install_receipts_LOCAL_PRIVATE_CANDIDATE_are_product_status": false,
+    "toolchain_lock_provider_LOCAL_TESTED_CANDIDATE_is_product_status": false,
+    "profile_kind_CANDIDATE_is_product_status": false,
+    "historical_r4_r5_r6_archives_are_current": false,
+    "no_unclassified_blocking_holds_for_local_release": true
+  },
+  "final_checks": {
+    "release_verifier_ok": true,
+    "toolchain_bindings_ok": true,
+    "full_landing_verifier_ok": true,
+    "full_landing_guard_ok": true,
+    "fullstack_verifier_ok": true,
+    "ambp_verifier_ok": true,
+    "toolchain_adjudication_verifier_ok": true,
+    "pytest_passed": 83,
+    "node_r1_passed": 5,
+    "node_r2_passed": 7,
+    "wheel_readback_0_2_1": true,
+    "plugin_readback_0_2_1": true,
+    "lkg_rollback_verified": true,
+    "secret_scan_findings": 0,
+    "github_release_assets_verified": 6,
+    "remote_readback_ok": true,
+    "r7_inherited_regression": {
+      "gut": "10/10",
+      "gameplay": "40/40"
+    }
+  },
+  "remaining_blocking_work": [],
+  "optional_nonblocking_followups": [
+    "workspace rights / OSS license selection (unchanged LicenseRef-CNPGP-Proprietary-Pending)",
+    "external independent evaluation (not required for personal/community use)",
+    "external J5 / host-attestation signature (optional pending)",
+    "Steam/store submission (out of local scope)"
+  ]
+}

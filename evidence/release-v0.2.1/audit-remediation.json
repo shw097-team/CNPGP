@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_POST_RELEASE_AUDIT_REMEDIATION",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "audited_at": "2026-12-22T01:03:36Z",
+  "finding": {
+    "id": "AUDIT-V021-01",
+    "classification": "toolchain_binding_provenance_drift",
+    "summary": "After LF normalization and the 0.2.1 version bump, the lock engine digest, active profile lock_digest, and lock-profile-update SHA-256/version_rebind fields retained pre-normalization or prior-version values.",
+    "before": {
+      "engine_digest_in_lock": "cd98d1fb83a92c1a6b68688613fd0544e5ecccc9d9db70c817826f413a6c6eeb",
+      "declared_engine_basis_actual": "abd48c59034107a16b5619fe19ff477decf1c531a02124bb44fd68dba2c79715",
+      "stored_lock_sha256": "25c2018b0ef91e913b8742965c9c6e866aafd9d14ecd0728a9696598be573906",
+      "actual_lock_sha256": "11b2bec9d2ed23a28ede35b352a594fda907967a23223c1c6267c634931b16c0",
+      "stored_profile_lock_digest": "25c2018b0ef91e913b8742965c9c6e866aafd9d14ecd0728a9696598be573906",
+      "stored_active_profile_sha256": "b46ce31587dc320d595c12e615155dd8482d5dc6e5829f3e90cbccfd66a48c15",
+      "actual_profile_sha256": "f5495bdb82b362c81baa86b05729c8cf6e95142de48a810f7fb5987867af9383",
+      "version_rebind_to_version": "0.2.0"
+    },
+    "fix": {
+      "engine_digest": "abd48c59034107a16b5619fe19ff477decf1c531a02124bb44fd68dba2c79715",
+      "lock_sha256": "ebaf51fe00664092ac327b585c5dfbbaadfd57c1621ad97c4ea526a4fd9fae70",
+      "active_profile_sha256": "bd32610a59ed4ce56a2f6d3d7d90b3e71661cf24b9fa2156e3a71ad975f01f3c",
+      "version_rebind_to_version": "0.2.1",
+      "verifier_enforcement": "scripts/verify_release.py:toolchain_bindings checks engine digest basis, lock_digest, lock-profile-update SHA-256 fields and version_rebind current digest/version.",
+      "verify_release_toolchain_bindings": true
+    }
+  },
+  "republished_release": {
+    "product_version": "0.2.1",
+    "release_status": "MAIN_PRIMARY_RELEASED_V0_2_1",
+    "source_commit": "c13cd8f72577f537e923b8153e1f11945dc45f34",
+    "release_commit": "cf42873c02f329c26ac2ff73071e0bc7afa51fac",
+    "tag": "v0.2.1",
+    "tag_object": "97cfff9a1b4ca37fb81f5c01c76e2bb7f7498c0c",
+    "github_release_id": 492059356,
+    "plugin_tree_digest": "bd5f192b0df8c4b2347cadc332a1925f139819ec29a84a0c1067e590bcc76de6",
+    "artifacts": [
+      {
+        "path": "dist/wheel/cnpgp-0.2.1-py3-none-any.whl",
+        "bytes": 54097,
+        "sha256": "3a1476c77f92bf68ea672237c897e5729cd04dfe1111fc5a625c12ce017e4f6f"
+      },
+      {
+        "path": "dist/cnpgp-0.2.1-plugin.zip",
+        "bytes": 2269591,
+        "sha256": "5733f0a3a841fcdc1bbbe89bcbab65f7835de0967e86910dd3e4c04a094e2179"
+      },
+      {
+        "path": "dist/cnpgp-0.2.1-full.zip",
+        "bytes": 68816938,
+        "sha256": "75b54450e5abe966ae4ab87ac0a5c3e83c938bcbb48c2d97fd2f9cb13d62780e"
+      }
+    ],
+    "history_immutable": {
+      "v0.1.0": true,
+      "v0.2.0": true
+    }
+  },
+  "hygiene_cleanup": {
+    "removed": [
+      {
+        "path": ".tmp",
+        "entries": 96,
+        "files": 13020,
+        "bytes_approx_mb": 1794.99,
+        "reason": "ignored temporary render/delivery/runtime outputs; no tracked file or strict verifier depends on .tmp"
+      },
+      {
+        "path": "scripts/__pycache__",
+        "pyc_files": 3,
+        "reason": "Python bytecode cache"
+      },
+      {
+        "path": "src/cnpgp/__pycache__",
+        "pyc_files": 2,
+        "reason": "Python bytecode cache"
+      }
+    ],
+    "retained": [
+      {
+        "path": ".toolchain/installed",
+        "files": 13891,
+        "bytes_approx_mb": 1983.17,
+        "reason": "isolated pinned local tools required for headless regression and strict verifiers"
+      },
+      {
+        "path": ".toolchain/delivery",
+        "files": 96,
+        "bytes_approx_mb": 703.35,
+        "reason": "sealed private delivery artifacts and LKG evidence required by strict verifiers"
+      },
+      {
+        "path": "dist/*0.1.0* and dist/*0.2.0*",
+        "reason": "historical release artifacts kept immutable"
+      }
+    ],
+    "absent": [
+      ".tmp",
+      ".toolchain/downloads",
+      "scripts/__pycache__",
+      "src/cnpgp/__pycache__"
+    ],
+    "post_cleanup_tests_and_verifiers": "PASS",
+    "credential_helper_outside_repo_removed_after_final_push": true
+  }
+}

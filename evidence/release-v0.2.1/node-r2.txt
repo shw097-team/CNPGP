@@ -1,10 +1,10 @@
-✔ same seed and inputs produce identical deterministic battle (12.8512ms)
-✔ different seed changes the stochastic attack sequence (0.3285ms)
-✔ every squad can complete the three-sector campaign through the normal progression (1.8727ms)
-✔ a real losing battle is possible and does not grant rewards (0.2544ms)
-✔ decision availability and invalid squads fail closed (0.6154ms)
-✔ hold decision raises armor and pulse damages every enemy (0.378ms)
-✔ corrupt save falls back safely and upgrades survive normalized reload (0.3297ms)
+✔ same seed and inputs produce identical deterministic battle (13.2296ms)
+✔ different seed changes the stochastic attack sequence (0.2864ms)
+✔ every squad can complete the three-sector campaign through the normal progression (1.602ms)
+✔ a real losing battle is possible and does not grant rewards (0.1909ms)
+✔ decision availability and invalid squads fail closed (0.3507ms)
+✔ hold decision raises armor and pulse damages every enemy (0.308ms)
+✔ corrupt save falls back safely and upgrades survive normalized reload (0.2731ms)
 ℹ tests 7
 ℹ suites 0
 ℹ pass 7
@@ -12,4 +12,4 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 118.0831
+ℹ duration_ms 105.8256

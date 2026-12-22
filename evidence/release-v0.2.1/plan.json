@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "CNPGP_RELEASE_PROMOTION_DAG",
   "version": "0.2.1",
-  "status": "READY_FOR_REPUBLICATION",
+  "status": "COMPLETE",
   "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
   "owner_authorization": "AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md",
   "nodes": [
@@ -68,7 +68,7 @@
       "depends_on": [
         "R06"
       ],
-      "status": "PENDING"
+      "status": "VERIFIED_REMOTE"
     },
     {
       "id": "R08",
@@ -76,7 +76,7 @@
       "depends_on": [
         "R07"
       ],
-      "status": "PENDING"
+      "status": "VERIFIED_REMOTE"
     },
     {
       "id": "R09",
@@ -84,7 +84,7 @@
       "depends_on": [
         "R08"
       ],
-      "status": "PENDING"
+      "status": "VERIFIED_LOCAL"
     },
     {
       "id": "R10",
@@ -92,7 +92,7 @@
       "depends_on": [
         "R06"
       ],
-      "status": "PENDING"
+      "status": "VERIFIED_LOCAL"
     }
   ]
 }

@@ -78,8 +78,8 @@
 | R04 Background tests／verifiers | VERIFIED_LOCAL | pytest 83 passed、R1 Node 5/5、R2 Node 7/7、full-landing/ambp/fullstack/guard/adjudication verifiers PASS |
 | R05 README／AGENTS／release docs | VERIFIED_LOCAL | `README.md`、`AGENTS.md`、`RELEASE-v0.2.1.md`、`docs/PLUGIN-INSTALL.md` |
 | R06 Delivery manifest／release verifier／secret scan | VERIFIED_LOCAL | `DELIVERY-MANIFEST.json`、`evidence/release-v0.2.1/release-verification.json`、`secret-scan.json`（0 findings） |
-| R07 main commit／tag `v0.2.1`／GitHub Release | PENDING | audit 修補後重新建置、move/re-push tag 與更新 GitHub Release 6 assets |
-| R08 Remote readback／evidence push | PENDING | 重新產生 `evidence/release-v0.2.1/remote-readback.json` 並確認 main/tag/Release/assets |
-| R09 Session closeout／hygiene／handoff | PENDING | 重新產生 `evidence/release-v0.2.1/closeout-audit.json`、更新 `HANDOFF.md` 與最終清理 |
-| R10 Post-release audit／toolchain binding repair／hygiene | PENDING | 修復 `stack/toolchain.lock.json` engine digest basis、`profiles` lock_digest、`lock-profile-update` SHA-256／version_rebind；`verify_release.py` 強制檢查 toolchain bindings；清理 `.tmp/` 與 `__pycache__`；證據見 `evidence/release-v0.2.1/audit-remediation.json` |
+| R07 main commit／tag `v0.2.1`／GitHub Release | VERIFIED_REMOTE | release commit `cf42873c02f329c26ac2ff73071e0bc7afa51fac`；annotated tag object `97cfff9a1b4ca37fb81f5c01c76e2bb7f7498c0c`；GitHub Release id `492059356`；6 assets 替換上傳且 size／SHA-256 讀回一致 |
+| R08 Remote readback／evidence push | VERIFIED_REMOTE | `evidence/release-v0.2.1/remote-readback.json`：main/tag peeled commit `cf42873…`、Release/assets 全讀回；`v0.1.0`、`v0.2.0` tags 未變 |
+| R09 Session closeout／hygiene／handoff | VERIFIED_LOCAL | `CLOSEOUT-v0.2.1-2026-12-22.md`、`HANDOFF.md`、`evidence/release-v0.2.1/closeout-audit.json`；`.tmp` 與 `__pycache__` 清理、helper 移除、worktree clean |
+| R10 Post-release audit／toolchain binding repair／hygiene | VERIFIED_LOCAL | 修復 `stack/toolchain.lock.json` engine digest basis `abd48c59…`、`profiles` lock_digest／`lock-profile-update` SHA-256 `ebaf51fe…`／`bd32610a…`／version_rebind `0.2.1`；`verify_release.py` 強制 `toolchain_bindings=true`；證據見 `evidence/release-v0.2.1/audit-remediation.json` |
 

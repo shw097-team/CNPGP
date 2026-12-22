@@ -13,7 +13,7 @@
 - 內容：AMBP r7 全量缺口修補（63 requirements、83 acceptance cases、56 DAG tasks、24 OIRP atoms、PDQS 85/75/80 強制、A7/B7 保守加權 85.20、75 條真 QA 命令、WASAPI/audio sync/input latency、100 item-specific lifecycle receipts、真實背景 ANGLE render 與雙 art profile 回歸）；產品版本與交付物重建。
 - 權威版本：本次升格使用 AES `0.9.0`／AMBP `2026.12.21-r10`、CKRS `0.6.0`、Blueprint Compiler `0.4.0`、FDE Stack `0.2.0`；CNPGP AMBP r7 bundle 保持不變。
 - Release 證據：`evidence/release-v0.2.1/`、`RELEASE-v0.2.1.md`、`AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md`。
-- 遠端發布：release commit／annotated tag object／6 assets 與歷史 tags 讀回以 `evidence/release-v0.2.1/remote-readback.json` 為準；GitHub Release id `492059356`。本輪 audit 修補 toolchain binding hash drift 後重新推送與上傳。
+- 遠端發布：release commit `cf42873c02f329c26ac2ff73071e0bc7afa51fac`、annotated tag object `97cfff9a1b4ca37fb81f5c01c76e2bb7f7498c0c`、GitHub Release id `492059356`；6 assets 與歷史 tags 已讀回驗證，見 `evidence/release-v0.2.1/remote-readback.json`。本輪 audit 修補 toolchain binding hash drift 後重新推送與替換上傳。
 - 邊界：`TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`／`TEST_ENV_ONLY_LOCAL_STRUCTURAL`；外部評測／J5／store／OSS 授權維持非阻斷且不宣稱。
 
 ## Historical Additive Release — v0.2.0 Promotion（immutable；非 current）

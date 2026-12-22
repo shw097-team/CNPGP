@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_REMOTE_RELEASE_READBACK",
+  "status": "REMOTE_READBACK_VERIFIED",
+  "ok": true,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "verified_at": "2026-12-22T01:01:09Z",
+  "repo": "https://github.com/shw097-team/CNPGP",
+  "main_ref": "cf42873c02f329c26ac2ff73071e0bc7afa51fac",
+  "tag": "v0.2.1",
+  "tag_object": "97cfff9a1b4ca37fb81f5c01c76e2bb7f7498c0c",
+  "release_commit": "cf42873c02f329c26ac2ff73071e0bc7afa51fac",
+  "historical_v0_1_0": {
+    "tag_object": "8905ccc6fa647c8ae6bdb734a821bc99b037fe51",
+    "commit": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+    "unchanged": true
+  },
+  "historical_v0_2_0": {
+    "tag_object": "0dd911cd1e5db19f7c0d9c80e148831db9980089",
+    "commit": "c1011d9db434d4f435d05bf7bdd2951c48d6bf39",
+    "unchanged": true
+  },
+  "release_id": 492059356,
+  "release_name": "CNPGP v0.2.1 — Main Primary Release",
+  "release_html_url": "https://github.com/shw097-team/CNPGP/releases/tag/v0.2.1",
+  "release_draft": false,
+  "release_prerelease": false,
+  "release_published_at": "2026-12-22T00:30:53Z",
+  "assets": [
+    {
+      "name": "cnpgp-0.2.1-py3-none-any.whl",
+      "local_path": "dist/wheel/cnpgp-0.2.1-py3-none-any.whl",
+      "local_bytes": 54097,
+      "local_sha256": "3a1476c77f92bf68ea672237c897e5729cd04dfe1111fc5a625c12ce017e4f6f",
+      "remote_size": 54097,
+      "remote_digest": "sha256:3a1476c77f92bf68ea672237c897e5729cd04dfe1111fc5a625c12ce017e4f6f",
+      "remote_sha256": "3a1476c77f92bf68ea672237c897e5729cd04dfe1111fc5a625c12ce017e4f6f",
+      "remote_digest_matches": true,
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/shw097-team/CNPGP/releases/download/v0.2.1/cnpgp-0.2.1-py3-none-any.whl"
+    },
+    {
+      "name": "cnpgp-0.2.1-plugin.zip",
+      "local_path": "dist/cnpgp-0.2.1-plugin.zip",
+      "local_bytes": 2269591,
+      "local_sha256": "5733f0a3a841fcdc1bbbe89bcbab65f7835de0967e86910dd3e4c04a094e2179",
+      "remote_size": 2269591,
+      "remote_digest": "sha256:5733f0a3a841fcdc1bbbe89bcbab65f7835de0967e86910dd3e4c04a094e2179",
+      "remote_sha256": "5733f0a3a841fcdc1bbbe89bcbab65f7835de0967e86910dd3e4c04a094e2179",
+      "remote_digest_matches": true,
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/shw097-team/CNPGP/releases/download/v0.2.1/cnpgp-0.2.1-plugin.zip"
+    },
+    {
+      "name": "cnpgp-0.2.1-full.zip",
+      "local_path": "dist/cnpgp-0.2.1-full.zip",
+      "local_bytes": 68816938,
+      "local_sha256": "75b54450e5abe966ae4ab87ac0a5c3e83c938bcbb48c2d97fd2f9cb13d62780e",
+      "remote_size": 68816938,
+      "remote_digest": "sha256:75b54450e5abe966ae4ab87ac0a5c3e83c938bcbb48c2d97fd2f9cb13d62780e",
+      "remote_sha256": "75b54450e5abe966ae4ab87ac0a5c3e83c938bcbb48c2d97fd2f9cb13d62780e",
+      "remote_digest_matches": true,
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/shw097-team/CNPGP/releases/download/v0.2.1/cnpgp-0.2.1-full.zip"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "local_path": "dist/SHA256SUMS.txt",
+      "local_bytes": 295,
+      "local_sha256": "00ead3746203982e8b638ecfe735212cf1b6130297787c98c4b5c337ae6133b9",
+      "remote_size": 295,
+      "remote_digest": "sha256:00ead3746203982e8b638ecfe735212cf1b6130297787c98c4b5c337ae6133b9",
+      "remote_sha256": "00ead3746203982e8b638ecfe735212cf1b6130297787c98c4b5c337ae6133b9",
+      "remote_digest_matches": true,
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/shw097-team/CNPGP/releases/download/v0.2.1/SHA256SUMS.txt"
+    },
+    {
+      "name": "ARTIFACTS.json",
+      "local_path": "dist/ARTIFACTS.json",
+      "local_bytes": 3772,
+      "local_sha256": "6f311381eda7cf1a114181d21d8d249eb6b0015581de93983daa32522d71a171",
+      "remote_size": 3772,
+      "remote_digest": "sha256:6f311381eda7cf1a114181d21d8d249eb6b0015581de93983daa32522d71a171",
+      "remote_sha256": "6f311381eda7cf1a114181d21d8d249eb6b0015581de93983daa32522d71a171",
+      "remote_digest_matches": true,
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/shw097-team/CNPGP/releases/download/v0.2.1/ARTIFACTS.json"
+    },
+    {
+      "name": "DELIVERY-MANIFEST.json",
+      "local_path": "DELIVERY-MANIFEST.json",
+      "local_bytes": 565443,
+      "local_sha256": "a7abb21824bfcf2ea29d042a821c70961c07cf16fb58cdd1eab6f50ab4b71c7a",
+      "remote_size": 565443,
+      "remote_digest": "sha256:a7abb21824bfcf2ea29d042a821c70961c07cf16fb58cdd1eab6f50ab4b71c7a",
+      "remote_sha256": "a7abb21824bfcf2ea29d042a821c70961c07cf16fb58cdd1eab6f50ab4b71c7a",
+      "remote_digest_matches": true,
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/shw097-team/CNPGP/releases/download/v0.2.1/DELIVERY-MANIFEST.json"
+    }
+  ],
+  "checks": {
+    "main_matches_tag_commit": true,
+    "tag_matches_local": true,
+    "historical_v0_1_0_unchanged": true,
+    "historical_v0_2_0_unchanged": true,
+    "release_published": true,
+    "release_tag_matches": true,
+    "asset_set_matches": true,
+    "asset_sizes_match": true,
+    "asset_digests_checked": true,
+    "asset_digests_match": true
+  }
+}
