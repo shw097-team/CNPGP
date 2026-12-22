@@ -2,22 +2,22 @@
   "ok": true,
   "version": "0.2.1",
   "skills": 8,
-  "plugin_tree_digest": "f2d468bdacb395e060cb7c9e5438797e5c01a47c592695e4caef3dfee9f55cdc",
+  "plugin_tree_digest": "bd5f192b0df8c4b2347cadc332a1925f139819ec29a84a0c1067e590bcc76de6",
   "artifacts": [
     {
       "path": "dist/wheel/cnpgp-0.2.1-py3-none-any.whl",
       "bytes": 54097,
-      "sha256": "24140edc774f1d8f6a2bc5f9fc23428da37ac1838db013ad288ac242367c2478"
+      "sha256": "3a1476c77f92bf68ea672237c897e5729cd04dfe1111fc5a625c12ce017e4f6f"
     },
     {
       "path": "dist/cnpgp-0.2.1-plugin.zip",
-      "bytes": 2269597,
-      "sha256": "5eacbe6078cad9168de8de296100a78b1f817e6365575eb603f83d46d890d8a8"
+      "bytes": 2269591,
+      "sha256": "5733f0a3a841fcdc1bbbe89bcbab65f7835de0967e86910dd3e4c04a094e2179"
     },
     {
       "path": "dist/cnpgp-0.2.1-full.zip",
-      "bytes": 68812691,
-      "sha256": "637fb05e00c16c63e8325d02ee5c3348aa52d92e0b900337dc7538d9a4373939"
+      "bytes": 68816938,
+      "sha256": "75b54450e5abe966ae4ab87ac0a5c3e83c938bcbb48c2d97fd2f9cb13d62780e"
     }
   ]
 }

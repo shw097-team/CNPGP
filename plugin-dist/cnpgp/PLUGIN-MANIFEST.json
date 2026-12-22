@@ -2255,7 +2255,7 @@
     {
       "path": "profiles/production/godot-hybrid-3d-active.json",
       "bytes": 4331,
-      "sha256": "f5495bdb82b362c81baa86b05729c8cf6e95142de48a810f7fb5987867af9383"
+      "sha256": "bd32610a59ed4ce56a2f6d3d7d90b3e71661cf24b9fa2156e3a71ad975f01f3c"
     },
     {
       "path": "profiles/production/godot-hybrid-3d.json",
@@ -2405,8 +2405,8 @@
     {
       "path": "stack/toolchain.lock.json",
       "bytes": 27154,
-      "sha256": "11b2bec9d2ed23a28ede35b352a594fda907967a23223c1c6267c634931b16c0"
+      "sha256": "ebaf51fe00664092ac327b585c5dfbbaadfd57c1621ad97c4ea526a4fd9fae70"
     }
   ],
-  "tree_digest": "f2d468bdacb395e060cb7c9e5438797e5c01a47c592695e4caef3dfee9f55cdc"
+  "tree_digest": "bd5f192b0df8c4b2347cadc332a1925f139819ec29a84a0c1067e590bcc76de6"
 }

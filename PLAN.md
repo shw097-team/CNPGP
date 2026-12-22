@@ -98,4 +98,5 @@ Goal：將 AMBP r7 audit-gap 全量修補版本升格為 CNPGP `0.2.1`、併入 
 | R07 | R06 | main / git、GitHub | commit、push main、tag `v0.2.1`、GitHub Release＋6 assets 上傳 |
 | R08 | R07 | main / `evidence/release-v0.2.1/remote-readback.json` | main/tag/Release/assets 遠端讀回並上推證據 |
 | R09 | R08 | main / `HANDOFF.md`、`TASKS.md`、hygiene |  session closeout、憑證 helper 清理、工作樹乾淨、goal complete |
+| R10 | R06 | main / `stack/`、`profiles/`、`evidence/toolchain-install/`、`scripts/verify_release.py`、repo hygiene | post-release audit：同步 lock/profile/update 雜湊與 engine digest basis；release verifier 強制 toolchain bindings；清理 `.tmp`/`__pycache__`；記錄 `audit-remediation.json` |
 
