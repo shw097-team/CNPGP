@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cnpgp",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "CNPGP — generic code-native AI-agent game production engine with governed loop contracts.",
   "author": { "name": "CNPGP Engineering Candidate" },
   "keywords": ["games", "code-native", "procedural", "agents", "aes", "dogfood"],

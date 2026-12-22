@@ -104,8 +104,8 @@ def test_version_exposes_r5_ambp_status_without_changing_release_version():
 
     args = _parser().parse_args(["version"])
     result = run(args)
-    assert result["version"] == "0.2.0"
-    assert result["releaseStatus"] == "MAIN_PRIMARY_RELEASED_V0_2_0"
+    assert result["version"] == "0.2.1"
+    assert result["releaseStatus"] == "MAIN_PRIMARY_RELEASED_V0_2_1"
     assert result["ambpRevision"] == "2026.12.22-r7"
     assert result["ambpStatus"] == "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION"
     assert result["formalQualification"] is False

@@ -21,8 +21,8 @@ sys.path.insert(0, str(SRC))
 from cnpgp.canon import object_digest, safe_relpath, sha256_file  # noqa: E402
 from cnpgp.identity import core_manifest  # noqa: E402
 
-VERSION = "0.2.0"
-RELEASE_STATUS = "MAIN_PRIMARY_RELEASED_V0_2_0"
+VERSION = "0.2.1"
+RELEASE_STATUS = "MAIN_PRIMARY_RELEASED_V0_2_1"
 EVIDENCE_SCOPE = "TEST_ENV_ONLY_LOCAL_STRUCTURAL"
 DIST = ROOT / "dist"
 PLUGIN_DIST = ROOT / "plugin-dist" / "cnpgp"
@@ -97,12 +97,23 @@ def make_zip(zip_path: Path, root: Path, arc_prefix: str, exclude: set[str] | No
 
 
 def main() -> int:
-    for target in (DIST, ROOT / "plugin-dist"):
-        if target.exists():
-            ensure_inside(target, ROOT)
-            shutil.rmtree(target)
+    plugin_dist_root = ROOT / "plugin-dist"
+    if plugin_dist_root.exists():
+        ensure_inside(plugin_dist_root, ROOT)
+        shutil.rmtree(plugin_dist_root)
     DIST.mkdir(parents=True, exist_ok=True)
     (DIST / "wheel").mkdir(parents=True, exist_ok=True)
+    # Preserve historical dist artifacts (v0.1.0/v0.2.0); only replace the
+    # current version's rebuild outputs.
+    for rel in (
+        f"wheel/cnpgp-{VERSION}-py3-none-any.whl",
+        f"cnpgp-{VERSION}-plugin.zip",
+        f"cnpgp-{VERSION}-full.zip",
+    ):
+        target = DIST / rel
+        if target.exists():
+            ensure_inside(target, ROOT)
+            target.unlink()
 
     # Build the canonical plugin-dist tree first.
     PLUGIN_DIST.mkdir(parents=True, exist_ok=True)
@@ -183,6 +194,7 @@ def main() -> int:
             "node_modules",
             "DELIVERY-MANIFEST.json",
             "evidence/release-v0.2.0",
+            "evidence/release-v0.2.1",
             "src/cnpgp.egg-info",
         },
     )

@@ -1,6 +1,6 @@
 # CNPGP Execution Plan（JIT / 動態 DAG）
 
-> **Current AMBP r7（2026-12-22）：** 本檔保留原產品施工歷史投影；AMBP r7 audit-gap remediation 契約見 `AMBP/MASTER-BLUEPRINT.md`、`AMBP/bundle/dag.tsv`、`AMBP/r7/requirement-coverage.tsv`、`AMBP/current/current-status.json`、`research/repair-r7-2026-12-22-r2/PLAN.md`。r7 綁 AES 0.9.0/r10；舊 r4/r5/r6 與 target HOLD 段落不是 current。
+> **Current AMBP r7（2026-12-22）：** 本檔保留原產品施工歷史投影；AMBP r7 audit-gap remediation 契約見 `AMBP/MASTER-BLUEPRINT.md`、`AMBP/bundle/dag.tsv`、`AMBP/r7/requirement-coverage.tsv`、`AMBP/current/current-status.json`、`research/repair-r7-2026-12-22-r2/PLAN.md`。r7 綁 AES 0.9.0/r10；舊 r4/r5/r6 與 target HOLD 段落不是 current。現行產品發布為 `v0.2.1`；其 DAG 見本檔末段，歷史 `v0.2.0` release DAG 保留作 provenance。
 
 本計畫是 Native Goal/Plan 的可讀投影；施工狀態以 `TASKS.md` 與 AES ledger 為準。只有前置驗收通過且 write scope 不重疊的節點可以被 materialize；任何 requirement/oracle/build 變更都使受影響下游證據 stale。
 
@@ -66,7 +66,7 @@
 
 LOOP 上限：本 additive 迴圈最多 5 次工程迭代；同一根因最多 2 策略。UNKNOWN effect 先 reconcile；任何 gate 未過不得越級宣稱下游 PASS。
 
-## v0.2.0 Release Promotion DAG（2026-12-21）
+## Historical v0.2.0 Release Promotion DAG（2026-12-21；immutable；非 current）
 
 Goal：將已本地驗證的全棧版本升格為 CNPGP `0.2.0`、併入 main、發布 `v0.2.0` 與上傳證據，並完成 README/AGENTS 重構；`v0.1.0` 歷史 immutable。詳細 JSON：`evidence/release-v0.2.0/plan.json`。
 
@@ -81,4 +81,21 @@ Goal：將已本地驗證的全棧版本升格為 CNPGP `0.2.0`、併入 main、
 | R06 | R03,R04,R05 | main / `DELIVERY-MANIFEST.json`、`evidence/release-v0.2.0/` | delivery manifest、release verifier、secret scan PASS |
 | R07 | R06 | main / git、GitHub | commit、push main、tag `v0.2.0`、GitHub Release＋assets 上傳 |
 | R08 | R07 | main / `evidence/release-v0.2.0/remote-readback.json` | main/tag/Release/assets 遠端讀回並上推證據 |
+
+## v0.2.1 Release Promotion DAG（2026-12-22）
+
+Goal：將 AMBP r7 audit-gap 全量修補版本升格為 CNPGP `0.2.1`、併入 main、發布 `v0.2.1` 與上傳證據，並完成 README/AGENTS release docs 對齊；`v0.1.0`、`v0.2.0` 歷史 tags／Releases／assets 與 AMBP archive immutable。詳細 JSON：`evidence/release-v0.2.1/plan.json`。
+
+| Node | Depends | Lane / scope | 退出條件 |
+|---|---|---|---|
+| R00 | — | main / `evidence/release-v0.2.1/`、`AMBP/OWNER-AUTHORIZATION...` | Owner 明確授權、goal、plan、DAG 建立 |
+| R01 | R00 | main / `src/cnpgp/`、`pyproject.toml`、manifests、`stack/`、`profiles/`、contracts | 版本／release status bump 為 `0.2.1`；lock/profile/receipt 一致；歷史不改寫 |
+| R02 | R01 | main / `scripts/build_dist.py`、`dist/`、`plugin-dist/` | `build_dist.py` 通過；wheel/plugin/full zip 與 hashes 產生；保留 0.1.0／0.2.0 歷史 dist；zip 無 ignored binaries |
+| R03 | R02 | main / `.tmp/`（ignored）、`evidence/release-v0.2.1/` | clean venv wheel readback、plugin CLI readback、v0.1.0→v0.2.1→v0.1.0 private LKG rollback |
+| R04 | R02 | main / `evidence/release-v0.2.1/` | pytest、R1/R2 Node、full-landing/AMBP/fullstack/adjudication verifiers 全 PASS |
+| R05 | R01 | main / `README.md`、`AGENTS.md`、`RELEASE-v0.2.1.md`、docs | 首頁與 agent entry 完整對齊 v0.2.1 狀態、全棧、權威、邊界、命令 |
+| R06 | R03,R04,R05 | main / `DELIVERY-MANIFEST.json`、`evidence/release-v0.2.1/` | delivery manifest、release verifier、secret scan PASS |
+| R07 | R06 | main / git、GitHub | commit、push main、tag `v0.2.1`、GitHub Release＋6 assets 上傳 |
+| R08 | R07 | main / `evidence/release-v0.2.1/remote-readback.json` | main/tag/Release/assets 遠端讀回並上推證據 |
+| R09 | R08 | main / `HANDOFF.md`、`TASKS.md`、hygiene |  session closeout、憑證 helper 清理、工作樹乾淨、goal complete |
 

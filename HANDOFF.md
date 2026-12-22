@@ -1,14 +1,24 @@
-# CNPGP — HANDOFF FOR NEW SESSION（v0.2.0 Main Primary Release / Closeout 2026-12-21）
+# CNPGP — HANDOFF FOR NEW SESSION（v0.2.1 Main Primary Release 2026-12-22；AMBP r7 current）
 
-## 0.0 最新 AMBP r7 Audit-Gap Remediation（2026-12-22；new session 請先讀）
+## 0.000 最新產品發布 — v0.2.1（2026-12-22；new session 請先讀）
+
+- **Product release：** `CNPGP 0.2.1`／`MAIN_PRIMARY_RELEASED_V0_2_1`／`MAIN_PRIMARY_RELEASED_V0_2_1_TEST_ENV_ONLY`；本次 Owner 明確授權正式升格 `v0.2.1`，建立 annotated tag 與 GitHub Release `v0.2.1`，併入 `main` 並上傳 6 個 release assets。
+- **授權與 release 文件：** `AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md`、`RELEASE-v0.2.1.md`、`README.md`、`AGENTS.md`、`GOAL.md`、`PLAN.md`、`TASKS.md`、`docs/PLUGIN-INSTALL.md`。
+- **內容：** 將已 compile 與本地驗收的 **AMBP r7 audit-gap full remediation** 升格為產品 `0.2.1`：r7 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`、63 requirements／83 acceptance cases／56 DAG tasks／24 OIRP atoms；PDQS 85/75/80 強制；A7/B7 保守加權 `85.20`、domain min `82`、critical min `84`、HG `15/15 PASS`；75 條真 QA command/raw；WASAPI audio sync skew `0`；input latency mean `0.18–0.21ms`；100 item-specific lifecycle receipts；GUT `10/10`（313 asserts）；gameplay `40/40`；R1 Node `5/5`；R2 Node `7/7`。
+- **Release 產物：** `dist/wheel/cnpgp-0.2.1-py3-none-any.whl`、`dist/cnpgp-0.2.1-plugin.zip`、`dist/cnpgp-0.2.1-full.zip`、`dist/SHA256SUMS.txt`、`dist/ARTIFACTS.json`、`DELIVERY-MANIFEST.json`；`plugin-dist/` 已重建為 `0.2.1`。
+- **證據：** `evidence/release-v0.2.1/`（建置、pytest/Node/verifiers、wheel／plugin readback、private install/rollback、secret scan、remote readback）；AMBP r7 既有證據保留於 `evidence/repair-r7-2026-12-22/`。
+- **歷史 immutable：** `v0.1.0`、`v0.2.0` tags／GitHub Releases／assets、`dist/*0.1.0*`／`dist/*0.2.0*` 歷史產物、`AMBP/archive/` r4/r5/r6 不改寫。
+- **邊界：** 本輪全部是 `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`／`TEST_ENV_ONLY_LOCAL_STRUCTURAL`；`host_authenticity_verified=false`、`formal_qualification=false`；不宣稱 J5、Steam/store、人類偏好、OSS license 或 protected CI。
+
+## 0.0 現行 AMBP r7 Audit-Gap Remediation（2026-12-22；new session 請先讀）
 
 - **AMBP current：** `2026.12.22-r7`／`MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`／`scope_state=OPEN`／`CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`；Compiler 0.4.0 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`。
 - **先讀：** `AMBP/MASTER-BLUEPRINT.md` → `AMBP/current/current-status.json` → `AMBP/r7/semantic-audit.json` → `AMBP/HANDOFF-AMBP-R7.md` → `verification/AMBP-R7-ACCEPTANCE.md` → `evidence/repair-r7-2026-12-22/verification.json`。
 - **核心證據：** PDQS thresholds 85/75/80 enforced；A7/B7 reviewers both bind current subject/build，conservative weighted **85.20**，domain min **82**，critical min **84**，15/15 HG PASS；75 real QA command records + raw argv/exit/hash；WASAPI audio sync event-driven 0-frame；input latency p95 ~0.12ms；mean frame 18.2–18.4ms/p95 16.666ms/~54fps；100 item-specific lifecycle receipts；OIRP unresolved_cr=[]；r6 archive preserved immutable。
 - **邊界：** 全部 local `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`；v0.1.0/v0.2.0 tags/Release/assets 不改；無 host attestation/J5/formal/Steam/human preference/OSS license claim。
-- **歷史：** 以下 r6／v0.2.0 段落保留作 provenance，不是 current AMBP。
+- **歷史：** 以下 r6／v0.2.0 段落保留作歷史 provenance，不是 current AMBP 或 current product release。
 
-> **狀態：** `MAIN_PRIMARY_RELEASED_V0_2_0`；已發布 GitHub Release `v0.2.0`；本 session 已結案（`CLOSEOUT-v0.2.0-2026-12-21.md`），本地無阻斷未完成節點。  
+> **歷史 v0.2.0 狀態（immutable；非 current）：** `MAIN_PRIMARY_RELEASED_V0_2_0`；已發布 GitHub Release `v0.2.0`；本 session 已結案（`CLOSEOUT-v0.2.0-2026-12-21.md`），本地無阻斷未完成節點。
 > **建議閱讀順序：** `CLOSEOUT-v0.2.0-2026-12-21.md` → `RELEASE-v0.2.0.md` → `evidence/release-v0.2.0/remote-readback.json` → `verification/FULLSTACK-2026-12-21.md` → `TASKS.md` → 本檔。  
 > **歷史 immutable：** `v0.1.0` tag／Release／assets（tag object `8905ccc6fa647c8ae6bdb734a821bc99b037fe51`，commit `6b82f2c0a42a95af2a143a286971e9954dca887c`）不改寫；`AMBP` r4 bundle digest `e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e` 不改寫。  
 > **證據上限：** 全部本地結果 `TEST_ENV_ONLY_LOCAL_STRUCTURAL`；`host_authenticity_verified=false`、`formal_qualification=false`。
@@ -21,7 +31,7 @@
 - **現況：** 100 lifecycle／33 U-T／60 PDQS（55 PASS+5 owner-ruling N/A）／15 HG 全部 exact-set current verified，`remaining_holds=[]`；真實隱藏/離屏 ANGLE GPU 旅程 24 keyframes × 2 art profiles、draw_calls 199/208、window audit background_only；雙美術、Golden Library、Windforge complete loop、40/40 cases、GUT 10/10、AES per-WP E2E 9/9、SBB 9 decisions。
 - **歷史：** v0.1.0／v0.2.0 tags/assets 不改；r4/r5 bundle/sources/metadata 完整封存在 `AMBP/archive/`，不是 current。
 
-## 1. 已完成、已升格、已上推
+## 1. 歷史 v0.2.0 已完成、已升格、已上推（immutable；非 current）
 
 - Product identity：`CNPGP 0.2.0`、`MAIN_PRIMARY_RELEASED_V0_2_0`、`MAIN_PRIMARY_RELEASED_V0_2_0_TEST_ENV_ONLY`。
 - Release commit／tag commit：`c1011d9db434d4f435d05bf7bdd2951c48d6bf39`；annotated tag `v0.2.0` object：`0dd911cd1e5db19f7c0d9c80e148831db9980089`。
@@ -32,7 +42,7 @@
 - `contracts/cac/collaboration.json` 已記錄 `currentProductRelease=v0.2.0`、`newProductReleaseAuthorized=true`、`publicReleaseAuthorized=true`；歷史 r4 compatibility pins 仍保留。
 - `stack/toolchain.lock.json` 的 `cnpgp-local-engine` 為 `0.2.0` 實際 source-tree digest；歷史 `evidence/toolchain-install/result.json` 保留，`lock-profile-update.json` 以 `version_rebind` 綁定新舊 source-tree digest，沒有偽造重新安裝收據。
 
-## 2. 驗證與證據索引
+## 2. 歷史 v0.2.0 驗證與證據索引
 
 - 最新 release 證據：`evidence/release-v0.2.0/`（`release-verification.json`、`fullstack-verification.json`、`ambp-verification.json`、`toolchain-adjudication-verification.json`、`remote-readback.json`、`closeout-audit.json`、安裝／rollback、secret scan、readback logs）。
 - 本輪結果：Python **95 passed**；R1 Node **5/5**；R2 Node **7/7**；Frost Lantern 隔離重跑 **5/5 + manifest verify**；`verify_fullstack.py` → `FULLSTACK_LOCAL_VERIFIED_COMPLETE`、`completion=true`、`pending_or_hold_nodes=[]`；`verify_release.py` → `RELEASE_VERIFIED_LOCAL_STRUCTURAL`；secret scan 0 findings。
@@ -40,7 +50,7 @@
 - Wheel／plugin ZIP／plugin tree CLI 均已讀回 `0.2.0` 與 `MAIN_PRIMARY_RELEASED_V0_2_0`；私人安裝以真實歷史 v0.1.0 plugin tree 作 baseline，完成 `v0.1.0 → v0.2.0 → rollback v0.1.0`。
 - 所有新驗證均背景／headless；無前景 Godot 視窗、無實體鍵鼠、無規則／branch protection／required checks 改動。
 
-## 3. 本地資料夾、ignored 邊界與衛生
+## 3. 本地資料夾、ignored 邊界與衛生（v0.2.0 發布時；仍適用）
 
 - 本地指定根：`C:\Projects\Agent_Workspace\CNPGP_Workspace`；所有源碼、AMBP、契約、profiles、games、generators、scripts、research、evidence、`dist/`、`plugin-dist/` 均在此 workspace。
 - **已清理：** `.tmp_closeout`（審計暫存）；`.toolchain/downloads/`（已完成安裝的下載 archive cache，64 files／約 1.90 GB；pinned origin/hash 仍記錄於證據，strict verifiers 不依賴 archive）。
@@ -51,10 +61,10 @@
 
 ## 4. 權威、Owner ruling 與回滾
 
-- 當輪 Owner 明示授權（`AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md`）> AES 0.9.0（AMBP `2026.12.21-r10`）／CKRS 0.6.0 matching tree／Compiler 0.4.0／FDE Stack 0.2.0 > CNPGP AMBP r6 current baseline > 歷史 r4/r5 與一般 docs。
-- CNPGP 主藍圖目前是 **AMBP r6**（`2026.12.21-r6`、`scope_state=OPEN`、bundle digest `e14fa245…f29a`）；由真 Compiler 0.4.0 編譯。r4/r5 封存在 `AMBP/archive/`，只作歷史，不得冒充 current；`AMBP/bundle/` 不手改。
+- 現行權威：Owner 2026-12-22 `v0.2.1` 明確發布授權（`AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md`）與 current r7 授權 > AES 0.9.0（AMBP `2026.12.21-r10`）／CKRS 0.6.0 matching tree／Compiler 0.4.0／FDE Stack 0.2.0 > CNPGP AMBP r7 current baseline > 歷史 r4/r5/r6 與一般 docs。
+- CNPGP 主藍圖目前是 **AMBP r7**（`2026.12.22-r7`、`scope_state=OPEN`、bundle digest `141aac46…d159`）；由真 Compiler 0.4.0 編譯。r4/r5/r6 封存在 `AMBP/archive/`，只作歷史，不得冒充 current；`AMBP/bundle/` 不手改。
 - 作品授權維持現狀（全部權利保留、`LicenseRef-CNPGP-Proprietary-Pending`）；外部獨立評測不使用；J5／宿主簽章維持可選待簽；store／Steam 不在 local scope；以上皆非阻斷、無須重複提醒。`godogen_assets=DO_NOT_INSTALL_GATED_OFF`。
-- 回滾入口：產品歷史 tag／Release `v0.1.0`；AMBP r3 `AMBP/archive/sources-2026.12.21-r3.json` + `AMBP/archive/bundle-2026.12.21-r3/`；工具鏈 `evidence/toolchain-install/ROLLBACK.md`；private delivery `evidence/release-v0.2.0/lkg-rollback.json`；release artifacts 用 `dist/ARTIFACTS.json` + `dist/SHA256SUMS.txt` 驗證。
+- 回滾入口：產品歷史 tag／Release `v0.2.0`／`v0.1.0`；AMBP r6 `AMBP/archive/sources-2026.12.21-r6.json` + `AMBP/archive/bundle-2026.12.21-r6/`；工具鏈 `evidence/toolchain-install/ROLLBACK.md`；private delivery `evidence/release-v0.2.1/lkg-rollback.json`；release artifacts 用 `dist/ARTIFACTS.json` + `dist/SHA256SUMS.txt` 驗證。
 
 ## 5. 新 SESSION 起手檢查（背景）
 
@@ -77,7 +87,7 @@ python -B scripts\secret_scan.py --root .
 
 > `verify_fullstack.py` 預設嚴格模式需要 `.toolchain/delivery/` 與 `.toolchain/installed/`；本機已保留。若要重跑 `scripts\toolchain_smoke.py`，`.toolchain/downloads/` archive cache 已刪除，腳本需要重新下載 pinned archives；不要在未告知 Owner 下執行前景 GUI。
 
-## 6. 未完成／可選後續（不阻斷）
+## 6. 未完成／可選後續（不阻斷；v0.2.1 發布後更新）
 
 - 沒有阻斷本地使用的未完成節點；R00–R08 release promotion 全部完成，`pending_or_hold_nodes=[]`。
 - 可選且需 Owner 日後主動提出：作品授權／OSS 授權選擇、外部獨立評測、J5／host 簽章、Steam／store 上架。

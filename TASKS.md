@@ -1,6 +1,6 @@
 # CNPGP Task List
 
-> **Current AMBP r7（2026-12-22）：** audit-gap full remediation 完成：PDQS 85/75/80 強制、75 條真 QA command/raw、reviewer subject/build 綁定、WASAPI/audio sync/input latency/target hardware、100 item-specific lifecycle、R01–R63 traceability、63 req/83 acceptance/56 DAG/24 OIRP atoms、A7/B7 保守加權 85.20 全 HG PASS；正式契約見 `AMBP/sources.json`、`AMBP/bundle/dag.tsv`、`AMBP/r7/requirement-coverage.tsv`、`research/repair-r7-2026-12-22-r2/TASKS.md`。以下 T01..、r4/r5/r6 與 release 段落為歷史保存；r4/r5/r6 archive 不是 current。
+> **Current AMBP r7（2026-12-22）：** audit-gap full remediation 完成：PDQS 85/75/80 強制、75 條真 QA command/raw、reviewer subject/build 綁定、WASAPI/audio sync/input latency/target hardware、100 item-specific lifecycle、R01–R63 traceability、63 req/83 acceptance/56 DAG/24 OIRP atoms、A7/B7 保守加權 85.20 全 HG PASS；正式契約見 `AMBP/sources.json`、`AMBP/bundle/dag.tsv`、`AMBP/r7/requirement-coverage.tsv`、`research/repair-r7-2026-12-22-r2/TASKS.md`。現行產品發布任務為 `v0.2.1`（檔案末段）；以下 T01..、r4/r5/r6 與歷史 release 段落保留作 provenance，r4/r5/r6 archive 不是 current。
 
 狀態用語：`READY`、`RUNNING`、`VERIFIED_LOCAL`、`FAILED`、`OPTIONAL_NONBLOCKING`。本表由 Main 更新。
 
@@ -52,7 +52,7 @@
 | L09 / T-U11 | VERIFIED_LOCAL_OWNER_RULING | 依 Owner ruling：只跑自動測試、不改 branch ruleset/required checks、不影響 v0.1.0；外部評測/授權/J5/host 簽章/store 為非阻斷 optional |
 | L10 | VERIFIED_LOCAL_FINAL_PUSH_READBACK | verifier 完整 cross-file/raw/QA/holdout/供應鏈檢查完成、fresh review fix 完成、CKRS JIT COMPLETE、pytest/GUT/Node/secret scan 全綠、commit/push/readback 完成 |
 
-## v0.2.0 Release Promotion（2026-12-21；Main 唯一 writer）
+## Historical v0.2.0 Release Promotion（2026-12-21；immutable；非 current）
 
 | ID | 狀態 | 證據／邊界 |
 |---|---|---|
@@ -66,4 +66,19 @@
 | R07 main commit／tag `v0.2.0`／GitHub Release | VERIFIED_REMOTE | release commit `c1011d9`；tag object `0dd911c`；GitHub Release id `491169012`；6 assets 上傳成功 |
 | R08 Remote readback／evidence push | VERIFIED_REMOTE | `evidence/release-v0.2.0/remote-readback.json`：main/tag/release/assets digest 全讀回；`v0.1.0` tag 未變 |
 | R09 Session audit／local hygiene／closeout／handoff | VERIFIED_LOCAL | `CLOSEOUT-v0.2.0-2026-12-21.md`、`HANDOFF.md`、`evidence/release-v0.2.0/closeout-audit.json`；刪除 `.tmp_closeout` 與 `.toolchain/downloads/`，保留 installed/delivery |
+
+## v0.2.1 Release Promotion（2026-12-22；Main 唯一 writer）
+
+| ID | 狀態 | 證據／邊界 |
+|---|---|---|
+| R00 Owner authorization / goal / plan | VERIFIED_LOCAL | `AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md`、`evidence/release-v0.2.1/plan.json`、`GOAL.md`、`PLAN.md` |
+| R01 Version/status bump + metadata rebind | VERIFIED_LOCAL | `src/cnpgp/__init__.py`、`pyproject.toml`、plugin manifests、contracts、lock/profile/receipt |
+| R02 Rebuild artifacts | PENDING | `dist/wheel/cnpgp-0.2.1-py3-none-any.whl`、plugin/full ZIP、hashes；保留舊版 dist |
+| R03 Clean install／plugin readback／LKG rollback | PENDING | `evidence/release-v0.2.1/` receipts |
+| R04 Background tests／verifiers | PENDING | pytest、R1/R2 Node、full-landing/AMBP/fullstack/adjudication verifiers |
+| R05 README／AGENTS／release docs | VERIFIED_LOCAL | `README.md`、`AGENTS.md`、`RELEASE-v0.2.1.md`、`docs/PLUGIN-INSTALL.md` |
+| R06 Delivery manifest／release verifier／secret scan | PENDING | `DELIVERY-MANIFEST.json`、`evidence/release-v0.2.1/release-verification.json`、`secret-scan.json` |
+| R07 main commit／tag `v0.2.1`／GitHub Release | PENDING | remote push + Release 6 assets |
+| R08 Remote readback／evidence push | PENDING | `evidence/release-v0.2.1/remote-readback.json` |
+| R09 Session closeout／hygiene／handoff | PENDING | `HANDOFF.md`、clean worktree、credential helper cleanup |
 

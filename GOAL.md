@@ -1,12 +1,21 @@
 # CNPGP × AES 工程 Goal
 
-> **Current AMBP（2026-12-22）：** `2026.12.22-r7` / `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION` / `scope_state=OPEN` / `CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`；Compiler 0.4.0 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`；current stack AES 0.9.0/r10、CKRS 0.6.0 tree `6ec12a4d…`、Compiler 0.4.0、FDE 0.2.0。r4/r5/r6 已封存為歷史；現行狀態見 `AMBP/current/current-status.json`、`AMBP/r7/` 與 `verification/AMBP-R7-ACCEPTANCE.md`。PDQS 85/75/80 已恢復強制並由 A7/B7 保守加權 85.20 通過；以下 old release 段為歷史保存，不代表 AMBP current。
+> **Current AMBP（2026-12-22）：** `2026.12.22-r7` / `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION` / `scope_state=OPEN` / `CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`；Compiler 0.4.0 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`；current stack AES 0.9.0/r10、CKRS 0.6.0 tree `6ec12a4d…`、Compiler 0.4.0、FDE 0.2.0。r4/r5/r6 已封存為歷史；現行狀態見 `AMBP/current/current-status.json`、`AMBP/r7/` 與 `verification/AMBP-R7-ACCEPTANCE.md`。PDQS 85/75/80 已恢復強制並由 A7/B7 保守加權 85.20 通過；以下舊 release 段為歷史保存，不代表 AMBP current。
 
-> 狀態：`MAIN_PRIMARY_RELEASED_V0_2_0`（Owner 2026-12-21 授權將全棧版本升格、發布並併入 main）  
-> 目標版本：`CNPGP 0.2.0`  
+> 狀態：`MAIN_PRIMARY_RELEASED_V0_2_1`（Owner 2026-12-22 授權將 r7 全量修補版本升格、發布並併入 main）
+> 目標版本：`CNPGP 0.2.1`
 > 證據等級：`TEST_ENV_ONLY`；不是宿主認證、不是 J5、不是 formal qualification。
 
-## Latest Additive Release — v0.2.0 Promotion
+## Current Additive Release — v0.2.1 Promotion
+
+- Owner 授權：以既有憑證把 r7 升級新版升格為主用、正式發布 `v0.2.1`、併入 `main`，連帶把相關測試證據上推；完整重構首頁 `README.md` 與 `AGENTS.md`。
+- 目前狀態：`MAIN_PRIMARY_RELEASED_V0_2_1`；tag / GitHub Release `v0.2.1`；歷史 `v0.1.0`、`v0.2.0` immutable。
+- 內容：AMBP r7 全量缺口修補（63 requirements、83 acceptance cases、56 DAG tasks、24 OIRP atoms、PDQS 85/75/80 強制、A7/B7 保守加權 85.20、75 條真 QA 命令、WASAPI/audio sync/input latency、100 item-specific lifecycle receipts、真實背景 ANGLE render 與雙 art profile 回歸）；產品版本與交付物重建。
+- 權威版本：本次升格使用 AES `0.9.0`／AMBP `2026.12.21-r10`、CKRS `0.6.0`、Blueprint Compiler `0.4.0`、FDE Stack `0.2.0`；CNPGP AMBP r7 bundle 保持不變。
+- Release 證據：`evidence/release-v0.2.1/`、`RELEASE-v0.2.1.md`、`AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md`。
+- 邊界：`TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`／`TEST_ENV_ONLY_LOCAL_STRUCTURAL`；外部評測／J5／store／OSS 授權維持非阻斷且不宣稱。
+
+## Historical Additive Release — v0.2.0 Promotion（immutable；非 current）
 
 - Owner 授權：以既有憑證把升級新版升格為主用、發布 `v0.2.0`、併入 `main`，連帶把相關測試證據上推；重構首頁 `README.md` 與 `AGENTS.md`。
 - 目前狀態：`MAIN_PRIMARY_RELEASED_V0_2_0`；tag / GitHub Release `v0.2.0`；歷史 `v0.1.0` immutable。
@@ -17,7 +26,7 @@
 
 ## Historical AMBP r4 Construction Baseline（後續 full-stack 已本地完成）
 
-> 歷史快照：本節 T-U05–T-U11 的 NOT_RUN／HOLD 描述屬 r4 當時邊界；其後 Full-Stack LOOP 已完成本地驗證，現行狀態以頂部 v0.2.0 段落與 `verification/FULLSTACK-2026-12-21.md` 為準。r4 bundle／digest 保持不變。
+> 歷史快照：本節 T-U05–T-U11 的 NOT_RUN／HOLD 描述屬 r4 當時邊界；其後 Full-Stack LOOP 已完成本地驗證，現行狀態以頂部 v0.2.1 段落、`AMBP/current/current-status.json` 與 `verification/AMBP-R7-ACCEPTANCE.md` 為準。r4 bundle／digest 保持不變。
 
 > 本次用戶明示授權：以《CNPGP x AES_全域升級藍圖》為主參考、整合《CNPGP_升級_討論》，對 AMBP 做研究/比對/升級/施工/自檢/破壞性測試/回歸/驗收，將新版 AMBP 升格為主用＋可執行施工。
 
