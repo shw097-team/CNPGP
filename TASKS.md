@@ -78,7 +78,7 @@
 | R04 Background tests／verifiers | VERIFIED_LOCAL | pytest 83 passed、R1 Node 5/5、R2 Node 7/7、full-landing/ambp/fullstack/guard/adjudication verifiers PASS |
 | R05 README／AGENTS／release docs | VERIFIED_LOCAL | `README.md`、`AGENTS.md`、`RELEASE-v0.2.1.md`、`docs/PLUGIN-INSTALL.md` |
 | R06 Delivery manifest／release verifier／secret scan | VERIFIED_LOCAL | `DELIVERY-MANIFEST.json`、`evidence/release-v0.2.1/release-verification.json`、`secret-scan.json`（0 findings） |
-| R07 main commit／tag `v0.2.1`／GitHub Release | PENDING | remote push + Release 6 assets |
-| R08 Remote readback／evidence push | PENDING | `evidence/release-v0.2.1/remote-readback.json` |
-| R09 Session closeout／hygiene／handoff | PENDING | `HANDOFF.md`、clean worktree、credential helper cleanup |
+| R07 main commit／tag `v0.2.1`／GitHub Release | VERIFIED_REMOTE | release commit `08bf5a7`；annotated tag object `b668447`；GitHub Release id `492059356`；6 assets 上傳且 size／SHA-256 讀回一致 |
+| R08 Remote readback／evidence push | VERIFIED_REMOTE | `evidence/release-v0.2.1/remote-readback.json`：main/tag/release/assets 全讀回；`v0.1.0`、`v0.2.0` tags 未變 |
+| R09 Session closeout／hygiene／handoff | VERIFIED_LOCAL | `CLOSEOUT-v0.2.1-2026-12-22.md`、`HANDOFF.md`、`evidence/release-v0.2.1/closeout-audit.json`；暫存安裝目錄清理、credential helper 移除、worktree clean |
 

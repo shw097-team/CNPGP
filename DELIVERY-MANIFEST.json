@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-22T00:25:40Z",
+  "created_at": "2026-12-22T00:37:36Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -1912,6 +1912,11 @@
       "path": "CLOSEOUT-v0.2.0-2026-12-21.md",
       "bytes": 10215,
       "sha256": "567bb0cf90b413994c90c0c9ed569f109abf603cb4d49b4c7ad9531e09524499"
+    },
+    {
+      "path": "CLOSEOUT-v0.2.1-2026-12-22.md",
+      "bytes": 5080,
+      "sha256": "c781c3f5946daa63cd5f2f30ee5c5a257f7ae17619d9c8310c23478e1a3332fc"
     },
     {
       "path": "CLOSEOUT.md",
@@ -8719,6 +8724,11 @@
       "sha256": "ba0df70197dc730135ec66df9f4314740e95e3ce3bd478f9f7190543ab4c630d"
     },
     {
+      "path": "evidence/release-v0.2.1/closeout-audit.json",
+      "bytes": 2903,
+      "sha256": "98470f80e5cd0a5e9cb6b16d0dafe4a7d5e29f4b393b543cb2fe4adf8c1c3762"
+    },
+    {
       "path": "evidence/release-v0.2.1/full-landing-guard.json",
       "bytes": 5318,
       "sha256": "02e92e325e5fae02e8132c8573d4cd68547f144572ce51f13be057fbb48ff46d"
@@ -8752,6 +8762,16 @@
       "path": "evidence/release-v0.2.1/gameplay-cases-results.json",
       "bytes": 5713,
       "sha256": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7"
+    },
+    {
+      "path": "evidence/release-v0.2.1/github-release.json",
+      "bytes": 7469,
+      "sha256": "7a2f800b9a36794e2be51ae2873723d83d968b44c07ae5f53279c399467ee10c"
+    },
+    {
+      "path": "evidence/release-v0.2.1/github-release.log",
+      "bytes": 56,
+      "sha256": "d7044205099a7289825c3de5b1eef1e68b52b21b444c94bea0ad44c9cadfd168"
     },
     {
       "path": "evidence/release-v0.2.1/gut.log",
@@ -8805,8 +8825,8 @@
     },
     {
       "path": "evidence/release-v0.2.1/plan.json",
-      "bytes": 1911,
-      "sha256": "9a604727eec9958d6a02aae2f11f9ad04bf98df37f13be00d470b32b1b25e471"
+      "bytes": 1921,
+      "sha256": "2f386a5caa91e0390511ecdccc38cca6eb4e52a29c5028d5982510ebb24c3e06"
     },
     {
       "path": "evidence/release-v0.2.1/plugin-version-readback.json",
@@ -8834,6 +8854,16 @@
       "sha256": "27a01a0a58d844c932534fe67465933ebea1af878d68931e9a5297e32038fea5"
     },
     {
+      "path": "evidence/release-v0.2.1/remote-readback.json",
+      "bytes": 5156,
+      "sha256": "3de5da6b01df30f05c93280eb15d58cd61e62460a20a4ed249d9e66d4b21de23"
+    },
+    {
+      "path": "evidence/release-v0.2.1/remote-readback.log",
+      "bytes": 468,
+      "sha256": "5d8a87c357d41b60a09f2cad7066905752f607e0b2f619e9d319e340c97830b2"
+    },
+    {
       "path": "evidence/release-v0.2.1/rollback-version-readback.json",
       "bytes": 335,
       "sha256": "85f14135833ead591d8db5d8e3d17ab808f7aa7946f7784f49a5b709386f091c"
@@ -8851,12 +8881,12 @@
     {
       "path": "evidence/release-v0.2.1/secret-scan.json",
       "bytes": 260,
-      "sha256": "adfd0a16512f9fbca880b9126b87f69983c337fe1cdda85251b564dc900869b6"
+      "sha256": "c49e9c0b847b2bb3413dce9c2ffa05fd402a3d703d73c7f0987b5a4f0ab57b7d"
     },
     {
       "path": "evidence/release-v0.2.1/secret-scan.log",
       "bytes": 260,
-      "sha256": "adfd0a16512f9fbca880b9126b87f69983c337fe1cdda85251b564dc900869b6"
+      "sha256": "c49e9c0b847b2bb3413dce9c2ffa05fd402a3d703d73c7f0987b5a4f0ab57b7d"
     },
     {
       "path": "evidence/release-v0.2.1/source-version.json",
@@ -11535,13 +11565,13 @@
     },
     {
       "path": "GOAL.md",
-      "bytes": 9141,
-      "sha256": "53c4f49c6282195375c6ab32f1d13a52bd5e5296e4c35d74a5c02661429c7d96"
+      "bytes": 9412,
+      "sha256": "30904f05d672fc4de6daf0bc214880a46e1cdcdc2dbb7033f6af6a4f05906172"
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 19081,
-      "sha256": "1c621b5e2999f9c9018d526a7b3e86dcf27713213c063bbaf4e5e4baa10ebd73"
+      "bytes": 20122,
+      "sha256": "bfe1487eb68e80236c6ced5589cdc18918530f9c162b349f919bbb148685a673"
     },
     {
       "path": "LICENSE-PENDING.md",
@@ -14430,8 +14460,8 @@
     },
     {
       "path": "TASKS.md",
-      "bytes": 10462,
-      "sha256": "e67f9de4a124f7484b33cd7502efc42662c76c33a35182af69b1e37886d03b2c"
+      "bytes": 10771,
+      "sha256": "673ea69637ee7e0fef4a6762a7072ab354931cb6e97e29c82a493541771b713c"
     },
     {
       "path": "tests/conftest.py",
@@ -14584,5 +14614,5 @@
       "sha256": "ae8ded381fee682727935ab644ea5987d6c5e1d76f438df035e5e26e66c7a36c"
     }
   ],
-  "manifest_digest": "4078b84bb9a64add798b13426303e7e896a69c970ec1d286fc94c2a8f09f567c"
+  "manifest_digest": "b9176a9fe494c40e28c5de4dda6a70270b925a31c46dc7530263d814325b7e17"
 }

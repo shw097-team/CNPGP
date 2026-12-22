@@ -6,7 +6,10 @@
 - **授權與 release 文件：** `AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md`、`RELEASE-v0.2.1.md`、`README.md`、`AGENTS.md`、`GOAL.md`、`PLAN.md`、`TASKS.md`、`docs/PLUGIN-INSTALL.md`。
 - **內容：** 將已 compile 與本地驗收的 **AMBP r7 audit-gap full remediation** 升格為產品 `0.2.1`：r7 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`、63 requirements／83 acceptance cases／56 DAG tasks／24 OIRP atoms；PDQS 85/75/80 強制；A7/B7 保守加權 `85.20`、domain min `82`、critical min `84`、HG `15/15 PASS`；75 條真 QA command/raw；WASAPI audio sync skew `0`；input latency mean `0.18–0.21ms`；100 item-specific lifecycle receipts；GUT `10/10`（313 asserts）；gameplay `40/40`；R1 Node `5/5`；R2 Node `7/7`。
 - **Release 產物：** `dist/wheel/cnpgp-0.2.1-py3-none-any.whl`、`dist/cnpgp-0.2.1-plugin.zip`、`dist/cnpgp-0.2.1-full.zip`、`dist/SHA256SUMS.txt`、`dist/ARTIFACTS.json`、`DELIVERY-MANIFEST.json`；`plugin-dist/` 已重建為 `0.2.1`。
-- **證據：** `evidence/release-v0.2.1/`（建置、pytest/Node/verifiers、wheel／plugin readback、private install/rollback、secret scan、remote readback）；AMBP r7 既有證據保留於 `evidence/repair-r7-2026-12-22/`。
+- **Release commit／tag：** release commit `08bf5a7223fcdd48366e0cc5646650681a6f5b08`；annotated tag `v0.2.1` object `b668447589321428b53102e74d3276f73b06ff2b`；GitHub Release id `492059356`（<https://github.com/shw097-team/CNPGP/releases/tag/v0.2.1>）；wheel、plugin ZIP、full ZIP、`SHA256SUMS.txt`、`ARTIFACTS.json`、`DELIVERY-MANIFEST.json` 共 6 assets 已上傳且 size／SHA-256 讀回一致。
+- **遠端讀回：** `evidence/release-v0.2.1/remote-readback.json` 確認 `main` 與 tag peeled commit 同為 `08bf5a7…`、歷史 `v0.1.0`／`v0.2.0` tags 未變；後續 readback/closeout 文件提交只推進 `main`，不回寫 tag 或 Release assets。
+- **證據：** `evidence/release-v0.2.1/`（建置、pytest/Node/verifiers、wheel／plugin readback、private install/rollback、secret scan、GitHub Release、remote readback、closeout）；AMBP r7 既有證據保留於 `evidence/repair-r7-2026-12-22/`。
+- **Manifest 快照：** Release 上傳的 `DELIVERY-MANIFEST.json` 綁定 release commit `08bf5a7…` 當下快照；main 後續 readback/closeout 文件更新會再次由 manifest 綁定，不回寫已發布 tag／assets。
 - **歷史 immutable：** `v0.1.0`、`v0.2.0` tags／GitHub Releases／assets、`dist/*0.1.0*`／`dist/*0.2.0*` 歷史產物、`AMBP/archive/` r4/r5/r6 不改寫。
 - **邊界：** 本輪全部是 `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`／`TEST_ENV_ONLY_LOCAL_STRUCTURAL`；`host_authenticity_verified=false`、`formal_qualification=false`；不宣稱 J5、Steam/store、人類偏好、OSS license 或 protected CI。
 
@@ -87,11 +90,11 @@ python -B scripts\secret_scan.py --root .
 
 > `verify_fullstack.py` 預設嚴格模式需要 `.toolchain/delivery/` 與 `.toolchain/installed/`；本機已保留。若要重跑 `scripts\toolchain_smoke.py`，`.toolchain/downloads/` archive cache 已刪除，腳本需要重新下載 pinned archives；不要在未告知 Owner 下執行前景 GUI。
 
-## 6. 未完成／可選後續（不阻斷；v0.2.1 發布後更新）
+## 6. 未完成／可選後續（不阻斷；v0.2.1 已結案）
 
-- 沒有阻斷本地使用的未完成節點；R00–R08 release promotion 全部完成，`pending_or_hold_nodes=[]`。
+- 沒有阻斷本地使用的未完成節點；R00–R09 v0.2.1 release promotion 全部完成，`pending_or_hold_nodes=[]`；closeout 見 `CLOSEOUT-v0.2.1-2026-12-22.md`、`evidence/release-v0.2.1/closeout-audit.json`。
 - 可選且需 Owner 日後主動提出：作品授權／OSS 授權選擇、外部獨立評測、J5／host 簽章、Steam／store 上架。
-- 已知非阻斷限制：空 Godot import cache 非 byte-identical（交付以 sealed cache digest 綁定）；3D canonical rebuild 10/12 以 frozen hash 補足；background-only 政策下無新前景 GPU／native screenshot；AES 0.7.0 掛載證據是 authority readback，歷史 full-stack receipts 仍標 AES 0.6.0/r7，不冒充 recompile/reinstall。
+- 已知非阻斷限制：空 Godot import cache 非 byte-identical（交付以 sealed cache digest 綁定）；3D canonical rebuild 10/12 以 frozen hash 補足；background-only 政策下無新前景 GPU／native screenshot；本次 v0.2.1 release 的 toolchain readback 為 AES 0.9.0/r10，歷史 full-stack receipts 仍標 AES 0.6.0/r7，不冒充 recompile/reinstall。
 
 ---
 

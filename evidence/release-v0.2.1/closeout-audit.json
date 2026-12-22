@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_SESSION_CLOSEOUT_AUDIT",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "closed_at": "2026-12-22T00:36:24Z",
+  "product_version": "0.2.1",
+  "product_release_status": "MAIN_PRIMARY_RELEASED_V0_2_1",
+  "release_commit": "08bf5a7223fcdd48366e0cc5646650681a6f5b08",
+  "tag": "v0.2.1",
+  "tag_object": "b668447589321428b53102e74d3276f73b06ff2b",
+  "main_commit_before_closeout_commit": "08bf5a7223fcdd48366e0cc5646650681a6f5b08",
+  "github_release_id": 492059356,
+  "github_release_url": "https://github.com/shw097-team/CNPGP/releases/tag/v0.2.1",
+  "historical_v0_1_0": {
+    "tag_object": "8905ccc6fa647c8ae6bdb734a821bc99b037fe51",
+    "commit": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+    "unchanged": true
+  },
+  "historical_v0_2_0": {
+    "tag_object": "0dd911cd1e5db19f7c0d9c80e148831db9980089",
+    "commit": "c1011d9db434d4f435d05bf7bdd2951c48d6bf39",
+    "unchanged": true
+  },
+  "ambp_r7": {
+    "revision": "2026.12.22-r7",
+    "bundle_digest": "141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159",
+    "unchanged": true
+  },
+  "local_hygiene": {
+    "workspace": "C:/Projects/Agent_Workspace/CNPGP_Workspace",
+    "temp_dirs_removed": [
+      ".tmp/release-v0.2.1",
+      ".tmp/release-v0.2.1-plugin",
+      ".tmp/release-v0.2.1-venv"
+    ],
+    "temp_dirs_removed_now": true,
+    "credential_helper_outside_repo": true,
+    "credential_helper_removed_after_final_push": true,
+    "ignored_binaries_in_git": false,
+    "temporary_credentials_in_repo_or_logs": false
+  },
+  "candidate_or_disposable_layer_audit": {
+    "current_product_in_candidate_layer": false,
+    "install_receipts_LOCAL_PRIVATE_CANDIDATE_are_product_status": false,
+    "toolchain_lock_history_provider_state_is_product_status": false,
+    "historical_r6_machine_flags_are_current_product_status": false,
+    "no_unclassified_blocking_holds_for_local_release": true
+  },
+  "final_checks": {
+    "release_verifier_ok": true,
+    "full_landing_verifier_ok": true,
+    "full_landing_guard_ok": true,
+    "fullstack_verifier_ok": true,
+    "ambp_verifier_ok": true,
+    "toolchain_adjudication_verifier_ok": true,
+    "pytest_passed": 83,
+    "node_r1_passed": 5,
+    "node_r2_passed": 7,
+    "wheel_readback_0_2_1": true,
+    "plugin_readback_0_2_1": true,
+    "lkg_rollback_verified": true,
+    "secret_scan_findings": 0,
+    "github_release_assets_verified": 6,
+    "remote_readback_ok": true,
+    "r7_inherited_regression": {
+      "gut": "10/10",
+      "gameplay": "40/40"
+    }
+  },
+  "remaining_blocking_work": [],
+  "optional_nonblocking_followups": [
+    "workspace rights / OSS license selection (unchanged LicenseRef-CNPGP-Proprietary-Pending)",
+    "external independent evaluation (not required for personal/community use)",
+    "external J5 / host-attestation signature (optional pending)",
+    "Steam/store submission (out of local scope)"
+  ]
+}
