@@ -20,10 +20,10 @@
     "game_neutral": true,
     "host_authenticity_verified": false,
     "new_scheduler": false,
-    "owner_authority_note": "Owner explicitly authorized r6 full landing, self-check, remediation, promotion to local main-use construction baseline and push; no new product release.",
+    "owner_authority_note": "Owner explicitly authorized r7 audit-gap full remediation (2026-12-22 AMBP-R7) and the v0.2.1 Main Primary Release promotion (2026-12-22 RELEASE-v0.2.1); historical r4/r5/r6 bytes and v0.1.0/v0.2.0 tags/Releases remain immutable.",
     "p8_runtime": "IMPLEMENTED_LOCAL_TESTED_AES090",
-    "pa_product_hold": true,
-    "public_release_authorized_for_new_version": false,
+    "pa_product_hold": false,
+    "public_release_authorized_for_new_version": true,
     "sbb_runtime": "IMPLEMENTED_LOCAL_RUNTIME_GATE",
     "single_accountable_owner": "Main"
   },
@@ -32,9 +32,10 @@
     "aes_ambp": "2026.12.21-r10",
     "ckrs": "0.6.0",
     "ckrs_plugin_tree_sha256": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
-    "cnpgp": "0.2.0",
+    "cnpgp": "0.2.2",
     "cnpgp_ambp_previous": "2026.12.21-r6",
     "cnpgp_ambp_target": "2026.12.22-r7",
+    "cnpgp_previous_release": "0.2.1",
     "compiler": "0.4.0",
     "fde": "0.2.0",
     "historical_r4_pin": "AES 0.6.0/r7, Compiler 0.3.5, FDE 0.1.1, CKRS 0.5.1"
@@ -48,18 +49,7 @@
   },
   "construction": "AMBP_R7_AUDIT_GAP_FULL_REMEDIATION_LOCAL_VERIFIED",
   "decision": "APPROVED_FOR_CONSTRUCTION_BASELINE",
-  "kind": "CNPGP_AMBP_UPGRADE_MACHINE_SUMMARY",
-  "mandatory_shared": [
-    "AES 0.9.0",
-    "AMBP 2026.12.21-r10",
-    "CKRS 0.6.0 tree 6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
-    "PA-ASES Blueprint Compiler 0.4.0",
-    "PA FDE Stack 0.2.0",
-    "Python 3.11+",
-    "Git",
-    "existing JSON Schema/pytest"
-  ],
-  "open_cr": [
+  "historical_open_cr_provenance": [
     "CR-01",
     "CR-02",
     "CR-03",
@@ -92,6 +82,18 @@
     "CR-30",
     "CR-31"
   ],
+  "kind": "CNPGP_AMBP_UPGRADE_MACHINE_SUMMARY",
+  "mandatory_shared": [
+    "AES 0.9.0",
+    "AMBP 2026.12.21-r10",
+    "CKRS 0.6.0 tree 6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
+    "PA-ASES Blueprint Compiler 0.4.0",
+    "PA FDE Stack 0.2.0",
+    "Python 3.11+",
+    "Git",
+    "existing JSON Schema/pytest"
+  ],
+  "open_cr": [],
   "pdqs_candidate": {
     "critical_domains": [
       "Q02",
@@ -119,8 +121,8 @@
     },
     {
       "id": "godot-hybrid-3d",
-      "note": "Godot+Blender+export templates+GLB/GUT/FFmpeg; lock=null, qualification=null",
-      "state": "SELECTED_NOT_QUALIFIED"
+      "note": "Godot 4.8 + Blender 5.3.1 + export templates + GLB/glTF Validator/GUT/FFmpeg; active local tool smoke verified (15 tools), NOT formal qualified; lock_digest bound",
+      "state": "LOCAL_TOOL_SMOKE_VERIFIED_NOT_FORMAL"
     },
     {
       "id": "extended-on-demand",

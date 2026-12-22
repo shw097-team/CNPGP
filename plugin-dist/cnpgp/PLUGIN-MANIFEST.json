@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_PLUGIN_TREE_MANIFEST",
-  "version": "0.2.1",
-  "status": "MAIN_PRIMARY_RELEASED_V0_2_1",
+  "version": "0.2.2",
+  "status": "MAIN_PRIMARY_RELEASED_V0_2_2",
   "evidence_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
   "formal_qualification": false,
   "host_authenticity_verified": false,
@@ -20,7 +20,7 @@
     {
       "path": ".codex-plugin/plugin.json",
       "bytes": 860,
-      "sha256": "c3f167430a4577c0f3a2f52835a25c10622ccde5910a3e3bd9e9f82a03e721c6"
+      "sha256": "64e55ceb734942edc18d8e3ff5d723c9b5b1f3457a4d58749a9ee00aef6e1977"
     },
     {
       "path": "AMBP/acceptance/cases.tsv",
@@ -665,12 +665,12 @@
     {
       "path": "AMBP/bundle/bundle.json",
       "bytes": 4087,
-      "sha256": "46017ca4c1232995207cfe140bbbbef5605a592e4d113f79b613397bb8b8a64c"
+      "sha256": "7d2827bd682ee02367c86b0fda7ffd5b1d0ae40b0b9cc70a82129a7b1e07b8ef"
     },
     {
       "path": "AMBP/bundle/dag.tsv",
-      "bytes": 6949,
-      "sha256": "3923c602285549a733a03911cae40bde15b71415fffab1db09ec050a0218b61a"
+      "bytes": 7061,
+      "sha256": "452dd16ec6aaf594da5c2dd79fa3d4ddd346bb64221f1fa53e6481faee50a802"
     },
     {
       "path": "AMBP/bundle/discovery.json",
@@ -679,23 +679,23 @@
     },
     {
       "path": "AMBP/bundle/packs/01-intent-outcomes.md",
-      "bytes": 13564,
-      "sha256": "3592ae75cb964aac5ca119334857933aeca272afa280166bf7f754bbeda34b92"
+      "bytes": 13615,
+      "sha256": "135e36ec1e721f78b80c6555ae58cde20c87a295f1f21c6361ab70a9ab90fe67"
     },
     {
       "path": "AMBP/bundle/packs/02-domain-requirements.md",
-      "bytes": 19030,
-      "sha256": "e062fdbd04d02c40ed8dad79106351ffa3b070b47d2b69cb7fbf410b43e03849"
+      "bytes": 19477,
+      "sha256": "30c332fb1614a624276242e01755b92c65fe44a9abaac39f7f0ba6f4f5cad32d"
     },
     {
       "path": "AMBP/bundle/packs/03-architecture-contracts.md",
-      "bytes": 11083,
-      "sha256": "11ee1e91eb7a770a1795d047f07cde2de8329600e830978905d43a43109e2b56"
+      "bytes": 11209,
+      "sha256": "54d44efd60a76e11c4fd8a869b3f9df1284f8a795e8f7173f3da603b0c344cd4"
     },
     {
       "path": "AMBP/bundle/packs/04-implementation-verification.md",
-      "bytes": 14775,
-      "sha256": "59d4d0823236049d17889eb725884cc9a6c6bea9473f6130c3be73f215260d7b"
+      "bytes": 14887,
+      "sha256": "ec5deeb99226b3c7f6858b7b19999bae43bfcaf2fb19734f7b36004227f44dad"
     },
     {
       "path": "AMBP/current/current-status.json",
@@ -764,18 +764,18 @@
     },
     {
       "path": "AMBP/machine/machine_summary.json",
-      "bytes": 7110,
-      "sha256": "8cff945a832b42c7cdea598a226165141c914a4898ece9b8b15edd7dd1268de8"
+      "bytes": 7051,
+      "sha256": "98b063e52804239ac7905cc646892b7843949a305fd44761afae4d495332b65a"
     },
     {
       "path": "AMBP/MASTER-BLUEPRINT.md",
-      "bytes": 12798,
-      "sha256": "ed1d26adf66b1739e80f75cb580ff03cd472270e1db800f42e08b7ef09797fce"
+      "bytes": 10777,
+      "sha256": "6341dccdc8e2b8fb8cf7214df53105f0ad02a84869a3d1c68e8ab5285c7d34dd"
     },
     {
       "path": "AMBP/OIRP-ATOMS.jsonl",
-      "bytes": 11232,
-      "sha256": "8ace9d02f01fd2bca750cf2cc3420d87c210cefa8dab5d0152e46df480d40304"
+      "bytes": 11537,
+      "sha256": "14bc9a7bc64de6e30aa1e24747136db4f92d2068807de5c9f659ad6f8140b626"
     },
     {
       "path": "AMBP/OIRP-COVERAGE.json",
@@ -821,6 +821,11 @@
       "path": "AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md",
       "bytes": 1614,
       "sha256": "c82c4197d858097bc1ab0f0d8d5e99f9d03b0ef225505b67e4c7bce81fdc2ecc"
+    },
+    {
+      "path": "AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.2.md",
+      "bytes": 1343,
+      "sha256": "dc9fa396e40e379f186de530a99c153eb034a01666486cac34200db5e9723e74"
     },
     {
       "path": "AMBP/r5/acceptance-cases.tsv",
@@ -1050,7 +1055,7 @@
     {
       "path": "AMBP/r7/governance-budget.json",
       "bytes": 557,
-      "sha256": "9698a79b4ebb286a457d929b71e52910636ca91a7dae7adc9bd128ceb139c646"
+      "sha256": "0766ea1c3dce8cb6ea9685ab92e4483face6f888156283bb0ab7bdc100a0b4ef"
     },
     {
       "path": "AMBP/r7/owner-decision-request.json",
@@ -1064,13 +1069,13 @@
     },
     {
       "path": "AMBP/r7/requirement-coverage.tsv",
-      "bytes": 14730,
-      "sha256": "23d8fe9b449ae2b36ca774d38caa7d0f49abdffab5edc6878f50a82fb213212c"
+      "bytes": 14410,
+      "sha256": "ce67d195fb709eed03fd28c5e1ebfe0a1642a07d7da22bdffc4b69e5054a545a"
     },
     {
       "path": "AMBP/r7/semantic-audit.json",
-      "bytes": 1592,
-      "sha256": "9208d5a34f458cf501610a1612da3362247c9ae7b20db03daf70949b8d8b599c"
+      "bytes": 1728,
+      "sha256": "8616bd29906d89b7a05c222880d34b66c85cd422eb29fc9fb0937b48b219a459"
     },
     {
       "path": "AMBP/r7/stack-binding.json",
@@ -1080,22 +1085,22 @@
     {
       "path": "AMBP/r7/tool-coverage.json",
       "bytes": 797,
-      "sha256": "01006608168d08fd05df87b7ecbb776368f88af216e4a91c10dd2de0486d8ff5"
+      "sha256": "59cbfca0bb88c617638714734f9d6343dfc7821cc4588ba288275e94765ca006"
     },
     {
       "path": "AMBP/r7/unattended-policy.json",
       "bytes": 644,
-      "sha256": "94619fc04c412f451a221d0a37f9dea73627b1a251fe89192ee802d3c71cc296"
+      "sha256": "c1c75101fe191f9766438fed5fd2ea356b85fd05a546e316aa9607e1e1ee6668"
     },
     {
       "path": "AMBP/README.md",
-      "bytes": 3767,
-      "sha256": "953a35f851437e15234990735d55afbe1310c01e470df88cfab08d1bfbe5396f"
+      "bytes": 4144,
+      "sha256": "198194e3db424daae5815469c399cb1477f4b52591b76ec9189236fafb2022d8"
     },
     {
       "path": "AMBP/sources.json",
-      "bytes": 84982,
-      "sha256": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4"
+      "bytes": 85718,
+      "sha256": "7f004aab2574f39bc310c983585c5d4db45ec3f60a47d9895558118379a980f8"
     },
     {
       "path": "AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md",
@@ -1159,8 +1164,8 @@
     },
     {
       "path": "contracts/cac/collaboration.json",
-      "bytes": 4823,
-      "sha256": "168a97e53f0b185a38cad25be852d74075ea4b529d3789bfbf20b9a6119fd7f9"
+      "bytes": 4014,
+      "sha256": "166ab6259175f96c68af7403de759f4b05a1d3df79f323e4d3bf240c970be1db"
     },
     {
       "path": "contracts/cac/collaboration.schema.json",
@@ -1201,6 +1206,11 @@
       "path": "contracts/domain/candidate.schema.json",
       "bytes": 1207,
       "sha256": "2a04eae4d61c01519c57baf7e0b1a766389feac364484aaa61ae9a7c3a693edd"
+    },
+    {
+      "path": "contracts/domain/capability-registry.schema.json",
+      "bytes": 1946,
+      "sha256": "9031f836402ae00c13bb183917f7e2fefd4d3960b2478b58e8f3dec6794182fc"
     },
     {
       "path": "contracts/domain/checkpoint.schema.json",
@@ -1270,12 +1280,12 @@
     {
       "path": "docs/PLUGIN-INSTALL.md",
       "bytes": 1758,
-      "sha256": "c9dbb3ab47a5bead2b3dd1318896d932283f8a88d3010226ced20fe083e10f1b"
+      "sha256": "9b200a8191566908e457b89af591dd3e418095e34ef6e5587abe3e07f04ea7f6"
     },
     {
       "path": "docs/REPOSITORY-VISIBILITY.md",
-      "bytes": 1712,
-      "sha256": "a76c1d909ce19f0a660a31105f80bbd9014603e6ce5ff7b074ab8baa2813b148"
+      "bytes": 1765,
+      "sha256": "f8f93c99f838d591f8af21f8c9e67a8eca02354e62bd46bcc04f2488a91194c6"
     },
     {
       "path": "docs/SCOPE-GENERIC.md",
@@ -2229,13 +2239,13 @@
     },
     {
       "path": "LICENSE-PENDING.md",
-      "bytes": 1153,
-      "sha256": "173f5229755dd08d6add39fa123af187fa7677f454250847a656868b57eb330e"
+      "bytes": 1175,
+      "sha256": "fe51c7c0eaae5fd26380d0d3428acdc4293f6bb8f17f41470fb7ec08cfb9bdfc"
     },
     {
       "path": "plugin.json",
       "bytes": 1107,
-      "sha256": "9f5beb440c09885b268a5337034263d643d8f6631b32a95793d7b6dba55db410"
+      "sha256": "d3c9462ec22ecc65b29fed4db5993391200edea483c6856e44c65542ea4c7832"
     },
     {
       "path": "profiles/games/neon-tactics.json",
@@ -2254,8 +2264,8 @@
     },
     {
       "path": "profiles/production/godot-hybrid-3d-active.json",
-      "bytes": 4331,
-      "sha256": "bd32610a59ed4ce56a2f6d3d7d90b3e71661cf24b9fa2156e3a71ad975f01f3c"
+      "bytes": 4460,
+      "sha256": "0ec9237fcfeaf468f1a69fd49af4a81417d747ae44266e6de418a3a6f1e87bfc"
     },
     {
       "path": "profiles/production/godot-hybrid-3d.json",
@@ -2274,8 +2284,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9730,
-      "sha256": "3d253b34ba3af4488a9e49eabab74f19249d8d94df32209a7e873d381e355aeb"
+      "bytes": 12728,
+      "sha256": "b5828a1744f825c831b047421ff2a3e8be6f762a750730ba115f748b4db2e27f"
     },
     {
       "path": "requirements.txt",
@@ -2335,7 +2345,7 @@
     {
       "path": "src/cnpgp/__init__.py",
       "bytes": 296,
-      "sha256": "e5fe27f14213d402d6064b42080fb4a8e7865addbede00442715615998e58ff1"
+      "sha256": "3dcad65bd9241afbfd9059be89f8f8178f321141ad50174bf5a6df341259c812"
     },
     {
       "path": "src/cnpgp/__main__.py",
@@ -2398,15 +2408,25 @@
       "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
     },
     {
+      "path": "stack/capability-registry.json",
+      "bytes": 11142,
+      "sha256": "012d357ce1f5951627428c996ad75a8b4ae563110ac5446da0420f6949f56dcd"
+    },
+    {
+      "path": "stack/provider-identity-crosswalk.json",
+      "bytes": 1242,
+      "sha256": "dae6075386167ebfd789ca90a0d10ac3458ce4cec59331a09dce00845979e4e0"
+    },
+    {
       "path": "stack/provider-registry.json",
-      "bytes": 181363,
-      "sha256": "71116ca94fba8d3351718d904be7bec0dac35945ea0c047fe7e685516bb02874"
+      "bytes": 187743,
+      "sha256": "ffa749d1eeab5cf4d15fbb0321cb7dc6cd1854a95f1b7caf2e6db4a26b666511"
     },
     {
       "path": "stack/toolchain.lock.json",
-      "bytes": 27154,
-      "sha256": "ebaf51fe00664092ac327b585c5dfbbaadfd57c1621ad97c4ea526a4fd9fae70"
+      "bytes": 27713,
+      "sha256": "0b7105cd7c2dd5804111f690f5090fa33536d1b555c833c2e8a51cde05a393ef"
     }
   ],
-  "tree_digest": "bd5f192b0df8c4b2347cadc332a1925f139819ec29a84a0c1067e590bcc76de6"
+  "tree_digest": "a73870eb7acbdcebe2f2a6b79158ec21f1eae42c1e1807afc991fe31394c3392"
 }

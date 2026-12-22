@@ -7,7 +7,7 @@
 - **Revision：** `2026.12.22-r7`
 - **驗證狀態：** `CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7`（`TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`）
 - **狀態：** `MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION`；`scope_state=OPEN`
-- **Product release：** `CNPGP 0.2.1` / `MAIN_PRIMARY_RELEASED_V0_2_1`（tag／GitHub Release `v0.2.1`）
+- **Product release：** `CNPGP 0.2.2` / `MAIN_PRIMARY_RELEASED_V0_2_2`（tag／GitHub Release `v0.2.2`；`v0.2.1` 歷史 immutable）
 - **Bundle digest：** `393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50`
 - **Current stack：** AES `0.9.0` / AMBP `2026.12.21-r10`、CKRS `0.6.0` tree `6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1`、Compiler `0.4.0`、FDE `0.2.0`
 - **歷史：** r6 (`e14fa245…ef29a`)、r5 (`5869006a…3018`)、r4 (`e7494047…814e`)、r3；r4/r5/r6 archive immutable；`v0.1.0`／`v0.2.0` tags/Releases/assets 未移動

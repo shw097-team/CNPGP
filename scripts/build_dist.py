@@ -21,8 +21,8 @@ sys.path.insert(0, str(SRC))
 from cnpgp.canon import object_digest, safe_relpath, sha256_file  # noqa: E402
 from cnpgp.identity import core_manifest  # noqa: E402
 
-VERSION = "0.2.1"
-RELEASE_STATUS = "MAIN_PRIMARY_RELEASED_V0_2_1"
+VERSION = "0.2.2"
+RELEASE_STATUS = "MAIN_PRIMARY_RELEASED_V0_2_2"
 EVIDENCE_SCOPE = "TEST_ENV_ONLY_LOCAL_STRUCTURAL"
 DIST = ROOT / "dist"
 PLUGIN_DIST = ROOT / "plugin-dist" / "cnpgp"
@@ -194,7 +194,7 @@ def main() -> int:
             "node_modules",
             "DELIVERY-MANIFEST.json",
             "evidence/release-v0.2.0",
-            "evidence/release-v0.2.1",
+            "evidence/release-v0.2.2",
             "src/cnpgp.egg-info",
         },
     )

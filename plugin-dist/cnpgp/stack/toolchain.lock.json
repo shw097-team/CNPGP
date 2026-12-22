@@ -51,7 +51,7 @@
         "evidence",
         "preflight"
       ],
-      "digest": "abd48c59034107a16b5619fe19ff477decf1c531a02124bb44fd68dba2c79715",
+      "digest": "1bedcc6dabae1bb97f294498175167f36d2e6be2fe1dbe3cab5766102b68ddf7",
       "digestBasis": "sha256(canonical_json(sorted src/cnpgp/*.py path/sha256/bytes))",
       "formalQualified": false,
       "id": "cnpgp-local-engine",
@@ -68,7 +68,7 @@
       "schemaDigestBasis": "sha256(canonical_json(sorted contracts/domain/*.json path/sha256/bytes))",
       "smokeReceiptDigest": "6abd9d276244c76c2cd5f1577be4fa423601cff042afca4a4c1059347b388548",
       "smokeReceiptRef": "evidence/dogfood/iter04/summary.json",
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     {
       "capabilities": [

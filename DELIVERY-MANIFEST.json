@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-22T11:08:55Z",
+  "created_at": "2026-12-22T11:48:32Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
       "bytes": 860,
-      "sha256": "c3f167430a4577c0f3a2f52835a25c10622ccde5910a3e3bd9e9f82a03e721c6"
+      "sha256": "64e55ceb734942edc18d8e3ff5d723c9b5b1f3457a4d58749a9ee00aef6e1977"
     },
     {
       "path": ".gitattributes",
@@ -770,8 +770,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 7310,
-      "sha256": "1ec2061e1bffc06dfdc3eae9dfeffd8cf909e74d224ea89c03554cb3751f39c1"
+      "bytes": 9022,
+      "sha256": "84689965bbc38ef276f513678380b6ecf806c63251b41976c31f0a6f655f41fe"
     },
     {
       "path": "AMBP/acceptance/cases.tsv",
@@ -1515,13 +1515,13 @@
     },
     {
       "path": "AMBP/machine/machine_summary.json",
-      "bytes": 7326,
-      "sha256": "40676147296b106cf1f9be8eab4a1d476d497fecfb5eb5041bde341ff4c37ba5"
+      "bytes": 7051,
+      "sha256": "98b063e52804239ac7905cc646892b7843949a305fd44761afae4d495332b65a"
     },
     {
       "path": "AMBP/MASTER-BLUEPRINT.md",
-      "bytes": 10766,
-      "sha256": "564fc827007880306afc29c89bab5146284bb980e36a9a8fd953a3cacc2d4330"
+      "bytes": 10777,
+      "sha256": "6341dccdc8e2b8fb8cf7214df53105f0ad02a84869a3d1c68e8ab5285c7d34dd"
     },
     {
       "path": "AMBP/OIRP-ATOMS.jsonl",
@@ -1572,6 +1572,11 @@
       "path": "AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md",
       "bytes": 1614,
       "sha256": "c82c4197d858097bc1ab0f0d8d5e99f9d03b0ef225505b67e4c7bce81fdc2ecc"
+    },
+    {
+      "path": "AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.2.md",
+      "bytes": 1343,
+      "sha256": "dc9fa396e40e379f186de530a99c153eb034a01666486cac34200db5e9723e74"
     },
     {
       "path": "AMBP/r5/acceptance-cases.tsv",
@@ -1840,8 +1845,8 @@
     },
     {
       "path": "AMBP/README.md",
-      "bytes": 4116,
-      "sha256": "f97eba23581dd3c7bac7f29642fa63e1d2d5670796e08a4ca97e52ea34936d24"
+      "bytes": 4144,
+      "sha256": "198194e3db424daae5815469c399cb1477f4b52591b76ec9189236fafb2022d8"
     },
     {
       "path": "AMBP/sources.json",
@@ -1930,8 +1935,8 @@
     },
     {
       "path": "contracts/cac/collaboration.json",
-      "bytes": 4823,
-      "sha256": "168a97e53f0b185a38cad25be852d74075ea4b529d3789bfbf20b9a6119fd7f9"
+      "bytes": 4014,
+      "sha256": "166ab6259175f96c68af7403de759f4b05a1d3df79f323e4d3bf240c970be1db"
     },
     {
       "path": "contracts/cac/collaboration.schema.json",
@@ -2016,7 +2021,7 @@
     {
       "path": "dist/ARTIFACTS.json",
       "bytes": 3772,
-      "sha256": "6f311381eda7cf1a114181d21d8d249eb6b0015581de93983daa32522d71a171"
+      "sha256": "873e9cdd4ccf1f5dd291f931d6032232f66f0a1d23b8f1922148c3ed27ac705b"
     },
     {
       "path": "dist/cnpgp-0.1.0-full.zip",
@@ -2049,9 +2054,19 @@
       "sha256": "5733f0a3a841fcdc1bbbe89bcbab65f7835de0967e86910dd3e4c04a094e2179"
     },
     {
+      "path": "dist/cnpgp-0.2.2-full.zip",
+      "bytes": 69261467,
+      "sha256": "fe19e1be9d754f07d5396367df09cecb2aa734b7dc28112ee7dcbd946debe277"
+    },
+    {
+      "path": "dist/cnpgp-0.2.2-plugin.zip",
+      "bytes": 2278084,
+      "sha256": "b3ccf026d6c56c482ceb363aa0bc26151d26cc0023c2fb5ea6b41f11d3c711b2"
+    },
+    {
       "path": "dist/SHA256SUMS.txt",
       "bytes": 295,
-      "sha256": "00ead3746203982e8b638ecfe735212cf1b6130297787c98c4b5c337ae6133b9"
+      "sha256": "804f8cf81fdd0ea98492ca1db9b34ac7fa219c52c03416ac5a616ddd6deaa02f"
     },
     {
       "path": "dist/wheel/cnpgp-0.1.0-py3-none-any.whl",
@@ -2069,9 +2084,14 @@
       "sha256": "3a1476c77f92bf68ea672237c897e5729cd04dfe1111fc5a625c12ce017e4f6f"
     },
     {
+      "path": "dist/wheel/cnpgp-0.2.2-py3-none-any.whl",
+      "bytes": 55512,
+      "sha256": "ee438e00bb304f5b6f030be9a379b157fddb4fdaeba99c5d60fde95a5dd4b910"
+    },
+    {
       "path": "dist/wheel-build.log",
       "bytes": 767,
-      "sha256": "08b086fde7485850f137bcd161b55b31bd21fb16a10b9c605ef6627c87d571f5"
+      "sha256": "8b52a72dcc8f9ee7c736fa085217cff770e9a1da691b7e6ca41c9cd399aefef2"
     },
     {
       "path": "docs/AMBP-R4-UPGRADE-NOTES.md",
@@ -2106,12 +2126,12 @@
     {
       "path": "docs/PLUGIN-INSTALL.md",
       "bytes": 1758,
-      "sha256": "c9dbb3ab47a5bead2b3dd1318896d932283f8a88d3010226ced20fe083e10f1b"
+      "sha256": "9b200a8191566908e457b89af591dd3e418095e34ef6e5587abe3e07f04ea7f6"
     },
     {
       "path": "docs/REPOSITORY-VISIBILITY.md",
-      "bytes": 1712,
-      "sha256": "a76c1d909ce19f0a660a31105f80bbd9014603e6ce5ff7b074ab8baa2813b148"
+      "bytes": 1765,
+      "sha256": "f8f93c99f838d591f8af21f8c9e67a8eca02354e62bd46bcc04f2488a91194c6"
     },
     {
       "path": "docs/SCOPE-GENERIC.md",
@@ -11124,6 +11144,126 @@
       "sha256": "9e8d5697d566079f5a7397afdbfa7b213861b1be7e60f26f82e13418ed17d7eb"
     },
     {
+      "path": "evidence/release-v0.2.2/adjudication.log",
+      "bytes": 849,
+      "sha256": "2da0bc0bdc2e46e1da76a000a0b2160991a70fe9cb91beca570f1ef9fe4b1d6b"
+    },
+    {
+      "path": "evidence/release-v0.2.2/ambp-verification.json",
+      "bytes": 4123,
+      "sha256": "5276ce4a63667398eae10504c34e7da02f18049ee5c84d82eb4ff8c883b6e319"
+    },
+    {
+      "path": "evidence/release-v0.2.2/ambp.log",
+      "bytes": 3140,
+      "sha256": "dd96c61e75268cc5f79f0b010be9ba43d9e52288877cf4e70b92caf43bb8854a"
+    },
+    {
+      "path": "evidence/release-v0.2.2/capability-registry.json",
+      "bytes": 1445,
+      "sha256": "1cc376fba3c7c5aa8c7e52e94703f594e69a31545ff178aa6c01d8a304731a7a"
+    },
+    {
+      "path": "evidence/release-v0.2.2/capability-registry.log",
+      "bytes": 1186,
+      "sha256": "a62203cf971f08c6dd30c8d180fcb4004b6020c5cb9e5fa08f18d1d923243563"
+    },
+    {
+      "path": "evidence/release-v0.2.2/domain-guard.json",
+      "bytes": 605,
+      "sha256": "a2991b398fa6c2cc1cc6bd46ba74f731b692ee8c118a48c56a9828b877e1c3ea"
+    },
+    {
+      "path": "evidence/release-v0.2.2/domain-guard.log",
+      "bytes": 562,
+      "sha256": "e8f04ab1746e3a23fca9b68dbaa90be97a5ace115287b186e455249ca2a6fc15"
+    },
+    {
+      "path": "evidence/release-v0.2.2/full-landing-verification.json",
+      "bytes": 4123,
+      "sha256": "5276ce4a63667398eae10504c34e7da02f18049ee5c84d82eb4ff8c883b6e319"
+    },
+    {
+      "path": "evidence/release-v0.2.2/full-landing-verification.log",
+      "bytes": 3140,
+      "sha256": "dd96c61e75268cc5f79f0b010be9ba43d9e52288877cf4e70b92caf43bb8854a"
+    },
+    {
+      "path": "evidence/release-v0.2.2/fullstack-verification.json",
+      "bytes": 4123,
+      "sha256": "5276ce4a63667398eae10504c34e7da02f18049ee5c84d82eb4ff8c883b6e319"
+    },
+    {
+      "path": "evidence/release-v0.2.2/fullstack.log",
+      "bytes": 3140,
+      "sha256": "dd96c61e75268cc5f79f0b010be9ba43d9e52288877cf4e70b92caf43bb8854a"
+    },
+    {
+      "path": "evidence/release-v0.2.2/node-r1.txt",
+      "bytes": 511,
+      "sha256": "bf695874a5c04d165a10bd7818bd83ae32ee6839619f8d8fa84d0b1ecfd1d46f"
+    },
+    {
+      "path": "evidence/release-v0.2.2/node-r2.txt",
+      "bytes": 669,
+      "sha256": "c8c1001fbf62f55aba722bf3fa08208a31c9edc60f54c137b93a8ed5c9e497ca"
+    },
+    {
+      "path": "evidence/release-v0.2.2/OWNER-AUTHORIZATION.md",
+      "bytes": 1343,
+      "sha256": "dc9fa396e40e379f186de530a99c153eb034a01666486cac34200db5e9723e74"
+    },
+    {
+      "path": "evidence/release-v0.2.2/plugin-version-readback.err.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/release-v0.2.2/plugin-version-readback.json",
+      "bytes": 430,
+      "sha256": "0716e5e13245892bf7bb5022af70103637441fdd99db77f968256d4bb4b51958"
+    },
+    {
+      "path": "evidence/release-v0.2.2/pytest.txt",
+      "bytes": 182,
+      "sha256": "d474ed8eb573a8b9f5386b28eca20f66270530943f7b8545a269539c336f188b"
+    },
+    {
+      "path": "evidence/release-v0.2.2/release-verification.json",
+      "bytes": 577,
+      "sha256": "b07b96d5025d2f26bbbe2e0073d709c183eb5d7d305e470b6769fb1bc282cfd6"
+    },
+    {
+      "path": "evidence/release-v0.2.2/release-verification.log",
+      "bytes": 522,
+      "sha256": "bd53e17a42bb3c39b607f817d42862403e4d51ef2e2f7d12e2c36b75c7e03ffe"
+    },
+    {
+      "path": "evidence/release-v0.2.2/secret-scan.json",
+      "bytes": 260,
+      "sha256": "ef4386f56298803d384cda57137a189d2873120f46fa4548c130d197d4b69724"
+    },
+    {
+      "path": "evidence/release-v0.2.2/secret-scan.log",
+      "bytes": 260,
+      "sha256": "ef4386f56298803d384cda57137a189d2873120f46fa4548c130d197d4b69724"
+    },
+    {
+      "path": "evidence/release-v0.2.2/toolchain-adjudication-verification.json",
+      "bytes": 924,
+      "sha256": "1aaf3f2175998822b691c36eb55f780ba5fc33b6b8c08f9dfeb18f22aa5e1d8c"
+    },
+    {
+      "path": "evidence/release-v0.2.2/wheel-version-readback.err.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/release-v0.2.2/wheel-version-readback.json",
+      "bytes": 430,
+      "sha256": "0716e5e13245892bf7bb5022af70103637441fdd99db77f968256d4bb4b51958"
+    },
+    {
       "path": "evidence/render-capture/inked-myth/journey_receipt.json",
       "bytes": 2085,
       "sha256": "f1b57af34f5bedeb4bd68cefa6a996ec426947b1bb3104c9dcf642b290b83c0e"
@@ -11725,8 +11865,8 @@
     },
     {
       "path": "evidence/toolchain-install/lock-profile-update.json",
-      "bytes": 1677,
-      "sha256": "22dcfde73541357cb7570735dee7f86bc05eb14bdaf303d7d227c1419aee1453"
+      "bytes": 1715,
+      "sha256": "a5f1ad8099b531c32eb8d17312c98d5c5bebf8d9b328b6f0caafcdf7dfac0474"
     },
     {
       "path": "evidence/toolchain-install/pre-background-policy/agent-kit-historical-probe.jsonl",
@@ -13765,28 +13905,28 @@
     },
     {
       "path": "GOAL.md",
-      "bytes": 11039,
-      "sha256": "88104ebce81244ab8509b7640cb554d02ddba6289cf89604cfb4da6787e13d1a"
+      "bytes": 12273,
+      "sha256": "a511aab88448772a0013fc0fd0fec487cab6a9ef0a4bbf783a89d9d7117e6570"
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 23087,
-      "sha256": "10612a2c1e6b6013c9a4ab6291e25c1380e178f5a34dd6a847d3ef4924869c57"
+      "bytes": 24321,
+      "sha256": "765d2f7842d3884d95ccb855494861e95c5135eb78b7f8ba6cfb9066b45c88ef"
     },
     {
       "path": "LICENSE-PENDING.md",
-      "bytes": 1153,
-      "sha256": "173f5229755dd08d6add39fa123af187fa7677f454250847a656868b57eb330e"
+      "bytes": 1175,
+      "sha256": "fe51c7c0eaae5fd26380d0d3428acdc4293f6bb8f17f41470fb7ec08cfb9bdfc"
     },
     {
       "path": "PLAN.md",
-      "bytes": 14243,
-      "sha256": "39a6447ab85f04bab59f7eca3326de6118147cef3950d61a81e76390175ee97d"
+      "bytes": 15477,
+      "sha256": "2a7d29fccb5f3eadba51697fcdcc332c29686d34396f62df8efca78be4ae539e"
     },
     {
       "path": "plugin-dist/cnpgp/.codex-plugin/plugin.json",
       "bytes": 860,
-      "sha256": "c3f167430a4577c0f3a2f52835a25c10622ccde5910a3e3bd9e9f82a03e721c6"
+      "sha256": "64e55ceb734942edc18d8e3ff5d723c9b5b1f3457a4d58749a9ee00aef6e1977"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/acceptance/cases.tsv",
@@ -14431,12 +14571,12 @@
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/bundle.json",
       "bytes": 4087,
-      "sha256": "46017ca4c1232995207cfe140bbbbef5605a592e4d113f79b613397bb8b8a64c"
+      "sha256": "7d2827bd682ee02367c86b0fda7ffd5b1d0ae40b0b9cc70a82129a7b1e07b8ef"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/dag.tsv",
-      "bytes": 6949,
-      "sha256": "3923c602285549a733a03911cae40bde15b71415fffab1db09ec050a0218b61a"
+      "bytes": 7061,
+      "sha256": "452dd16ec6aaf594da5c2dd79fa3d4ddd346bb64221f1fa53e6481faee50a802"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/discovery.json",
@@ -14445,23 +14585,23 @@
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/packs/01-intent-outcomes.md",
-      "bytes": 13564,
-      "sha256": "3592ae75cb964aac5ca119334857933aeca272afa280166bf7f754bbeda34b92"
+      "bytes": 13615,
+      "sha256": "135e36ec1e721f78b80c6555ae58cde20c87a295f1f21c6361ab70a9ab90fe67"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/packs/02-domain-requirements.md",
-      "bytes": 19030,
-      "sha256": "e062fdbd04d02c40ed8dad79106351ffa3b070b47d2b69cb7fbf410b43e03849"
+      "bytes": 19477,
+      "sha256": "30c332fb1614a624276242e01755b92c65fe44a9abaac39f7f0ba6f4f5cad32d"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/packs/03-architecture-contracts.md",
-      "bytes": 11083,
-      "sha256": "11ee1e91eb7a770a1795d047f07cde2de8329600e830978905d43a43109e2b56"
+      "bytes": 11209,
+      "sha256": "54d44efd60a76e11c4fd8a869b3f9df1284f8a795e8f7173f3da603b0c344cd4"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/bundle/packs/04-implementation-verification.md",
-      "bytes": 14775,
-      "sha256": "59d4d0823236049d17889eb725884cc9a6c6bea9473f6130c3be73f215260d7b"
+      "bytes": 14887,
+      "sha256": "ec5deeb99226b3c7f6858b7b19999bae43bfcaf2fb19734f7b36004227f44dad"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/current/current-status.json",
@@ -14530,18 +14670,18 @@
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/machine/machine_summary.json",
-      "bytes": 7110,
-      "sha256": "8cff945a832b42c7cdea598a226165141c914a4898ece9b8b15edd7dd1268de8"
+      "bytes": 7051,
+      "sha256": "98b063e52804239ac7905cc646892b7843949a305fd44761afae4d495332b65a"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/MASTER-BLUEPRINT.md",
-      "bytes": 12798,
-      "sha256": "ed1d26adf66b1739e80f75cb580ff03cd472270e1db800f42e08b7ef09797fce"
+      "bytes": 10777,
+      "sha256": "6341dccdc8e2b8fb8cf7214df53105f0ad02a84869a3d1c68e8ab5285c7d34dd"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/OIRP-ATOMS.jsonl",
-      "bytes": 11232,
-      "sha256": "8ace9d02f01fd2bca750cf2cc3420d87c210cefa8dab5d0152e46df480d40304"
+      "bytes": 11537,
+      "sha256": "14bc9a7bc64de6e30aa1e24747136db4f92d2068807de5c9f659ad6f8140b626"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/OIRP-COVERAGE.json",
@@ -14587,6 +14727,11 @@
       "path": "plugin-dist/cnpgp/AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md",
       "bytes": 1614,
       "sha256": "c82c4197d858097bc1ab0f0d8d5e99f9d03b0ef225505b67e4c7bce81fdc2ecc"
+    },
+    {
+      "path": "plugin-dist/cnpgp/AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.2.md",
+      "bytes": 1343,
+      "sha256": "dc9fa396e40e379f186de530a99c153eb034a01666486cac34200db5e9723e74"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/r5/acceptance-cases.tsv",
@@ -14816,7 +14961,7 @@
     {
       "path": "plugin-dist/cnpgp/AMBP/r7/governance-budget.json",
       "bytes": 557,
-      "sha256": "9698a79b4ebb286a457d929b71e52910636ca91a7dae7adc9bd128ceb139c646"
+      "sha256": "0766ea1c3dce8cb6ea9685ab92e4483face6f888156283bb0ab7bdc100a0b4ef"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/r7/owner-decision-request.json",
@@ -14830,13 +14975,13 @@
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/r7/requirement-coverage.tsv",
-      "bytes": 14730,
-      "sha256": "23d8fe9b449ae2b36ca774d38caa7d0f49abdffab5edc6878f50a82fb213212c"
+      "bytes": 14410,
+      "sha256": "ce67d195fb709eed03fd28c5e1ebfe0a1642a07d7da22bdffc4b69e5054a545a"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/r7/semantic-audit.json",
-      "bytes": 1592,
-      "sha256": "9208d5a34f458cf501610a1612da3362247c9ae7b20db03daf70949b8d8b599c"
+      "bytes": 1728,
+      "sha256": "8616bd29906d89b7a05c222880d34b66c85cd422eb29fc9fb0937b48b219a459"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/r7/stack-binding.json",
@@ -14846,22 +14991,22 @@
     {
       "path": "plugin-dist/cnpgp/AMBP/r7/tool-coverage.json",
       "bytes": 797,
-      "sha256": "01006608168d08fd05df87b7ecbb776368f88af216e4a91c10dd2de0486d8ff5"
+      "sha256": "59cbfca0bb88c617638714734f9d6343dfc7821cc4588ba288275e94765ca006"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/r7/unattended-policy.json",
       "bytes": 644,
-      "sha256": "94619fc04c412f451a221d0a37f9dea73627b1a251fe89192ee802d3c71cc296"
+      "sha256": "c1c75101fe191f9766438fed5fd2ea356b85fd05a546e316aa9607e1e1ee6668"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/README.md",
-      "bytes": 3767,
-      "sha256": "953a35f851437e15234990735d55afbe1310c01e470df88cfab08d1bfbe5396f"
+      "bytes": 4144,
+      "sha256": "198194e3db424daae5815469c399cb1477f4b52591b76ec9189236fafb2022d8"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/sources.json",
-      "bytes": 84982,
-      "sha256": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4"
+      "bytes": 85718,
+      "sha256": "7f004aab2574f39bc310c983585c5d4db45ec3f60a47d9895558118379a980f8"
     },
     {
       "path": "plugin-dist/cnpgp/AMBP/TOOLCHAIN-INSTALLATION-ADJUDICATION.md",
@@ -14925,8 +15070,8 @@
     },
     {
       "path": "plugin-dist/cnpgp/contracts/cac/collaboration.json",
-      "bytes": 4823,
-      "sha256": "168a97e53f0b185a38cad25be852d74075ea4b529d3789bfbf20b9a6119fd7f9"
+      "bytes": 4014,
+      "sha256": "166ab6259175f96c68af7403de759f4b05a1d3df79f323e4d3bf240c970be1db"
     },
     {
       "path": "plugin-dist/cnpgp/contracts/cac/collaboration.schema.json",
@@ -14967,6 +15112,11 @@
       "path": "plugin-dist/cnpgp/contracts/domain/candidate.schema.json",
       "bytes": 1207,
       "sha256": "2a04eae4d61c01519c57baf7e0b1a766389feac364484aaa61ae9a7c3a693edd"
+    },
+    {
+      "path": "plugin-dist/cnpgp/contracts/domain/capability-registry.schema.json",
+      "bytes": 1946,
+      "sha256": "9031f836402ae00c13bb183917f7e2fefd4d3960b2478b58e8f3dec6794182fc"
     },
     {
       "path": "plugin-dist/cnpgp/contracts/domain/checkpoint.schema.json",
@@ -15036,12 +15186,12 @@
     {
       "path": "plugin-dist/cnpgp/docs/PLUGIN-INSTALL.md",
       "bytes": 1758,
-      "sha256": "c9dbb3ab47a5bead2b3dd1318896d932283f8a88d3010226ced20fe083e10f1b"
+      "sha256": "9b200a8191566908e457b89af591dd3e418095e34ef6e5587abe3e07f04ea7f6"
     },
     {
       "path": "plugin-dist/cnpgp/docs/REPOSITORY-VISIBILITY.md",
-      "bytes": 1712,
-      "sha256": "a76c1d909ce19f0a660a31105f80bbd9014603e6ce5ff7b074ab8baa2813b148"
+      "bytes": 1765,
+      "sha256": "f8f93c99f838d591f8af21f8c9e67a8eca02354e62bd46bcc04f2488a91194c6"
     },
     {
       "path": "plugin-dist/cnpgp/docs/SCOPE-GENERIC.md",
@@ -15605,18 +15755,18 @@
     },
     {
       "path": "plugin-dist/cnpgp/LICENSE-PENDING.md",
-      "bytes": 1153,
-      "sha256": "173f5229755dd08d6add39fa123af187fa7677f454250847a656868b57eb330e"
+      "bytes": 1175,
+      "sha256": "fe51c7c0eaae5fd26380d0d3428acdc4293f6bb8f17f41470fb7ec08cfb9bdfc"
     },
     {
       "path": "plugin-dist/cnpgp/PLUGIN-MANIFEST.json",
-      "bytes": 94442,
-      "sha256": "aa71e2e64d2b8776b8b6d45aa3511541342b3a5620e9ba1f92e785f7de3ce19d"
+      "bytes": 95173,
+      "sha256": "5cc86d4e8d68ae705ef8e84039c19bda46ec234b7d84f88ca98af00b27cd7ece"
     },
     {
       "path": "plugin-dist/cnpgp/plugin.json",
       "bytes": 1107,
-      "sha256": "9f5beb440c09885b268a5337034263d643d8f6631b32a95793d7b6dba55db410"
+      "sha256": "d3c9462ec22ecc65b29fed4db5993391200edea483c6856e44c65542ea4c7832"
     },
     {
       "path": "plugin-dist/cnpgp/profiles/games/neon-tactics.json",
@@ -15635,8 +15785,8 @@
     },
     {
       "path": "plugin-dist/cnpgp/profiles/production/godot-hybrid-3d-active.json",
-      "bytes": 4331,
-      "sha256": "bd32610a59ed4ce56a2f6d3d7d90b3e71661cf24b9fa2156e3a71ad975f01f3c"
+      "bytes": 4460,
+      "sha256": "0ec9237fcfeaf468f1a69fd49af4a81417d747ae44266e6de418a3a6f1e87bfc"
     },
     {
       "path": "plugin-dist/cnpgp/profiles/production/godot-hybrid-3d.json",
@@ -15655,8 +15805,8 @@
     },
     {
       "path": "plugin-dist/cnpgp/README.md",
-      "bytes": 9730,
-      "sha256": "3d253b34ba3af4488a9e49eabab74f19249d8d94df32209a7e873d381e355aeb"
+      "bytes": 12728,
+      "sha256": "b5828a1744f825c831b047421ff2a3e8be6f762a750730ba115f748b4db2e27f"
     },
     {
       "path": "plugin-dist/cnpgp/requirements.txt",
@@ -15716,7 +15866,7 @@
     {
       "path": "plugin-dist/cnpgp/src/cnpgp/__init__.py",
       "bytes": 296,
-      "sha256": "e5fe27f14213d402d6064b42080fb4a8e7865addbede00442715615998e58ff1"
+      "sha256": "3dcad65bd9241afbfd9059be89f8f8178f321141ad50174bf5a6df341259c812"
     },
     {
       "path": "plugin-dist/cnpgp/src/cnpgp/__main__.py",
@@ -15779,19 +15929,29 @@
       "sha256": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
     },
     {
+      "path": "plugin-dist/cnpgp/stack/capability-registry.json",
+      "bytes": 11142,
+      "sha256": "012d357ce1f5951627428c996ad75a8b4ae563110ac5446da0420f6949f56dcd"
+    },
+    {
+      "path": "plugin-dist/cnpgp/stack/provider-identity-crosswalk.json",
+      "bytes": 1242,
+      "sha256": "dae6075386167ebfd789ca90a0d10ac3458ce4cec59331a09dce00845979e4e0"
+    },
+    {
       "path": "plugin-dist/cnpgp/stack/provider-registry.json",
-      "bytes": 181363,
-      "sha256": "71116ca94fba8d3351718d904be7bec0dac35945ea0c047fe7e685516bb02874"
+      "bytes": 187743,
+      "sha256": "ffa749d1eeab5cf4d15fbb0321cb7dc6cd1854a95f1b7caf2e6db4a26b666511"
     },
     {
       "path": "plugin-dist/cnpgp/stack/toolchain.lock.json",
-      "bytes": 27154,
-      "sha256": "ebaf51fe00664092ac327b585c5dfbbaadfd57c1621ad97c4ea526a4fd9fae70"
+      "bytes": 27713,
+      "sha256": "0b7105cd7c2dd5804111f690f5090fa33536d1b555c833c2e8a51cde05a393ef"
     },
     {
       "path": "plugin.json",
       "bytes": 1107,
-      "sha256": "9f5beb440c09885b268a5337034263d643d8f6631b32a95793d7b6dba55db410"
+      "sha256": "d3c9462ec22ecc65b29fed4db5993391200edea483c6856e44c65542ea4c7832"
     },
     {
       "path": "profiles/games/neon-tactics.json",
@@ -15810,8 +15970,8 @@
     },
     {
       "path": "profiles/production/godot-hybrid-3d-active.json",
-      "bytes": 4331,
-      "sha256": "bd32610a59ed4ce56a2f6d3d7d90b3e71661cf24b9fa2156e3a71ad975f01f3c"
+      "bytes": 4460,
+      "sha256": "0ec9237fcfeaf468f1a69fd49af4a81417d747ae44266e6de418a3a6f1e87bfc"
     },
     {
       "path": "profiles/production/godot-hybrid-3d.json",
@@ -15831,12 +15991,12 @@
     {
       "path": "pyproject.toml",
       "bytes": 612,
-      "sha256": "ec481b6a0db93eb01772db84e4884f4b13735d18380ec27d31dbec7a6c0bff99"
+      "sha256": "8194d3b383b042f85af58431ef09789f16584ccd2c88f9e9637dea8adeca79d8"
     },
     {
       "path": "README.md",
-      "bytes": 9837,
-      "sha256": "587b71c6febb4983a472dca310fcd962d79aa98696e4fc4ab14c382fe92a93b2"
+      "bytes": 12728,
+      "sha256": "b5828a1744f825c831b047421ff2a3e8be6f762a750730ba115f748b4db2e27f"
     },
     {
       "path": "RELEASE-v0.1.0.md",
@@ -15852,6 +16012,11 @@
       "path": "RELEASE-v0.2.1.md",
       "bytes": 8871,
       "sha256": "6366edd8c4dd3e2c99df50d8bd25b5d6682c5d47bfe96e9e6f1dd115ce185f9d"
+    },
+    {
+      "path": "RELEASE-v0.2.2.md",
+      "bytes": 5720,
+      "sha256": "bcac63266a9e3f0b298daa87358430fd30a2a615126e8c706e715c5b3c07ff4d"
     },
     {
       "path": "requirements.txt",
@@ -16391,7 +16556,7 @@
     {
       "path": "scripts/build_dist.py",
       "bytes": 8501,
-      "sha256": "987df75f7e02c5be95cf5168038d09a573df1d52dea58b6c1b92de597d18cfad"
+      "sha256": "d7ffe1addf817d2c9df6b992fecb56aa7d92dd892e4a5fb96a743099cdf2409c"
     },
     {
       "path": "scripts/build_full_landing_qa.py",
@@ -16536,7 +16701,7 @@
     {
       "path": "scripts/verify_release.py",
       "bytes": 12913,
-      "sha256": "db7b7e69652cf64c2e44713ae896bb11503d5133572b4fb45f8e8c92baf26e8e"
+      "sha256": "eb5011cb6b60939c0a81ce11b5f43be8073fe68d3a0dbb34842dd335144d5564"
     },
     {
       "path": "scripts/verify_toolchain_install_adjudication.py",
@@ -16626,7 +16791,7 @@
     {
       "path": "src/cnpgp/__init__.py",
       "bytes": 296,
-      "sha256": "e5fe27f14213d402d6064b42080fb4a8e7865addbede00442715615998e58ff1"
+      "sha256": "3dcad65bd9241afbfd9059be89f8f8178f321141ad50174bf5a6df341259c812"
     },
     {
       "path": "src/cnpgp/__main__.py",
@@ -16705,13 +16870,13 @@
     },
     {
       "path": "stack/toolchain.lock.json",
-      "bytes": 27154,
-      "sha256": "ebaf51fe00664092ac327b585c5dfbbaadfd57c1621ad97c4ea526a4fd9fae70"
+      "bytes": 27713,
+      "sha256": "0b7105cd7c2dd5804111f690f5090fa33536d1b555c833c2e8a51cde05a393ef"
     },
     {
       "path": "TASKS.md",
-      "bytes": 13190,
-      "sha256": "d9c08938a80d25189d9cd50b4287ef33b0842d82033e2e7883318c03c898b10e"
+      "bytes": 14424,
+      "sha256": "55b928ce24cb0fbf744a9c0a68b2510c3ebeca5deeba0d6fcaa6e6d6307feca3"
     },
     {
       "path": "tests/conftest.py",
@@ -16761,7 +16926,7 @@
     {
       "path": "tests/test_preflight.py",
       "bytes": 4414,
-      "sha256": "ca5dec45e704d6783cb8c9eabd70095a7dac4e263ba8012767df8e9507347fcc"
+      "sha256": "8a4fbeebeaa086d5ff5891822e5f5b467d647712babcb6a3a52c2a86a892a5f9"
     },
     {
       "path": "tests/test_resume_integrity.py",
@@ -16869,5 +17034,5 @@
       "sha256": "ae8ded381fee682727935ab644ea5987d6c5e1d76f438df035e5e26e66c7a36c"
     }
   ],
-  "manifest_digest": "874309c0c2f65b9688019e324d19bec54677000691774df0358264e3c1d2b200"
+  "manifest_digest": "bdf7c0cc65e5db17e8c87d311db22a347107cc02215dfdffcde1049e2d661284"
 }

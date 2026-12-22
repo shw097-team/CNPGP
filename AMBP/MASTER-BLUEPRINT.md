@@ -4,7 +4,7 @@
 > **Revision：** `2026.12.22-r7`（r4、r5、r6 完整封存於 `AMBP/archive/`；不改寫歷史 bytes）
 > **Bundle：** `AMBP/bundle/bundle.json`，真 PA-ASES Blueprint Compiler **0.4.0** 編譯，`scope_state=OPEN`，`bundle_digest=393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50`
 > **Current stack：** AES `0.9.0` / AMBP `2026.12.21-r10`；AES-CKRS `0.6.0` tree `6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1`；PA Blueprint Compiler `0.4.0`；FDE Stack `0.2.0`
-> **Product release：** v0.2.1 `MAIN_PRIMARY_RELEASED_V0_2_1`（tag/GitHub Release `v0.2.1`；歷史 `v0.1.0`／`v0.2.0` immutable）
+> **Product release：** v0.2.2 `MAIN_PRIMARY_RELEASED_V0_2_2`（tag/GitHub Release `v0.2.2`；歷史 `v0.2.1`、`v0.1.0`／`v0.2.0` immutable）
 > **證據上限：** `TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME`；`host_authenticity_verified=false`、`formal_qualification=false`。
 
 ## 0. 授權與邊界

@@ -4,7 +4,7 @@
   "formal_qualification_claimed": false,
   "fourth_plugin": false,
   "host_attestation_claimed": false,
-  "kind": "CNPGP_R6_GOVERNANCE_BUDGET",
+  "kind": "CNPGP_R7_GOVERNANCE_BUDGET",
   "new_scheduler": false,
   "optional_store_nonblocking": true,
   "owner_decision_only_on_real_scope_change": true,

@@ -16,7 +16,7 @@
 - **cnpgp.provider_registry**：profile-scoped Named/Selected/Qualified/Active 與 provider qualification lock 投影
 - **cnpgp.ad_vqa_pdqs**：AD-VQA 七層責任分類、PDQS exact-set 與局域 structural guard；不冒充 formal/人類偏好
 - **cnpgp.domain_guard**：stdlib 結構閘門，驗 same-subject、60/15 exact-set、weights/floor/path/hash；formal 由 AES/PA 原權面
-- **profiles.godot_hybrid_3d**：首個 3D Selected_NOT_QUALIFIED profile；lock/qualification receipt 為 null 時 fail-closed
+- **profiles.godot_hybrid_3d**：Godot Hybrid 3D profile：現行 active local-smoke profile（15 工具本地 smoke verified、not formal qualified；lock/qualification receipt 缺失時 fail-closed）
 - **profiles.web_code_native**：保留既有 Canvas/Edge/兩參考遊戲之 Profile C，不被迫遷移
 - **AMBP Current Truth overlay**：合併不可變 r4 baseline 與當前 receipts，輸出 current-status 與 exact-set 對照
 - **AMBP r5 semantic/RCA/control guards**：stdlib local auxiliary：對 QA 狀態、RCA 分類、per-WP grant、SBB/tool、render、art、unattended 與治理做 fail-closed 檢查
@@ -76,11 +76,11 @@
 ## 宿主角色
 
 - Codex native (this session)：Main canonical writer + 3 read-only subagents + local shell；無 protected attestation（LOCAL_RAW_NOT_ATTESTED）
-- AES 0.6.0 / AMBP r7 local CLI：GoalBinding / PlanRevision / lane / grant / result / evidence 控制收據；M1 local limited（TEST_ENV_ONLY__NOT_HOST_ATTESTED）
-- PA-ASES Blueprint Compiler 0.3.5 / FDE 0.1.1：真四 PACK AMBP 編譯、bundle validate 與 FDE Assure/Deliver 工具鏈（LOCAL_RELEASE_LOCK_READBACK）
-- CKRS 0.5.1：OutcomeContract JIT 動態研究、exact lexical search、report audit 與 manifest（TREE_HASH_READBACK__EXACT_LEXICAL_ONLY）
+- AES 0.9.0 / AMBP 2026.12.21-r10 local CLI：GoalBinding / PlanRevision / lane / grant / result / evidence 控制收據；M1 local limited（TEST_ENV_ONLY__NOT_HOST_ATTESTED）
+- PA-ASES Blueprint Compiler 0.4.0 / FDE 0.2.0：真四 PACK AMBP 編譯、bundle validate 與 FDE Assure/Deliver 工具鏈（LOCAL_RELEASE_LOCK_READBACK）
+- AES-CKRS 0.6.0 matching tree：OutcomeContract JIT 動態研究、exact lexical search、report audit 與 manifest（TREE_HASH_READBACK__EXACT_LEXICAL_ONLY）
 - Microsoft Edge 159.0.4402.72 CDP (local)：既有兩款參考遊戲的真輸入/截圖/console 證據；非 3D/GPU/音訊認證（LOCAL_TESTED_CANDIDATE）
-- Godot 4.x / Blender / GUT / glTF Validator / FFmpeg：Godot Hybrid 3D profile 候選 provider 與最小 smoke/rollback 對象（SELECTED_NOT_INSTALLED_NOT_QUALIFIED）
+- Godot 4.x / Blender / GUT / glTF Validator / FFmpeg：Godot Hybrid 3D active local-smoke toolchain (15 tools local verified, not formal qualified)（LOCAL_TOOL_SMOKE_VERIFIED_NOT_FORMAL）
 - GitHub shw097-team/CNPGP：既有 public repo；Owner 已授權 v0.1.0 發布歷史，本輪授權推送 AMBP r4 施工基線但不建立新 Release/tag（AUTHORIZED_DELIVERY__NO_NEW_PRODUCT_RELEASE）
 - AES 0.9.0 / AMBP 2026.12.21-r10 local source CLI：doctor/binding readback; closure/tools/capability/EDL contracts; no second scheduler（LOCAL_VERIFIED_READBACK_NOT_ATTESTED）
 - PA-ASES Blueprint Compiler 0.4.0 / FDE 0.2.0：true four-PACK r5 bundle compile and local bundle validation（LOCAL_RELEASE_SOURCE_READBACK）

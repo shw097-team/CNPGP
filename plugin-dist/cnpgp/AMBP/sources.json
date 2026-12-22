@@ -456,7 +456,7 @@
     },
     {
       "name": "profiles.godot_hybrid_3d",
-      "role": "首個 3D Selected_NOT_QUALIFIED profile；lock/qualification receipt 為 null 時 fail-closed"
+      "role": "Godot Hybrid 3D profile：現行 active local-smoke profile（15 工具本地 smoke verified、not formal qualified；lock/qualification receipt 缺失時 fail-closed）"
     },
     {
       "name": "profiles.web_code_native",
@@ -774,31 +774,31 @@
     },
     {
       "depends_on": "T-U04",
-      "expected": "Godot adapter + input/state/replay + graybox (future implementation)",
+      "expected": "Godot adapter + input/state/replay + graybox (local verified per r7 current truth; GUT 10/10)",
       "task_id": "T-U05",
       "write_scope": "src/cnpgp,games/original-demo"
     },
     {
       "depends_on": "T-U04,T-U05",
-      "expected": "3D AAF recipe/normals/rig/LOD/golden AD-VQA (future implementation)",
+      "expected": "3D AAF recipe/normals/rig/LOD/golden AD-VQA (local verified; 6 GLB x2 LOD, validator 0 error)",
       "task_id": "T-U06",
       "write_scope": "generators,profiles"
     },
     {
       "depends_on": "T-U05,T-U06",
-      "expected": "Windforge vertical slice + content + save/tutorial/UX (future implementation)",
+      "expected": "Windforge vertical slice + content + save/tutorial/UX (local verified; 40/40 gameplay cases)",
       "task_id": "T-U07",
       "write_scope": "games/original-demo"
     },
     {
       "depends_on": "T-U07",
-      "expected": "PDQS 60+15HG/GPU/audio/fresh review exact set (future implementation)",
+      "expected": "PDQS 60+15HG/GPU/audio/fresh review exact set (local verified; conservative 85.20, HG 15/15)",
       "task_id": "T-U08",
       "write_scope": "verification,evidence"
     },
     {
       "depends_on": "T-U08",
-      "expected": "reproducible export/install/rollback/SBOM/store kit (future implementation)",
+      "expected": "reproducible export/install/rollback/SBOM/store kit (local verified; private Windows delivery/LKG)",
       "task_id": "T-U09",
       "write_scope": "dist,evidence,scripts"
     },
@@ -1033,7 +1033,7 @@
       "term": "OIRP"
     },
     {
-      "meaning": "Search Before Build；reuse-first acquisition decision 與 Named→Selected→Qualified→Active 技術狀態，PLANNED runtime。",
+      "meaning": "Search Before Build；reuse-first acquisition decision（Reuse/Adapt/Build Delta/Defer/Reject）與 Named→Selected→Qualified→Active 技術狀態；r7 local SBB acquisition runtime 已有 9 WP decisions 與 fail-closed gate（evidence/sbb-runtime/），不宣稱 formal qualification。",
       "term": "SBB"
     },
     {
@@ -1057,7 +1057,7 @@
       "term": "Inked Myth"
     },
     {
-      "meaning": "候選《風爐遠征》原創 E2E 施工樣本；本輪只完成 profile/藍圖/契約，不宣稱遊戲已實作或驗收。",
+      "meaning": "原創 E2E 施工樣本《風爐遠征》：已實作可玩 Godot 3D action-workshop loop（三區探索/採集/三級修復/戰鬥/Boss/撤返/retry/save-load）、40 gameplay cases、GUT 10/10、背景-only 真實 ANGLE render 與 WASAPI 音訊；claim ceiling TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME。",
       "term": "Windforge Expedition"
     },
     {
@@ -1108,17 +1108,17 @@
       "state": "LOCAL_RAW_NOT_ATTESTED"
     },
     {
-      "host": "AES 0.6.0 / AMBP r7 local CLI",
+      "host": "AES 0.9.0 / AMBP 2026.12.21-r10 local CLI",
       "role": "GoalBinding / PlanRevision / lane / grant / result / evidence 控制收據；M1 local limited",
       "state": "TEST_ENV_ONLY__NOT_HOST_ATTESTED"
     },
     {
-      "host": "PA-ASES Blueprint Compiler 0.3.5 / FDE 0.1.1",
+      "host": "PA-ASES Blueprint Compiler 0.4.0 / FDE 0.2.0",
       "role": "真四 PACK AMBP 編譯、bundle validate 與 FDE Assure/Deliver 工具鏈",
       "state": "LOCAL_RELEASE_LOCK_READBACK"
     },
     {
-      "host": "CKRS 0.5.1",
+      "host": "AES-CKRS 0.6.0 matching tree",
       "role": "OutcomeContract JIT 動態研究、exact lexical search、report audit 與 manifest",
       "state": "TREE_HASH_READBACK__EXACT_LEXICAL_ONLY"
     },
@@ -1129,8 +1129,8 @@
     },
     {
       "host": "Godot 4.x / Blender / GUT / glTF Validator / FFmpeg",
-      "role": "Godot Hybrid 3D profile 候選 provider 與最小 smoke/rollback 對象",
-      "state": "SELECTED_NOT_INSTALLED_NOT_QUALIFIED"
+      "role": "Godot Hybrid 3D active local-smoke toolchain (15 tools local verified, not formal qualified)",
+      "state": "LOCAL_TOOL_SMOKE_VERIFIED_NOT_FORMAL"
     },
     {
       "host": "GitHub shw097-team/CNPGP",
@@ -1186,9 +1186,9 @@
     "把特定遊戲角色、規則、關卡或世界觀寫入 game-neutral core",
     "擷取商業遊戲角色、圖像、音樂或關卡",
     "未經 Owner 公開發布或宣稱 formal qualification",
-    "不把 AMBP r4 升格偷渡為 CNPGP 0.2.0 或新 GitHub Release/tag；v0.1.0 tag 與 release assets 保持 immutable。",
+    "v0.1.0/v0.2.0 歷史 tag、Release、assets 保持 immutable；新版本發布只依 Owner 明確授權，歷史 archive 不改寫。",
     "PDQS 是 CNPGP 內部候選品質協議，不是 Valve 官方規格、不證明人類偏好、玩家喜好或購買意願，也不執行問卷/訪談。",
-    "不建立新的 OIRP/AIKD/SBB/CEE/RCA/CI runtime；P8 未落地前只記 advisory/shadow 契約投影，正式啟用須 AES 原權面。",
+    "不建立第二套 OIRP/AIKD/SBB/CEE/RCA/CI runtime 或第二 scheduler/task store；本地受管 runtime 與契約投影不得冒充 AES 原權面或 formal qualification。",
     "不把測試清單、研究報告、bundle digest 或工具的 Selected 狀態冒充目標遊戲/目標硬體的 runtime PASS。",
     "不以 r5 AMBP structural baseline 冒充新遊戲版本、GPU 品質、Steam store kit 或 formal qualification。",
     "不把 r4 historical baseline 的 PENDING_IMPLEMENTATION/NOT_RUN 直接回寫成 PASS；改由 current overlay 標示現況。",
@@ -1285,7 +1285,7 @@
     },
     {
       "id": "CNPGP-R22",
-      "text": "AES 最新 pin versioned compatibility：AES 0.6.0/AMBP r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1；strict same-DB 相容需以正向/跨 mission 負向/restart 重跑，舊 0.5.0/r6 只作 local legacy cohort，不得以版本字串冒充。"
+      "text": "歷史 r4 versioned compatibility pin（現行 stack binding 已由 CNPGP-R42 取代為 AES 0.9.0/r10、Compiler 0.4.0、FDE 0.2.0、CKRS 0.6.0）：AES 0.6.0/AMBP r7、Compiler 0.3.5、FDE 0.1.1、CKRS 0.5.1；strict same-DB 相容需以正向/跨 mission 負向/restart 重跑，舊 0.5.0/r6 只作 local legacy cohort，不得以版本字串冒充。"
     },
     {
       "id": "CNPGP-R23",

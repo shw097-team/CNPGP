@@ -35,7 +35,8 @@
   },
   "r30_audio_latency": {
     "audio_driver": "WASAPI",
-    "input_latency_ms_mean": 0.28,
+    "input_latency_ms_mean": 0.195,
+    "input_latency_ms_mean_basis": "mean of two profile means from evidence/repair-r7-2026-12-22/audio-cue-sync.json (0.178, 0.212)",
     "status": "VERIFIED_LOCAL_R7",
     "sync_skew_max": 0
   },
