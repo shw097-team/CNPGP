@@ -1,0 +1,40 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+---  GUT  ---
+[1m[INFO]:  [0musing [C:/Projects/Agent_Workspace/CNPGP_Workspace/.tmp/godot-r7-final/appdata/Godot/app_userdata/Windforge Expedition] for temporary output.
+Godot version:  4.8.0
+GUT version:  9.6.1
+[4m
+
+res://tests/test_game_state.gd
+[0m* test_tutorial_transitions_to_explore_with_three_resource_kinds
+* test_collect_and_repair_gates_follow_costs
+* test_collect_is_idempotent_and_unknown_node_rejected
+* test_stage_progression_upgrade_and_boss_spawn
+* test_full_loop_reaches_end_only_after_extraction
+* test_death_retry_restores_combat_and_full_hp
+* test_save_load_explore_and_combat_roundtrip_strict
+* test_replay_determinism_and_seed_divergence
+* test_multiple_seeds_complete_full_loop
+* test_upgrade_math_and_invalid_choices
+[1m10/10 passed.
+[0m
+
+
+
+[33m==============================================
+[0m[33m= Run Summary
+[0m[33m==============================================
+[0m
+Totals
+------
+Scripts               1
+Tests                10
+Passing Tests        10
+Asserts             313
+Time              0.399s
+
+
+[32m---- All tests passed! ----
+[0mGUT 9.7.1:  https://github.com/bitwes/Gut/releases/tag/v9.7.1 is now available!
+

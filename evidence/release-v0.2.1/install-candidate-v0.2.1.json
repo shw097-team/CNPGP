@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_INSTALL_RECEIPT",
+  "version": "0.2.1",
+  "status": "LOCAL_PRIVATE_CANDIDATE",
+  "installed_at": "2026-12-22T00:22:46Z",
+  "source_digest": "c5d13b5df78520e8fa77969ce7fc3d1bc3d9bb9d2eb0a8f9c8c1a8952ccec0ce",
+  "tree_digest": "c5d13b5df78520e8fa77969ce7fc3d1bc3d9bb9d2eb0a8f9c8c1a8952ccec0ce",
+  "file_count": 479,
+  "lkg_created": true,
+  "destination": ".tmp/release-v0.2.1/private/cnpgp"
+}

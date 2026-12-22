@@ -1,3 +1,3 @@
-33b7bbad1efe9e4eed4fcb66518c60171ed0b86a2577c0d710900cd87b97f5e7  dist/wheel/cnpgp-0.2.0-py3-none-any.whl
-b1c9313809dd917ac3115da3a09e150b16de9821ec444f82d8485e1e4d1448be  dist/cnpgp-0.2.0-plugin.zip
-6d84d0d6f9db1d994287fcf85f92c720139f28fe54b9798058c3b16fe60cab9e  dist/cnpgp-0.2.0-full.zip
+24140edc774f1d8f6a2bc5f9fc23428da37ac1838db013ad288ac242367c2478  dist/wheel/cnpgp-0.2.1-py3-none-any.whl
+5eacbe6078cad9168de8de296100a78b1f817e6365575eb603f83d46d890d8a8  dist/cnpgp-0.2.1-plugin.zip
+637fb05e00c16c63e8325d02ee5c3348aa52d92e0b900337dc7538d9a4373939  dist/cnpgp-0.2.1-full.zip

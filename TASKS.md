@@ -73,11 +73,11 @@
 |---|---|---|
 | R00 Owner authorization / goal / plan | VERIFIED_LOCAL | `AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md`、`evidence/release-v0.2.1/plan.json`、`GOAL.md`、`PLAN.md` |
 | R01 Version/status bump + metadata rebind | VERIFIED_LOCAL | `src/cnpgp/__init__.py`、`pyproject.toml`、plugin manifests、contracts、lock/profile/receipt |
-| R02 Rebuild artifacts | PENDING | `dist/wheel/cnpgp-0.2.1-py3-none-any.whl`、plugin/full ZIP、hashes；保留舊版 dist |
-| R03 Clean install／plugin readback／LKG rollback | PENDING | `evidence/release-v0.2.1/` receipts |
-| R04 Background tests／verifiers | PENDING | pytest、R1/R2 Node、full-landing/AMBP/fullstack/adjudication verifiers |
+| R02 Rebuild artifacts | VERIFIED_LOCAL | `dist/wheel/cnpgp-0.2.1-py3-none-any.whl`、plugin/full ZIP、hashes；保留舊版 dist；plugin tree digest `f2d468bd…55cdc` |
+| R03 Clean install／plugin readback／LKG rollback | VERIFIED_LOCAL | `evidence/release-v0.2.1/` wheel／plugin readback、v0.1.0→v0.2.1→v0.1.0 private install/LKG rollback receipts |
+| R04 Background tests／verifiers | VERIFIED_LOCAL | pytest 83 passed、R1 Node 5/5、R2 Node 7/7、full-landing/ambp/fullstack/guard/adjudication verifiers PASS |
 | R05 README／AGENTS／release docs | VERIFIED_LOCAL | `README.md`、`AGENTS.md`、`RELEASE-v0.2.1.md`、`docs/PLUGIN-INSTALL.md` |
-| R06 Delivery manifest／release verifier／secret scan | PENDING | `DELIVERY-MANIFEST.json`、`evidence/release-v0.2.1/release-verification.json`、`secret-scan.json` |
+| R06 Delivery manifest／release verifier／secret scan | VERIFIED_LOCAL | `DELIVERY-MANIFEST.json`、`evidence/release-v0.2.1/release-verification.json`、`secret-scan.json`（0 findings） |
 | R07 main commit／tag `v0.2.1`／GitHub Release | PENDING | remote push + Release 6 assets |
 | R08 Remote readback／evidence push | PENDING | `evidence/release-v0.2.1/remote-readback.json` |
 | R09 Session closeout／hygiene／handoff | PENDING | `HANDOFF.md`、clean worktree、credential helper cleanup |

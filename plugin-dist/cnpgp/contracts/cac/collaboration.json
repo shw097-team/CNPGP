@@ -7,14 +7,15 @@
     "silentFallback": false
   },
   "amBp": {
-    "constructionApprovalAuthority": "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
-    "currentProductRelease": "v0.2.0",
-    "currentProductReleaseStatus": "MAIN_PRIMARY_RELEASED_V0_2_0",
+    "constructionApprovalAuthority": "AMBP/OWNER-AUTHORIZATION-2026-12-22-AMBP-R7.md",
+    "currentProductRelease": "v0.2.1",
+    "currentProductReleaseStatus": "MAIN_PRIMARY_RELEASED_V0_2_1",
     "historicalProductRelease": "v0.1.0",
-    "newProductReleaseAuthorized": false,
-    "releasePromotionAuthority": "AMBP/OWNER-AUTHORIZATION-2026-12-21-RELEASE-v0.2.0.md",
+    "historicalProductReleasePrior": "v0.2.0",
+    "newProductReleaseAuthorized": true,
+    "releasePromotionAuthority": "AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md",
     "releaseSeparate": true,
-    "revision": "2026.12.21-r6",
+    "revision": "2026.12.22-r7",
     "scopeState": "OPEN",
     "status": "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION"
   },
@@ -55,8 +56,8 @@
       "CEE": "DESCRIPTIVE_ONLY",
       "CI-extension": "NOT_ADOPTED_OWNER_SCOPE",
       "OIRP": "LOCAL_STRUCTURAL_CLOSURE_R5",
-      "RCA-extension": "LOCAL_STRUCTURAL_CLASSIFICATION_HOLD",
-      "SBB": "CONTRACT_AND_R5_GATE__RUNTIME_ENFORCEMENT_NEXT"
+      "RCA-extension": "LOCAL_R6_R7_CLASSIFICATION_VERIFIED",
+      "SBB": "RUNTIME_ENFORCED_LOCAL_R7"
     }
   },
   "claimCeiling": {
@@ -152,7 +153,7 @@
   "publicReleaseAuthorized": true,
   "release": "separate-owner-approval",
   "schemaVersion": 1,
-  "state": "AMBP_APPROVED_FOR_CONSTRUCTION__R6_CURRENT_BASELINE__RUNTIME_LOCAL_VERIFIED_FORMAL_HOLD",
-  "status": "AMBP_CURRENT_R5_CONSTRUCTION_BASELINE",
-  "version": "0.2.0-r6-construction"
+  "state": "AMBP_APPROVED_FOR_CONSTRUCTION__R7_CURRENT_BASELINE__RUNTIME_LOCAL_VERIFIED_FORMAL_HOLD",
+  "status": "AMBP_CURRENT_R7_CONSTRUCTION_BASELINE",
+  "version": "0.2.1-r7-release"
 }

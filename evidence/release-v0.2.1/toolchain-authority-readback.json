@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_RELEASE_TOOLCHAIN_AUTHORITY_READBACK",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "verified_at": "2026-12-22T00:23:54Z",
+  "aes_lock_path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\AES\\core\\AES.lock.json",
+  "aes_lock_status": "RELEASED_MAIN_PRIMARY_V0_9_0",
+  "components": {
+    "AES": {
+      "version": "0.9.0",
+      "ambp_revision": "2026.12.21-r10"
+    },
+    "AES-CKRS": {
+      "version": "0.6.0"
+    },
+    "AES-PA-ASES": {
+      "product_version": "0.1.0",
+      "plugins": {
+        "pa-ases-blueprint-compiler": "0.4.0",
+        "pa-ases-fde-stack": "0.2.0"
+      }
+    }
+  },
+  "mounted_plugin_manifests": {
+    "aes": {
+      "name": "aes",
+      "version": "0.9.0",
+      "manifest_path": "C:\\Users\\user\\.codex\\plugins\\cache\\aes-local\\aes\\0.9.0\\plugin.json"
+    },
+    "ckrs": {
+      "name": "ckrs",
+      "version": "0.6.0",
+      "manifest_path": "C:\\Users\\user\\.codex\\plugins\\cache\\ckrs-local\\ckrs\\0.6.0\\plugin.json"
+    },
+    "pa-ases-blueprint-compiler": {
+      "name": "pa-ases-blueprint-compiler",
+      "version": "0.4.0",
+      "manifest_path": "C:\\Users\\user\\.codex\\plugins\\cache\\pa-ases-aes-local\\pa-ases-blueprint-compiler\\0.4.0\\plugin.json"
+    },
+    "pa-ases-fde-stack": {
+      "name": "pa-ases-fde-stack",
+      "version": "0.2.0",
+      "manifest_path": "C:\\Users\\user\\.codex\\plugins\\cache\\pa-ases-aes-local\\pa-ases-fde-stack\\0.2.0\\plugin.json"
+    }
+  },
+  "note": "Read-only release-session readback of the AES 0.9.0/r10 lock and the matching mounted plugin manifests; local structural evidence only."
+}

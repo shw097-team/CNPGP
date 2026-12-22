@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_PLUGIN_TREE_MANIFEST",
-  "version": "0.2.0",
-  "status": "MAIN_PRIMARY_RELEASED_V0_2_0",
+  "version": "0.2.1",
+  "status": "MAIN_PRIMARY_RELEASED_V0_2_1",
   "evidence_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
   "formal_qualification": false,
   "host_authenticity_verified": false,
@@ -20,7 +20,7 @@
     {
       "path": ".codex-plugin/plugin.json",
       "bytes": 860,
-      "sha256": "6a0970fd37f4fff4405862d3e95b1804bb4e780ce1cf5e7b694d9b848056afdc"
+      "sha256": "c3f167430a4577c0f3a2f52835a25c10622ccde5910a3e3bd9e9f82a03e721c6"
     },
     {
       "path": "AMBP/acceptance/cases.tsv",
@@ -818,6 +818,11 @@
       "sha256": "20de2379aa697d52220c7e4e38ddcb1650596d832c62c4f6dd6a40576059aa94"
     },
     {
+      "path": "AMBP/OWNER-AUTHORIZATION-2026-12-22-RELEASE-v0.2.1.md",
+      "bytes": 1614,
+      "sha256": "c82c4197d858097bc1ab0f0d8d5e99f9d03b0ef225505b67e4c7bce81fdc2ecc"
+    },
+    {
       "path": "AMBP/r5/acceptance-cases.tsv",
       "bytes": 12180,
       "sha256": "43535054b8e4d418b871a7fc031fa0ea167d3b7eff546514212803818187dc1e"
@@ -1154,13 +1159,13 @@
     },
     {
       "path": "contracts/cac/collaboration.json",
-      "bytes": 4962,
-      "sha256": "bc3302364f990d3e88d2b024ba81ebc2f41fdbebf2435e9c406569eb105ffc2a"
+      "bytes": 4823,
+      "sha256": "168a97e53f0b185a38cad25be852d74075ea4b529d3789bfbf20b9a6119fd7f9"
     },
     {
       "path": "contracts/cac/collaboration.schema.json",
-      "bytes": 3226,
-      "sha256": "a423e2ef615fe32e79d11d758e44c61e7d9e6bbe807b00023896376b2c04ee1f"
+      "bytes": 3079,
+      "sha256": "f625387fbc2438e07188e38366ed53c8082d50bb42f13e11f9ec2751755b2717"
     },
     {
       "path": "contracts/cac/nested-evolution.json",
@@ -1264,13 +1269,13 @@
     },
     {
       "path": "docs/PLUGIN-INSTALL.md",
-      "bytes": 1747,
-      "sha256": "a738322c5425471e4a99598a886e7dba57ba72fcbfcdc58420576a67879ded2e"
+      "bytes": 1758,
+      "sha256": "c9dbb3ab47a5bead2b3dd1318896d932283f8a88d3010226ced20fe083e10f1b"
     },
     {
       "path": "docs/REPOSITORY-VISIBILITY.md",
-      "bytes": 1648,
-      "sha256": "770c14d8b05152892f6e62cc5de3fafdb210f2eab6cb530a284a1b43bcfd7a9a"
+      "bytes": 1712,
+      "sha256": "a76c1d909ce19f0a660a31105f80bbd9014603e6ce5ff7b074ab8baa2813b148"
     },
     {
       "path": "docs/SCOPE-GENERIC.md",
@@ -2224,13 +2229,13 @@
     },
     {
       "path": "LICENSE-PENDING.md",
-      "bytes": 1029,
-      "sha256": "e8d3dace52a83d5db52ba9bb610a6470a08e02efe265a3a38ad5d82215956836"
+      "bytes": 1153,
+      "sha256": "173f5229755dd08d6add39fa123af187fa7677f454250847a656868b57eb330e"
     },
     {
       "path": "plugin.json",
       "bytes": 1107,
-      "sha256": "8da59037ddd77457f03f6286ec96abad16eb9e6494a59f6437c0bfb103e08280"
+      "sha256": "9f5beb440c09885b268a5337034263d643d8f6631b32a95793d7b6dba55db410"
     },
     {
       "path": "profiles/games/neon-tactics.json",
@@ -2249,8 +2254,8 @@
     },
     {
       "path": "profiles/production/godot-hybrid-3d-active.json",
-      "bytes": 4460,
-      "sha256": "44f4890c842d8dce05007d8ff41e32e7e3c0847d2b29c7735f0d5f2da19ed507"
+      "bytes": 4331,
+      "sha256": "f5495bdb82b362c81baa86b05729c8cf6e95142de48a810f7fb5987867af9383"
     },
     {
       "path": "profiles/production/godot-hybrid-3d.json",
@@ -2269,8 +2274,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 17198,
-      "sha256": "73372c68ccba880d266da127cae095c62ff12c27a5d70323ebf097702b0c3da1"
+      "bytes": 9730,
+      "sha256": "3d253b34ba3af4488a9e49eabab74f19249d8d94df32209a7e873d381e355aeb"
     },
     {
       "path": "requirements.txt",
@@ -2329,8 +2334,8 @@
     },
     {
       "path": "src/cnpgp/__init__.py",
-      "bytes": 304,
-      "sha256": "5ae05a575cbdd01bf10ca49bea1c671d8bc018042d7e0d8e71b193228242097e"
+      "bytes": 296,
+      "sha256": "e5fe27f14213d402d6064b42080fb4a8e7865addbede00442715615998e58ff1"
     },
     {
       "path": "src/cnpgp/__main__.py",
@@ -2399,9 +2404,9 @@
     },
     {
       "path": "stack/toolchain.lock.json",
-      "bytes": 27713,
-      "sha256": "b494dcacca7d606f8cf6b86426c456190f6ff8ffe90c04f20381cb2019fd12cc"
+      "bytes": 27154,
+      "sha256": "11b2bec9d2ed23a28ede35b352a594fda907967a23223c1c6267c634931b16c0"
     }
   ],
-  "tree_digest": "b777731fef807d73a5ff3baefd676253c15e1b2aac5a4a4efc1c90ad6035a9be"
+  "tree_digest": "f2d468bdacb395e060cb7c9e5438797e5c01a47c592695e4caef3dfee9f55cdc"
 }

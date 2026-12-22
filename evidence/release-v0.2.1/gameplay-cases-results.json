@@ -1,0 +1,253 @@
+{
+	"cases": [
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "initial phase=TITLE",
+			"id": "WF-CASE-01",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=TUTORIAL",
+			"id": "WF-CASE-02",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=EXPLORE",
+			"id": "WF-CASE-03",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "nodes=4 kinds=2",
+			"id": "WF-CASE-04",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "scrap=1",
+			"id": "WF-CASE-05",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "aether=1",
+			"id": "WF-CASE-06",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "idempotent=true",
+			"id": "WF-CASE-07",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "repair_level=0",
+			"id": "WF-CASE-08",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "repair=1 resources={ \"scrap\": 0, \"aether\": 1, \"gear\": 0 }",
+			"id": "WF-CASE-09",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=EXPLORE",
+			"id": "WF-CASE-10",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=COMBAT",
+			"id": "WF-CASE-11",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "enemies=[\"cinder_hound\", \"slag_sentry\"]",
+			"id": "WF-CASE-12",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "hp=10.0",
+			"id": "WF-CASE-13",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=UPGRADE",
+			"id": "WF-CASE-14",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=UPGRADE",
+			"id": "WF-CASE-15",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "damage=41.0 range=3.05",
+			"id": "WF-CASE-16",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=EXPLORE stage=1 nodes=6",
+			"id": "WF-CASE-17",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "repair=2 res={ \"scrap\": 3, \"aether\": 2, \"gear\": 2 }",
+			"id": "WF-CASE-18",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=COMBAT enemies=3",
+			"id": "WF-CASE-19",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=DEAD ticks=46",
+			"id": "WF-CASE-20",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "can_save=false",
+			"id": "WF-CASE-21",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=COMBAT hp=100.0 enemies=2",
+			"id": "WF-CASE-22",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "retry outside dead rejected",
+			"id": "WF-CASE-23",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "stage=2 nodes=6",
+			"id": "WF-CASE-24",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "repair=3",
+			"id": "WF-CASE-25",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "enemies=1",
+			"id": "WF-CASE-26",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=UPGRADE boss_defeated=true",
+			"id": "WF-CASE-27",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=EXTRACT",
+			"id": "WF-CASE-28",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=EXTRACT",
+			"id": "WF-CASE-29",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "phase=END",
+			"id": "WF-CASE-30",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "events=55",
+			"id": "WF-CASE-31",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "explore roundtrip=true",
+			"id": "WF-CASE-32",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "combat roundtrip=true",
+			"id": "WF-CASE-33",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "malformed rejected",
+			"id": "WF-CASE-34",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "old schema rejected",
+			"id": "WF-CASE-35",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "tamper rejected",
+			"id": "WF-CASE-36",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "same seed signature equal",
+			"id": "WF-CASE-37",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "changed seed signature differs",
+			"id": "WF-CASE-38",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "1:END 42:END 71041:END 99991:END",
+			"id": "WF-CASE-39",
+			"passed": true
+		},
+		{
+			"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+			"detail": "can_save TITLE/TUTORIAL/EXPLORE",
+			"id": "WF-CASE-40",
+			"passed": true
+		}
+	],
+	"claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME",
+	"failed": 0,
+	"formal_qualification": false,
+	"host_authenticity_verified": false,
+	"kind": "CNPGP_WINDFORGE_GAMEPLAY_CASES_RESULT",
+	"ok": true,
+	"passed": 40,
+	"schema_version": 1,
+	"total": 40
+}
