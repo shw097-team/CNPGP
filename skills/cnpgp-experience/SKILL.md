@@ -38,7 +38,3 @@ description: Use to design and review player experience across UI/UX, onboarding
 ## Acceptance refs
 
 - G05/G06, CNPGP-AC-12/13/14, `verification/QUALITY.md`.
-
-
-## R8 Current Entry
-- Current AMBP R8: `AMBP/r8/acceptance-cases.tsv`, `AMBP/r8/requirement-coverage.tsv`, `evidence/r8/acceptance/<id>.json`; legacy `AMBP/current/upgrade-cases.tsv` points to per-case `evidence/r8/upgrade/U-Txx.json`.

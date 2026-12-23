@@ -99,8 +99,3 @@ but must not be described as full global completion or formal qualification.
 - AMBP rollback: `AMBP/archive/sources-2026.12.21-r6.json` +
   `AMBP/archive/bundle-2026.12.21-r6/`.
 - Toolchain rollback: `evidence/toolchain-install/ROLLBACK.md`.
-
-
-## R8 Amendment Note
-
-Current main after the R8 AES full-stack loop is AMBP `2026.12.23-r8` (`CNPGP_FULL_LANDING_VERIFIED_LOCAL_R8`, bundle `04ea206f25d89f4da8fda26b1fc6f93a47d1964edbe6b66e7452ca7ec03db5f6`, 75 requirements / 95 acceptance cases / 65 DAG tasks). Product version and tag `v0.2.2` remain immutable; see `docs/CURRENT-TRUTH-INDEX.md` and `verification/AMBP-R8-ACCEPTANCE.md`.

@@ -1,53 +1,40 @@
 {
-  "artifact": "Mechanics Analysis",
   "check": {
-    "bytes_checked": 44480,
-    "detail": "007 D02 G00/G01 [Mechanics Analysis] 玩法、系統及關卡逆向分析: source=N1 L8200; refs=7; bytes=44480; row_sha=e44ace678cfe3a7c",
+    "detail": "007 玩法、系統及關卡逆向分析: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
     "item": "玩法、系統及關卡逆向分析",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D02:007",
+    "name": "item-specific:D02:007",
     "passed": true,
-    "refs_checked": 7,
     "specific_refs": [
-      "src/cnpgp/procedural.py",
-      "evidence/r8/procedural/terrain.json",
-      "evidence/r8/procedural/navigation.json",
-      "evidence/r8/procedural/physics.json",
-      "evidence/r8/aes/results/F10.json",
-      "evidence/r8/aes/wps/F05/result-receipt.json",
-      "AMBP/current/lifecycle.tsv"
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "CKRS + SBB",
   "domain_id": "D02",
   "errors": [],
   "evidence_refs": [
-    "src/cnpgp/procedural.py",
-    "evidence/r8/procedural/terrain.json",
-    "evidence/r8/procedural/navigation.json",
-    "evidence/r8/procedural/physics.json",
-    "evidence/r8/aes/results/F10.json",
-    "evidence/r8/aes/wps/F05/result-receipt.json",
-    "AMBP/current/lifecycle.tsv"
+    "AMBP/OIRP-COVERAGE.json",
+    "evidence/sbb-runtime/coverage.json",
+    "generators/reference-pack/painted-frontier.json",
+    "generators/reference-pack/inked-myth.json",
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/windforge/gameplay-cases-results.json"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "evidence/r8/aes/results/F10.json": "11be2463806eb6e69eeb7986c989a533eeebb83ce42ee58f74051aa8fc39f9c5",
-    "evidence/r8/aes/wps/F05/result-receipt.json": "90b09275b88bb0d00f4d9b7a156b3e0d3b0b8d7c296ef03e2282ba59b665a366",
-    "evidence/r8/procedural/navigation.json": "59d71c6f8e49c83fa82c16260af9d35d9e2627099d273b2d51726d45903397a0",
-    "evidence/r8/procedural/physics.json": "910337a156c303c4c76e12cb5108b798d4c098cea8574b51c2dc0d84c2c2ecad",
-    "evidence/r8/procedural/terrain.json": "efbde1c029365ba152ddfe9acc919b0c9c90c9a475d2a8a837b4eba2828ade36",
-    "src/cnpgp/procedural.py": "c7ddf3411950c61427aeed6efda8e6f2d51595d244ec78b24127e745e57cb39d"
+    "AMBP/OIRP-COVERAGE.json": "c1e6364007a1a93f44a4219dc416567cf0cbca218251a20cb56d224dc7fb1171",
+    "evidence/sbb-runtime/coverage.json": "18fa2880c9ad8876d2ab59e2f5945d36fe63bf0e2cf2ad4b84fa3e4581323ac5",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d",
+    "generators/reference-pack/inked-myth.json": "1b8c7eb674bfa77a6146f125165fc77a65a3f0e1095e39cc786293c96888f4ff",
+    "generators/reference-pack/painted-frontier.json": "70915cd4cc203d8c35816ae805e31f37160d3ae9cfae9bc1b9b679e6a5dc054d"
   },
-  "gate": "G00/G01",
   "item": "玩法、系統及關卡逆向分析",
-  "item_digest": "e44ace678cfe3a7c839d4c7638aa183244af9eb17a1a5370f69c99ed3deba0df",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "007",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8200",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

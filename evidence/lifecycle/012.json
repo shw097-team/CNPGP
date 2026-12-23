@@ -1,47 +1,38 @@
 {
-  "artifact": "Mechanics Specification",
   "check": {
-    "bytes_checked": 80656,
-    "detail": "012 D03 G01/G04 [Mechanics Specification] 操作、互動及遊戲規則: source=N1 L8218; refs=5; bytes=80656; row_sha=7ce52c6f0d45ea35",
+    "detail": "012 操作、互動及遊戲規則: interactive HUD/menu/settings/input controls present (overlay moved behind labels)",
     "item": "操作、互動及遊戲規則",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D03:012",
+    "name": "item-specific:D03:012",
     "passed": true,
-    "refs_checked": 5,
     "specific_refs": [
       "games/windforge-expedition/scripts/main.gd",
       "evidence/windforge/gut.log",
-      "evidence/r8/aes/wps/F04/lanes.json",
-      "evidence/r8/aes/wps/F10/grant.json",
-      "AMBP/current/lifecycle.tsv"
+      "evidence/render-capture/painted-frontier/report.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "game-design",
   "domain_id": "D03",
   "errors": [],
   "evidence_refs": [
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/contracts/gameplay-cases.json",
+    "games/windforge-expedition/scripts/core/game_state.gd",
     "games/windforge-expedition/scripts/main.gd",
     "evidence/windforge/gut.log",
-    "evidence/r8/aes/wps/F04/lanes.json",
-    "evidence/r8/aes/wps/F10/grant.json",
-    "AMBP/current/lifecycle.tsv"
+    "evidence/render-capture/painted-frontier/report.json"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "evidence/r8/aes/wps/F04/lanes.json": "6b6fc2b2bf73ee48c70ca0ff137c0072c1d138683cf8236babd9c518cf165d24",
-    "evidence/r8/aes/wps/F10/grant.json": "245669d90a07fcbc05e1a826e8e367001cb5937641cfdf18b994661fbbfb65c5",
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
     "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
+    "games/windforge-expedition/contracts/gameplay-cases.json": "ac86cc9e1c8637485a8f75ba4590e6fdde0c54c473319f2ef6db316a2be47acb",
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d",
     "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f"
   },
-  "gate": "G01/G04",
   "item": "操作、互動及遊戲規則",
-  "item_digest": "7ce52c6f0d45ea352e4bf35599613530dc7036bce83d993580932a06a40c249d",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "012",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8218",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

@@ -1,53 +1,38 @@
 {
-  "artifact": "Graybox Playtest",
   "check": {
-    "bytes_checked": 234495,
-    "detail": "035 D07 G04/G06 [Graybox Playtest] 核心循環真實遊玩及修正: source=N1 L8275; refs=7; bytes=234495; row_sha=eee61cc0e15458b9",
+    "detail": "035 核心循環真實遊玩及修正: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
     "item": "核心循環真實遊玩及修正",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D07:035",
+    "name": "item-specific:D07:035",
     "passed": true,
-    "refs_checked": 7,
     "specific_refs": [
-      "AMBP/sources.json",
-      "AMBP/OIRP-ATOMS.jsonl",
-      "AMBP/r8/requirement-coverage.tsv",
-      "evidence/windforge/gameplay-cases-results.json",
-      "games/windforge-expedition/assets/audio/gate_open.wav",
-      "evidence/r8/aes/wps/F03/goal-binding.json",
-      "AMBP/current/lifecycle.tsv"
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "runtime / Godot",
   "domain_id": "D07",
   "errors": [],
   "evidence_refs": [
-    "AMBP/sources.json",
-    "AMBP/OIRP-ATOMS.jsonl",
-    "AMBP/r8/requirement-coverage.tsv",
+    "games/windforge-expedition/project.godot",
+    "games/windforge-expedition/scripts/main.gd",
     "evidence/windforge/gameplay-cases-results.json",
-    "games/windforge-expedition/assets/audio/gate_open.wav",
-    "evidence/r8/aes/wps/F03/goal-binding.json",
-    "AMBP/current/lifecycle.tsv"
+    "evidence/windforge/gut.log",
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/scripts/core/game_state.gd"
   ],
   "evidence_sha256": {
-    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
-    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
-    "evidence/r8/aes/wps/F03/goal-binding.json": "84a2623c10015e4bb447984bba778cbc0481675d77085d13b460436d3670cdf5",
     "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "games/windforge-expedition/assets/audio/gate_open.wav": "b6bb2de131bf38587f2ce8f7ce28a40863484d279135cc00f9b34f1837dffbc9"
+    "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/project.godot": "1a5d102a4a184b4cb0dda1087cf0fcc566cf7756d0459ba0acbb0194cc503104",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d",
+    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f"
   },
-  "gate": "G04/G06",
   "item": "核心循環真實遊玩及修正",
-  "item_digest": "eee61cc0e15458b97bc985bc497a215bfbee8b32a93f6f183ef381135ddd2399",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "035",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8275",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

@@ -47,7 +47,3 @@ description: CNPGP entry and admission skill. Use when an AI agent must produce,
 ## Acceptance refs
 
 - `contracts/cac/collaboration.json`, `verification/ACCEPTANCE.md`, G00/G01/G09.
-
-
-## R8 Current Entry
-- Current AMBP R8: `AMBP/r8/acceptance-cases.tsv`, `AMBP/r8/requirement-coverage.tsv`, `evidence/r8/acceptance/<id>.json`; legacy `AMBP/current/upgrade-cases.tsv` points to per-case `evidence/r8/upgrade/U-Txx.json`.

@@ -1,50 +1,38 @@
 {
-  "artifact": "Asset & Production Budget",
   "check": {
-    "bytes_checked": 693886,
-    "detail": "029 D06 G00/G01 [Asset & Production Budget] 資產清單、效能及成本預算: source=N1 L8256; refs=6; bytes=693886; row_sha=33eb22606615e18d",
+    "detail": "029 資產清單、效能及成本預算: frame_mean=18.416ms p95=16.666ms fps=54.298 load_ms=3022.014",
     "item": "資產清單、效能及成本預算",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D06:029",
+    "name": "item-specific:D06:029",
     "passed": true,
-    "refs_checked": 6,
     "specific_refs": [
-      "verification/PERFORMANCE-BUDGET.json",
-      "verification/TARGET-HARDWARE.json",
+      "evidence/repair-r7-2026-12-22/render-capture/performance-budget.json",
       "evidence/repair-r7-2026-12-22/build-size-load.json",
-      "evidence/render-capture/inked-myth/keyframes/19-zone2-combat.png",
-      "tests/test_triage_checkpoint.py",
-      "AMBP/current/lifecycle.tsv"
+      "verification/TARGET-HARDWARE.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "AES / AMBP",
   "domain_id": "D06",
   "errors": [],
   "evidence_refs": [
-    "verification/PERFORMANCE-BUDGET.json",
-    "verification/TARGET-HARDWARE.json",
+    "AMBP/sources.json",
+    "AMBP/r7/stack-binding.json",
+    "evidence/ambp-upgrade-r5/aes-v090-doctor.json",
+    "evidence/repair-r7-2026-12-22/render-capture/performance-budget.json",
     "evidence/repair-r7-2026-12-22/build-size-load.json",
-    "evidence/render-capture/inked-myth/keyframes/19-zone2-combat.png",
-    "tests/test_triage_checkpoint.py",
-    "AMBP/current/lifecycle.tsv"
+    "verification/TARGET-HARDWARE.json"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "evidence/render-capture/inked-myth/keyframes/19-zone2-combat.png": "4d9cc93074230282fc7bc5d0d48b98668fd36a939b8d1b93df6dc67adeb42cd3",
+    "AMBP/r7/stack-binding.json": "cfd23adcb4f4331259aec8bcdc8e9e1c524d53d1285e0e8839d432d87419c4e2",
+    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
+    "evidence/ambp-upgrade-r5/aes-v090-doctor.json": "4377d3e1fcf789ffcdfa9db12723af3450c33192bbc11e7e8d045d737fed143b",
     "evidence/repair-r7-2026-12-22/build-size-load.json": "05ff2268fc6f63dc830d50dbf7933973afa4251eaf8c9cc50ef610031483a9c6",
-    "tests/test_triage_checkpoint.py": "9e9d83f44842aaa01aa2f36a544e294f37437129ee75c50320fd85c6d0edc241",
-    "verification/PERFORMANCE-BUDGET.json": "cb72e100c851bd19f5ed088eb089a8852ca5155dcf583f74d8912b22e7542c0f",
+    "evidence/repair-r7-2026-12-22/render-capture/performance-budget.json": "e1458b815243d5c34b5700daf622f5cad53f03f06f1a8a6718eabbcd3b4c1b3f",
     "verification/TARGET-HARDWARE.json": "ae8ded381fee682727935ab644ea5987d6c5e1d76f438df035e5e26e66c7a36c"
   },
-  "gate": "G00/G01",
   "item": "資產清單、效能及成本預算",
-  "item_digest": "33eb22606615e18d1db572e5ff1d53e948aee8fc75377c24d780b3ba05c4bcd7",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "029",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8256",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

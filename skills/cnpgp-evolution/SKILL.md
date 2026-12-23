@@ -41,7 +41,3 @@ description: Use when a game production blocker may require governed CNPGP engin
 ## Acceptance refs
 
 - G08, F01–F12, NL01–NL15, `contracts/cac/nested-evolution.json`.
-
-
-## R8 Current Entry
-- Current AMBP R8: `AMBP/r8/acceptance-cases.tsv`, `AMBP/r8/requirement-coverage.tsv`, `evidence/r8/acceptance/<id>.json`; legacy `AMBP/current/upgrade-cases.tsv` points to per-case `evidence/r8/upgrade/U-Txx.json`.

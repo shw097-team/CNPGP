@@ -1,50 +1,40 @@
 {
-  "artifact": "Optimization Report",
   "check": {
-    "bytes_checked": 597745,
-    "detail": "077 D16 G05/G07/G09 [Optimization Report] 讀取時間、資產及建置體積: source=N1 L8406; refs=6; bytes=597745; row_sha=2ffcd07a9e7f2304",
+    "detail": "077 讀取時間、資產及建置體積: frame_mean=18.416ms p95=16.666ms fps=54.298 load_ms=3022.014",
     "item": "讀取時間、資產及建置體積",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D16:077",
+    "name": "item-specific:D16:077",
     "passed": true,
-    "refs_checked": 6,
     "specific_refs": [
-      "verification/PERFORMANCE-BUDGET.json",
-      "verification/TARGET-HARDWARE.json",
+      "evidence/repair-r7-2026-12-22/render-capture/performance-budget.json",
       "evidence/repair-r7-2026-12-22/build-size-load.json",
-      "evidence/r8/aes/wps/F08/lanes.json",
-      "evidence/render-capture/painted-frontier/keyframes/03-zone0-explore.png",
-      "AMBP/current/lifecycle.tsv"
+      "verification/TARGET-HARDWARE.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "profiler / supply",
   "domain_id": "D16",
   "errors": [],
   "evidence_refs": [
-    "verification/PERFORMANCE-BUDGET.json",
+    "evidence/render-capture/painted-frontier/report.json",
+    "evidence/render-capture/inked-myth/report.json",
+    "evidence/repair-r7-2026-12-22/render-capture/performance-budget.json",
     "verification/TARGET-HARDWARE.json",
     "evidence/repair-r7-2026-12-22/build-size-load.json",
-    "evidence/r8/aes/wps/F08/lanes.json",
-    "evidence/render-capture/painted-frontier/keyframes/03-zone0-explore.png",
-    "AMBP/current/lifecycle.tsv"
+    "evidence/supply-chain/cyclonedx-cnpgp.cdx.json",
+    "evidence/supply-chain/osv-safe.json"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "evidence/r8/aes/wps/F08/lanes.json": "8873e217d969fb6f04048d93e4bb769f894879cf01e4c83cc3636da04bd99e14",
-    "evidence/render-capture/painted-frontier/keyframes/03-zone0-explore.png": "85cb70eecb914f1d9332da4ec0ac55333ed80c0ad8365d34a3e5aa93997b4640",
+    "evidence/render-capture/inked-myth/report.json": "b811d93073c697f2940ee3b92c7e1c8b3ff183fc6d0cca3e496e08d2aa5d2242",
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
     "evidence/repair-r7-2026-12-22/build-size-load.json": "05ff2268fc6f63dc830d50dbf7933973afa4251eaf8c9cc50ef610031483a9c6",
-    "verification/PERFORMANCE-BUDGET.json": "cb72e100c851bd19f5ed088eb089a8852ca5155dcf583f74d8912b22e7542c0f",
+    "evidence/repair-r7-2026-12-22/render-capture/performance-budget.json": "e1458b815243d5c34b5700daf622f5cad53f03f06f1a8a6718eabbcd3b4c1b3f",
+    "evidence/supply-chain/cyclonedx-cnpgp.cdx.json": "3b1a559746d7fe8f771e6a95cd10d3cbb24649ff5ccf8c7318026d4ee5457f12",
+    "evidence/supply-chain/osv-safe.json": "54345d5194d238b6017d0f3181f392109ce35023cc6b4bdfa8c134943dcb578e",
     "verification/TARGET-HARDWARE.json": "ae8ded381fee682727935ab644ea5987d6c5e1d76f438df035e5e26e66c7a36c"
   },
-  "gate": "G05/G07/G09",
   "item": "讀取時間、資產及建置體積",
-  "item_digest": "2ffcd07a9e7f2304e87b7c0ac91961974431988349942e47bb7c0cfa47283b7f",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "077",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8406",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

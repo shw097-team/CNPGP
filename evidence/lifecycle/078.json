@@ -1,47 +1,44 @@
 {
-  "artifact": "Compatibility Report",
   "check": {
-    "bytes_checked": 698960,
-    "detail": "078 D16 G05/G07/G09 [Compatibility Report] 目標硬體、解析度及輸入相容: source=N1 L8407; refs=5; bytes=698960; row_sha=87c9873c163716c9",
+    "detail": "078 目標硬體、解析度及輸入相容: interactive HUD/menu/settings/input controls present (overlay moved behind labels)",
     "item": "目標硬體、解析度及輸入相容",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D16:078",
+    "name": "item-specific:D16:078",
     "passed": true,
-    "refs_checked": 5,
     "specific_refs": [
       "games/windforge-expedition/scripts/main.gd",
       "evidence/windforge/gut.log",
-      "evidence/r8/aes/wps/F08/verify-grant-allow.json",
-      "evidence/render-capture/painted-frontier/keyframes/16-zone2-gathered.png",
-      "AMBP/current/lifecycle.tsv"
+      "evidence/render-capture/painted-frontier/report.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "profiler / supply",
   "domain_id": "D16",
   "errors": [],
   "evidence_refs": [
+    "evidence/render-capture/painted-frontier/report.json",
+    "evidence/render-capture/inked-myth/report.json",
+    "evidence/repair-r7-2026-12-22/render-capture/performance-budget.json",
+    "verification/TARGET-HARDWARE.json",
+    "evidence/repair-r7-2026-12-22/build-size-load.json",
+    "evidence/supply-chain/cyclonedx-cnpgp.cdx.json",
+    "evidence/supply-chain/osv-safe.json",
     "games/windforge-expedition/scripts/main.gd",
-    "evidence/windforge/gut.log",
-    "evidence/r8/aes/wps/F08/verify-grant-allow.json",
-    "evidence/render-capture/painted-frontier/keyframes/16-zone2-gathered.png",
-    "AMBP/current/lifecycle.tsv"
+    "evidence/windforge/gut.log"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "evidence/r8/aes/wps/F08/verify-grant-allow.json": "0855275fb92cca3532d0c1f6a889547901909866910f32a75d03d792ffe9201c",
-    "evidence/render-capture/painted-frontier/keyframes/16-zone2-gathered.png": "1b15f4f800d72bc8f308a5070143d05a8a1af6c88464f92148531fb0fee4692a",
+    "evidence/render-capture/inked-myth/report.json": "b811d93073c697f2940ee3b92c7e1c8b3ff183fc6d0cca3e496e08d2aa5d2242",
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
+    "evidence/repair-r7-2026-12-22/build-size-load.json": "05ff2268fc6f63dc830d50dbf7933973afa4251eaf8c9cc50ef610031483a9c6",
+    "evidence/repair-r7-2026-12-22/render-capture/performance-budget.json": "e1458b815243d5c34b5700daf622f5cad53f03f06f1a8a6718eabbcd3b4c1b3f",
+    "evidence/supply-chain/cyclonedx-cnpgp.cdx.json": "3b1a559746d7fe8f771e6a95cd10d3cbb24649ff5ccf8c7318026d4ee5457f12",
+    "evidence/supply-chain/osv-safe.json": "54345d5194d238b6017d0f3181f392109ce35023cc6b4bdfa8c134943dcb578e",
     "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
-    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f"
+    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f",
+    "verification/TARGET-HARDWARE.json": "ae8ded381fee682727935ab644ea5987d6c5e1d76f438df035e5e26e66c7a36c"
   },
-  "gate": "G05/G07/G09",
   "item": "目標硬體、解析度及輸入相容",
-  "item_digest": "87c9873c163716c9419003b7edee2737073c78a6316bd42e562516cd356f7f46",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "078",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8407",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

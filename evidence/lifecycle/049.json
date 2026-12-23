@@ -1,53 +1,41 @@
 {
-  "artifact": "Material Assets",
   "check": {
-    "bytes_checked": 90601,
-    "detail": "049 D10 G02 [Material Assets] 材質、UV、貼圖及手繪投影: source=N1 L8320; refs=7; bytes=90601; row_sha=e822846fd961c351",
+    "detail": "049 材質、UV、貼圖及手繪投影: dual-art goldens=7/7 textures+shader verified",
     "item": "材質、UV、貼圖及手繪投影",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D10:049",
+    "name": "item-specific:D10:049",
     "passed": true,
-    "refs_checked": 7,
     "specific_refs": [
       "evidence/art-direction/report.json",
       "evidence/golden-art/painted-frontier/index.json",
       "evidence/golden-art/inked-myth/index.json",
-      "generators/reference-pack/art-bible.md",
-      "scripts/extract_upgrade_contracts.py",
-      "games/windforge-expedition/assets/audio/hurt.wav",
-      "AMBP/current/lifecycle.tsv"
+      "games/windforge-expedition/assets/textures/painted_brush.png"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "AAF / Blender",
   "domain_id": "D10",
   "errors": [],
   "evidence_refs": [
+    "generators/blender/aaf3d_generator.py",
+    "generators/recipes/windforge-aaf3d-v1.json",
+    "evidence/assets-3d/report.json",
     "evidence/art-direction/report.json",
     "evidence/golden-art/painted-frontier/index.json",
     "evidence/golden-art/inked-myth/index.json",
-    "generators/reference-pack/art-bible.md",
-    "scripts/extract_upgrade_contracts.py",
-    "games/windforge-expedition/assets/audio/hurt.wav",
-    "AMBP/current/lifecycle.tsv"
+    "games/windforge-expedition/assets/textures/painted_brush.png"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
     "evidence/art-direction/report.json": "666e4b83a74369e16e6cd05767b67bcc4fa9494c22c6b4ce6d09cf80008be16f",
+    "evidence/assets-3d/report.json": "ec5ed0e97c91f038276499d715c0a7212954ca10a145c3c5ad7585d02b6227f8",
     "evidence/golden-art/inked-myth/index.json": "b2d59c1a6aa336465bb9e191762ad243428a6819dbb7cf10bcafcfdf8b1684b6",
     "evidence/golden-art/painted-frontier/index.json": "0c4ed573475f046792e6755be4a38bda0050321a303ecc9c8ddfb553a59a33bb",
-    "games/windforge-expedition/assets/audio/hurt.wav": "569d3032eb2ef00af64209aae7f1f52d080ae1dd571c49454502c810fcaf56ba",
-    "generators/reference-pack/art-bible.md": "3275c80b3c63037e50034cb1e99d6d3fa7a11b13b959c90587741922778c8b5f",
-    "scripts/extract_upgrade_contracts.py": "39bb805de4962cf12a29c7df66d6fdd17c89b5262e46c76acc1bea2df0cfaadd"
+    "games/windforge-expedition/assets/textures/painted_brush.png": "49d9f8b192d910f727a684254481e4191f201aaeab593c7563eb9a41f0978ed9",
+    "generators/blender/aaf3d_generator.py": "b6a9ba3c861667aa01ec7f216096f51f5188319baa886d88df0c63bfd1f4d148",
+    "generators/recipes/windforge-aaf3d-v1.json": "a173e880ef73c934c3dca51e2e5fa6a0803ad8c4d3894ccb2ccf2d461d8bc028"
   },
-  "gate": "G02",
   "item": "材質、UV、貼圖及手繪投影",
-  "item_digest": "e822846fd961c351dd18d6fff468daeee2a9ac75fd2362f4c1a4a676f49e8b78",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "049",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8320",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

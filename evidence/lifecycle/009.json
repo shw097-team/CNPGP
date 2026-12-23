@@ -1,50 +1,40 @@
 {
-  "artifact": "Reference Pack",
   "check": {
-    "bytes_checked": 355759,
-    "detail": "009 D02 G00/G01 [Reference Pack] 美術、音訊及體驗參考研究: source=N1 L8202; refs=6; bytes=355759; row_sha=78a1d67a2814b7f4",
+    "detail": "009 美術、音訊及體驗參考研究: WASAPI cues=55 sync=2/2 music_events=3",
     "item": "美術、音訊及體驗參考研究",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D02:009",
+    "name": "item-specific:D02:009",
     "passed": true,
-    "refs_checked": 6,
     "specific_refs": [
-      "evidence/r8/procedural/physics.json",
-      "games/windforge-expedition/assets/audio/combat_drone.wav",
+      "evidence/repair-r7-2026-12-22/audio-cue-sync.json",
       "evidence/render-capture/painted-frontier/report.json",
-      "evidence/r8/aes/wps/F02/verify-grant-allow.json",
-      "evidence/r8/aes/wps/F07/plan-revision-1.json",
-      "AMBP/current/lifecycle.tsv"
+      "games/windforge-expedition/assets/audio/combat_drone.wav"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "CKRS + SBB",
   "domain_id": "D02",
   "errors": [],
   "evidence_refs": [
-    "evidence/r8/procedural/physics.json",
-    "games/windforge-expedition/assets/audio/combat_drone.wav",
+    "AMBP/OIRP-COVERAGE.json",
+    "evidence/sbb-runtime/coverage.json",
+    "generators/reference-pack/painted-frontier.json",
+    "generators/reference-pack/inked-myth.json",
+    "evidence/repair-r7-2026-12-22/audio-cue-sync.json",
     "evidence/render-capture/painted-frontier/report.json",
-    "evidence/r8/aes/wps/F02/verify-grant-allow.json",
-    "evidence/r8/aes/wps/F07/plan-revision-1.json",
-    "AMBP/current/lifecycle.tsv"
+    "games/windforge-expedition/assets/audio/combat_drone.wav"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "evidence/r8/aes/wps/F02/verify-grant-allow.json": "5e67d5648913f975534bb05681866eff7092338b7957b89a2496b386e3ec8890",
-    "evidence/r8/aes/wps/F07/plan-revision-1.json": "36ea53afc816a2a22750238e0a01b88eba9c7aea0154509ffb23224d9a5d8bfc",
-    "evidence/r8/procedural/physics.json": "910337a156c303c4c76e12cb5108b798d4c098cea8574b51c2dc0d84c2c2ecad",
+    "AMBP/OIRP-COVERAGE.json": "c1e6364007a1a93f44a4219dc416567cf0cbca218251a20cb56d224dc7fb1171",
     "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
-    "games/windforge-expedition/assets/audio/combat_drone.wav": "d05b93892161357bf66c14651ef201879bc22ec88f7e5cd4c4536781836133f6"
+    "evidence/repair-r7-2026-12-22/audio-cue-sync.json": "6806197dd776a506a69c7c5692d3d6cc45283dbf578cc3367f175e1d4c17f39f",
+    "evidence/sbb-runtime/coverage.json": "18fa2880c9ad8876d2ab59e2f5945d36fe63bf0e2cf2ad4b84fa3e4581323ac5",
+    "games/windforge-expedition/assets/audio/combat_drone.wav": "d05b93892161357bf66c14651ef201879bc22ec88f7e5cd4c4536781836133f6",
+    "generators/reference-pack/inked-myth.json": "1b8c7eb674bfa77a6146f125165fc77a65a3f0e1095e39cc786293c96888f4ff",
+    "generators/reference-pack/painted-frontier.json": "70915cd4cc203d8c35816ae805e31f37160d3ae9cfae9bc1b9b679e6a5dc054d"
   },
-  "gate": "G00/G01",
   "item": "美術、音訊及體驗參考研究",
-  "item_digest": "78a1d67a2814b7f4626284b888d2a90c45cf0e29f70a623e7649f31667d897b4",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "009",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8202",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

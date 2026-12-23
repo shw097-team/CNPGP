@@ -1,53 +1,38 @@
 {
-  "artifact": "Game Feel",
   "check": {
-    "bytes_checked": 166318,
-    "detail": "067 D14 G04/G05/G06 [Game Feel] 打擊、命中及動作回饋: source=N1 L8372; refs=7; bytes=166318; row_sha=3e2cdd1f48c0b8d2",
+    "detail": "067 打擊、命中及動作回饋: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
     "item": "打擊、命中及動作回饋",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D14:067",
+    "name": "item-specific:D14:067",
     "passed": true,
-    "refs_checked": 7,
     "specific_refs": [
-      "AMBP/sources.json",
-      "AMBP/OIRP-ATOMS.jsonl",
-      "AMBP/r8/requirement-coverage.tsv",
-      "evidence/windforge/gameplay-cases-results.json",
-      "evidence/r8/aes/wps/F03/lanes.json",
-      "evidence/r8/aes/wps/F04/lanes.json",
-      "AMBP/current/lifecycle.tsv"
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "playtest / runtime",
   "domain_id": "D14",
   "errors": [],
   "evidence_refs": [
-    "AMBP/sources.json",
-    "AMBP/OIRP-ATOMS.jsonl",
-    "AMBP/r8/requirement-coverage.tsv",
     "evidence/windforge/gameplay-cases-results.json",
-    "evidence/r8/aes/wps/F03/lanes.json",
-    "evidence/r8/aes/wps/F04/lanes.json",
-    "AMBP/current/lifecycle.tsv"
+    "evidence/render-capture/painted-frontier/report.json",
+    "evidence/render-capture/inked-myth/report.json",
+    "evidence/windforge/gut.log",
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/scripts/core/game_state.gd"
   ],
   "evidence_sha256": {
-    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
-    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
-    "evidence/r8/aes/wps/F03/lanes.json": "896245691f8f7efda3c4d304449ed725a7d70d7d468ce18c2482bcb6cef7d9cd",
-    "evidence/r8/aes/wps/F04/lanes.json": "6b6fc2b2bf73ee48c70ca0ff137c0072c1d138683cf8236babd9c518cf165d24",
-    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7"
+    "evidence/render-capture/inked-myth/report.json": "b811d93073c697f2940ee3b92c7e1c8b3ff183fc6d0cca3e496e08d2aa5d2242",
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
   },
-  "gate": "G04/G05/G06",
   "item": "打擊、命中及動作回饋",
-  "item_digest": "3e2cdd1f48c0b8d24f155e7697980116b4ecc4a53a9568053c627e20f4ea34b8",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "067",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8372",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

@@ -2,18 +2,11 @@
   "canonical_writer": "main",
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
   "control_plane": {
-    "per_wp_aes_e2e": "R8_RERUN_AES_0_11_0__EVIDENCE_R8_AES",
+    "per_wp_aes_e2e": "COMPLETE_9_OF_9_R6__R7_CONTROLS_RECORDED",
     "single_owner_git": "Main single-writer",
-    "stack": "AES 0.11.0/r12, CKRS 0.6.0 explicit (0.7.0 cache drift recorded not consumed), Blueprint Compiler 0.5.0 skill + pa-ases 0.1.0 runtime, FDE Stack 0.4.0 skill contract"
+    "stack": "AES 0.9.0/r10, CKRS 0.6.0, Compiler 0.4.0, FDE 0.2.0"
   },
   "denominators": {
-    "acceptance_cases": {
-      "baseline_rows": 83,
-      "current_ledger": "AMBP/r8/acceptance-cases.tsv",
-      "current_rows": 95,
-      "historical_placeholders": 0,
-      "r8_executed": 95
-    },
     "hard_gates": {
       "baseline_rows": 15,
       "complete": true,
@@ -30,8 +23,7 @@
       },
       "current_ledger": "AMBP/current/lifecycle.tsv",
       "current_rows": 100,
-      "item_specific_receipts": 100,
-      "unique_detail_count": 100
+      "item_specific_receipts": 100
     },
     "pdqs": {
       "baseline_rows": 60,
@@ -41,7 +33,7 @@
         "VERIFIED_LOCAL_FULL_LANDING": 55
       },
       "current_rows": 60,
-      "semantic_audit": "AMBP/r8/semantic-audit.json",
+      "semantic_audit": "AMBP/r7/semantic-audit.json",
       "thresholds": {
         "critical_min": 80,
         "domain_min": 75,
@@ -49,75 +41,60 @@
       }
     },
     "sources": {
-      "compiler_cases": 95,
-      "dag_tasks": 65,
-      "r8_new_cases": 12,
-      "r8_new_dag_tasks": 9,
-      "r8_new_requirements": 12,
-      "requirements": 75
+      "compiler_cases": 83,
+      "dag_tasks": 56,
+      "r7_new_cases": 6,
+      "r7_new_dag_tasks": 10,
+      "r7_new_requirements": 6,
+      "requirements": 63
     },
     "upgrade_cases": {
       "baseline_rows": 33,
       "complete_all_33": true,
       "current_dispositions": {
-        "PASS_LOCAL_R8_EXECUTED": 33
+        "PASS_LOCAL_FULL_LANDING": 33
       },
       "current_ledger": "AMBP/current/upgrade-cases.tsv",
-      "current_rows": 33,
-      "per_case_receipts": 33
+      "current_rows": 33
     }
   },
   "generated_from": {
-    "r7_bundle_digest": "393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50",
-    "r7_sources": "AMBP/archive/sources-2026.12.22-r7.json",
-    "r8_bundle": "AMBP/bundle/bundle.json",
-    "r8_sources": "AMBP/sources.json"
+    "r6_bundle_digest": "e14fa2458109a3f455c4ded828c20ac41652cbfe77f382b7c4dac39ba91ef29a",
+    "r6_sources": "AMBP/archive/sources-2026.12.21-r6.json",
+    "r7_bundle": "AMBP/bundle/bundle.json",
+    "r7_sources": "AMBP/sources.json"
   },
   "kind": "CNPGP_AMBP_CURRENT_STATUS",
   "limitations": [
-    "All results are local TEST_ENV_ONLY render/runtime/control structural evidence; not formal qualification, host attestation or human preference.",
-    "External independent evaluation, J5/host signatures, Steam/store submission and OSS license choice are optional nonblocking TODOs, not HOLDs or blockers, and are not claimed as passed.",
-    "CKRS 0.7.0 cache migration drift and plugin metadata displayName drift are recorded truthfully; the bound current tools are AES 0.11.0/r12, CKRS 0.6.0 explicit, Compiler 0.5.0 skill+local pa-ases 0.1.0, FDE 0.4.0 skill contract."
+    "All results are local TEST_ENV_ONLY render/runtime/control evidence; not formal qualification, host attestation or human preference.",
+    "Store-kit files are local readiness only; no Steam submission or AppID is claimed."
   ],
-  "optional_nonblocking_external": [
-    "external independent evaluation / third-party audit",
-    "J5 / host signature / host attestation",
-    "Steam / store submission / AppID / store review",
-    "OSS license legal choice",
-    "protected CI / repository ruleset changes"
+  "nonblocking_external_scope": [
+    "Steam/store submission/AppID",
+    "host attestation/J5/formal qualification",
+    "human preference",
+    "OSS license selection",
+    "protected CI/ruleset changes"
   ],
-  "r8_remediation": {
-    "audit_ref": "research/audit-v021-2026-12-22/AUDIT-REPORT.md",
-    "capability_rfcc_gates": "10/10",
-    "closed_findings": [
-      "R-A1",
-      "R-A2",
-      "R-A3",
-      "R-B1",
-      "R-B2",
-      "R-B3",
-      "R-C1",
-      "R-D1",
-      "R-D2"
+  "r7_remediation": {
+    "audit_ref": "research/audit-r6-2026-12-22/AUDIT-RCA-REPORT.md",
+    "closed": [
+      "AUDIT-R6-01",
+      "AUDIT-R6-02",
+      "AUDIT-R6-03",
+      "AUDIT-R6-04",
+      "AUDIT-R6-05"
     ],
-    "defer_capabilities": 0,
-    "license_coverage_percent": 100.0,
-    "per_case_execution_receipts": {
-      "acceptance_cases": 95,
-      "upgrade_cases": 33
-    },
-    "procedural_capabilities_implemented": [
-      "terrain.generate",
-      "physics.simulate",
-      "navigation.solve"
-    ],
-    "real_compiler": "pa-ases 0.1.0 (Compiler 0.5.0 skill contract)"
+    "item_specific_lifecycle": true,
+    "no_threshold_downgrade": true,
+    "real_command_qa": true,
+    "wasapi_audio_sync": true
   },
   "remaining_holds": [],
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
   "scope_state": "OPEN",
   "status": "MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION",
-  "verification_status": "CNPGP_FULL_LANDING_VERIFIED_LOCAL_R8",
-  "verified_at": "2026-12-23T09:49:37Z"
+  "verification_status": "CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7",
+  "verified_at": "2026-12-21T18:30:12Z"
 }

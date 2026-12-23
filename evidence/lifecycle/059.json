@@ -1,47 +1,34 @@
 {
-  "artifact": "Game Shell",
   "check": {
-    "bytes_checked": 86929,
-    "detail": "059 D12 G04/G06 [Game Shell] 選單、HUD、暫停及設定: source=N1 L8344; refs=5; bytes=86929; row_sha=212da50babd016e5",
+    "detail": "059 選單、HUD、暫停及設定: interactive HUD/menu/settings/input controls present (overlay moved behind labels)",
     "item": "選單、HUD、暫停及設定",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D12:059",
+    "name": "item-specific:D12:059",
     "passed": true,
-    "refs_checked": 5,
     "specific_refs": [
       "games/windforge-expedition/scripts/main.gd",
       "evidence/windforge/gut.log",
-      "docs/FULLSTACK-2026-12-21.md",
-      "tests/test_full_landing_verifiers.py",
-      "AMBP/current/lifecycle.tsv"
+      "evidence/render-capture/painted-frontier/report.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "runtime / content",
   "domain_id": "D12",
   "errors": [],
   "evidence_refs": [
     "games/windforge-expedition/scripts/main.gd",
-    "evidence/windforge/gut.log",
-    "docs/FULLSTACK-2026-12-21.md",
-    "tests/test_full_landing_verifiers.py",
-    "AMBP/current/lifecycle.tsv"
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/render-capture/painted-frontier/report.json",
+    "evidence/windforge/gut.log"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "docs/FULLSTACK-2026-12-21.md": "96f7a01341dff37dd8de9bacd5b0b7161818ec18b909c76b8486291da17b2f70",
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
     "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
-    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f",
-    "tests/test_full_landing_verifiers.py": "3fca5cb83a2e6fb648cd050791fbf8bf71ef07e1c0f843d4cedea2ad63c182ee"
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d",
+    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f"
   },
-  "gate": "G04/G06",
   "item": "選單、HUD、暫停及設定",
-  "item_digest": "212da50babd016e5703baffb3006b2400f5b2310dc815dc0d551e00aacf17e14",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "059",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8344",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

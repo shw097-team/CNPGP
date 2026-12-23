@@ -1,50 +1,37 @@
 {
-  "artifact": "Visual Readability",
   "check": {
-    "bytes_checked": 51470,
-    "detail": "063 D13 G03/G05 [Visual Readability] 視覺構圖、輪廓及辨識度: source=N1 L8361; refs=6; bytes=51470; row_sha=b1d0f32c3e525283",
+    "detail": "063 視覺構圖、輪廓及辨識度: dual-art goldens=7/7 textures+shader verified",
     "item": "視覺構圖、輪廓及辨識度",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D13:063",
+    "name": "item-specific:D13:063",
     "passed": true,
-    "refs_checked": 6,
     "specific_refs": [
       "evidence/art-direction/report.json",
       "evidence/golden-art/painted-frontier/index.json",
       "evidence/golden-art/inked-myth/index.json",
-      "generators/reference-pack/art-bible.md",
-      "evidence/r8/aes/results/F03.json",
-      "AMBP/current/lifecycle.tsv"
+      "games/windforge-expedition/assets/textures/painted_brush.png"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "AD-VQA",
   "domain_id": "D13",
   "errors": [],
   "evidence_refs": [
     "evidence/art-direction/report.json",
+    "evidence/windforge/ad-vqa/summary.json",
     "evidence/golden-art/painted-frontier/index.json",
     "evidence/golden-art/inked-myth/index.json",
-    "generators/reference-pack/art-bible.md",
-    "evidence/r8/aes/results/F03.json",
-    "AMBP/current/lifecycle.tsv"
+    "games/windforge-expedition/assets/textures/painted_brush.png"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
     "evidence/art-direction/report.json": "666e4b83a74369e16e6cd05767b67bcc4fa9494c22c6b4ce6d09cf80008be16f",
     "evidence/golden-art/inked-myth/index.json": "b2d59c1a6aa336465bb9e191762ad243428a6819dbb7cf10bcafcfdf8b1684b6",
     "evidence/golden-art/painted-frontier/index.json": "0c4ed573475f046792e6755be4a38bda0050321a303ecc9c8ddfb553a59a33bb",
-    "evidence/r8/aes/results/F03.json": "3e73b125b6423c40cf6c6adc2763dfa9d9122a454a873323b86f809957e80c13",
-    "generators/reference-pack/art-bible.md": "3275c80b3c63037e50034cb1e99d6d3fa7a11b13b959c90587741922778c8b5f"
+    "evidence/windforge/ad-vqa/summary.json": "ff1153a5b552e02d7fad2f996a9391be0d54785573f47a82744d5e9e46c1e994",
+    "games/windforge-expedition/assets/textures/painted_brush.png": "49d9f8b192d910f727a684254481e4191f201aaeab593c7563eb9a41f0978ed9"
   },
-  "gate": "G03/G05",
   "item": "視覺構圖、輪廓及辨識度",
-  "item_digest": "b1d0f32c3e525283d22abaa69127a2516ea3c603c119bd7e3d65484384c5122c",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "063",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8361",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

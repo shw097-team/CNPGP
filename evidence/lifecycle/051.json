@@ -1,53 +1,40 @@
 {
-  "artifact": "Rigged Assets",
   "check": {
-    "bytes_checked": 168524,
-    "detail": "051 D11 G02/G05 [Rigged Assets] 骨架、蒙皮及動畫Retarget: source=N1 L8329; refs=7; bytes=168524; row_sha=1a2e393e11313df9",
+    "detail": "051 骨架、蒙皮及動畫Retarget: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
     "item": "骨架、蒙皮及動畫Retarget",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D11:051",
+    "name": "item-specific:D11:051",
     "passed": true,
-    "refs_checked": 7,
     "specific_refs": [
-      "AMBP/sources.json",
-      "AMBP/OIRP-ATOMS.jsonl",
-      "AMBP/r8/requirement-coverage.tsv",
-      "evidence/windforge/gameplay-cases-results.json",
-      "scripts/secret_scan.py",
-      "games/windforge-expedition/assets/models/slag_sentry.lod0.glb.import",
-      "AMBP/current/lifecycle.tsv"
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "experience / native",
   "domain_id": "D11",
   "errors": [],
   "evidence_refs": [
-    "AMBP/sources.json",
-    "AMBP/OIRP-ATOMS.jsonl",
-    "AMBP/r8/requirement-coverage.tsv",
-    "evidence/windforge/gameplay-cases-results.json",
-    "scripts/secret_scan.py",
-    "games/windforge-expedition/assets/models/slag_sentry.lod0.glb.import",
-    "AMBP/current/lifecycle.tsv"
+    "evidence/render-capture/painted-frontier/report.json",
+    "evidence/render-capture/inked-myth/report.json",
+    "evidence/repair-r7-2026-12-22/audio-cue-sync.json",
+    "evidence/art-direction/report.json",
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/windforge/gameplay-cases-results.json"
   ],
   "evidence_sha256": {
-    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
-    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
+    "evidence/art-direction/report.json": "666e4b83a74369e16e6cd05767b67bcc4fa9494c22c6b4ce6d09cf80008be16f",
+    "evidence/render-capture/inked-myth/report.json": "b811d93073c697f2940ee3b92c7e1c8b3ff183fc6d0cca3e496e08d2aa5d2242",
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
+    "evidence/repair-r7-2026-12-22/audio-cue-sync.json": "6806197dd776a506a69c7c5692d3d6cc45283dbf578cc3367f175e1d4c17f39f",
     "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "games/windforge-expedition/assets/models/slag_sentry.lod0.glb.import": "6204dca56f02439715e22109180b59b54adf9ba1cc80f9d5cbf211aaa24eb282",
-    "scripts/secret_scan.py": "edf03204c131eab537f2b80e6bcc3dcf2f311c78d4d313d99f0039bbf30418f3"
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
   },
-  "gate": "G02/G05",
   "item": "骨架、蒙皮及動畫Retarget",
-  "item_digest": "1a2e393e11313df96fd28fbda16593253e56e9e7618be9fe5c4a184937868a09",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "051",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8329",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

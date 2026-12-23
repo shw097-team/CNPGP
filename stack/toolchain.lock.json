@@ -1,10 +1,10 @@
 {
   "compatibility": {
-    "aes": "0.11.0",
-    "aesAmbP": "2026.12.22-r12",
+    "aes": "0.9.0",
+    "aesAmbP": "2026.12.21-r10",
     "ckrs": "0.6.0",
     "ckrsPluginTreeSha256": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
-    "fdeStack": "0.4.0-skill-contract",
+    "fdeStack": "0.2.0",
     "historicalR4Pin": {
       "aes": "0.6.0",
       "aesAmbP": "2026.12.21-r7",
@@ -27,7 +27,7 @@
       "compiler": "0.3.4",
       "status": "COMPAT_ONLY_NOT_FORMAL"
     },
-    "paCompiler": "0.5.0-skill-pa-ases-0.1.0",
+    "paCompiler": "0.4.0",
     "semverIsNotIdentity": true,
     "strictSameDb": "HOLD_CR-03"
   },
@@ -37,7 +37,7 @@
     "Godot/Blender/GUT/FFmpeg/glTF/Agent Kit/Pillow/Trimesh/Godogen have LOCAL_TOOL_SMOKE_VERIFIED receipts only; formalAdmission=false and host_authenticity_verified=false remain mandatory.",
     "TG-INSTALL-03 supply tools OSV-Scanner 2.8.0, REUSE 6.3.0, spdx-tools 0.8.5, cyclonedx-bom 9.0.2 and SLSA verifier 2.7.1 are locally smoke-verified; protected attestation for CNPGP is not self-signed and is optional per owner ruling.",
     "Godogen assets service remains DO_NOT_INSTALL_GATED_OFF (CR-25); no GPU/data/license consent was asserted.",
-    "Current CNPGP AMBP r8 stack binding: AES 0.11.0/r12, CKRS 0.6.0 explicit tree, Blueprint Compiler 0.5.0 skill contract + local pa-ases 0.1.0 runtime, FDE 0.4.0 skill contract; CKRS 0.7.0 cache drift recorded not consumed; all local smoke receipts remain non-formal and historical r4/r9 receipts remain provenance."
+    "Current CNPGP AMBP r7 stack binding: AES 0.9.0/r10, CKRS 0.6.0 matching tree, Compiler 0.4.0, FDE 0.2.0; all local smoke receipts remain non-formal and historical r4/r9 receipts remain provenance."
   ],
   "providers": [
     {
@@ -51,7 +51,7 @@
         "evidence",
         "preflight"
       ],
-      "digest": "0fdc7d595c6951320b1d5089233f803fdb6b225f501601a792b481501e0489d6",
+      "digest": "1bedcc6dabae1bb97f294498175167f36d2e6be2fe1dbe3cab5766102b68ddf7",
       "digestBasis": "sha256(canonical_json(sorted src/cnpgp/*.py path/sha256/bytes))",
       "formalQualified": false,
       "id": "cnpgp-local-engine",

@@ -1,47 +1,34 @@
 {
-  "artifact": "Persistence & Settings",
   "check": {
-    "bytes_checked": 797992,
-    "detail": "045 D09 G04 [Persistence & Settings] 存檔、設定及生命週期管理: source=N1 L8309; refs=5; bytes=797992; row_sha=fe191736f104afdf",
+    "detail": "045 存檔、設定及生命週期管理: interactive HUD/menu/settings/input controls present (overlay moved behind labels)",
     "item": "存檔、設定及生命週期管理",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D09:045",
+    "name": "item-specific:D09:045",
     "passed": true,
-    "refs_checked": 5,
     "specific_refs": [
       "games/windforge-expedition/scripts/main.gd",
       "evidence/windforge/gut.log",
-      "scripts/aes_loop_audit_v021.py",
-      "evidence/render-capture/inked-myth/keyframes/13-zone1-combat.png",
-      "AMBP/current/lifecycle.tsv"
+      "evidence/render-capture/painted-frontier/report.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "runtime / Godot native",
   "domain_id": "D09",
   "errors": [],
   "evidence_refs": [
-    "games/windforge-expedition/scripts/main.gd",
+    "games/windforge-expedition/scripts/core/game_state.gd",
     "evidence/windforge/gut.log",
-    "scripts/aes_loop_audit_v021.py",
-    "evidence/render-capture/inked-myth/keyframes/13-zone1-combat.png",
-    "AMBP/current/lifecycle.tsv"
+    "evidence/render-capture/painted-frontier/report.json",
+    "games/windforge-expedition/scripts/main.gd"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "evidence/render-capture/inked-myth/keyframes/13-zone1-combat.png": "618b64014d3fe0fa68b236dd4e1e497bea65b8dc0cf95df5a636561656f50e2e",
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
     "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
-    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f",
-    "scripts/aes_loop_audit_v021.py": "967768a537b0bab7260a0dfa4ec82fdf799a493ddacf1dea6c47e3bc7f64924f"
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d",
+    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f"
   },
-  "gate": "G04",
   "item": "存檔、設定及生命週期管理",
-  "item_digest": "fe191736f104afdf9e8475f2c05f60bd5aa86afe75059842c052f0ed210b8f56",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "045",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8309",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

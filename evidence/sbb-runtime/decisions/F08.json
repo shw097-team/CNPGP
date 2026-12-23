@@ -1,27 +1,41 @@
 {
-  "asset_family": null,
-  "capability": "game.validate",
-  "decision_id": "SBB-FULL-LANDING-F08",
-  "decision_reason": "PDQS 60 criteria and HG 15 real command execution chain are verified by Python fail-closed validators; local evidence only.",
-  "depth": "R2",
-  "evidence_refs": [
-    "stack/toolchain.lock.json",
-    "stack/provider-registry.json",
-    "stack/provider-license-audit.json",
-    "evidence/toolchain-install/result.json",
-    "evidence/toolchain-install/ROLLBACK.md"
+  "candidates": [
+    "python"
   ],
-  "expires_at": "2027-06-30T00:00:00Z",
-  "input_digest": "6c6fe8f307a823878d62acfcc5cbe6df6e955507519a693704b339e21ea478b4",
-  "profile": "core",
-  "rejected_candidates": [],
-  "research_handoff_digest": null,
-  "rights_license": "PSF-2.0",
-  "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
-  "sbb_maturity": "Stage2_ADVISORY",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "created_at": "2026-12-21T00:00:00Z",
+  "decided_by": "main",
+  "decision": "Reuse",
+  "decision_id": "SBB-FULL-LANDING-F08",
+  "expires_at": "2027-01-20T00:00:00Z",
+  "formal_qualification_claimed": false,
+  "kind": "CNPGP_ACQUISITION_DECISION",
+  "provider_state": "Qualified",
+  "requirement_refs": [
+    "FULL-LANDING-F08"
+  ],
+  "research_depth": "R2",
+  "rights": {
+    "conflicts": [],
+    "license": "PSF-2.0",
+    "reviewed": true
+  },
   "schema_version": 1,
-  "scope_ref": "scope:cnpgp-r8-full-landing:F08",
-  "selected_candidate": "python",
-  "state": "Reuse",
-  "technology_state": "Selected"
+  "selected": {
+    "digest": "b885b66877331aba839a8a7c161fbe408284f1d05cea6e82df748bafc9d5a5cc",
+    "formal_qualified": false,
+    "license": "PSF-2.0",
+    "origin": "local Python 3.11.9 + CNPGP structural verifier runtime",
+    "provider_id": "python",
+    "qualification_evidence_ref": "evidence/toolchain-install/result.json",
+    "qualification_level": "LOCAL_RUNTIME_VERIFIED_NOT_FORMAL",
+    "rights_ref": "evidence/toolchain-install/result.json",
+    "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+    "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+    "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+    "version": "3.11.9"
+  },
+  "source_policy": "Reuse actual installed/pinned local tools with receipts; no new fourth runtime or unverified provider.",
+  "task_title": "PDQS/HG/AD-VQA semantic QA reconstruction",
+  "work_package_id": "F08"
 }

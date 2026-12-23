@@ -1,53 +1,38 @@
 {
-  "artifact": "Experience Polish",
   "check": {
-    "bytes_checked": 166685,
-    "detail": "070 D14 G04/G05/G06 [Experience Polish] 內容密度、節奏及趣味迭代: source=N1 L8375; refs=7; bytes=166685; row_sha=a944947c2ed8612c",
+    "detail": "070 內容密度、節奏及趣味迭代: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
     "item": "內容密度、節奏及趣味迭代",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D14:070",
+    "name": "item-specific:D14:070",
     "passed": true,
-    "refs_checked": 7,
     "specific_refs": [
-      "AMBP/sources.json",
-      "AMBP/OIRP-ATOMS.jsonl",
-      "AMBP/r8/requirement-coverage.tsv",
-      "evidence/windforge/gameplay-cases-results.json",
-      "evidence/r8/aes/wps/F04/verify-grant-allow.json",
-      "evidence/r8/aes/wps/F07/goal-binding.json",
-      "AMBP/current/lifecycle.tsv"
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "playtest / runtime",
   "domain_id": "D14",
   "errors": [],
   "evidence_refs": [
-    "AMBP/sources.json",
-    "AMBP/OIRP-ATOMS.jsonl",
-    "AMBP/r8/requirement-coverage.tsv",
     "evidence/windforge/gameplay-cases-results.json",
-    "evidence/r8/aes/wps/F04/verify-grant-allow.json",
-    "evidence/r8/aes/wps/F07/goal-binding.json",
-    "AMBP/current/lifecycle.tsv"
+    "evidence/render-capture/painted-frontier/report.json",
+    "evidence/render-capture/inked-myth/report.json",
+    "evidence/windforge/gut.log",
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/scripts/core/game_state.gd"
   ],
   "evidence_sha256": {
-    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
-    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
-    "evidence/r8/aes/wps/F04/verify-grant-allow.json": "9fb31c1da6522755ddbb86426f3c8c00916ca67c855629adab8e807d47e3e0b2",
-    "evidence/r8/aes/wps/F07/goal-binding.json": "ebe2d60f074bc059b91462b05b57501d18dfbba2a7994f8fda34d4adc945b1a9",
-    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7"
+    "evidence/render-capture/inked-myth/report.json": "b811d93073c697f2940ee3b92c7e1c8b3ff183fc6d0cca3e496e08d2aa5d2242",
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
   },
-  "gate": "G04/G05/G06",
   "item": "內容密度、節奏及趣味迭代",
-  "item_digest": "a944947c2ed8612cdec58c3e88b6f4b1a6c67bf4fa86fe836f3b3f733b640f2b",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "070",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8375",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

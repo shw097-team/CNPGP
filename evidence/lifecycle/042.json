@@ -1,53 +1,36 @@
 {
-  "artifact": "Enemy Systems",
   "check": {
-    "bytes_checked": 43116,
-    "detail": "042 D09 G04 [Enemy Systems] 敵人AI、導航及行為: source=N1 L8306; refs=7; bytes=43116; row_sha=80c7e727fe7aad01",
+    "detail": "042 敵人AI、導航及行為: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
     "item": "敵人AI、導航及行為",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D09:042",
+    "name": "item-specific:D09:042",
     "passed": true,
-    "refs_checked": 7,
     "specific_refs": [
-      "src/cnpgp/procedural.py",
-      "evidence/r8/procedural/terrain.json",
-      "evidence/r8/procedural/navigation.json",
-      "evidence/r8/procedural/physics.json",
-      "games/windforge-expedition/scripts/art_direction.gd.uid",
-      "evidence/r8/aes/wps/F09/result-receipt.json",
-      "AMBP/current/lifecycle.tsv"
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "runtime / Godot native",
   "domain_id": "D09",
   "errors": [],
   "evidence_refs": [
-    "src/cnpgp/procedural.py",
-    "evidence/r8/procedural/terrain.json",
-    "evidence/r8/procedural/navigation.json",
-    "evidence/r8/procedural/physics.json",
-    "games/windforge-expedition/scripts/art_direction.gd.uid",
-    "evidence/r8/aes/wps/F09/result-receipt.json",
-    "AMBP/current/lifecycle.tsv"
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/windforge/gut.log",
+    "evidence/render-capture/painted-frontier/report.json",
+    "games/windforge-expedition/contracts/slice.json",
+    "evidence/windforge/gameplay-cases-results.json"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "evidence/r8/aes/wps/F09/result-receipt.json": "dbe9fee9a0c69c203e0c592c352c2bd42ef79b200a0df2d1c1c8dc7905d47b89",
-    "evidence/r8/procedural/navigation.json": "59d71c6f8e49c83fa82c16260af9d35d9e2627099d273b2d51726d45903397a0",
-    "evidence/r8/procedural/physics.json": "910337a156c303c4c76e12cb5108b798d4c098cea8574b51c2dc0d84c2c2ecad",
-    "evidence/r8/procedural/terrain.json": "efbde1c029365ba152ddfe9acc919b0c9c90c9a475d2a8a837b4eba2828ade36",
-    "games/windforge-expedition/scripts/art_direction.gd.uid": "6b1c1a388e25fd2f6c3c731308c6e74938c07c02f65cf72215beb9584b6bc3f4",
-    "src/cnpgp/procedural.py": "c7ddf3411950c61427aeed6efda8e6f2d51595d244ec78b24127e745e57cb39d"
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
   },
-  "gate": "G04",
   "item": "敵人AI、導航及行為",
-  "item_digest": "80c7e727fe7aad01cf14e9c1cf4106c72462b6195ce990d1b6288e104059cbd4",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "042",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8306",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

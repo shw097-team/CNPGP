@@ -1,47 +1,36 @@
 {
-  "artifact": "Responsive Controls",
   "check": {
-    "bytes_checked": 81892,
-    "detail": "066 D14 G04/G05/G06 [Responsive Controls] 輸入反應及操作手感: source=N1 L8371; refs=5; bytes=81892; row_sha=e84facded384179a",
+    "detail": "066 輸入反應及操作手感: interactive HUD/menu/settings/input controls present (overlay moved behind labels)",
     "item": "輸入反應及操作手感",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D14:066",
+    "name": "item-specific:D14:066",
     "passed": true,
-    "refs_checked": 5,
     "specific_refs": [
       "games/windforge-expedition/scripts/main.gd",
       "evidence/windforge/gut.log",
-      "evidence/r8/aes/wps/F02/verify-grant-allow.json",
-      "evidence/r8/aes/wps/F03/plan-import.json",
-      "AMBP/current/lifecycle.tsv"
+      "evidence/render-capture/painted-frontier/report.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "playtest / runtime",
   "domain_id": "D14",
   "errors": [],
   "evidence_refs": [
-    "games/windforge-expedition/scripts/main.gd",
+    "evidence/windforge/gameplay-cases-results.json",
+    "evidence/render-capture/painted-frontier/report.json",
+    "evidence/render-capture/inked-myth/report.json",
     "evidence/windforge/gut.log",
-    "evidence/r8/aes/wps/F02/verify-grant-allow.json",
-    "evidence/r8/aes/wps/F03/plan-import.json",
-    "AMBP/current/lifecycle.tsv"
+    "games/windforge-expedition/scripts/main.gd"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "evidence/r8/aes/wps/F02/verify-grant-allow.json": "5e67d5648913f975534bb05681866eff7092338b7957b89a2496b386e3ec8890",
-    "evidence/r8/aes/wps/F03/plan-import.json": "a9baad68dffd6a59959fb4943b7fd0448c3580000bb5d1189753a2ead705e6cb",
+    "evidence/render-capture/inked-myth/report.json": "b811d93073c697f2940ee3b92c7e1c8b3ff183fc6d0cca3e496e08d2aa5d2242",
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
     "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
     "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f"
   },
-  "gate": "G04/G05/G06",
   "item": "輸入反應及操作手感",
-  "item_digest": "e84facded384179a5bd136fcd73175af4299d51039f511ae30a38beab91d8a22",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "066",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8371",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

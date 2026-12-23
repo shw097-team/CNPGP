@@ -135,8 +135,3 @@ physical mouse/keyboard input was used.
 ## Post-release amendment (2026-12-22 main)
 
 The v0.2.1 tag/Release assets remain immutable at the published snapshot (pre-amendment r7 bundle digest `141aac460e89c3ba45fa622554c76d894f41233f4d7849c01ee20f025a1dd159`).  A post-release audit-loop repair fixed stale glossary/host/non-goal text in `AMBP/sources.json`, recompiled with the real Compiler 0.4.0, and current main now carries AMBP r7 bundle digest `393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50`.  See `research/audit-v021-2026-12-22/AUDIT-REPORT.md` and `evidence/loops/2026-12-22-aes-fullstack-loop-v021/`.
-
-
-## R8 Amendment Note
-
-The verifier outputs in the v0.2.1 table above are the original local evidence files at that snapshot; the actual current `evidence/ambp-verification.json`/`evidence/fullstack-verification.json` paths were later advanced by r7 and now by r8. Current truth is AMBP `2026.12.23-r8` (`CNPGP_FULL_LANDING_VERIFIED_LOCAL_R8`, bundle `04ea206f25d89f4da8fda26b1fc6f93a47d1964edbe6b66e7452ca7ec03db5f6`); see `docs/CURRENT-TRUTH-INDEX.md`. The GitHub Release API readback observed `created_at` about 26 minutes later than `published_at`; that upstream anomaly is recorded as an observation, not falsified or edited. Tags/release assets remain immutable.

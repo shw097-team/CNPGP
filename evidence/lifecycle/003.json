@@ -1,53 +1,36 @@
 {
-  "artifact": "Target Audience",
   "check": {
-    "bytes_checked": 552460,
-    "detail": "003 D01 G01 [Target Audience] 玩家族群及使用情境定位: source=N1 L8189; refs=7; bytes=552460; row_sha=db0458f45e351df8",
+    "detail": "003 玩家族群及使用情境定位: source/OIRP/CKRS/SBB trace and original-input provenance bound",
     "item": "玩家族群及使用情境定位",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D01:003",
+    "name": "item-specific:D01:003",
     "passed": true,
-    "refs_checked": 7,
     "specific_refs": [
       "AMBP/sources.json",
-      "AMBP/OIRP-ATOMS.jsonl",
-      "AMBP/r8/requirement-coverage.tsv",
-      "evidence/windforge/gameplay-cases-results.json",
-      "evidence/assets-3d/report.json",
-      "evidence/r8/aes/state.db",
-      "AMBP/current/lifecycle.tsv"
+      "AMBP/OIRP-COVERAGE.json",
+      "evidence/sbb-runtime/coverage.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "OIRP / game-design",
   "domain_id": "D01",
   "errors": [],
   "evidence_refs": [
     "AMBP/sources.json",
     "AMBP/OIRP-ATOMS.jsonl",
-    "AMBP/r8/requirement-coverage.tsv",
-    "evidence/windforge/gameplay-cases-results.json",
-    "evidence/assets-3d/report.json",
-    "evidence/r8/aes/state.db",
-    "AMBP/current/lifecycle.tsv"
+    "generators/reference-pack/art-bible.md",
+    "AMBP/OIRP-COVERAGE.json",
+    "evidence/sbb-runtime/coverage.json"
   ],
   "evidence_sha256": {
-    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
-    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
-    "evidence/assets-3d/report.json": "ec5ed0e97c91f038276499d715c0a7212954ca10a145c3c5ad7585d02b6227f8",
-    "evidence/r8/aes/state.db": "f6763e15c37b9b7d02f29bbe043767743dad67d72629335d600992b33c514887",
-    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7"
+    "AMBP/OIRP-ATOMS.jsonl": "8ace9d02f01fd2bca750cf2cc3420d87c210cefa8dab5d0152e46df480d40304",
+    "AMBP/OIRP-COVERAGE.json": "c1e6364007a1a93f44a4219dc416567cf0cbca218251a20cb56d224dc7fb1171",
+    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
+    "evidence/sbb-runtime/coverage.json": "18fa2880c9ad8876d2ab59e2f5945d36fe63bf0e2cf2ad4b84fa3e4581323ac5",
+    "generators/reference-pack/art-bible.md": "3275c80b3c63037e50034cb1e99d6d3fa7a11b13b959c90587741922778c8b5f"
   },
-  "gate": "G01",
   "item": "玩家族群及使用情境定位",
-  "item_digest": "db0458f45e351df89ced8fa3cf6486f407ffea4d7340b18da9b4ee418362dfcc",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "003",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8189",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

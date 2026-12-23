@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Real per-Work-Package AES 0.11.0 control receipts (R8).
+"""Real per-Work-Package AES 0.9.0 control receipts.
 
 Each work package is a single-task M1 mission in one shared AES SQLite state.
 The script uses the actual installed AES CLI, never edits the AES DB directly,
@@ -21,8 +21,8 @@ from typing import Any
 
 
 ROOT = Path(__file__).resolve().parents[1]
-AES_CLI = Path(r"C:\Users\user\.codex\plugins\cache\aes-local\aes\0.11.0\scripts\aes_cli.py")
-RUN = ROOT / "evidence" / "r8" / "aes"
+AES_CLI = Path(r"C:\Users\user\.codex\plugins\cache\aes-local\aes\0.9.0\scripts\aes_cli.py")
+RUN = ROOT / "evidence" / "full-landing-2026-12-21" / "aes"
 STATE = RUN / "state.db"
 WPS = RUN / "wps"
 RAW = RUN / "raw"
@@ -123,13 +123,6 @@ WP_SPECS: dict[str, dict[str, Any]] = {
 }
 
 
-for _spec in WP_SPECS.values():
-    for _extra in ("AMBP/r8", "evidence/r8", "scripts/run_r8_cases.py",
-                   "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R8.md"):
-        if _extra not in _spec["scope"]:
-            _spec["scope"].append(_extra)
-
-
 def write_json(path: Path, obj: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
@@ -168,7 +161,7 @@ def call(name: str, args: list[str], *, allow_nonzero: bool = False) -> tuple[in
 
 
 def mission_id(wp: str) -> str:
-    return f"CNPGP-R8-FULLSTACK-2026-12-23-{wp}"
+    return f"CNPGP-FULL-LANDING-2026-12-21-{wp}"
 
 
 def start_one(wp: str) -> dict[str, Any]:
@@ -200,13 +193,13 @@ def start_one(wp: str) -> dict[str, Any]:
             "same root cause max 2 strategies; engineering iterations max 5",
             "UNKNOWN effect reconciles before any retry",
         ],
-        "acceptance_ref": "verification/AMBP-R8-ACCEPTANCE.md",
-        "scope_ref": f"scope:cnpgp-r8-fullstack-2026-12-23:{wp}",
+        "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
+        "scope_ref": f"scope:cnpgp-full-landing-2026-12-21:{wp}",
         "source": "PORTABLE_GOAL",
     }
     input_digest = hashlib.sha256(json.dumps({
         "mission": mission, "scope": spec["scope"], "expected": spec["expected"],
-        "aes": "0.11.0/r12",
+        "aes": "0.9.0/r10",
     }, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
     plan = {
         "plan_id": f"plan-{mid}",
@@ -220,7 +213,7 @@ def start_one(wp: str) -> dict[str, Any]:
             "write_scope": spec["scope"],
             "expected": spec["expected"],
             "input_digest": input_digest,
-            "acceptance_ref": "verification/AMBP-R8-ACCEPTANCE.md",
+            "acceptance_ref": "verification/AMBP-R6-ACCEPTANCE.md",
             "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
         }],
     }
@@ -316,7 +309,7 @@ def finish_one(wp: str, result_path: Path) -> dict[str, Any]:
         raise SystemExit(f"record-result failed for {wp}: {receipt}")
     finished = {
         "schema_version": 1, "kind": "CNPGP_PER_WP_AES_E2E_COMPLETE",
-        "wp": wp, "mission_id": started["mission_id"], "aes": "0.11.0/r12",
+        "wp": wp, "mission_id": started["mission_id"], "aes": "0.9.0/r10",
         "ticket_id": started["ticket_id"], "grant_id": started["grant_id"],
         "verify_allow": True, "verify_deny_wrong_scope": True,
         "result_ref": str(result_path.relative_to(ROOT).as_posix()),

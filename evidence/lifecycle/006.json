@@ -1,53 +1,36 @@
 {
-  "artifact": "Reference Game Matrix",
   "check": {
-    "bytes_checked": 91137,
-    "detail": "006 D02 G00/G01 [Reference Game Matrix] 同類型遊戲及競品研究: source=N1 L8199; refs=7; bytes=91137; row_sha=f5b2d97a508de9f1",
+    "detail": "006 同類型遊戲及競品研究: source/OIRP/CKRS/SBB trace and original-input provenance bound",
     "item": "同類型遊戲及競品研究",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D02:006",
+    "name": "item-specific:D02:006",
     "passed": true,
-    "refs_checked": 7,
     "specific_refs": [
+      "AMBP/sources.json",
       "AMBP/OIRP-COVERAGE.json",
-      "evidence/sbb-runtime/coverage.json",
-      "src/cnpgp/evolution.py",
-      "src/cnpgp/triage.py",
-      "evidence/r8/aes/results/F03.json",
-      "evidence/r8/aes/wps/F04/started.json",
-      "AMBP/current/lifecycle.tsv"
+      "evidence/sbb-runtime/coverage.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "CKRS + SBB",
   "domain_id": "D02",
   "errors": [],
   "evidence_refs": [
     "AMBP/OIRP-COVERAGE.json",
     "evidence/sbb-runtime/coverage.json",
-    "src/cnpgp/evolution.py",
-    "src/cnpgp/triage.py",
-    "evidence/r8/aes/results/F03.json",
-    "evidence/r8/aes/wps/F04/started.json",
-    "AMBP/current/lifecycle.tsv"
+    "generators/reference-pack/painted-frontier.json",
+    "generators/reference-pack/inked-myth.json",
+    "AMBP/sources.json"
   ],
   "evidence_sha256": {
-    "AMBP/OIRP-COVERAGE.json": "282cffdfae930ec36f3814787fa5394d8d31233200bade8c5115d97d2aaa86c0",
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "evidence/r8/aes/results/F03.json": "3e73b125b6423c40cf6c6adc2763dfa9d9122a454a873323b86f809957e80c13",
-    "evidence/r8/aes/wps/F04/started.json": "6ad7f977806aadf095b6eba2d78a512f92b4ae7d4f5a4f58b55863a61e79b695",
+    "AMBP/OIRP-COVERAGE.json": "c1e6364007a1a93f44a4219dc416567cf0cbca218251a20cb56d224dc7fb1171",
+    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
     "evidence/sbb-runtime/coverage.json": "18fa2880c9ad8876d2ab59e2f5945d36fe63bf0e2cf2ad4b84fa3e4581323ac5",
-    "src/cnpgp/evolution.py": "b11243f666d88954d113ce6cf9f0cdaa274bd5191f2584193dc57acf4fd92432",
-    "src/cnpgp/triage.py": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
+    "generators/reference-pack/inked-myth.json": "1b8c7eb674bfa77a6146f125165fc77a65a3f0e1095e39cc786293c96888f4ff",
+    "generators/reference-pack/painted-frontier.json": "70915cd4cc203d8c35816ae805e31f37160d3ae9cfae9bc1b9b679e6a5dc054d"
   },
-  "gate": "G00/G01",
   "item": "同類型遊戲及競品研究",
-  "item_digest": "f5b2d97a508de9f12739f0571ebd19bfd5d10275d89c1fdad5bc06cf3fe9cd6b",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "006",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8199",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

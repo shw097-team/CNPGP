@@ -31,9 +31,6 @@
 - **R7 QA execution runner**：60 criteria + 15 gates real artifact checks executed by subprocess
 - **R7 lifecycle evidence builder**：100 item-specific receipts with hashes
 - **R7 WASAPI audio/latency runtime**：real audio driver, audio cue sync, input latency, decor/art enhancements
-- **R8 deterministic procedural capabilities**：code-native terrain.generate, physics.simulate, navigation.solve with receipts
-- **R8 per-case execution runner**：executes 33 U-T and all acceptance cases with per-case raw receipts
-- **R8 canonical schema/provider registry**：jsonschema validation for acquisition/provider/capability/registry/lock
 
 ## 契約
 
@@ -75,9 +72,6 @@
 - `lifecycle_item_evidence`：100 lifecycle 每列指向 evidence/lifecycle/<id>.json，item-specific check + refs hashes。
 - `wasapi_audio_sync_input_latency`：WASAPI audio driver、audio/animation cue sync skew<=1、input latency samples mean/p95、local target hardware budget。
 - `r7_immutable_history`：r4/r5/r6 archive、v0.1.0/v0.2.0 tags/Release/assets 不改寫。
-- `r8_per_case_execution_receipts`：每條 U-T 與 acceptance case 皆有 evidence/r8/<group>/<id>.json 與獨立 raw stdout/stderr SHA-256；禁止 summary/shared template 冒充 PASS。
-- `r8_canonical_schema_validation`：acquisition-decision/provider/capability registry 以真正 jsonschema 驗證；Selected 不得冒 Qualified；provider registry/lock 以 versioned schemas 驗證並投影 canonical records。
-- `r8_optional_nonblocking_boundary`：外部獨立評測、J5/宿主簽章、Steam/store/AppID、OSS license、protected CI 只列 OPTIONAL_NONBLOCKING；不得列 HOLD 或阻斷，不得宣稱通過。
 
 ## 宿主角色
 
@@ -96,6 +90,3 @@
 - GitHub shw097-team/CNPGP：AMBP r6 full-landing push/readback; no new tag/release（OWNER_AUTHORIZED_PUSH__NO_TAG_OR_RELEASE）
 - Windows hidden/offscreen Godot 4.8 ANGLE + WASAPI：real rendered/audio/input-latency capture for r7（VERIFIED_LOCAL_RENDER_AUDIO_LATENCY）
 - GitHub shw097-team/CNPGP：r7 audit remediation push/readback; no new tag/release（OWNER_AUTHORIZED_PUSH__NO_TAG_OR_RELEASE）
-- AES 0.11.0 / AMBP r12 local runtime：r8 current control-plane binding with explicit CKRS 0.6.0 doctor readback（VERIFIED_READBACK_LOCAL_TEST_ENV）
-- PA-ASES Blueprint Compiler 0.5.0 skill + local pa-ases 0.1.0 runtime：r8 true AMBP compile with four PACK bundle（LOCAL_STRUCTURAL_COMPILED）
-- GitHub shw097-team/CNPGP：r8 commit/push/remote readback; no tag/release mutation（OWNER_AUTHORIZED_PUSH__IMMUTABLE_TAGS）

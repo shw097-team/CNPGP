@@ -1,53 +1,32 @@
 {
-  "artifact": "Entity Design",
   "check": {
-    "bytes_checked": 728022,
-    "detail": "017 D04 G01/G04 [Entity Design] 角色、敵人及互動物件設計: source=N1 L8230; refs=7; bytes=728022; row_sha=59ae06b3c1f83b90",
+    "detail": "017 角色、敵人及互動物件設計: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
     "item": "角色、敵人及互動物件設計",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D04:017",
+    "name": "item-specific:D04:017",
     "passed": true,
-    "refs_checked": 7,
     "specific_refs": [
-      "AMBP/sources.json",
-      "AMBP/OIRP-ATOMS.jsonl",
-      "AMBP/r8/requirement-coverage.tsv",
-      "evidence/windforge/gameplay-cases-results.json",
-      "evidence/r8/aes/wps/F06/verify-grant-allow.json",
-      "evidence/render-capture/painted-frontier/keyframes/21-boss-defeated-extract.png",
-      "AMBP/current/lifecycle.tsv"
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "game-design + content",
   "domain_id": "D04",
   "errors": [],
   "evidence_refs": [
-    "AMBP/sources.json",
-    "AMBP/OIRP-ATOMS.jsonl",
-    "AMBP/r8/requirement-coverage.tsv",
-    "evidence/windforge/gameplay-cases-results.json",
-    "evidence/r8/aes/wps/F06/verify-grant-allow.json",
-    "evidence/render-capture/painted-frontier/keyframes/21-boss-defeated-extract.png",
-    "AMBP/current/lifecycle.tsv"
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "games/windforge-expedition/contracts/slice.json",
+    "evidence/windforge/gameplay-cases-results.json"
   ],
   "evidence_sha256": {
-    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
-    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
-    "evidence/r8/aes/wps/F06/verify-grant-allow.json": "dbf77c252901dce1206a8fbaa4714334c81e9ebf1087a6d145adca9c68908029",
-    "evidence/render-capture/painted-frontier/keyframes/21-boss-defeated-extract.png": "cb150640546d75f55218b0017299ee0305591ba5d24b02db4f02df99bfe37209",
-    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7"
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
   },
-  "gate": "G01/G04",
   "item": "角色、敵人及互動物件設計",
-  "item_digest": "59ae06b3c1f83b906bd29092cc5e3a08776c84739effe5210d95abc3935e92eb",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "017",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8230",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

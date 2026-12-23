@@ -1,357 +1,16 @@
 {
-  "capabilities": [
-    {
-      "capability_id": "design.compile",
-      "disposition": "REUSE",
-      "domain": "Game Design",
-      "evidence_refs": [
-        "AMBP/bundle/bundle.json",
-        "AMBP/r8/stack-binding.json"
-      ],
-      "provider_refs": [
-        "aes-pa-ases"
-      ],
-      "rationale": "PA-ASES Blueprint Compiler 0.4.0 compiles AMBP sources.json to four PACK + bundle digest; no duplicate compiler.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "game.scaffold",
-      "disposition": "ADAPT",
-      "domain": "Game Engineering",
-      "evidence_refs": [
-        "games/windforge-expedition/project.godot",
-        "profiles/production/godot-hybrid-3d-active.json"
-      ],
-      "provider_refs": [
-        "godot"
-      ],
-      "rationale": "Godot project scaffold is the native runtime; CNPGP only adds slice contracts and profile binding.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "geometry.generate",
-      "disposition": "ADAPT",
-      "domain": "Procedural Geometry",
-      "evidence_refs": [
-        "evidence/assets-3d/report.json",
-        "generators/blender/aaf3d_generator.py"
-      ],
-      "provider_refs": [
-        "blender-cli",
-        "blender-python"
-      ],
-      "rationale": "Original 6 GLB x2 LOD generated through Blender Python recipe; glTF Validator zero errors.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "character.generate",
-      "disposition": "ADAPT",
-      "domain": "Character Production",
-      "evidence_refs": [
-        "evidence/assets-3d/report.json",
-        "generators/recipes/windforge-aaf3d-v1.json"
-      ],
-      "provider_refs": [
-        "blender-cli",
-        "blender-python"
-      ],
-      "rationale": "Windforge player, enemies and boss are original Blender recipe meshes with rig/animation metadata.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "material.generate",
-      "disposition": "ADAPT",
-      "domain": "Procedural Materials",
-      "evidence_refs": [
-        "games/windforge-expedition/shaders/painted_frontier.gdshader",
-        "evidence/art-direction/report.json"
-      ],
-      "provider_refs": [
-        "godot"
-      ],
-      "rationale": "Dual-art profiles use original procedural Godot shaders (Painted Frontier / Inked Myth) without external textures.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "texture.generate",
-      "disposition": "ADAPT",
-      "domain": "Procedural Materials",
-      "evidence_refs": [
-        "evidence/art-direction/report.json",
-        "evidence/golden-art/painted-frontier/index.json"
-      ],
-      "provider_refs": [
-        "python",
-        "godot"
-      ],
-      "rationale": "Procedural painted/ink textures generated locally and bound to golden art frames.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "world.generate",
-      "disposition": "ADAPT",
-      "domain": "World Production",
-      "evidence_refs": [
-        "games/windforge-expedition/scripts/core/game_state.gd",
-        "evidence/render-capture/painted-frontier/report.json"
-      ],
-      "provider_refs": [
-        "godot"
-      ],
-      "rationale": "Three-zone Windforge world state, props and zone gates live in the game profile, not in the game-neutral core.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "build_justification": "R8 code-native deterministic terrain generator closes the former DEFER gap; tests prove seed determinism, seed sensitivity and bounds.",
-      "capability_id": "terrain.generate",
-      "disposition": "BUILD_DELTA",
-      "domain": "World Production",
-      "evidence_refs": [
-        "src/cnpgp/procedural.py",
-        "tests/test_procedural_capabilities.py",
-        "evidence/r8/procedural/terrain.json"
-      ],
-      "provider_refs": [
-        "python"
-      ],
-      "rationale": "R8 implements deterministic fractal value-noise heightmap generation in code with digest-bound receipt and tests; no external terrain tool is required.",
-      "reactivation_condition": null,
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "animation.rig",
-      "disposition": "ADAPT",
-      "domain": "Animation",
-      "evidence_refs": [
-        "evidence/assets-3d/report.json"
-      ],
-      "provider_refs": [
-        "blender-cli"
-      ],
-      "rationale": "Blender recipe rigging metadata is exported into the GLB asset manifest.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "animation.generate",
-      "disposition": "ADAPT",
-      "domain": "Animation",
-      "evidence_refs": [
-        "evidence/assets-3d/report.json",
-        "evidence/render-capture/inked-myth/report.json"
-      ],
-      "provider_refs": [
-        "blender-cli",
-        "godot"
-      ],
-      "rationale": "Idle/Attack/Walk/Death clips are generated by recipe and played in the rendered journey.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "vfx.generate",
-      "disposition": "ADAPT",
-      "domain": "VFX",
-      "evidence_refs": [
-        "games/windforge-expedition/scripts/art_direction.gd",
-        "evidence/render-capture/painted-frontier/report.json"
-      ],
-      "provider_refs": [
-        "godot"
-      ],
-      "rationale": "Attack/hit/zone VFX are procedural Godot shader/particle effects observed in rendered frames.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "audio.generate",
-      "disposition": "ADAPT",
-      "domain": "Audio",
-      "evidence_refs": [
-        "generators/windforge/audio_generator.py",
-        "evidence/repair-r7-2026-12-22/audio-cue-sync.json"
-      ],
-      "provider_refs": [
-        "python",
-        "ffmpeg"
-      ],
-      "rationale": "Original WAV cues are synthesized procedurally and played via WASAPI with sync receipts.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "build_justification": "R8 code-native deterministic physics simulator closes the former DEFER gap; tests prove repeatability, ground landing and trace consistency.",
-      "capability_id": "physics.simulate",
-      "disposition": "BUILD_DELTA",
-      "domain": "Physics",
-      "evidence_refs": [
-        "src/cnpgp/procedural.py",
-        "tests/test_procedural_capabilities.py",
-        "evidence/r8/procedural/physics.json"
-      ],
-      "provider_refs": [
-        "python"
-      ],
-      "rationale": "R8 implements deterministic fixed-step ballistic physics simulation in code with trace-level receipt and regression tests.",
-      "reactivation_condition": null,
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "build_justification": "R8 code-native deterministic A* solver closes the former DEFER gap; tests prove shortest-path cost, obstacle avoidance and unreachable reporting.",
-      "capability_id": "navigation.solve",
-      "disposition": "BUILD_DELTA",
-      "domain": "Navigation",
-      "evidence_refs": [
-        "src/cnpgp/procedural.py",
-        "tests/test_procedural_capabilities.py",
-        "evidence/r8/procedural/navigation.json"
-      ],
-      "provider_refs": [
-        "python"
-      ],
-      "rationale": "R8 implements deterministic 4-neighbour A* grid navigation with unreachable detection and path validation tests.",
-      "reactivation_condition": null,
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "gameplay.implement",
-      "disposition": "ADAPT",
-      "domain": "Game Engineering",
-      "evidence_refs": [
-        "games/windforge-expedition/scripts/core/game_state.gd",
-        "evidence/windforge/gameplay-cases-results.json"
-      ],
-      "provider_refs": [
-        "godot"
-      ],
-      "rationale": "Gameplay logic lives in game-specific Godot scripts with 40/40 preregistered gameplay cases.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "ui.generate",
-      "disposition": "ADAPT",
-      "domain": "UI/UX",
-      "evidence_refs": [
-        "evidence/render-capture/painted-frontier/report.json",
-        "evidence/golden-art/painted-frontier/index.json"
-      ],
-      "provider_refs": [
-        "godot"
-      ],
-      "rationale": "Godot Control HUD and overlay are built in-game and captured in real rendered frames.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "asset.optimize",
-      "disposition": "ADAPT",
-      "domain": "Optimization",
-      "evidence_refs": [
-        "evidence/assets-3d/report.json"
-      ],
-      "provider_refs": [
-        "blender-cli",
-        "gltf-validator"
-      ],
-      "rationale": "Recipe emits two LOD levels per asset and validates GLB format; no bespoke optimizer is written.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "asset.inspect",
-      "disposition": "REUSE",
-      "domain": "Optimization",
-      "evidence_refs": [
-        "evidence/assets-3d/report.json",
-        "evidence/toolchain-install/result.json"
-      ],
-      "provider_refs": [
-        "gltf-validator",
-        "pillow",
-        "trimesh"
-      ],
-      "rationale": "glTF Validator, Pillow and Trimesh are reused for asset format/mesh/image inspection.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "game.playtest",
-      "disposition": "REUSE",
-      "domain": "Game QA",
-      "evidence_refs": [
-        "evidence/render-capture/painted-frontier/report.json",
-        "evidence/render-capture/inked-myth/report.json"
-      ],
-      "provider_refs": [
-        "godot-agent-kit",
-        "godot"
-      ],
-      "rationale": "Godot Agent Kit loopback input + Godot runtime execute the real rendered journey in both art profiles.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "game.profile",
-      "disposition": "ADAPT",
-      "domain": "Game QA",
-      "evidence_refs": [
-        "verification/PERFORMANCE-BUDGET.json",
-        "evidence/render-capture/painted-frontier/report.json"
-      ],
-      "provider_refs": [
-        "godot",
-        "python"
-      ],
-      "rationale": "Frame time, draw calls, input latency and audio sync are recorded from real runs into a budget receipt.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "game.validate",
-      "disposition": "REUSE",
-      "domain": "Game QA",
-      "evidence_refs": [
-        "evidence/windforge/pdqs-receipt.json",
-        "evidence/windforge/qa/execution-records.json"
-      ],
-      "provider_refs": [
-        "aes-pa-ases",
-        "python"
-      ],
-      "rationale": "PDQS 60/HG15 execution-first QA chain and guard are reused (85/75/80 enforced, conservative 85.20).",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "game.package",
-      "disposition": "ADAPT",
-      "domain": "Delivery",
-      "evidence_refs": [
-        "evidence/delivery-fullstack/report.json",
-        "evidence/acceptance-v0.2.1/exe-package.json"
-      ],
-      "provider_refs": [
-        "godot",
-        "ffmpeg"
-      ],
-      "rationale": "Godot headless export and FFmpeg produce the private Windows EXE/PCK, trailer and store kit.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    },
-    {
-      "capability_id": "provider.qualify",
-      "disposition": "ADAPT",
-      "domain": "Engine Evolution",
-      "evidence_refs": [
-        "evidence/toolchain-install/result.json",
-        "scripts/verify_toolchain_install_adjudication.py"
-      ],
-      "provider_refs": [
-        "python",
-        "git"
-      ],
-      "rationale": "Local tool receipts and adjudication verifier qualify tools at LOCAL smoke level only; formal qualification stays separate.",
-      "scope_class": "CURRENT_LOCAL_SCOPE"
-    }
-  ],
+  "schema_version": 1,
+  "kind": "CNPGP_GAME_PRODUCTION_CAPABILITY_REGISTRY",
+  "revision": "2026.12.22-r7",
   "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
-  "disposition_values": [
-    "REUSE",
-    "ADAPT",
-    "BUILD_DELTA",
-    "DEFER",
-    "NA"
-  ],
   "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "source_refs": [
+    "source/CNPGP 藍圖外部工具整合_討論.md",
+    "source/CNPGP x AES_全域升級藍圖.md"
+  ],
+  "scope_note": "23 logical game-production capabilities (GPCR) mapped to capability-level Reuse/Adapt/Build/Defer dispositions. LOCAL structural closure only; no provider is promoted to formal Qualified/Active.",
+  "disposition_values": ["REUSE", "ADAPT", "BUILD_DELTA", "DEFER", "NA"],
   "gates": [
     "capability_coverage",
     "reuse_assessment",
@@ -364,13 +23,216 @@
     "integration_regression",
     "unresolved_critical_gap"
   ],
-  "host_authenticity_verified": false,
-  "kind": "CNPGP_GAME_PRODUCTION_CAPABILITY_REGISTRY",
-  "revision": "2026.12.23-r8",
-  "schema_version": 1,
-  "scope_note": "23 logical game-production capabilities (GPCR) resolved to REUSE/ADAPT/BUILD_DELTA local implementations; no capability is DEFER and no provider is promoted to formal Qualified/Active. R8 implements terrain.generate, physics.simulate and navigation.solve as deterministic code-native BUILD_DELTA capabilities.",
-  "source_refs": [
-    "source/CNPGP 藍圖外部工具整合_討論.md",
-    "source/CNPGP x AES_全域升級藍圖.md"
+  "capabilities": [
+    {
+      "capability_id": "design.compile",
+      "domain": "Game Design",
+      "disposition": "REUSE",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["aes-pa-ases"],
+      "evidence_refs": ["AMBP/bundle/bundle.json", "AMBP/r7/stack-binding.json"],
+      "rationale": "PA-ASES Blueprint Compiler 0.4.0 compiles AMBP sources.json to four PACK + bundle digest; no duplicate compiler."
+    },
+    {
+      "capability_id": "game.scaffold",
+      "domain": "Game Engineering",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["godot"],
+      "evidence_refs": ["games/windforge-expedition/project.godot", "profiles/production/godot-hybrid-3d-active.json"],
+      "rationale": "Godot project scaffold is the native runtime; CNPGP only adds slice contracts and profile binding."
+    },
+    {
+      "capability_id": "geometry.generate",
+      "domain": "Procedural Geometry",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["blender-cli", "blender-python"],
+      "evidence_refs": ["evidence/assets-3d/report.json", "generators/blender/aaf3d_generator.py"],
+      "rationale": "Original 6 GLB x2 LOD generated through Blender Python recipe; glTF Validator zero errors."
+    },
+    {
+      "capability_id": "character.generate",
+      "domain": "Character Production",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["blender-cli", "blender-python"],
+      "evidence_refs": ["evidence/assets-3d/report.json", "generators/recipes/windforge-aaf3d-v1.json"],
+      "rationale": "Windforge player, enemies and boss are original Blender recipe meshes with rig/animation metadata."
+    },
+    {
+      "capability_id": "material.generate",
+      "domain": "Procedural Materials",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["godot"],
+      "evidence_refs": ["games/windforge-expedition/shaders/painted_frontier.gdshader", "evidence/art-direction/report.json"],
+      "rationale": "Dual-art profiles use original procedural Godot shaders (Painted Frontier / Inked Myth) without external textures."
+    },
+    {
+      "capability_id": "texture.generate",
+      "domain": "Procedural Materials",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["python", "godot"],
+      "evidence_refs": ["evidence/art-direction/report.json", "evidence/golden-art/painted-frontier/index.json"],
+      "rationale": "Procedural painted/ink textures generated locally and bound to golden art frames."
+    },
+    {
+      "capability_id": "world.generate",
+      "domain": "World Production",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["godot"],
+      "evidence_refs": ["games/windforge-expedition/scripts/core/game_state.gd", "evidence/render-capture/painted-frontier/report.json"],
+      "rationale": "Three-zone Windforge world state, props and zone gates live in the game profile, not in the game-neutral core."
+    },
+    {
+      "capability_id": "terrain.generate",
+      "domain": "World Production",
+      "disposition": "DEFER",
+      "scope_class": "DEFERRED_FUTURE_SCOPE",
+      "provider_refs": [],
+      "evidence_refs": [],
+      "rationale": "No terrain heightfield is required by the current compact Windforge slice; no external terrain tool was acquired.",
+      "reactivation_condition": "Re-evaluate a code-native terrain provider only when a game profile requires open-world heightfield terrain."
+    },
+    {
+      "capability_id": "animation.rig",
+      "domain": "Animation",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["blender-cli"],
+      "evidence_refs": ["evidence/assets-3d/report.json"],
+      "rationale": "Blender recipe rigging metadata is exported into the GLB asset manifest."
+    },
+    {
+      "capability_id": "animation.generate",
+      "domain": "Animation",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["blender-cli", "godot"],
+      "evidence_refs": ["evidence/assets-3d/report.json", "evidence/render-capture/inked-myth/report.json"],
+      "rationale": "Idle/Attack/Walk/Death clips are generated by recipe and played in the rendered journey."
+    },
+    {
+      "capability_id": "vfx.generate",
+      "domain": "VFX",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["godot"],
+      "evidence_refs": ["games/windforge-expedition/scripts/art_direction.gd", "evidence/render-capture/painted-frontier/report.json"],
+      "rationale": "Attack/hit/zone VFX are procedural Godot shader/particle effects observed in rendered frames."
+    },
+    {
+      "capability_id": "audio.generate",
+      "domain": "Audio",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["python", "ffmpeg"],
+      "evidence_refs": ["generators/windforge/audio_generator.py", "evidence/repair-r7-2026-12-22/audio-cue-sync.json"],
+      "rationale": "Original WAV cues are synthesized procedurally and played via WASAPI with sync receipts."
+    },
+    {
+      "capability_id": "physics.simulate",
+      "domain": "Physics",
+      "disposition": "DEFER",
+      "scope_class": "DEFERRED_FUTURE_SCOPE",
+      "provider_refs": ["godot"],
+      "evidence_refs": [],
+      "rationale": "Current top-down action slice uses deterministic gameplay-state collision checks; engine physics body simulation is not exercised.",
+      "reactivation_condition": "Activate Godot native physics (or a qualified provider) when a game profile requires rigid-body simulation."
+    },
+    {
+      "capability_id": "navigation.solve",
+      "domain": "Navigation",
+      "disposition": "DEFER",
+      "scope_class": "DEFERRED_FUTURE_SCOPE",
+      "provider_refs": [],
+      "evidence_refs": [],
+      "rationale": "No agent pathfinding is required in the current arena slice; navigation provider was not acquired.",
+      "reactivation_condition": "Activate a qualified navigation provider when a game profile requires NavMesh/pathfinding."
+    },
+    {
+      "capability_id": "gameplay.implement",
+      "domain": "Game Engineering",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["godot"],
+      "evidence_refs": ["games/windforge-expedition/scripts/core/game_state.gd", "evidence/windforge/gameplay-cases-results.json"],
+      "rationale": "Gameplay logic lives in game-specific Godot scripts with 40/40 preregistered gameplay cases."
+    },
+    {
+      "capability_id": "ui.generate",
+      "domain": "UI/UX",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["godot"],
+      "evidence_refs": ["evidence/render-capture/painted-frontier/report.json", "evidence/golden-art/painted-frontier/index.json"],
+      "rationale": "Godot Control HUD and overlay are built in-game and captured in real rendered frames."
+    },
+    {
+      "capability_id": "asset.optimize",
+      "domain": "Optimization",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["blender-cli", "gltf-validator"],
+      "evidence_refs": ["evidence/assets-3d/report.json"],
+      "rationale": "Recipe emits two LOD levels per asset and validates GLB format; no bespoke optimizer is written."
+    },
+    {
+      "capability_id": "asset.inspect",
+      "domain": "Optimization",
+      "disposition": "REUSE",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["gltf-validator", "pillow", "trimesh"],
+      "evidence_refs": ["evidence/assets-3d/report.json", "evidence/toolchain-install/result.json"],
+      "rationale": "glTF Validator, Pillow and Trimesh are reused for asset format/mesh/image inspection."
+    },
+    {
+      "capability_id": "game.playtest",
+      "domain": "Game QA",
+      "disposition": "REUSE",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["godot-agent-kit", "godot"],
+      "evidence_refs": ["evidence/render-capture/painted-frontier/report.json", "evidence/render-capture/inked-myth/report.json"],
+      "rationale": "Godot Agent Kit loopback input + Godot runtime execute the real rendered journey in both art profiles."
+    },
+    {
+      "capability_id": "game.profile",
+      "domain": "Game QA",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["godot", "python"],
+      "evidence_refs": ["verification/PERFORMANCE-BUDGET.json", "evidence/render-capture/painted-frontier/report.json"],
+      "rationale": "Frame time, draw calls, input latency and audio sync are recorded from real runs into a budget receipt."
+    },
+    {
+      "capability_id": "game.validate",
+      "domain": "Game QA",
+      "disposition": "REUSE",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["aes-pa-ases", "python"],
+      "evidence_refs": ["evidence/windforge/pdqs-receipt.json", "evidence/windforge/qa/execution-records.json"],
+      "rationale": "PDQS 60/HG15 execution-first QA chain and guard are reused (85/75/80 enforced, conservative 85.20)."
+    },
+    {
+      "capability_id": "game.package",
+      "domain": "Delivery",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["godot", "ffmpeg"],
+      "evidence_refs": ["evidence/delivery-fullstack/report.json", "evidence/acceptance-v0.2.1/exe-package.json"],
+      "rationale": "Godot headless export and FFmpeg produce the private Windows EXE/PCK, trailer and store kit."
+    },
+    {
+      "capability_id": "provider.qualify",
+      "domain": "Engine Evolution",
+      "disposition": "ADAPT",
+      "scope_class": "CURRENT_LOCAL_SCOPE",
+      "provider_refs": ["python", "git"],
+      "evidence_refs": ["evidence/toolchain-install/result.json", "scripts/verify_toolchain_install_adjudication.py"],
+      "rationale": "Local tool receipts and adjudication verifier qualify tools at LOCAL smoke level only; formal qualification stays separate."
+    }
   ]
 }

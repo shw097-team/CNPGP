@@ -1,12 +1,12 @@
 {
-  "adoption_authority": "current explicit Owner R8 AES full-stack full-remediation directive 2026-12-23; r4..r7 archives remain immutable provenance",
+  "adoption_authority": "current user explicit r7 audit-gap full remediation directive 2026-12-22; r6 archive remains immutable provenance",
   "atoms_without_requirement": [],
   "conflict": 1,
   "counts": {
-    "atoms_total": 27
+    "atoms_total": 24
   },
-  "cr_resolution_note": "CR-01..CR-31 preserved as historical r4/r5 provenance; r6/r7 remediation receipts supersede; R8 closes R-A1..R-D2 residual findings via R64-R75.",
-  "explicit": 20,
+  "cr_resolution_note": "CR-01..CR-31 are preserved as historical r4/r5 provenance; r6/r7 closure receipts and this remediation supersede their current-open status.",
+  "explicit": 17,
   "formal_semantic_closure": false,
   "historical_crs": [
     "CR-01",
@@ -39,12 +39,7 @@
     "CR-28",
     "CR-29",
     "CR-30",
-    "CR-31",
-    "CR-39",
-    "CR-40",
-    "CR-41",
-    "CR-42",
-    "CR-43"
+    "CR-31"
   ],
   "inferred": 4,
   "limitations": [
@@ -114,23 +109,11 @@
     "CNPGP-R60",
     "CNPGP-R61",
     "CNPGP-R62",
-    "CNPGP-R63",
-    "CNPGP-R64",
-    "CNPGP-R65",
-    "CNPGP-R66",
-    "CNPGP-R67",
-    "CNPGP-R68",
-    "CNPGP-R69",
-    "CNPGP-R70",
-    "CNPGP-R71",
-    "CNPGP-R72",
-    "CNPGP-R73",
-    "CNPGP-R74",
-    "CNPGP-R75"
+    "CNPGP-R63"
   ],
   "requirements_without_atom": [],
-  "revision": "2026.12.23-r8",
-  "scope_ref": "scope:cnpgp-r8-aes-fullstack-full-remediation",
-  "source_to_atom_to_requirement_closure": "STRUCTURAL_CLOSED_R01_R75",
+  "revision": "2026.12.22-r7",
+  "scope_ref": "scope:cnpgp-r7-audit-gap-full-remediation",
+  "source_to_atom_to_requirement_closure": "STRUCTURAL_CLOSED_R22_R63",
   "unresolved_cr": []
 }

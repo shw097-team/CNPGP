@@ -1,53 +1,38 @@
 {
-  "artifact": "Reproducible Build",
   "check": {
-    "bytes_checked": 830200,
-    "detail": "086 D18 G09 [Reproducible Build] 乾淨環境重建及版本鎖定: source=N1 L8435; refs=7; bytes=830200; row_sha=c56e7539bb855839",
+    "detail": "086 乾淨環境重建及版本鎖定: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
     "item": "乾淨環境重建及版本鎖定",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D18:086",
+    "name": "item-specific:D18:086",
     "passed": true,
-    "refs_checked": 7,
     "specific_refs": [
-      "AMBP/sources.json",
-      "AMBP/OIRP-ATOMS.jsonl",
-      "AMBP/r8/requirement-coverage.tsv",
-      "evidence/windforge/gameplay-cases-results.json",
-      "evidence/render-capture/inked-myth/keyframes/19-zone2-combat.png",
-      "scripts/build_dist.py",
-      "AMBP/current/lifecycle.tsv"
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "FDE Deliver / Godot export",
   "domain_id": "D18",
   "errors": [],
   "evidence_refs": [
-    "AMBP/sources.json",
-    "AMBP/OIRP-ATOMS.jsonl",
-    "AMBP/r8/requirement-coverage.tsv",
-    "evidence/windforge/gameplay-cases-results.json",
-    "evidence/render-capture/inked-myth/keyframes/19-zone2-combat.png",
-    "scripts/build_dist.py",
-    "AMBP/current/lifecycle.tsv"
+    "evidence/delivery-fullstack/report.json",
+    "evidence/delivery-fullstack/install-receipt.json",
+    "evidence/delivery-fullstack/local-private-inventory.json",
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/windforge/gameplay-cases-results.json"
   ],
   "evidence_sha256": {
-    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
-    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
-    "evidence/render-capture/inked-myth/keyframes/19-zone2-combat.png": "4d9cc93074230282fc7bc5d0d48b98668fd36a939b8d1b93df6dc67adeb42cd3",
+    "evidence/delivery-fullstack/install-receipt.json": "8a431555ea8585a3a58b277f230221662e82e972464a888c7854861a6159564e",
+    "evidence/delivery-fullstack/local-private-inventory.json": "e74182c26d6bccc1c60f5a339c7317b5327dd4c4975bf6d21a3ae2d3e26f8dbb",
+    "evidence/delivery-fullstack/report.json": "512dd12488335f9761d93bfab69277c6ea024f84172388bc46fbe9a22698d73d",
     "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "scripts/build_dist.py": "d7ffe1addf817d2c9df6b992fecb56aa7d92dd892e4a5fb96a743099cdf2409c"
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
   },
-  "gate": "G09",
   "item": "乾淨環境重建及版本鎖定",
-  "item_digest": "c56e7539bb8558390357abbc7e696aeb0202b05cb110cbcf44ce6852e3ba4852",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "086",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8435",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

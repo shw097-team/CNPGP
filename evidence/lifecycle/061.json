@@ -1,53 +1,40 @@
 {
-  "artifact": "Integrated Assets",
   "check": {
-    "bytes_checked": 701162,
-    "detail": "061 D13 G03/G05 [Integrated Assets] 資產匯入及場景整合: source=N1 L8359; refs=7; bytes=701162; row_sha=40b4a40385ced13c",
+    "detail": "061 資產匯入及場景整合: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
     "item": "資產匯入及場景整合",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D13:061",
+    "name": "item-specific:D13:061",
     "passed": true,
-    "refs_checked": 7,
     "specific_refs": [
-      "src/cnpgp/procedural.py",
-      "evidence/r8/procedural/terrain.json",
-      "evidence/r8/procedural/navigation.json",
-      "evidence/r8/procedural/physics.json",
-      "evidence/golden-art/inked-myth/inked-myth-19-zone2-combat.png",
-      "verification/holdout/resume-binding-holdout.json",
-      "AMBP/current/lifecycle.tsv"
+      "games/windforge-expedition/contracts/slice.json",
+      "games/windforge-expedition/scripts/core/game_state.gd",
+      "evidence/windforge/gameplay-cases-results.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "AD-VQA",
   "domain_id": "D13",
   "errors": [],
   "evidence_refs": [
-    "src/cnpgp/procedural.py",
-    "evidence/r8/procedural/terrain.json",
-    "evidence/r8/procedural/navigation.json",
-    "evidence/r8/procedural/physics.json",
-    "evidence/golden-art/inked-myth/inked-myth-19-zone2-combat.png",
-    "verification/holdout/resume-binding-holdout.json",
-    "AMBP/current/lifecycle.tsv"
+    "evidence/art-direction/report.json",
+    "evidence/windforge/ad-vqa/summary.json",
+    "evidence/golden-art/painted-frontier/index.json",
+    "evidence/golden-art/inked-myth/index.json",
+    "games/windforge-expedition/contracts/slice.json",
+    "games/windforge-expedition/scripts/core/game_state.gd",
+    "evidence/windforge/gameplay-cases-results.json"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "evidence/golden-art/inked-myth/inked-myth-19-zone2-combat.png": "4d9cc93074230282fc7bc5d0d48b98668fd36a939b8d1b93df6dc67adeb42cd3",
-    "evidence/r8/procedural/navigation.json": "59d71c6f8e49c83fa82c16260af9d35d9e2627099d273b2d51726d45903397a0",
-    "evidence/r8/procedural/physics.json": "910337a156c303c4c76e12cb5108b798d4c098cea8574b51c2dc0d84c2c2ecad",
-    "evidence/r8/procedural/terrain.json": "efbde1c029365ba152ddfe9acc919b0c9c90c9a475d2a8a837b4eba2828ade36",
-    "src/cnpgp/procedural.py": "c7ddf3411950c61427aeed6efda8e6f2d51595d244ec78b24127e745e57cb39d",
-    "verification/holdout/resume-binding-holdout.json": "58437298b80212c59014186ca9ea4e787ec76ffc7e6ed6295bca7278ff00377c"
+    "evidence/art-direction/report.json": "666e4b83a74369e16e6cd05767b67bcc4fa9494c22c6b4ce6d09cf80008be16f",
+    "evidence/golden-art/inked-myth/index.json": "b2d59c1a6aa336465bb9e191762ad243428a6819dbb7cf10bcafcfdf8b1684b6",
+    "evidence/golden-art/painted-frontier/index.json": "0c4ed573475f046792e6755be4a38bda0050321a303ecc9c8ddfb553a59a33bb",
+    "evidence/windforge/ad-vqa/summary.json": "ff1153a5b552e02d7fad2f996a9391be0d54785573f47a82744d5e9e46c1e994",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
+    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
+    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
   },
-  "gate": "G03/G05",
   "item": "資產匯入及場景整合",
-  "item_digest": "40b4a40385ced13cff4b4e1e64c593fd9823e1ee53d90cd82a4447f2ccf3017a",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "061",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8359",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

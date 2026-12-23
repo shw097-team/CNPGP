@@ -1,47 +1,38 @@
 {
-  "artifact": "Product Positioning",
   "check": {
-    "bytes_checked": 736570,
-    "detail": "004 D01 G01 [Product Positioning] 遊戲類型、平台及操作定位: source=N1 L8190; refs=5; bytes=736570; row_sha=b1077db34a8d557e",
+    "detail": "004 遊戲類型、平台及操作定位: interactive HUD/menu/settings/input controls present (overlay moved behind labels)",
     "item": "遊戲類型、平台及操作定位",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D01:004",
+    "name": "item-specific:D01:004",
     "passed": true,
-    "refs_checked": 5,
     "specific_refs": [
       "games/windforge-expedition/scripts/main.gd",
       "evidence/windforge/gut.log",
-      "evidence/golden-art/inked-myth/inked-myth-19-zone2-combat.png",
-      "evidence/r8/aes/wps/F02/verify-grant-allow.json",
-      "AMBP/current/lifecycle.tsv"
+      "evidence/render-capture/painted-frontier/report.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "OIRP / game-design",
   "domain_id": "D01",
   "errors": [],
   "evidence_refs": [
+    "AMBP/sources.json",
+    "AMBP/OIRP-ATOMS.jsonl",
+    "generators/reference-pack/art-bible.md",
     "games/windforge-expedition/scripts/main.gd",
     "evidence/windforge/gut.log",
-    "evidence/golden-art/inked-myth/inked-myth-19-zone2-combat.png",
-    "evidence/r8/aes/wps/F02/verify-grant-allow.json",
-    "AMBP/current/lifecycle.tsv"
+    "evidence/render-capture/painted-frontier/report.json"
   ],
   "evidence_sha256": {
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "evidence/golden-art/inked-myth/inked-myth-19-zone2-combat.png": "4d9cc93074230282fc7bc5d0d48b98668fd36a939b8d1b93df6dc67adeb42cd3",
-    "evidence/r8/aes/wps/F02/verify-grant-allow.json": "5e67d5648913f975534bb05681866eff7092338b7957b89a2496b386e3ec8890",
+    "AMBP/OIRP-ATOMS.jsonl": "8ace9d02f01fd2bca750cf2cc3420d87c210cefa8dab5d0152e46df480d40304",
+    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
+    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
     "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
-    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f"
+    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f",
+    "generators/reference-pack/art-bible.md": "3275c80b3c63037e50034cb1e99d6d3fa7a11b13b959c90587741922778c8b5f"
   },
-  "gate": "G01",
   "item": "遊戲類型、平台及操作定位",
-  "item_digest": "b1077db34a8d557e6130083fa68e0190ca7e5fdaf2248d76e9c9de77dabaad71",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "004",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8190",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

@@ -38,7 +38,3 @@ description: Use for CNPGP Observatory and multi-oracle verification: real launc
 ## Acceptance refs
 
 - G03/G07, F07–F12, NL15, `verification/ACCEPTANCE.md`.
-
-
-## R8 Current Entry
-- Current AMBP R8: `AMBP/r8/acceptance-cases.tsv`, `AMBP/r8/requirement-coverage.tsv`, `evidence/r8/acceptance/<id>.json`; legacy `AMBP/current/upgrade-cases.tsv` points to per-case `evidence/r8/upgrade/U-Txx.json`.

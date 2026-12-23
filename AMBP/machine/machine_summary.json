@@ -28,28 +28,27 @@
     "single_accountable_owner": "Main"
   },
   "base": {
-    "aes": "0.11.0",
-    "aes_ambp": "2026.12.22-r12",
+    "aes": "0.9.0",
+    "aes_ambp": "2026.12.21-r10",
     "ckrs": "0.6.0",
     "ckrs_plugin_tree_sha256": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
     "cnpgp": "0.2.2",
-    "cnpgp_ambp_previous": "2026.12.22-r7",
-    "cnpgp_ambp_target": "2026.12.23-r8",
+    "cnpgp_ambp_previous": "2026.12.21-r6",
+    "cnpgp_ambp_target": "2026.12.22-r7",
     "cnpgp_previous_release": "0.2.1",
-    "compiler": "0.5.0 skill + pa-ases 0.1.0",
-    "fde": "0.4.0 skill",
+    "compiler": "0.4.0",
+    "fde": "0.2.0",
     "historical_r4_pin": "AES 0.6.0/r7, Compiler 0.3.5, FDE 0.1.1, CKRS 0.5.1"
   },
-  "blueprint": "CNPGP R8 AES Full-Stack Full Remediation AMBP 2026.12.23-r8",
+  "blueprint": "CNPGP x AES Global Full Landing 2026.12.22-r7-Audit-Gap-Remediation-AMBP",
   "caps": {
     "max_active_children": 3,
     "max_delivery_rounds": 3,
     "max_engineering_loop_iterations": 5,
     "max_same_root_cause_strategies": 2
   },
-  "construction": "AMBP_R8_FULLSTACK_FULL_REMEDIATION_LOCAL_VERIFIED",
+  "construction": "AMBP_R7_AUDIT_GAP_FULL_REMEDIATION_LOCAL_VERIFIED",
   "decision": "APPROVED_FOR_CONSTRUCTION_BASELINE",
-  "defer_capabilities": 0,
   "historical_open_cr_provenance": [
     "CR-01",
     "CR-02",
@@ -95,13 +94,6 @@
     "existing JSON Schema/pytest"
   ],
   "open_cr": [],
-  "optional_nonblocking_external": [
-    "external independent evaluation",
-    "J5/host signature",
-    "Steam/store submission",
-    "OSS license choice",
-    "protected CI"
-  ],
   "pdqs_candidate": {
     "critical_domains": [
       "Q02",
@@ -138,7 +130,7 @@
       "state": "NAMED_ON_DEMAND"
     }
   ],
-  "proof_status": "FULL_LANDING_VERIFIED_LOCAL_R8__TEST_ENV_ONLY",
+  "proof_status": "FULL_LANDING_VERIFIED_LOCAL_R7__TEST_ENV_ONLY",
   "quality_hard_gates": [
     "HG01",
     "HG02",
@@ -222,38 +214,10 @@
     "CNPGP-R62",
     "CNPGP-R63"
   ],
-  "r8_acceptance_cases": [
-    "CNPGP-R8-AC-01",
-    "CNPGP-R8-AC-02",
-    "CNPGP-R8-AC-03",
-    "CNPGP-R8-AC-04",
-    "CNPGP-R8-AC-05",
-    "CNPGP-R8-AC-06",
-    "CNPGP-R8-AC-07",
-    "CNPGP-R8-AC-08",
-    "CNPGP-R8-AC-09",
-    "CNPGP-R8-AC-10",
-    "CNPGP-R8-AC-11",
-    "CNPGP-R8-AC-12"
-  ],
-  "r8_requirements": [
-    "CNPGP-R64",
-    "CNPGP-R65",
-    "CNPGP-R66",
-    "CNPGP-R67",
-    "CNPGP-R68",
-    "CNPGP-R69",
-    "CNPGP-R70",
-    "CNPGP-R71",
-    "CNPGP-R72",
-    "CNPGP-R73",
-    "CNPGP-R74",
-    "CNPGP-R75"
-  ],
   "recommendation": "ADD_DOMAIN_ADAPTERS_NO_CORE_REWRITE",
   "required_case_counts": {
-    "acceptance_total": 95,
-    "dag_total": 65,
+    "acceptance_total": 83,
+    "dag_total": 56,
     "hard_gates": 15,
     "lifecycle": 100,
     "oird_owner_prompts": 8,
@@ -266,14 +230,11 @@
     "r7_acceptance": 6,
     "r7_dag_tasks": 10,
     "r7_requirements": 6,
-    "r8_acceptance": 12,
-    "r8_dag_tasks": 9,
-    "r8_requirements": 12,
-    "requirements_total": 75,
+    "requirements_total": 63,
     "upgrade_regression": 33
   },
   "research_status": "RCA_INTEGRATED__LOCAL_STRUCTURAL_READY",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
   "selected_candidates": [
     "Godot editor",

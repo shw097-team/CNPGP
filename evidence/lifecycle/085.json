@@ -1,53 +1,40 @@
 {
-  "artifact": "Release Readiness",
   "check": {
-    "bytes_checked": 874641,
-    "detail": "085 D17 G07 [Release Readiness] Release Candidate准入決策: source=N1 L8421; refs=7; bytes=874641; row_sha=071cab6f5afeb702",
+    "detail": "085 Release Candidate准入決策: source/OIRP/CKRS/SBB trace and original-input provenance bound",
     "item": "Release Candidate准入決策",
-    "item_digest_matches": "self",
-    "name": "r8-item-specific:D17:085",
+    "name": "item-specific:D17:085",
     "passed": true,
-    "refs_checked": 7,
     "specific_refs": [
       "AMBP/sources.json",
-      "AMBP/OIRP-ATOMS.jsonl",
-      "AMBP/r8/requirement-coverage.tsv",
-      "evidence/windforge/gameplay-cases-results.json",
-      "evidence/render-capture/inked-myth/keyframes/12-zone1-gate.png",
-      "scripts/aes_per_wp.py",
-      "AMBP/current/lifecycle.tsv"
+      "AMBP/OIRP-COVERAGE.json",
+      "evidence/sbb-runtime/coverage.json"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
-  "domain": "FDE Assure / PDQS",
   "domain_id": "D17",
   "errors": [],
   "evidence_refs": [
+    "evidence/windforge/pdqs/rubric.json",
+    "evidence/windforge/qa/execution-records.json",
+    "evidence/repair-r7-2026-12-22/audio-cue-sync.json",
+    "evidence/art-direction/report.json",
     "AMBP/sources.json",
-    "AMBP/OIRP-ATOMS.jsonl",
-    "AMBP/r8/requirement-coverage.tsv",
-    "evidence/windforge/gameplay-cases-results.json",
-    "evidence/render-capture/inked-myth/keyframes/12-zone1-gate.png",
-    "scripts/aes_per_wp.py",
-    "AMBP/current/lifecycle.tsv"
+    "AMBP/OIRP-COVERAGE.json",
+    "evidence/sbb-runtime/coverage.json"
   ],
   "evidence_sha256": {
-    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
-    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
-    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
-    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
-    "evidence/render-capture/inked-myth/keyframes/12-zone1-gate.png": "92a442299ffd13c251781296a65c03c4642b66d6d38dd539cd4d6f279065e9fd",
-    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "scripts/aes_per_wp.py": "56ed832cfc8bb844672c86c9601c46cc510f1efb4bd0fc6e23d0d9acfc440f87"
+    "AMBP/OIRP-COVERAGE.json": "c1e6364007a1a93f44a4219dc416567cf0cbca218251a20cb56d224dc7fb1171",
+    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
+    "evidence/art-direction/report.json": "666e4b83a74369e16e6cd05767b67bcc4fa9494c22c6b4ce6d09cf80008be16f",
+    "evidence/repair-r7-2026-12-22/audio-cue-sync.json": "6806197dd776a506a69c7c5692d3d6cc45283dbf578cc3367f175e1d4c17f39f",
+    "evidence/sbb-runtime/coverage.json": "18fa2880c9ad8876d2ab59e2f5945d36fe63bf0e2cf2ad4b84fa3e4581323ac5",
+    "evidence/windforge/pdqs/rubric.json": "e662bb5b3d21740268fd18c3bcfe4af35a68a57977755b1a54e13c46c93ba3a5",
+    "evidence/windforge/qa/execution-records.json": "10055d97a1b8b8060709418fc0113bd13e51586f78a88c1bf31d85eee1669600"
   },
-  "gate": "G07",
   "item": "Release Candidate准入決策",
-  "item_digest": "071cab6f5afeb70253b4512232eb41395422cfce90814a61f7acccecb8ee013e",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "085",
-  "revision": "2026.12.23-r8",
+  "revision": "2026.12.22-r7",
   "schema_version": 1,
-  "source_ref": "N1 L8421",
-  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

@@ -1,11 +1,11 @@
 {
   "active_profile": "profiles/production/godot-hybrid-3d-active.json",
-  "active_profile_sha256": "1acc7b3e76c657c391cfb5534ac9d3a2cde015b889c7482477656f4685ad7627",
+  "active_profile_sha256": "0ec9237fcfeaf468f1a69fd49af4a81417d747ae44266e6de418a3a6f1e87bfc",
   "adjudication_sha256": "e4698aa4ccea9590aa9e01182cae340e3e9895eb9498474740e1d820ae28c293",
   "formalAdmission": false,
   "host_authenticity_verified": false,
   "kind": "CNPGP_TOOLCHAIN_LOCK_PROFILE_UPDATE",
-  "lock_sha256": "85670792bf46ad1f1ca61f8434be38a1d5769b1c1b5e5b884f3f2fdbce1458ac",
+  "lock_sha256": "0b7105cd7c2dd5804111f690f5090fa33536d1b555c833c2e8a51cde05a393ef",
   "providers_added": [
     "godot-editor",
     "godot-export-templates",
@@ -30,7 +30,7 @@
   "status": "LOCAL_TOOL_SMOKE_VERIFIED_NOT_FORMAL",
   "version_rebind": {
     "basis": "Release identity (0.2.2) and current AMBP r7 baseline preserve the historical 0.1.0 toolchain receipt; lock/profile raw SHA-256 bindings and the cnpgp-local-engine source-tree digest are synchronized to committed UTF-8/LF bytes without rewriting historical raw receipts.",
-    "current_src_tree_digest": "0fdc7d595c6951320b1d5089233f803fdb6b225f501601a792b481501e0489d6",
+    "current_src_tree_digest": "1bedcc6dabae1bb97f294498175167f36d2e6be2fe1dbe3cab5766102b68ddf7",
     "from_version": "0.1.0",
     "historical_src_tree_digest": "e5190a849ada5cd45efbfeb70f6d43b63a7a0dfdcc2cbc6afc6c51f5d22141ba",
     "to_version": "0.2.2"

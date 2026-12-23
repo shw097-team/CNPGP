@@ -79,8 +79,3 @@
 - 本次 release 的 toolchain readback 為 AES 0.9.0/r10、CKRS 0.6.0、Compiler 0.4.0、FDE 0.2.0；歷史 full-stack receipts 的 AES 0.6.0/r7 保持歷史 provenance，不冒充 recompile／reinstall。
 
 **最終狀態：** `MAIN_PRIMARY_RELEASED_V0_2_1 / RELEASE_VERIFIED_LOCAL_STRUCTURAL / TOOLCHAIN_BINDINGS_VERIFIED / FULL_LANDING_VERIFIED_LOCAL_R7 / REMOTE_READBACK_VERIFIED / HISTORY_V0_1_0_V0_2_0_IMMUTABLE / AMBP_R7_CURRENT / LOCAL_HYGIENE_CLEAN / BACKGROUND_ONLY / SESSION_CLOSED`
-
-
-## R8 Amendment Note
-
-The verifier-state wording in this historical closeout describes the v0.2.1 snapshot only; current main is AMBP `2026.12.23-r8`, `CNPGP_FULL_LANDING_VERIFIED_LOCAL_R8`, with closed R-A1..R-D2 evidence under `evidence/r8/`. Historical tags/release assets remain immutable.

@@ -1,1 +1,0 @@
-{"case_id": "U-T15", "checks": [{"name": "hud-menu-settings-input-controls", "observed": null, "passed": true}], "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME", "commands": [], "formal_qualification": false, "host_authenticity_verified": false, "passed": true, "worker": "scripts/run_r8_cases.py"}
