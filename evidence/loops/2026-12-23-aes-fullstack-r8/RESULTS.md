@@ -18,3 +18,5 @@
 - Per-WP AES 0.11.0/r12: 9/9 WP complete in `evidence/r8/aes/` (ALLOW + wrong-scope DENY + result receipt each).
 - Claim boundary: TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME / local structural; formal_qualification=false; host_authenticity_verified=false.
 - Optional nonblocking (not HOLD, not claimed passed): external independent evaluation, J5/host signature, Steam/store/AppID submission, OSS license legal choice, protected CI/ruleset changes.
+
+- Remote readback: `evidence/r8/remote-readback.json` confirms `main = d764d1f598e266cdac9b42a91286d61b3c6b5344` matches the implementation commit; tags v0.1.0..v0.2.2 unchanged.

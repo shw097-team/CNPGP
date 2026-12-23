@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "CNPGP_EVIDENCE_MANIFEST",
-  "created_at": "2026-12-23T10:04:13Z",
+  "created_at": "2026-12-23T10:06:34Z",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -10965,8 +10965,8 @@
     },
     {
       "path": "evidence/loops/2026-12-23-aes-fullstack-r8/FINAL-STATUS.json",
-      "bytes": 1247,
-      "sha256": "8b6ecd02af7998c486a13b76d0568c49e68b00fa48d0fb07c947788bc3e8691b"
+      "bytes": 1435,
+      "sha256": "4b77f3c1e2153a581e0ec4eb00630ca4a42c90fdc80955e1bcc4990f6d8411bf"
     },
     {
       "path": "evidence/loops/2026-12-23-aes-fullstack-r8/GOAL-CARD.json",
@@ -10995,8 +10995,8 @@
     },
     {
       "path": "evidence/loops/2026-12-23-aes-fullstack-r8/RESULTS.md",
-      "bytes": 2794,
-      "sha256": "0e5d38f3ca2de1842a9a4de6ac5506ede388f19ae9461f8b7fea65626655681a"
+      "bytes": 2976,
+      "sha256": "f51e744a31a2cc274ad80544d87e773c81682926786855b1472bd3e46d20c516"
     },
     {
       "path": "evidence/loops/2026-12-23-aes-fullstack-r8/task-list.tsv",
@@ -15007,6 +15007,11 @@
       "path": "evidence/r8/release-verification.json",
       "bytes": 577,
       "sha256": "b07b96d5025d2f26bbbe2e0073d709c183eb5d7d305e470b6769fb1bc282cfd6"
+    },
+    {
+      "path": "evidence/r8/remote-readback.json",
+      "bytes": 1119,
+      "sha256": "e1058d3064ccefa9c7f57ec6237dd51340889548aa6b83490d2fcc30d1746ea1"
     },
     {
       "path": "evidence/r8/secret-scan.json",
@@ -21559,5 +21564,5 @@
       "sha256": "dc338ddd48c7fdaabf2fabf6406006716c0028f29f3122ba256ae74aabbf8151"
     }
   ],
-  "manifest_digest": "083604330ea74de0c470af3f70f2a02e257a471a0bb8429e100bececbf87424d"
+  "manifest_digest": "37919fdbf6e592802e35774255579588c2a2235371cb462f2c57556b7918fb3e"
 }
