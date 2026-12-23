@@ -1,6 +1,7 @@
 dataset	baseline_rows	current_rows	disposition	evidence_ref
 lifecycle	100	100	VERIFIED_LOCAL_FULL_LANDING	AMBP/current/lifecycle.tsv
-upgrade_cases	33	33	PASS_LOCAL_FULL_LANDING	AMBP/current/upgrade-cases.tsv
+upgrade_cases	33	33	PASS_LOCAL_R8_EXECUTED	AMBP/current/upgrade-cases.tsv
 pdqs	60	60	LOCAL_QA_VERIFIED_SEMANTIC_CHAIN_85_75_80	evidence/windforge/pdqs-receipt.json
 hard_gates	15	15	PASS_LOCAL_FULL_LANDING	evidence/windforge/pdqs-receipt.json
-requirements	57	63	VERIFIED_LOCAL_R7_REMEDIATED	AMBP/r7/requirement-coverage.tsv
+requirements	63	75	VERIFIED_LOCAL_R8_EXECUTED	AMBP/r8/requirement-coverage.tsv
+acceptance_cases	83	95	PASS_LOCAL_R8_EXECUTED	AMBP/r8/acceptance-cases.tsv

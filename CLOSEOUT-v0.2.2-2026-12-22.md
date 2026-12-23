@@ -80,3 +80,8 @@
 - Toolchain 回滾：`evidence/toolchain-install/ROLLBACK.md`；private delivery：`evidence/release-v0.2.1/lkg-rollback.json`。
 
 **最終狀態：** `MAIN_PRIMARY_RELEASED_V0_2_2 / RELEASE_VERIFIED_LOCAL_STRUCTURAL / CAPABILITY_REGISTRY_STRUCTURAL_OK / REMOTE_READBACK_VERIFIED / HISTORY_V0_1_0_V0_2_0_V0_2_1_IMMUTABLE / LOCAL_HYGIENE_CLEAN / BACKGROUND_ONLY / SESSION_CLOSED`
+
+
+## R8 Amendment Note
+
+After this v0.2.2 snapshot, main advanced to AMBP `2026.12.23-r8` closing audit residuals R-A1..R-D2 with per-case real evidence under `evidence/r8/`; `v0.2.2` tag and release assets are unchanged.

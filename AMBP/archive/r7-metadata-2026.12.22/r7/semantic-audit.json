@@ -1,0 +1,54 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "errors": [],
+  "external_scope_not_claimed": [
+    "Steam/store submission/AppID",
+    "host attestation/J5/formal qualification",
+    "human preference",
+    "OSS license selection"
+  ],
+  "hard_gates": {
+    "command_records": 15,
+    "passed": 15,
+    "status": "PASS_LOCAL_FULL_LANDING",
+    "total": 15
+  },
+  "kind": "CNPGP_AMBP_R7_SEMANTIC_AUDIT",
+  "lifecycle": {
+    "item_specific_receipts": 100,
+    "rows": 100,
+    "summary": "evidence/repair-r7-2026-12-22/lifecycle-summary.json"
+  },
+  "pdqs": {
+    "command_records": 75,
+    "criteria_na_preregistered": 5,
+    "criteria_pass": 55,
+    "execution_records_ref": "evidence/windforge/qa/execution-records.json",
+    "reviewer_arms_bound": 2,
+    "status": "LOCAL_QA_VERIFIED_SEMANTIC_CHAIN_85_75_80",
+    "thresholds": {
+      "critical_min": 80,
+      "domain_min": 75,
+      "overall_min": 85
+    },
+    "weighted_conservative": 85.2
+  },
+  "r30_audio_latency": {
+    "audio_driver": "WASAPI",
+    "input_latency_ms_mean": 0.195,
+    "input_latency_ms_mean_basis": "mean of two profile means from evidence/repair-r7-2026-12-22/audio-cue-sync.json (0.178, 0.212)",
+    "status": "VERIFIED_LOCAL_R7",
+    "sync_skew_max": 0
+  },
+  "rca_historical": {
+    "loop_b": "NOT_DEMONSTRATED_FOR_THIS_INCIDENT",
+    "natural_first_observation": "UNVERIFIED",
+    "status": "HISTORICAL_PROVENANCE_NOT_CURRENT_HOLD",
+    "tutorial_input": "B0_GAME_LOCAL_REPAIR"
+  },
+  "remaining_holds": [],
+  "result": "EXECUTION_FIRST_REAL_COMMAND_VERIFIED_LOCAL",
+  "revision": "2026.12.22-r7",
+  "schema_version": 1,
+  "status": "QA_SEMANTIC_CHAIN_VERIFIED_LOCAL_R7"
+}

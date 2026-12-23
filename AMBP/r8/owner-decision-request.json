@@ -1,0 +1,15 @@
+{
+  "auto_publish": false,
+  "claim_scope": "POLICY_TEMPLATE_LOCAL",
+  "default_if_no_reply": "HOLD",
+  "kind": "CNPGP_OWNER_DECISION_REQUEST_TEMPLATE",
+  "owner_options": [
+    "RESUME_WITH_NEW_SCOPE",
+    "PROVIDE_BUDGET",
+    "RECONCILE_EFFECT",
+    "STOP_MISSION"
+  ],
+  "revision": "2026.12.23-r8",
+  "schema_version": 1,
+  "status": "NOT_ACTIVE_NO_BLOCKER"
+}

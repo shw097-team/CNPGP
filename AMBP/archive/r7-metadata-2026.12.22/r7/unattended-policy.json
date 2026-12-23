@@ -1,0 +1,19 @@
+{
+  "auto_publish": false,
+  "canonical_writer": "main",
+  "claim_scope": "EXECUTED_RUNTIME_GUARD_LOCAL",
+  "kind": "CNPGP_R7_UNATTENDED_POLICY",
+  "max_active_children": 3,
+  "max_delivery_rounds": 3,
+  "max_engineering_iterations": 5,
+  "max_strategies_per_root": 2,
+  "new_scheduler": false,
+  "no_progress_detector": true,
+  "owner_decision_request": "AMBP/r7/owner-decision-request.json",
+  "revision": "2026.12.22-r7",
+  "runtime_guard": "src/cnpgp/full_landing.py:unattended_step",
+  "schema_version": 1,
+  "single_canonical_writer": true,
+  "single_owner": true,
+  "unknown_effect_policy": "RECONCILE_BEFORE_RETRY"
+}

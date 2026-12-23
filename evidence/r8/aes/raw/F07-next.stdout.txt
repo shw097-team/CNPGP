@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "done": false,
+  "ticket": {
+    "schema_version": 1,
+    "kind": "DISPATCH_TICKET",
+    "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F07",
+    "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f07",
+    "plan_revision": 1,
+    "plan_digest": "a9d0c190c39868ed4703f0564de1e072604d244297e4dec9ac57d1dfe5f0a199",
+    "activation_id": "act2-745458280309a33d",
+    "task_id": "F07",
+    "lane_id": "lane-main-F07",
+    "role": "implementer",
+    "write_scope": [
+      "stack",
+      "profiles",
+      "contracts/cac",
+      "scripts/aes_per_wp.py",
+      "scripts/build_toolchain_adjudication.py",
+      "scripts/verify_toolchain_install_adjudication.py",
+      "evidence/sbb-runtime",
+      "evidence/aes-per-wp",
+      "evidence/full-landing-2026-12-21/aes",
+      "evidence/toolchain-install",
+      "ambp/r8",
+      "evidence/r8",
+      "scripts/run_r8_cases.py",
+      "ambp/owner-authorization-2026-12-23-ambp-r8.md"
+    ],
+    "base_commit": "40e41f35755fe989c59a972e483603b6a670902a",
+    "expected_output_schema": "AES_TASK_RESULT_V1",
+    "single_use_nonce": "5132368b20bec7a73072a0dff7040a1a",
+    "issued_by": "main",
+    "issued_at": "2026-12-23T09:51:06Z",
+    "expires_at": 1798019766.6641548,
+    "state": "ISSUED",
+    "host_authenticity_verified": false,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "ticket_id": "tkt-a7dcfa532b36242c",
+    "digest": "d9dab62c9bd9cc96d2b582274b9a79d021e62c34195674fd9c903329535c3e6d"
+  }
+}

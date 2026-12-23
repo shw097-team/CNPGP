@@ -1,40 +1,53 @@
 {
+  "artifact": "Project Scaffold",
   "check": {
-    "detail": "031 專案初始化、版本及工具准入: source/OIRP/CKRS/SBB trace and original-input provenance bound",
+    "bytes_checked": 817435,
+    "detail": "031 D07 G04/G06 [Project Scaffold] 專案初始化、版本及工具准入: source=N1 L8271; refs=7; bytes=817435; row_sha=c920a624c609f228",
     "item": "專案初始化、版本及工具准入",
-    "name": "item-specific:D07:031",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D07:031",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
       "AMBP/sources.json",
-      "AMBP/OIRP-COVERAGE.json",
-      "evidence/sbb-runtime/coverage.json"
+      "AMBP/OIRP-ATOMS.jsonl",
+      "AMBP/r8/requirement-coverage.tsv",
+      "evidence/windforge/gameplay-cases-results.json",
+      "evidence/render-capture/painted-frontier/keyframes/06-zone0-gate.png",
+      "docs/PLUGIN-INSTALL.md",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "runtime / Godot",
   "domain_id": "D07",
   "errors": [],
   "evidence_refs": [
-    "games/windforge-expedition/project.godot",
-    "games/windforge-expedition/scripts/main.gd",
-    "evidence/windforge/gameplay-cases-results.json",
-    "evidence/windforge/gut.log",
     "AMBP/sources.json",
-    "AMBP/OIRP-COVERAGE.json",
-    "evidence/sbb-runtime/coverage.json"
+    "AMBP/OIRP-ATOMS.jsonl",
+    "AMBP/r8/requirement-coverage.tsv",
+    "evidence/windforge/gameplay-cases-results.json",
+    "evidence/render-capture/painted-frontier/keyframes/06-zone0-gate.png",
+    "docs/PLUGIN-INSTALL.md",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "AMBP/OIRP-COVERAGE.json": "c1e6364007a1a93f44a4219dc416567cf0cbca218251a20cb56d224dc7fb1171",
-    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
-    "evidence/sbb-runtime/coverage.json": "18fa2880c9ad8876d2ab59e2f5945d36fe63bf0e2cf2ad4b84fa3e4581323ac5",
-    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
-    "games/windforge-expedition/project.godot": "1a5d102a4a184b4cb0dda1087cf0fcc566cf7756d0459ba0acbb0194cc503104",
-    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f"
+    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
+    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
+    "docs/PLUGIN-INSTALL.md": "9b200a8191566908e457b89af591dd3e418095e34ef6e5587abe3e07f04ea7f6",
+    "evidence/render-capture/painted-frontier/keyframes/06-zone0-gate.png": "efc233a6e999686e1469682c0af921564ff46679e99efe3ffd54f10ace2db66a",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7"
   },
+  "gate": "G04/G06",
   "item": "專案初始化、版本及工具准入",
+  "item_digest": "c920a624c609f228b521c166c7e060d1d1a6ffbc5f6edd105323ae0b81a584b5",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "031",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8271",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

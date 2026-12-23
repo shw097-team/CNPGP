@@ -1,0 +1,57 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py",
+    "--worker",
+    "CNPGP-AC-14"
+  ],
+  "case_group": "acceptance",
+  "case_id": "CNPGP-AC-14",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "command": "-B C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py --worker CNPGP-AC-14",
+  "cwd": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+  "duration_ms": 117,
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_CASE_EXECUTION_RECEIPT",
+  "passed": true,
+  "revision": "2026.12.23-r8",
+  "schema_version": 1,
+  "started_at": "2026-12-23T09:56:39Z",
+  "status": "PASS_LOCAL_R8_EXECUTED",
+  "stderr_ref": "evidence/r8/raw/acceptance/CNPGP-AC-14.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 501,
+  "stdout_ref": "evidence/r8/raw/acceptance/CNPGP-AC-14.stdout.txt",
+  "stdout_sha256": "f11f9f411ccd725205e07105cbee63c89463d7e8b2e879d3040dd3a0f27cae1e",
+  "worker_result": {
+    "case_id": "CNPGP-AC-14",
+    "checks": [
+      {
+        "name": "browser-report",
+        "observed": {
+          "path": "evidence/browser/browser-report.json",
+          "predicate": true
+        },
+        "passed": true
+      },
+      {
+        "name": "browser-report-file",
+        "observed": {
+          "bytes": 8326,
+          "exists": true,
+          "path": "evidence/browser/browser-report.json"
+        },
+        "passed": true
+      }
+    ],
+    "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+    "commands": [],
+    "formal_qualification": false,
+    "host_authenticity_verified": false,
+    "passed": true,
+    "worker": "scripts/run_r8_cases.py"
+  }
+}

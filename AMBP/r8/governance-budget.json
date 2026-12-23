@@ -1,0 +1,18 @@
+{
+  "blocking_holds": [],
+  "canonical_writer": "Main",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "external_optional_nonblocking": true,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_GOVERNANCE_BUDGET",
+  "new_scheduler": false,
+  "new_state_machine": false,
+  "new_task_store": false,
+  "note": "R8 remediation adds no scheduler/daemon/store; all work uses the existing AES full-stack control plane and Main single writer.",
+  "remaining_holds": [],
+  "revision": "2026.12.23-r8",
+  "schema_version": 1,
+  "single_canonical_writer": true,
+  "single_owner": true
+}

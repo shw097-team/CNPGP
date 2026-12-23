@@ -1,0 +1,38 @@
+{
+  "done": false,
+  "ok": true,
+  "ticket": {
+    "activation_id": "act2-155aaa3cd5f05f59",
+    "base_commit": "40e41f35755fe989c59a972e483603b6a670902a",
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "digest": "f340a519a61f6d789684e6bc9395fcc4e1ed2a7d3fbbbf6aba365b45e2f099ee",
+    "expected_output_schema": "AES_TASK_RESULT_V1",
+    "expires_at": 1798019763.1345959,
+    "host_authenticity_verified": false,
+    "issued_at": "2026-12-23T09:51:03Z",
+    "issued_by": "main",
+    "kind": "DISPATCH_TICKET",
+    "lane_id": "lane-main-F05",
+    "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F05",
+    "plan_digest": "2d6ffb68b7a74ab7c75a9393246afa7a711c033d579ca22314b05d07fa882402",
+    "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f05",
+    "plan_revision": 1,
+    "role": "implementer",
+    "schema_version": 1,
+    "single_use_nonce": "72766cf81494fb80a0e2aaf92fe04c96",
+    "state": "ISSUED",
+    "task_id": "F05",
+    "ticket_id": "tkt-7d9ea5a175e0efae",
+    "write_scope": [
+      "scripts/render_capture.py",
+      "scripts/run_rendered_journey.py",
+      "scripts/capture_window_audit.py",
+      "evidence/render-capture",
+      "evidence/full-landing-2026-12-21/render-capture",
+      "ambp/r8",
+      "evidence/r8",
+      "scripts/run_r8_cases.py",
+      "ambp/owner-authorization-2026-12-23-ambp-r8.md"
+    ]
+  }
+}

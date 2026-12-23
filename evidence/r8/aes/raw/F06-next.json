@@ -1,0 +1,43 @@
+{
+  "done": false,
+  "ok": true,
+  "ticket": {
+    "activation_id": "act2-c3d733858dfeee2f",
+    "base_commit": "40e41f35755fe989c59a972e483603b6a670902a",
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "digest": "411869e357f83a22dacc558c963e7f26a4e45c11c8332d1d232803d9ec53625c",
+    "expected_output_schema": "AES_TASK_RESULT_V1",
+    "expires_at": 1798019764.886909,
+    "host_authenticity_verified": false,
+    "issued_at": "2026-12-23T09:51:04Z",
+    "issued_by": "main",
+    "kind": "DISPATCH_TICKET",
+    "lane_id": "lane-main-F06",
+    "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F06",
+    "plan_digest": "ae0314cf47de521279c0aa1c7c810413c6869fb4908e477694dbdef3c9da4f22",
+    "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f06",
+    "plan_revision": 1,
+    "role": "implementer",
+    "schema_version": 1,
+    "single_use_nonce": "86bd4cb3593cfd56c3b4b681057fad82",
+    "state": "ISSUED",
+    "task_id": "F06",
+    "ticket_id": "tkt-8f7d8751d5764848",
+    "write_scope": [
+      "games/windforge-expedition/scripts/art_direction.gd",
+      "games/windforge-expedition/shaders",
+      "games/windforge-expedition/scripts/main.gd",
+      "generators/reference-pack",
+      "evidence/art-direction",
+      "evidence/golden-art",
+      "evidence/windforge/renders",
+      "scripts/build_art_direction.py",
+      "scripts/verify_dual_art.py",
+      "verification/art-direction.md",
+      "ambp/r8",
+      "evidence/r8",
+      "scripts/run_r8_cases.py",
+      "ambp/owner-authorization-2026-12-23-ambp-r8.md"
+    ]
+  }
+}

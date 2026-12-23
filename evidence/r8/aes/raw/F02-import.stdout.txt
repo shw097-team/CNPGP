@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "goal_binding": {
+    "ok": true,
+    "schema_version": 1,
+    "kind": "GOAL_BINDING",
+    "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F02",
+    "goal_key": "d80aade679235d1e9059c96594e0e99529f4ae19fcb68b9095a0ac2f8496df9d",
+    "goal_id": "goal-cnpgp-r8-fullstack-2026-12-23-f02",
+    "goal_digest": "0b9060e4e31f3a7e7d7f1f1018941f1475472056b9a2f879a8e6f735281acf10",
+    "objective_digest": "3038a26bdf2fca496c8466b2448e5aed13df379ab22f13f1c2f24dfa468ce7f5",
+    "native_goal_ref": null,
+    "source": "PORTABLE_GOAL",
+    "bound_at": "2026-12-23T09:50:50Z",
+    "host_receipt_id": null,
+    "host_authenticity_verified": false,
+    "digest": "ec49f15e147367f4596543519c65c1d069a7e5e0c34860cc2002bcafc0455f30",
+    "reused": false
+  },
+  "plan_revision": {
+    "schema_version": 1,
+    "kind": "PLAN_REVISION",
+    "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f02",
+    "revision": 1,
+    "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F02",
+    "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "goal_id": "goal-cnpgp-r8-fullstack-2026-12-23-f02",
+    "status": "ACTIVE",
+    "tasks": [
+      {
+        "task_id": "F02",
+        "depends_on": [],
+        "lane_id": "lane-main-F02",
+        "write_scope": [
+          "ambp/sources.json",
+          "ambp/oirp-atoms.jsonl",
+          "ambp/oirp-coverage.json",
+          "ambp/oirp-cr-open.md",
+          "ambp/bundle",
+          "ambp/current",
+          "ambp/r6",
+          "ambp/readme.md",
+          "ambp/master-blueprint.md",
+          "ambp/handoff-ambp-r6.md",
+          "ambp/owner-authorization-2026-12-21-ambp-r6.md",
+          "ambp/archive/bundle-2026.12.21-r5",
+          "ambp/archive/r5-metadata-2026.12.21",
+          "ambp/archive/sources-2026.12.21-r5.json",
+          "ambp/machine",
+          "scripts/build_ambp_r6.py",
+          "scripts/verify_ambp_upgrade.py",
+          "tests/test_ambp_r6.py",
+          "ambp/r8",
+          "evidence/r8",
+          "scripts/run_r8_cases.py",
+          "ambp/owner-authorization-2026-12-23-ambp-r8.md"
+        ],
+        "expected": "True Compiler 0.4.0 r6 bundle with full-landing requirements/cases/DAG/OIRP and current status; historical r4/r5 immutable",
+        "input_digest": "8290ac559d2617349e30990926c122a56980b1211a3cf64c5894f3d2de02f1ca",
+        "acceptance_ref": "verification/AMBP-R8-ACCEPTANCE.md",
+        "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md"
+      }
+    ],
+    "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+    "actor": "main",
+    "created_at": "2026-12-23T09:50:50Z",
+    "digest": "de0944f2223d5043875e12da0cc439d904b147975f359926a98fd7394130e27b"
+  },
+  "reused": false
+}

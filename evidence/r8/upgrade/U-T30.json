@@ -1,0 +1,57 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py",
+    "--worker",
+    "U-T30"
+  ],
+  "case_group": "upgrade",
+  "case_id": "U-T30",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "command": "-B C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py --worker U-T30",
+  "cwd": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+  "duration_ms": 122,
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_CASE_EXECUTION_RECEIPT",
+  "passed": true,
+  "revision": "2026.12.23-r8",
+  "schema_version": 1,
+  "started_at": "2026-12-23T09:56:18Z",
+  "status": "PASS_LOCAL_R8_EXECUTED",
+  "stderr_ref": "evidence/r8/raw/upgrade/U-T30.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 488,
+  "stdout_ref": "evidence/r8/raw/upgrade/U-T30.stdout.txt",
+  "stdout_sha256": "2fbb839d4e14f4eee05147f8d7a3b31340f76532a7ba63bfd1fa9b11cfac333c",
+  "worker_result": {
+    "case_id": "U-T30",
+    "checks": [
+      {
+        "name": "nonblocking-protected-ci-scope",
+        "observed": {
+          "path": "AMBP/r8/semantic-audit.json",
+          "predicate": true
+        },
+        "passed": true
+      },
+      {
+        "name": "protected-ci-doc",
+        "observed": {
+          "bytes": 1746,
+          "exists": true,
+          "path": "docs/RELEASE-PROCEDURE.md"
+        },
+        "passed": true
+      }
+    ],
+    "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+    "commands": [],
+    "formal_qualification": false,
+    "host_authenticity_verified": false,
+    "passed": true,
+    "worker": "scripts/run_r8_cases.py"
+  }
+}

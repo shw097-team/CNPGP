@@ -1,40 +1,53 @@
 {
+  "artifact": "Level Slice",
   "check": {
-    "detail": "038 代表性關卡及遭遇: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "bytes_checked": 44593,
+    "detail": "038 D08 G02/G05/G06 [Level Slice] 代表性關卡及遭遇: source=N1 L8285; refs=7; bytes=44593; row_sha=366bb39ed5b9c76a",
     "item": "代表性關卡及遭遇",
-    "name": "item-specific:D08:038",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D08:038",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
-      "games/windforge-expedition/contracts/slice.json",
-      "games/windforge-expedition/scripts/core/game_state.gd",
-      "evidence/windforge/gameplay-cases-results.json"
+      "src/cnpgp/procedural.py",
+      "evidence/r8/procedural/terrain.json",
+      "evidence/r8/procedural/navigation.json",
+      "evidence/r8/procedural/physics.json",
+      "games/windforge-expedition/assets/models/forge_gate.lod0.glb.import",
+      "evidence/r8/aes/wps/F05/verify-grant-deny.json",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "AAF / AD-VQA",
   "domain_id": "D08",
   "errors": [],
   "evidence_refs": [
-    "evidence/assets-3d/report.json",
-    "evidence/art-direction/report.json",
-    "evidence/golden-art/painted-frontier/index.json",
-    "evidence/golden-art/inked-myth/index.json",
-    "games/windforge-expedition/contracts/slice.json",
-    "games/windforge-expedition/scripts/core/game_state.gd",
-    "evidence/windforge/gameplay-cases-results.json"
+    "src/cnpgp/procedural.py",
+    "evidence/r8/procedural/terrain.json",
+    "evidence/r8/procedural/navigation.json",
+    "evidence/r8/procedural/physics.json",
+    "games/windforge-expedition/assets/models/forge_gate.lod0.glb.import",
+    "evidence/r8/aes/wps/F05/verify-grant-deny.json",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "evidence/art-direction/report.json": "666e4b83a74369e16e6cd05767b67bcc4fa9494c22c6b4ce6d09cf80008be16f",
-    "evidence/assets-3d/report.json": "ec5ed0e97c91f038276499d715c0a7212954ca10a145c3c5ad7585d02b6227f8",
-    "evidence/golden-art/inked-myth/index.json": "b2d59c1a6aa336465bb9e191762ad243428a6819dbb7cf10bcafcfdf8b1684b6",
-    "evidence/golden-art/painted-frontier/index.json": "0c4ed573475f046792e6755be4a38bda0050321a303ecc9c8ddfb553a59a33bb",
-    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
-    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "evidence/r8/aes/wps/F05/verify-grant-deny.json": "4f12de708fd973afb02e70bfbf33059551b8b722fae8d07ad8596a21f2d0cc8d",
+    "evidence/r8/procedural/navigation.json": "59d71c6f8e49c83fa82c16260af9d35d9e2627099d273b2d51726d45903397a0",
+    "evidence/r8/procedural/physics.json": "910337a156c303c4c76e12cb5108b798d4c098cea8574b51c2dc0d84c2c2ecad",
+    "evidence/r8/procedural/terrain.json": "efbde1c029365ba152ddfe9acc919b0c9c90c9a475d2a8a837b4eba2828ade36",
+    "games/windforge-expedition/assets/models/forge_gate.lod0.glb.import": "098138d2df6f89c49e084cea8e27907039c76a091429cb08f1f38a3544eb77c6",
+    "src/cnpgp/procedural.py": "c7ddf3411950c61427aeed6efda8e6f2d51595d244ec78b24127e745e57cb39d"
   },
+  "gate": "G02/G05/G06",
   "item": "代表性關卡及遭遇",
+  "item_digest": "366bb39ed5b9c76a97224ada656be045702b56723f8acb943e01539b09f584f0",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "038",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8285",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

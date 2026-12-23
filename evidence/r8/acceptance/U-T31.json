@@ -1,0 +1,67 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py",
+    "--worker",
+    "U-T31"
+  ],
+  "case_group": "acceptance",
+  "case_id": "U-T31",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "command": "-B C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py --worker U-T31",
+  "cwd": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+  "duration_ms": 4463,
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_CASE_EXECUTION_RECEIPT",
+  "passed": true,
+  "revision": "2026.12.23-r8",
+  "schema_version": 1,
+  "started_at": "2026-12-23T09:58:13Z",
+  "status": "PASS_LOCAL_R8_EXECUTED",
+  "stderr_ref": "evidence/r8/raw/acceptance/U-T31.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 1380,
+  "stdout_ref": "evidence/r8/raw/acceptance/U-T31.stdout.txt",
+  "stdout_sha256": "907b7f83d541b59a7792add8f7278ec39b97d53ee4ea43a993cc797d6ce82a7d",
+  "worker_result": {
+    "case_id": "U-T31",
+    "checks": [
+      {
+        "name": "release-verifier",
+        "observed": {
+          "argv": [
+            "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "-B",
+            "scripts/verify_release.py"
+          ],
+          "exit_code": 0
+        },
+        "passed": true
+      }
+    ],
+    "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+    "commands": [
+      {
+        "argv": [
+          "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "-B",
+          "scripts/verify_release.py"
+        ],
+        "duration_s": 4.344,
+        "exit_code": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_tail": "",
+        "stdout_bytes": 521,
+        "stdout_sha256": "fc3d3e4b51a17a5442934290df98d6875f1b534aed53af8586f83af96568894c",
+        "stdout_tail": "{\"schema_version\": 1, \"kind\": \"CNPGP_RELEASE_VERIFICATION\", \"status\": \"RELEASE_VERIFIED_LOCAL_STRUCTURAL\", \"ok\": true, \"version\": \"0.2.2\", \"release_status\": \"MAIN_PRIMARY_RELEASED_V0_2_2\", \"claim_scope\": \"TEST_ENV_ONLY_LOCAL_STRUCTURAL\", \"formal_qualification\": false, \"host_authenticity_verified\": false, \"checks\": {\"version_and_status\": true, \"artifacts_and_checksums\": true, \"plugin_tree_manifest\": true, \"zip_hygiene\": true, \"release_docs\": true, \"toolchain_bindings\": true, \"delivery_manifest\": true}, \"errors\": []}\n"
+      }
+    ],
+    "formal_qualification": false,
+    "host_authenticity_verified": false,
+    "passed": true,
+    "worker": "scripts/run_r8_cases.py"
+  }
+}

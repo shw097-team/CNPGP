@@ -1,0 +1,17 @@
+{
+  "aes": "0.11.0/r12",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_CONTROL_RECEIPTS",
+  "formal_qualification": false,
+  "grant_id": "grant-640edba49b5c2e57",
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_PER_WP_AES_E2E_COMPLETE",
+  "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F09",
+  "receipt_ref": "evidence/r8/aes/wps/F09/result-receipt.json",
+  "result_digest": "31fc059253939d16c3a916e72162691b3ea126be641f8ee8a4105c80f9d2bc22",
+  "result_ref": "evidence/r8/aes/results/F09.json",
+  "schema_version": 1,
+  "ticket_id": "tkt-fb6e1a92fa40d18d",
+  "verify_allow": true,
+  "verify_deny_wrong_scope": true,
+  "wp": "F09"
+}

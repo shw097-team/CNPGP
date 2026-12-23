@@ -40,3 +40,7 @@ description: Use to implement or verify game runtime authority, deterministic si
 ## Acceptance refs
 
 - G04, CNPGP-AC-07/08/12/13, `evidence/browser/browser-report.json`.
+
+
+## R8 Current Entry
+- Current AMBP R8: `AMBP/r8/acceptance-cases.tsv`, `AMBP/r8/requirement-coverage.tsv`, `evidence/r8/acceptance/<id>.json`; legacy `AMBP/current/upgrade-cases.tsv` points to per-case `evidence/r8/upgrade/U-Txx.json`.

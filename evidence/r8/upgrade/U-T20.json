@@ -1,0 +1,84 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py",
+    "--worker",
+    "U-T20"
+  ],
+  "case_group": "upgrade",
+  "case_id": "U-T20",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "command": "-B C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py --worker U-T20",
+  "cwd": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+  "duration_ms": 125,
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_CASE_EXECUTION_RECEIPT",
+  "passed": true,
+  "revision": "2026.12.23-r8",
+  "schema_version": 1,
+  "started_at": "2026-12-23T09:56:07Z",
+  "status": "PASS_LOCAL_R8_EXECUTED",
+  "stderr_ref": "evidence/r8/raw/upgrade/U-T20.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 898,
+  "stdout_ref": "evidence/r8/raw/upgrade/U-T20.stdout.txt",
+  "stdout_sha256": "3104ffdfb6fc3ea57491679c4f433cb1c816e3343bcc6b665eccbfc75b93b585",
+  "worker_result": {
+    "case_id": "U-T20",
+    "checks": [
+      {
+        "name": "pdqs-receipt",
+        "observed": {
+          "bytes": 31787,
+          "exists": true,
+          "path": "evidence/windforge/pdqs-receipt.json"
+        },
+        "passed": true
+      },
+      {
+        "name": "qa-execution-records",
+        "observed": {
+          "bytes": 240754,
+          "exists": true,
+          "path": "evidence/windforge/qa/execution-records.json"
+        },
+        "passed": true
+      },
+      {
+        "name": "qa-rubric-thresholds",
+        "observed": {
+          "path": "evidence/windforge/pdqs/rubric.json",
+          "predicate": true
+        },
+        "passed": true
+      },
+      {
+        "name": "qa-disposition",
+        "observed": {
+          "path": "evidence/windforge/qa-disposition.json",
+          "predicate": true
+        },
+        "passed": true
+      },
+      {
+        "name": "current-pdqs-60",
+        "observed": null,
+        "passed": true
+      },
+      {
+        "name": "current-hg-15",
+        "observed": null,
+        "passed": true
+      }
+    ],
+    "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+    "commands": [],
+    "formal_qualification": false,
+    "host_authenticity_verified": false,
+    "passed": true,
+    "worker": "scripts/run_r8_cases.py"
+  }
+}

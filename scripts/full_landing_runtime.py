@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Build and verify local SBB runtime acquisition decisions for all WPs."""
+"""Build and verify canonical local SBB runtime acquisition decisions (R8).
+
+Every decision is validated against
+``contracts/domain/acquisition-decision.schema.json`` through the real
+jsonschema validator and records honest local state ``Selected`` (never
+``Qualified``/``Active``). Local verification is binding evidence, not formal
+provider qualification.
+"""
 
 from __future__ import annotations
 
@@ -17,7 +24,7 @@ SRC = ROOT / "src"
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 
-from cnpgp.full_landing import sha256_file, validate_sbb_coverage  # noqa: E402
+from cnpgp.full_landing import validate_sbb_coverage  # noqa: E402
 
 
 RUNTIME = ROOT / "evidence" / "sbb-runtime"
@@ -44,132 +51,150 @@ def _lock_provider(lock: dict[str, Any], provider_id: str) -> dict[str, Any]:
     for item in lock.get("providers", []):
         if isinstance(item, dict) and item.get("id") == provider_id:
             return item
-    raise SystemExit(f"missing provider in toolchain.lock.json: {provider_id}")
+    return {}
 
 
-def _file_digest(preferred: list[str], fallback: str) -> str:
-    for rel in preferred:
-        p = ROOT / rel
-        if p.is_file():
-            return sha256_file(p)
-    return sha256_file(ROOT / fallback)
+def _audit_license(pid: str) -> dict[str, Any]:
+    audit = read_json(ROOT / "stack/provider-license-audit.json")
+    for entry in audit.get("entries", []):
+        if entry.get("provider_id") == pid:
+            return entry
+    return {}
 
 
-def build_one(wp: str, lock: dict[str, Any], schema_digest: str) -> dict[str, Any]:
-    common_refs = {
-        "rights_ref": "evidence/toolchain-install/result.json",
-        "smoke_receipt_ref": "evidence/toolchain-install/result.json",
-        "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
-        "qualification_evidence_ref": "evidence/toolchain-install/result.json",
+WP_SPECS: dict[str, dict[str, str]] = {
+    "F02": {
+        "capability": "design.compile", "provider": "aes-pa-ases", "version": "0.5.0",
+        "origin": "PA-ASES Blueprint Compiler 0.5.0 skill contract + local pa-ases 0.1.0 runtime",
+        "profile": "core",
+        "reason": "R8 AMBP is compiled by the real pa-ases Compiler from AMBP/sources.json with digest-bound four PACK bundle; reuse is locally verified, not formally qualified.",
+    },
+    "F03": {
+        "capability": "game.validate", "provider": "python", "version": "3.11.9",
+        "origin": "local Python 3.11.9 + CNPGP fail-closed runtime guards",
+        "profile": "core",
+        "reason": "Core fail-closed runtime gates are executed by local Python with pytest regression evidence; local verification only.",
+    },
+    "F04": {
+        "capability": "gameplay.implement", "provider": "godot", "version": "4.8.stable.official.6b1d9928d",
+        "origin": "local Godot 4.8 editor/runtime toolchain",
+        "profile": "godot-hybrid-3d",
+        "reason": "Windforge action-workshop complete loop runs on Godot 4.8 with real gameplay cases and GUT receipts; local verification only.",
+    },
+    "F05": {
+        "capability": "game.playtest", "provider": "godot-agent-kit", "version": "0.2.0",
+        "origin": "local Godot Agent Kit adapter with background-only rendered capture",
+        "profile": "godot-hybrid-3d",
+        "reason": "Background-only real rendered capture and journey evidence is produced through the local Godot capture harness; no foreground input is used.",
+    },
+    "F06": {
+        "capability": "material.generate", "provider": "godot", "version": "4.8.stable.official.6b1d9928d",
+        "origin": "Godot 4.8 material/shader pipeline for dual art profiles",
+        "profile": "godot-hybrid-3d",
+        "reason": "Dual-art shaders, golden library and AD-VQA grading are locally executed on Godot 4.8; reuse decision is local structural only.",
+    },
+    "F07": {
+        "capability": "provider.qualify", "provider": "git", "version": "local-git",
+        "origin": "local Git + AES 0.11.0 per-WP control receipts",
+        "profile": "core",
+        "reason": "Per-WP AES control receipts and SBB canonical provider decisions are bound to local git commits and real AES state; no formal provider qualification is claimed.",
+    },
+    "F08": {
+        "capability": "game.validate", "provider": "python", "version": "3.11.9",
+        "origin": "local Python 3.11.9 + PDQS/HG/AD-VQA semantic QA verifier",
+        "profile": "core",
+        "reason": "PDQS 60 criteria and HG 15 real command execution chain are verified by Python fail-closed validators; local evidence only.",
+    },
+    "F09": {
+        "capability": "game.validate", "provider": "python", "version": "3.11.9",
+        "origin": "local Python 3.11.9 + R8 regression and destructive verifiers",
+        "profile": "core",
+        "reason": "R8 full regression, mutation and drift verification runs locally on Python; results remain TEST_ENV_ONLY structural evidence.",
+    },
+    "F10": {
+        "capability": "game.package", "provider": "git", "version": "local-git",
+        "origin": "local Git for commit/push/readback and delivery manifest",
+        "profile": "core",
+        "reason": "Delivery manifest, commit, push and remote readback are executed with local Git under Owner push authority; immutable history is preserved.",
+    },
+}
+
+
+def build_one(wp: str, lock: dict[str, Any]) -> dict[str, Any]:
+    spec = WP_SPECS[wp]
+    pid = spec["provider"]
+    lock_map = {"godot": "godot-editor"}
+    lp = _lock_provider(lock, lock_map.get(pid, pid))
+    audit = _audit_license(pid)
+    license_value = lp.get("license") or audit.get("license")
+    if not license_value:
+        raise SystemExit(f"missing license fact for provider {pid}")
+    version = lp.get("version") or spec["version"]
+    if pid == "git":
+        version = _git_version()
+    evidence_refs = [
+        "stack/toolchain.lock.json",
+        "stack/provider-registry.json",
+        "stack/provider-license-audit.json",
+    ]
+    for extra in ("evidence/toolchain-install/result.json", "evidence/toolchain-install/ROLLBACK.md"):
+        if (ROOT / extra).is_file():
+            evidence_refs.append(extra)
+    seed = {
+        "decision_id": f"SBB-FULL-LANDING-{wp}", "capability": spec["capability"],
+        "provider_id": pid, "version": version, "revision": "2026.12.23-r8",
     }
-    if wp == "F02":
-        selected = {
-            "provider_id": "aes-pa-ases", "version": "0.4.0",
-            "digest": _file_digest(["scripts/build_ambp_r6.py", "scripts/build_ambp_r5.py"], "src/cnpgp/__init__.py"),
-            "schema_digest": schema_digest,
-            "origin": "AES 0.9.0 / PA-ASES Blueprint Compiler 0.4.0 local plugin runtime",
-            "license": "LicenseRef-CNPGP-Proprietary-Pending",
-            **common_refs,
-        }
-    elif wp == "F03":
-        selected = {
-            "provider_id": "python", "version": "3.11.9",
-            "digest": _file_digest(["src/cnpgp/full_landing.py"], "src/cnpgp/__init__.py"),
-            "schema_digest": schema_digest,
-            "origin": "local Python 3.11.9 (AES doctor evidence)",
-            "license": "PSF-2.0",
-            **common_refs,
-        }
-    elif wp in ("F04", "F06"):
-        lock_prov = _lock_provider(lock, "godot-editor")
-        selected = {
-            "provider_id": "godot", "version": str(lock_prov["version"]),
-            "digest": str(lock_prov["digest"]), "schema_digest": schema_digest,
-            "origin": str(lock_prov["origin"]), "license": str(lock_prov["license"]),
-            **common_refs,
-        }
-    elif wp == "F05":
-        lock_prov = _lock_provider(lock, "godot-agent-kit")
-        selected = {
-            "provider_id": "godot-agent-kit", "version": str(lock_prov["version"]),
-            "digest": str(lock_prov["digest"]), "schema_digest": schema_digest,
-            "origin": str(lock_prov["origin"]), "license": str(lock_prov["license"]),
-            **common_refs,
-        }
-    elif wp == "F07":
-        selected = {
-            "provider_id": "aes-ckrs", "version": "0.6.0",
-            "digest": sha256_file(ROOT / "evidence/ambp-upgrade-r5/ckrs-v060-version.json"),
-            "schema_digest": schema_digest,
-            "origin": "local AES-CKRS 0.6.0 matching tree 6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
-            "license": "LicenseRef-CKRS-Proprietary-Pending",
-            **common_refs,
-        }
-    elif wp in ("F08", "F09"):
-        preferred = ["scripts/build_full_landing_qa.py", "scripts/verify_full_landing.py", "src/cnpgp/full_landing.py"]
-        selected = {
-            "provider_id": "python", "version": "3.11.9",
-            "digest": _file_digest(preferred, "src/cnpgp/full_landing.py"),
-            "schema_digest": schema_digest,
-            "origin": "local Python 3.11.9 + CNPGP structural verifier runtime",
-            "license": "PSF-2.0",
-            **common_refs,
-        }
-    else:
-        selected = {
-            "provider_id": "git", "version": _git_version(),
-            "digest": _file_digest(["scripts/aes_per_wp.py"], "src/cnpgp/__init__.py"),
-            "schema_digest": schema_digest,
-            "origin": "local Git for commit/push/readback", "license": "GPL-2.0-or-later",
-            **common_refs,
-        }
-    selected.update({
-        "qualification_level": "LOCAL_RUNTIME_VERIFIED_NOT_FORMAL",
-        "formal_qualified": False,
-    })
-    task_titles = {
-        "F02": "AMBP r6 full-landing blueprint compiler",
-        "F03": "core fail-closed runtime gates",
-        "F04": "Windforge complete action-workshop loop",
-        "F05": "background-only real rendered capture",
-        "F06": "dual art direction and golden library",
-        "F07": "AES per-WP control and SBB provider realization",
-        "F08": "PDQS/HG/AD-VQA semantic QA reconstruction",
-        "F09": "full regression, destructive and drift verification",
-        "F10": "delivery, manifest, docs, push and readback",
-    }
+    input_digest = hashlib.sha256(json.dumps(seed, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    rollback_ref = "evidence/toolchain-install/ROLLBACK.md"
+    if not (ROOT / rollback_ref).is_file():
+        rollback_ref = "stack/provider-license-audit.json"
     return {
         "schema_version": 1,
-        "kind": "CNPGP_ACQUISITION_DECISION",
         "decision_id": f"SBB-FULL-LANDING-{wp}",
-        "work_package_id": wp,
-        "requirement_refs": [f"FULL-LANDING-{wp}"],
-        "decision": "Reuse",
-        "research_depth": "R2",
-        "task_title": task_titles.get(wp, wp),
-        "candidates": [selected["provider_id"]],
-        "selected": selected,
-        "rights": {"license": selected["license"], "reviewed": True, "conflicts": []},
-        "provider_state": "Qualified",
-        "created_at": "2026-12-21T00:00:00Z",
-        "expires_at": "2027-01-20T00:00:00Z",
-        "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
-        "formal_qualification_claimed": False,
-        "decided_by": "main",
-        "source_policy": "Reuse actual installed/pinned local tools with receipts; no new fourth runtime or unverified provider.",
+        "state": "Reuse",
+        "depth": "R2",
+        "scope_ref": f"scope:cnpgp-r8-full-landing:{wp}",
+        "capability": spec["capability"],
+        "profile": spec["profile"],
+        "asset_family": None,
+        "input_digest": input_digest,
+        "research_handoff_digest": None,
+        "technology_state": "Selected",
+        "sbb_maturity": "Stage2_ADVISORY",
+        "rights_license": str(license_value),
+        "decision_reason": spec["reason"],
+        "selected_candidate": pid,
+        "rejected_candidates": [],
+        "evidence_refs": evidence_refs,
+        "expires_at": "2027-06-30T00:00:00Z",
+        "rollback_ref": rollback_ref,
     }
+
+
+def _registry_with_canonical_licenses() -> dict[str, Any]:
+    reg = read_json(ROOT / "stack/provider-registry.json")
+    audit = {e["provider_id"]: e["license"] for e in read_json(ROOT / "stack/provider-license-audit.json")["entries"]}
+    canon = {r["provider_id"]: r.get("license") for r in read_json(ROOT / "stack/provider-canonical-records.json")["records"]}
+    providers = []
+    for p in reg.get("providers", []):
+        item = dict(p)
+        if not item.get("license"):
+            item["license"] = canon.get(item.get("provider_id")) or audit.get(item.get("provider_id"))
+        providers.append(item)
+    reg = dict(reg)
+    reg["providers"] = providers
+    return reg
 
 
 def build_all() -> dict[str, Any]:
     lock = read_json(ROOT / "stack/toolchain.lock.json")
-    registry = read_json(ROOT / "stack/provider-registry.json")
-    schema_digest = sha256_file(ROOT / "contracts/domain/provider.schema.json")
-    decisions = [build_one(wp, lock, schema_digest) for wp in REQUIRED_WPS]
+    registry = _registry_with_canonical_licenses()
+    decisions = [build_one(wp, lock) for wp in REQUIRED_WPS]
     DECISIONS.mkdir(parents=True, exist_ok=True)
     for wp, item in zip(REQUIRED_WPS, decisions):
         write_json(DECISIONS / f"{wp}.json", item)
     result = validate_sbb_coverage(
-        decisions, REQUIRED_WPS, root=ROOT, registry=registry, now="2026-12-21T12:00:00Z"
+        decisions, REQUIRED_WPS, root=ROOT, registry=registry, now="2026-12-23T12:00:00Z"
     )
     write_json(RUNTIME / "coverage.json", result)
     print(json.dumps(result, ensure_ascii=False))
@@ -177,11 +202,10 @@ def build_all() -> dict[str, Any]:
 
 
 def verify_existing() -> dict[str, Any]:
-    lock = read_json(ROOT / "stack/toolchain.lock.json")
-    registry = read_json(ROOT / "stack/provider-registry.json")
+    registry = _registry_with_canonical_licenses()
     decisions = [read_json(DECISIONS / f"{wp}.json") for wp in REQUIRED_WPS]
     result = validate_sbb_coverage(
-        decisions, REQUIRED_WPS, root=ROOT, registry=registry, now="2026-12-21T12:00:00Z"
+        decisions, REQUIRED_WPS, root=ROOT, registry=registry, now="2026-12-23T12:00:00Z"
     )
     write_json(RUNTIME / "coverage.json", result)
     print(json.dumps(result, ensure_ascii=False))

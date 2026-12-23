@@ -1,38 +1,53 @@
 {
+  "artifact": "Design Pillars",
   "check": {
-    "detail": "005 設計支柱、核心特色及禁止事項: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "bytes_checked": 823008,
+    "detail": "005 D01 G01 [Design Pillars] 設計支柱、核心特色及禁止事項: source=N1 L8191; refs=7; bytes=823008; row_sha=ec45368958193fb1",
     "item": "設計支柱、核心特色及禁止事項",
-    "name": "item-specific:D01:005",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D01:005",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
-      "games/windforge-expedition/contracts/slice.json",
-      "games/windforge-expedition/scripts/core/game_state.gd",
-      "evidence/windforge/gameplay-cases-results.json"
+      "AMBP/sources.json",
+      "AMBP/OIRP-ATOMS.jsonl",
+      "AMBP/r8/requirement-coverage.tsv",
+      "evidence/windforge/gameplay-cases-results.json",
+      "evidence/golden-art/painted-frontier/painted-frontier-07-zone0-combat.png",
+      "evidence/r8/aes/wps/F03/ticket.json",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "OIRP / game-design",
   "domain_id": "D01",
   "errors": [],
   "evidence_refs": [
     "AMBP/sources.json",
     "AMBP/OIRP-ATOMS.jsonl",
-    "generators/reference-pack/art-bible.md",
-    "games/windforge-expedition/contracts/slice.json",
-    "games/windforge-expedition/scripts/core/game_state.gd",
-    "evidence/windforge/gameplay-cases-results.json"
+    "AMBP/r8/requirement-coverage.tsv",
+    "evidence/windforge/gameplay-cases-results.json",
+    "evidence/golden-art/painted-frontier/painted-frontier-07-zone0-combat.png",
+    "evidence/r8/aes/wps/F03/ticket.json",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "AMBP/OIRP-ATOMS.jsonl": "8ace9d02f01fd2bca750cf2cc3420d87c210cefa8dab5d0152e46df480d40304",
-    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
-    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
-    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d",
-    "generators/reference-pack/art-bible.md": "3275c80b3c63037e50034cb1e99d6d3fa7a11b13b959c90587741922778c8b5f"
+    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
+    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
+    "evidence/golden-art/painted-frontier/painted-frontier-07-zone0-combat.png": "af029f3a3acc28f2899972425a7e9158c7cffb586fbf72c5ccb7a67b4083aaf8",
+    "evidence/r8/aes/wps/F03/ticket.json": "6f6d60ec746f6f9d79063c85c83e016fa9048ff0f1a43df3f081e119a7aa8592",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7"
   },
+  "gate": "G01",
   "item": "設計支柱、核心特色及禁止事項",
+  "item_digest": "ec45368958193fb15961de7e46dbc13369c35c832f35624cdf0b5a3d326ab04c",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "005",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8191",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

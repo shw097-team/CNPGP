@@ -1,41 +1,27 @@
 {
-  "candidates": [
-    "git"
-  ],
-  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
-  "created_at": "2026-12-21T00:00:00Z",
-  "decided_by": "main",
-  "decision": "Reuse",
+  "asset_family": null,
+  "capability": "game.package",
   "decision_id": "SBB-FULL-LANDING-F10",
-  "expires_at": "2027-01-20T00:00:00Z",
-  "formal_qualification_claimed": false,
-  "kind": "CNPGP_ACQUISITION_DECISION",
-  "provider_state": "Qualified",
-  "requirement_refs": [
-    "FULL-LANDING-F10"
+  "decision_reason": "Delivery manifest, commit, push and remote readback are executed with local Git under Owner push authority; immutable history is preserved.",
+  "depth": "R2",
+  "evidence_refs": [
+    "stack/toolchain.lock.json",
+    "stack/provider-registry.json",
+    "stack/provider-license-audit.json",
+    "evidence/toolchain-install/result.json",
+    "evidence/toolchain-install/ROLLBACK.md"
   ],
-  "research_depth": "R2",
-  "rights": {
-    "conflicts": [],
-    "license": "GPL-2.0-or-later",
-    "reviewed": true
-  },
+  "expires_at": "2027-06-30T00:00:00Z",
+  "input_digest": "4ed2d9c728fef118ef287d1ebecdd8e20407ecccb4e3cab57b3d95fc99788c08",
+  "profile": "core",
+  "rejected_candidates": [],
+  "research_handoff_digest": null,
+  "rights_license": "GPL-2.0-only",
+  "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+  "sbb_maturity": "Stage2_ADVISORY",
   "schema_version": 1,
-  "selected": {
-    "digest": "484b945250e6475a36d0a70e080e883c823ea83b414231932069d0c3b8705777",
-    "formal_qualified": false,
-    "license": "GPL-2.0-or-later",
-    "origin": "local Git for commit/push/readback",
-    "provider_id": "git",
-    "qualification_evidence_ref": "evidence/toolchain-install/result.json",
-    "qualification_level": "LOCAL_RUNTIME_VERIFIED_NOT_FORMAL",
-    "rights_ref": "evidence/toolchain-install/result.json",
-    "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
-    "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
-    "smoke_receipt_ref": "evidence/toolchain-install/result.json",
-    "version": "2.53.0.windows.1"
-  },
-  "source_policy": "Reuse actual installed/pinned local tools with receipts; no new fourth runtime or unverified provider.",
-  "task_title": "delivery, manifest, docs, push and readback",
-  "work_package_id": "F10"
+  "scope_ref": "scope:cnpgp-r8-full-landing:F10",
+  "selected_candidate": "git",
+  "state": "Reuse",
+  "technology_state": "Selected"
 }

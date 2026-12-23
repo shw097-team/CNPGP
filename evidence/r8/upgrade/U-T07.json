@@ -1,0 +1,81 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py",
+    "--worker",
+    "U-T07"
+  ],
+  "case_group": "upgrade",
+  "case_id": "U-T07",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "command": "-B C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py --worker U-T07",
+  "cwd": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+  "duration_ms": 925,
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_CASE_EXECUTION_RECEIPT",
+  "passed": true,
+  "revision": "2026.12.23-r8",
+  "schema_version": 1,
+  "started_at": "2026-12-23T09:56:01Z",
+  "status": "PASS_LOCAL_R8_EXECUTED",
+  "stderr_ref": "evidence/r8/raw/upgrade/U-T07.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 1015,
+  "stdout_ref": "evidence/r8/raw/upgrade/U-T07.stdout.txt",
+  "stdout_sha256": "7981de85daffebbfaa838d3a73f360417c413be8d4f78b40546ce652569adfb6",
+  "worker_result": {
+    "case_id": "U-T07",
+    "checks": [
+      {
+        "name": "sbb-schema-tests",
+        "observed": {
+          "exit_code": 0,
+          "pytest_args": [
+            "tests/test_full_landing_runtime.py",
+            "-k",
+            "sbb"
+          ]
+        },
+        "passed": true
+      },
+      {
+        "name": "sbb-coverage",
+        "observed": {
+          "bytes": 269,
+          "exists": true,
+          "path": "evidence/sbb-runtime/coverage.json"
+        },
+        "passed": true
+      }
+    ],
+    "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+    "commands": [
+      {
+        "argv": [
+          "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "-B",
+          "-m",
+          "pytest",
+          "-q",
+          "tests/test_full_landing_runtime.py",
+          "-k",
+          "sbb"
+        ],
+        "duration_s": 0.808,
+        "exit_code": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_tail": "",
+        "stdout_bytes": 80,
+        "stdout_sha256": "c4b808d34f4db00b333696dec1f3a43a2887d8bfe0cb7af07a3cb98ff43a7830",
+        "stdout_tail": "....                                                                     [100%]\n"
+      }
+    ],
+    "formal_qualification": false,
+    "host_authenticity_verified": false,
+    "passed": true,
+    "worker": "scripts/run_r8_cases.py"
+  }
+}

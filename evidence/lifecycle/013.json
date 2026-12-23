@@ -1,38 +1,53 @@
 {
+  "artifact": "Rules & Objectives",
   "check": {
-    "detail": "013 勝敗、挑戰及玩家決策: source/OIRP/CKRS/SBB trace and original-input provenance bound",
+    "bytes_checked": 167368,
+    "detail": "013 D03 G01/G04 [Rules & Objectives] 勝敗、挑戰及玩家決策: source=N1 L8219; refs=7; bytes=167368; row_sha=ca55eaa7ca9af56d",
     "item": "勝敗、挑戰及玩家決策",
-    "name": "item-specific:D03:013",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D03:013",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
       "AMBP/sources.json",
-      "AMBP/OIRP-COVERAGE.json",
-      "evidence/sbb-runtime/coverage.json"
+      "AMBP/OIRP-ATOMS.jsonl",
+      "AMBP/r8/requirement-coverage.tsv",
+      "evidence/windforge/gameplay-cases-results.json",
+      "evidence/r8/aes/wps/F04/verify-grant-allow.json",
+      "evidence/r8/procedural/navigation.json",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "game-design",
   "domain_id": "D03",
   "errors": [],
   "evidence_refs": [
-    "games/windforge-expedition/contracts/slice.json",
-    "games/windforge-expedition/contracts/gameplay-cases.json",
-    "games/windforge-expedition/scripts/core/game_state.gd",
     "AMBP/sources.json",
-    "AMBP/OIRP-COVERAGE.json",
-    "evidence/sbb-runtime/coverage.json"
+    "AMBP/OIRP-ATOMS.jsonl",
+    "AMBP/r8/requirement-coverage.tsv",
+    "evidence/windforge/gameplay-cases-results.json",
+    "evidence/r8/aes/wps/F04/verify-grant-allow.json",
+    "evidence/r8/procedural/navigation.json",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "AMBP/OIRP-COVERAGE.json": "c1e6364007a1a93f44a4219dc416567cf0cbca218251a20cb56d224dc7fb1171",
-    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
-    "evidence/sbb-runtime/coverage.json": "18fa2880c9ad8876d2ab59e2f5945d36fe63bf0e2cf2ad4b84fa3e4581323ac5",
-    "games/windforge-expedition/contracts/gameplay-cases.json": "ac86cc9e1c8637485a8f75ba4590e6fdde0c54c473319f2ef6db316a2be47acb",
-    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
-    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
+    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
+    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
+    "evidence/r8/aes/wps/F04/verify-grant-allow.json": "9fb31c1da6522755ddbb86426f3c8c00916ca67c855629adab8e807d47e3e0b2",
+    "evidence/r8/procedural/navigation.json": "59d71c6f8e49c83fa82c16260af9d35d9e2627099d273b2d51726d45903397a0",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7"
   },
+  "gate": "G01/G04",
   "item": "勝敗、挑戰及玩家決策",
+  "item_digest": "ca55eaa7ca9af56df9bc245ee2dd20932cf87003727a543448560d288c0f3c62",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "013",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8219",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

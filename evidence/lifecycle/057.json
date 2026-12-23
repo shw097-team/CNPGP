@@ -1,36 +1,53 @@
 {
+  "artifact": "Encounter Content",
   "check": {
-    "detail": "057 敵人、遭遇及互動配置: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "bytes_checked": 184119,
+    "detail": "057 D12 G04/G06 [Encounter Content] 敵人、遭遇及互動配置: source=N1 L8342; refs=7; bytes=184119; row_sha=b2df1b37fb41120e",
     "item": "敵人、遭遇及互動配置",
-    "name": "item-specific:D12:057",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D12:057",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
-      "games/windforge-expedition/contracts/slice.json",
-      "games/windforge-expedition/scripts/core/game_state.gd",
-      "evidence/windforge/gameplay-cases-results.json"
+      "AMBP/sources.json",
+      "AMBP/OIRP-ATOMS.jsonl",
+      "AMBP/r8/requirement-coverage.tsv",
+      "evidence/windforge/gameplay-cases-results.json",
+      "verification/QUALITY.md",
+      "scripts/run_fullstack_aes_dogfood.py",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "runtime / content",
   "domain_id": "D12",
   "errors": [],
   "evidence_refs": [
-    "games/windforge-expedition/scripts/main.gd",
-    "games/windforge-expedition/scripts/core/game_state.gd",
-    "evidence/render-capture/painted-frontier/report.json",
-    "games/windforge-expedition/contracts/slice.json",
-    "evidence/windforge/gameplay-cases-results.json"
+    "AMBP/sources.json",
+    "AMBP/OIRP-ATOMS.jsonl",
+    "AMBP/r8/requirement-coverage.tsv",
+    "evidence/windforge/gameplay-cases-results.json",
+    "verification/QUALITY.md",
+    "scripts/run_fullstack_aes_dogfood.py",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
+    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
+    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
     "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
-    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d",
-    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f"
+    "scripts/run_fullstack_aes_dogfood.py": "8b6b6245d6ab9ce31a793298101246dc9137cd142e48e9f4995d1dc402fff613",
+    "verification/QUALITY.md": "48915d4ae7284020e2af45bb0b9cbf1442f6a29d9cc3f99a1cef3360709d3a30"
   },
+  "gate": "G04/G06",
   "item": "敵人、遭遇及互動配置",
+  "item_digest": "b2df1b37fb41120eb2000ee3479b9e9672c47186f7ef34245ed686fc75431754",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "057",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8342",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

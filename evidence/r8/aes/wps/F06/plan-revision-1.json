@@ -1,0 +1,41 @@
+{
+  "actor": "main",
+  "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+  "created_at": "2026-12-23T09:51:04Z",
+  "digest": "ae0314cf47de521279c0aa1c7c810413c6869fb4908e477694dbdef3c9da4f22",
+  "goal_id": "goal-cnpgp-r8-fullstack-2026-12-23-f06",
+  "kind": "PLAN_REVISION",
+  "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F06",
+  "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f06",
+  "revision": 1,
+  "schema_version": 1,
+  "status": "ACTIVE",
+  "tasks": [
+    {
+      "acceptance_ref": "verification/AMBP-R8-ACCEPTANCE.md",
+      "depends_on": [],
+      "expected": "Painted Frontier and Inked Myth profiles switchable in one build with Golden Art Library, original references and real rendered frame AD-VQA",
+      "input_digest": "6b88a4ceaafee398c986ee27b75cb87909f4dc36e23959acce60509a1fc34dda",
+      "lane_id": "lane-main-F06",
+      "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+      "task_id": "F06",
+      "write_scope": [
+        "games/windforge-expedition/scripts/art_direction.gd",
+        "games/windforge-expedition/shaders",
+        "games/windforge-expedition/scripts/main.gd",
+        "generators/reference-pack",
+        "evidence/art-direction",
+        "evidence/golden-art",
+        "evidence/windforge/renders",
+        "scripts/build_art_direction.py",
+        "scripts/verify_dual_art.py",
+        "verification/art-direction.md",
+        "ambp/r8",
+        "evidence/r8",
+        "scripts/run_r8_cases.py",
+        "ambp/owner-authorization-2026-12-23-ambp-r8.md"
+      ]
+    }
+  ]
+}

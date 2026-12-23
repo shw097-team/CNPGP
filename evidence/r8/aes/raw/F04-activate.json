@@ -1,0 +1,56 @@
+{
+  "activation": {
+    "activation_id": "act2-875d3cf6521b5ccd",
+    "authorized_by": "main",
+    "ckrs_binding_digest": null,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "created_at": "2026-12-23T09:51:01Z",
+    "digest": "6d1a4746c861bbd4bab3a819a402124055b519418485a4b730e4a1eabc7a8dbf",
+    "goal_binding_digest": "bf88322d67ac7532ae7b530620422b74be4fe8419717287295aec96039d29265",
+    "goal_digest": "b3df61b28d35ac5bf62167b4b7f20f689363a594f6f952e311374e323dd8197a",
+    "host_authenticity_verified": false,
+    "host_capability_digest": null,
+    "kind": "AES_ACTIVATION_RECEIPT_V2",
+    "lane_matrix_digest": "011ff97710dd777bcd1678d7ecdba6f5308cb93a5fead87076e806f0d8153974",
+    "lane_waves": [
+      1
+    ],
+    "lanes": [
+      {
+        "base_commit": "40e41f35755fe989c59a972e483603b6a670902a",
+        "canonical_writer": false,
+        "lane_id": "lane-main-F04",
+        "read_only": false,
+        "role": "implementer",
+        "single_lane_reason": "Single Main writer for this work package; all child lanes are read-only research/review.",
+        "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+        "write_scope": [
+          "games/windforge-expedition",
+          "generators/blender/aaf3d_generator.py",
+          "generators/recipes/windforge-aaf3d-v1.json",
+          "scripts/build_aaf3d.py",
+          "scripts/run_windforge_journey.py",
+          "scripts/deliver_windforge.py",
+          "evidence/windforge",
+          "evidence/assets-3d",
+          "evidence/delivery-fullstack",
+          "AMBP/r8",
+          "evidence/r8",
+          "scripts/run_r8_cases.py",
+          "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R8.md"
+        ]
+      }
+    ],
+    "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F04",
+    "mode": "M1",
+    "ok": true,
+    "plan_digest": "0528d7cff86478a106d6d40772c81a3f9c17283872d0883a5259854db25a1607",
+    "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f04",
+    "plan_revision": 1,
+    "profile": "aes-joint",
+    "schema_version": 1,
+    "status": "LOCAL_TEST_ENV_ONLY"
+  },
+  "ok": true,
+  "reused": false
+}

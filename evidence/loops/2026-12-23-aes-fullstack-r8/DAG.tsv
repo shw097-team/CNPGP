@@ -1,0 +1,13 @@
+task_id	depends_on	stage	owner	write_scope	expected
+R8-00		L0	Main	evidence/loops/2026-12-23-aes-fullstack-r8/,evidence/loop/r8/	baseline readback
+R8-01	R8-00	L1	R8A1	workstreams/loop-r8/A1-acceptance-traceability-audit.md	acceptance/trace remediation design
+R8-02	R8-00	L1	R8A2	workstreams/loop-r8/A2-provider-capability-audit.md	provider/capability remediation design
+R8-03	R8-00	L1	R8A3	workstreams/loop-r8/A3-lifecycle-governance-audit.md	lifecycle/governance remediation design
+R8-04	R8-00	L1	R8A4	workstreams/loop-r8/A4-adversarial-verification-audit.md	adversarial verification design
+R8-05	R8-01,R8-02,R8-03,R8-04	L2	Main	AMBP/sources.json,AMBP/r8/,AMBP/bundle/,scripts/build_ambp_r8.py	compiled R8 AMBP
+R8-06	R8-05	L2	Main	src/,scripts/,tests/,evidence/r8/,AMBP/r8/	real execution evidence for all acceptance cases
+R8-07	R8-05	L2	Main	stack/,contracts/,src/cnpgp/,scripts/,tests/	schema/coverage/capability implementation
+R8-08	R8-05	L2	Main	AMBP/machine/,AMBP/r8/,evidence/lifecycle/,docs/,skills/,scripts/	item-specific receipts and clean governance docs
+R8-09	R8-06,R8-07,R8-08	L3	Main	scripts/,tests/,evidence/r8/,verification/	full green regression
+R8-10	R8-09	L4	Main	evidence/loops/2026-12-23-aes-fullstack-r8/,workstreams/loop-r8/	adversarial review closed
+R8-11	R8-10	L4	Main	dist/,plugin-dist/,DELIVERY-MANIFEST.json,evidence/release-v0.3.0/,HANDOFF.md	published and readback verified

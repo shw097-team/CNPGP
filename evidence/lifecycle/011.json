@@ -1,34 +1,53 @@
 {
+  "artifact": "Core Gameplay Loop",
   "check": {
-    "detail": "011 核心遊玩循環: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "bytes_checked": 166637,
+    "detail": "011 D03 G01/G04 [Core Gameplay Loop] 核心遊玩循環: source=N1 L8217; refs=7; bytes=166637; row_sha=108fa5d5bf2e95e8",
     "item": "核心遊玩循環",
-    "name": "item-specific:D03:011",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D03:011",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
-      "games/windforge-expedition/contracts/slice.json",
-      "games/windforge-expedition/scripts/core/game_state.gd",
-      "evidence/windforge/gameplay-cases-results.json"
+      "AMBP/sources.json",
+      "AMBP/OIRP-ATOMS.jsonl",
+      "AMBP/r8/requirement-coverage.tsv",
+      "evidence/windforge/gameplay-cases-results.json",
+      "evidence/r8/aes/wps/F03/verify-grant-allow.json",
+      "evidence/r8/aes/wps/F09/lanes.json",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "game-design",
   "domain_id": "D03",
   "errors": [],
   "evidence_refs": [
-    "games/windforge-expedition/contracts/slice.json",
-    "games/windforge-expedition/contracts/gameplay-cases.json",
-    "games/windforge-expedition/scripts/core/game_state.gd",
-    "evidence/windforge/gameplay-cases-results.json"
+    "AMBP/sources.json",
+    "AMBP/OIRP-ATOMS.jsonl",
+    "AMBP/r8/requirement-coverage.tsv",
+    "evidence/windforge/gameplay-cases-results.json",
+    "evidence/r8/aes/wps/F03/verify-grant-allow.json",
+    "evidence/r8/aes/wps/F09/lanes.json",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "games/windforge-expedition/contracts/gameplay-cases.json": "ac86cc9e1c8637485a8f75ba4590e6fdde0c54c473319f2ef6db316a2be47acb",
-    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
-    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
+    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
+    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
+    "evidence/r8/aes/wps/F03/verify-grant-allow.json": "626dff0cfea2563806b873d41f27c08b9d327d9202524ee16247ab98376924b3",
+    "evidence/r8/aes/wps/F09/lanes.json": "68d5ba1052cdac1f476a9574434a7cf0f37f6b7a38ada0e749b023b0b6309f90",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7"
   },
+  "gate": "G01/G04",
   "item": "核心遊玩循環",
+  "item_digest": "108fa5d5bf2e95e82ea47b4fb1ad1c76641d636f6200e08aec9db4f83f5f62ec",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "011",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8217",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

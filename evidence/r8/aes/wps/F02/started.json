@@ -1,0 +1,17 @@
+{
+  "allow": "evidence/r8/aes/wps/F02/verify-grant-allow.json",
+  "allow_digest": "cea84814f8903c54abef23fe3ceb67590e211dd9a6517dab55d0111a8932c088",
+  "base_commit": "40e41f35755fe989c59a972e483603b6a670902a",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_CONTROL_RECEIPTS",
+  "deny": "evidence/r8/aes/wps/F02/verify-grant-deny.json",
+  "deny_digest": "180a8226dff06ecd3c53bd34538de8097b3beac142c2781765e792cfdba04317",
+  "grant": "evidence/r8/aes/wps/F02/grant.json",
+  "grant_id": "grant-53aead47e8c2c680",
+  "lease_id": "lease-bd57fdda96a2d78f",
+  "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F02",
+  "mode": "M1",
+  "task_id": "F02",
+  "ticket": "evidence/r8/aes/wps/F02/ticket.json",
+  "ticket_id": "tkt-796b5fc39cf413ab",
+  "wp": "F02"
+}

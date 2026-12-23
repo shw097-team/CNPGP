@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "mission_id": "CNPGP-E2E-DOGFOOD",
-  "revision": "2026.12.22-r7",
-  "base_ref": "AMBP/archive/bundle-2026.12.21-r6#e14fa2458109a3f455c4ded828c20ac41652cbfe77f382b7c4dac39ba91ef29a",
+  "revision": "2026.12.23-r8",
+  "base_ref": "AMBP/archive/bundle-2026.12.22-r7#393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50",
   "target_ref": "refs/heads/main",
-  "acceptance_ref": "AMBP/r7/acceptance-cases.tsv",
-  "scope_ref": "scope:cnpgp-r7-audit-gap-full-remediation",
+  "acceptance_ref": "AMBP/r8/acceptance-cases.tsv",
+  "scope_ref": "scope:cnpgp-r8-aes-fullstack-full-remediation",
   "source_refs": [
     {
       "turn": "USER-TASK-2026-12-21",
@@ -134,6 +134,14 @@
     {
       "turn": "R7-MAIN-WRITER",
       "role": "delegation"
+    },
+    {
+      "turn": "OWNER-R8-FULLSTACK-LOOP",
+      "role": "explicit"
+    },
+    {
+      "turn": "R8-MAIN-WRITER",
+      "role": "delegation"
     }
   ],
   "scope_state": "OPEN",
@@ -141,35 +149,35 @@
     {
       "path": "packs/01-intent-outcomes.md",
       "role": "pack01",
-      "sha256": "135e36ec1e721f78b80c6555ae58cde20c87a295f1f21c6361ab70a9ab90fe67"
+      "sha256": "6fe92520e9467f8cf2449cab3c81417c2347dad36e5bb6a7f8660c7701049eec"
     },
     {
       "path": "packs/02-domain-requirements.md",
       "role": "pack02",
-      "sha256": "30c332fb1614a624276242e01755b92c65fe44a9abaac39f7f0ba6f4f5cad32d"
+      "sha256": "3e9f53690c6879ed07f7f1d16accf1319bdf24d27e1ebcc83194823940547f0a"
     },
     {
       "path": "packs/03-architecture-contracts.md",
       "role": "pack03",
-      "sha256": "54d44efd60a76e11c4fd8a869b3f9df1284f8a795e8f7173f3da603b0c344cd4"
+      "sha256": "4d08d24bf265dd8d246460414b9efae5cc3ab65498d52d04fb4821d83854215a"
     },
     {
       "path": "packs/04-implementation-verification.md",
       "role": "pack04",
-      "sha256": "ec5deeb99226b3c7f6858b7b19999bae43bfcaf2fb19734f7b36004227f44dad"
+      "sha256": "c39ac3c7805460a53ff7413d4156b4c2b667d1878d8cafa50268b38de497c6af"
     },
     {
       "path": "dag.tsv",
       "role": "dag",
-      "sha256": "452dd16ec6aaf594da5c2dd79fa3d4ddd346bb64221f1fa53e6481faee50a802"
+      "sha256": "49c7bf13968c855a31e4d0c99a162ca4deb59683e05a179c1286139235fffb6d"
     },
     {
       "path": "discovery.json",
       "role": "discovery",
-      "sha256": "7ea6d3a2396af9f834db9c6300b8d508e564496826135279361e65f1ec16912e"
+      "sha256": "cc30af102d9dbfa926e67df91c412be0b3fbb75e7e4e0b42badfd985035b5349"
     }
   ],
-  "created_at": "2026-12-22T18:28:38+0800",
-  "content_digest": "b997fcf636110f0783fe1094e889755e40f5e745ffe0bc148fe30997addb7ebc",
-  "bundle_digest": "393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50"
+  "created_at": "2026-12-23T17:43:43+0800",
+  "content_digest": "87efa2fffdd37c4d80da3930f181c745d3820d26236d7c58cad001c931f65aac",
+  "bundle_digest": "04ea206f25d89f4da8fda26b1fc6f93a47d1964edbe6b66e7452ca7ec03db5f6"
 }

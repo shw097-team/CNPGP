@@ -1,40 +1,53 @@
 {
+  "artifact": "Experience Registry",
   "check": {
-    "detail": "099 生產經驗、模組及資產複用: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "bytes_checked": 165806,
+    "detail": "099 D20 G08/G09 [Experience Registry] 生產經驗、模組及資產複用: source=N1 L8468; refs=7; bytes=165806; row_sha=178c0976b6a7dbce",
     "item": "生產經驗、模組及資產複用",
-    "name": "item-specific:D20:099",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D20:099",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
-      "games/windforge-expedition/contracts/slice.json",
-      "games/windforge-expedition/scripts/core/game_state.gd",
-      "evidence/windforge/gameplay-cases-results.json"
+      "AMBP/sources.json",
+      "AMBP/OIRP-ATOMS.jsonl",
+      "AMBP/r8/requirement-coverage.tsv",
+      "evidence/windforge/gameplay-cases-results.json",
+      "games/windforge-expedition/scripts/art_direction.gd.uid",
+      "evidence/r8/aes/wps/F05/plan.json",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "Deliver / experience",
   "domain_id": "D20",
   "errors": [],
   "evidence_refs": [
-    "evidence/render-capture/painted-frontier/report.json",
-    "evidence/dogfood/fullstack/report.json",
-    "evidence/holdout/frost-lantern-result.json",
-    "evidence/sbb-runtime/coverage.json",
-    "games/windforge-expedition/contracts/slice.json",
-    "games/windforge-expedition/scripts/core/game_state.gd",
-    "evidence/windforge/gameplay-cases-results.json"
+    "AMBP/sources.json",
+    "AMBP/OIRP-ATOMS.jsonl",
+    "AMBP/r8/requirement-coverage.tsv",
+    "evidence/windforge/gameplay-cases-results.json",
+    "games/windforge-expedition/scripts/art_direction.gd.uid",
+    "evidence/r8/aes/wps/F05/plan.json",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "evidence/dogfood/fullstack/report.json": "b973d51e389941cada3a9b1fe25346cd1438b36f7e9424a3165b9896ccc60655",
-    "evidence/holdout/frost-lantern-result.json": "2f7c700b68196a3509def307ec8508abe3af3fd1f9d7d28f1d08743c8759531a",
-    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
-    "evidence/sbb-runtime/coverage.json": "18fa2880c9ad8876d2ab59e2f5945d36fe63bf0e2cf2ad4b84fa3e4581323ac5",
+    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
+    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
+    "evidence/r8/aes/wps/F05/plan.json": "1bfa4e725265b40307cf943e0e1ca02b9cb89e3e1ebd6fbf8a060ef27451195b",
     "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
-    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
+    "games/windforge-expedition/scripts/art_direction.gd.uid": "6b1c1a388e25fd2f6c3c731308c6e74938c07c02f65cf72215beb9584b6bc3f4"
   },
+  "gate": "G08/G09",
   "item": "生產經驗、模組及資產複用",
+  "item_digest": "178c0976b6a7dbcefef2513fc2c350ccd7c380cc37ef80eadbbd3d6ba492bf2b",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "099",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8468",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

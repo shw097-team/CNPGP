@@ -1,0 +1,30 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "completed_local_scope": [
+    "Windforge action-workshop core loop, 40/40 gameplay cases + GUT 10/10 and real rendered journeys"
+  ],
+  "evidence_hashes": {
+    "AMBP/bundle/bundle.json": "cf0b7e38a019792fe99266198226be5898c191a6320a296cbc9647a1e079871c",
+    "AMBP/current/current-status.json": "fa25935054b432e8c851a176f4c3a12f02d3fc056627d475b50b8e0d7cff0e99",
+    "AMBP/r8/semantic-audit.json": "33c3b36c6dc9fac4bcc48f6281f8159308667bbac0e5b358f1a03c8f14d165d2",
+    "AMBP/r8/stack-binding.json": "8a0775927c1870bf6bc63bd31ea2d692af7f230a04df0b6c7898ad5fc3dd28f1",
+    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
+    "verification/AMBP-R8-ACCEPTANCE.md": "11a54bff14d88e913aba1f85c1c6c0f0f8ffdd2f0aae00b3585e30a2c91c8621"
+  },
+  "evidence_refs": {
+    "0": "AMBP/bundle/bundle.json",
+    "1": "AMBP/current/current-status.json",
+    "2": "AMBP/r8/semantic-audit.json",
+    "3": "AMBP/r8/stack-binding.json",
+    "4": "AMBP/sources.json",
+    "5": "verification/AMBP-R8-ACCEPTANCE.md"
+  },
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "AES_TASK_RESULT_V1",
+  "producer": "main",
+  "schema_version": 1,
+  "status": "APPLIED_LOCAL",
+  "summary": "Windforge action-workshop core loop, 40/40 gameplay cases + GUT 10/10 and real rendered journeys",
+  "task_id": "F04"
+}

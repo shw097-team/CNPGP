@@ -1,36 +1,50 @@
 {
+  "artifact": "Audio Library",
   "check": {
-    "detail": "054 音效、環境音及音樂: WASAPI cues=55 sync=2/2 music_events=3",
+    "bytes_checked": 375242,
+    "detail": "054 D11 G02/G05 [Audio Library] 音效、環境音及音樂: source=N1 L8332; refs=6; bytes=375242; row_sha=f3c8eb855adc8c52",
     "item": "音效、環境音及音樂",
-    "name": "item-specific:D11:054",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D11:054",
     "passed": true,
+    "refs_checked": 6,
     "specific_refs": [
-      "evidence/repair-r7-2026-12-22/audio-cue-sync.json",
+      "evidence/r8/procedural/physics.json",
+      "games/windforge-expedition/assets/audio/combat_drone.wav",
       "evidence/render-capture/painted-frontier/report.json",
-      "games/windforge-expedition/assets/audio/combat_drone.wav"
+      "tests/test_full_landing_runtime.py",
+      "generators/windforge/audio_generator.py",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "experience / native",
   "domain_id": "D11",
   "errors": [],
   "evidence_refs": [
+    "evidence/r8/procedural/physics.json",
+    "games/windforge-expedition/assets/audio/combat_drone.wav",
     "evidence/render-capture/painted-frontier/report.json",
-    "evidence/render-capture/inked-myth/report.json",
-    "evidence/repair-r7-2026-12-22/audio-cue-sync.json",
-    "evidence/art-direction/report.json",
-    "games/windforge-expedition/assets/audio/combat_drone.wav"
+    "tests/test_full_landing_runtime.py",
+    "generators/windforge/audio_generator.py",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "evidence/art-direction/report.json": "666e4b83a74369e16e6cd05767b67bcc4fa9494c22c6b4ce6d09cf80008be16f",
-    "evidence/render-capture/inked-myth/report.json": "b811d93073c697f2940ee3b92c7e1c8b3ff183fc6d0cca3e496e08d2aa5d2242",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "evidence/r8/procedural/physics.json": "910337a156c303c4c76e12cb5108b798d4c098cea8574b51c2dc0d84c2c2ecad",
     "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
-    "evidence/repair-r7-2026-12-22/audio-cue-sync.json": "6806197dd776a506a69c7c5692d3d6cc45283dbf578cc3367f175e1d4c17f39f",
-    "games/windforge-expedition/assets/audio/combat_drone.wav": "d05b93892161357bf66c14651ef201879bc22ec88f7e5cd4c4536781836133f6"
+    "games/windforge-expedition/assets/audio/combat_drone.wav": "d05b93892161357bf66c14651ef201879bc22ec88f7e5cd4c4536781836133f6",
+    "generators/windforge/audio_generator.py": "8f3a690918100dd5e2690c6644b72da09b8eb0c49bbe98c783e70c58ca9dcd58",
+    "tests/test_full_landing_runtime.py": "03c2ff24c1515bda244677dd52f0da6d3d4114c3eca67cc11f4818336281d826"
   },
+  "gate": "G02/G05",
   "item": "音效、環境音及音樂",
+  "item_digest": "f3c8eb855adc8c520a771a6c76a1a4202cafee23d62f1f9b716292cfe157b3ea",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "054",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8332",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

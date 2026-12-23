@@ -1,36 +1,53 @@
 {
+  "artifact": "Robustness Evidence",
   "check": {
-    "detail": "073 邊界、異常及失敗恢復: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "bytes_checked": 166545,
+    "detail": "073 D15 G04/G06/G07 [Robustness Evidence] 邊界、異常及失敗恢復: source=N1 L8395; refs=7; bytes=166545; row_sha=4d32d5ab9bc6a77f",
     "item": "邊界、異常及失敗恢復",
-    "name": "item-specific:D15:073",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D15:073",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
-      "games/windforge-expedition/contracts/slice.json",
-      "games/windforge-expedition/scripts/core/game_state.gd",
-      "evidence/windforge/gameplay-cases-results.json"
+      "AMBP/sources.json",
+      "AMBP/OIRP-ATOMS.jsonl",
+      "AMBP/r8/requirement-coverage.tsv",
+      "evidence/windforge/gameplay-cases-results.json",
+      "evidence/r8/aes/wps/F06/lanes.json",
+      "evidence/r8/aes/wps/F09/verify-grant-deny.json",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "GUT / real input",
   "domain_id": "D15",
   "errors": [],
   "evidence_refs": [
-    "evidence/windforge/gut.log",
+    "AMBP/sources.json",
+    "AMBP/OIRP-ATOMS.jsonl",
+    "AMBP/r8/requirement-coverage.tsv",
     "evidence/windforge/gameplay-cases-results.json",
-    "evidence/render-capture/painted-frontier/raw/journey-bridge.jsonl",
-    "games/windforge-expedition/contracts/slice.json",
-    "games/windforge-expedition/scripts/core/game_state.gd"
+    "evidence/r8/aes/wps/F06/lanes.json",
+    "evidence/r8/aes/wps/F09/verify-grant-deny.json",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "evidence/render-capture/painted-frontier/raw/journey-bridge.jsonl": "576532d024a327fde45b16837034fa906ff511d0d74bd690d90174d770986c21",
-    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
-    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
-    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
+    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
+    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
+    "evidence/r8/aes/wps/F06/lanes.json": "38e8f5f87e5d92649dc218975f429a1a3ec0eca1fafe4b62048d1bea9b49a8dc",
+    "evidence/r8/aes/wps/F09/verify-grant-deny.json": "32ff5ee484462874910f2b823881ead882cf2f463692343e15fd319d8c4fa835",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7"
   },
+  "gate": "G04/G06/G07",
   "item": "邊界、異常及失敗恢復",
+  "item_digest": "4d32d5ab9bc6a77ff99a15b48c27aa8adf85e90bc839bd946b236b684ad84e32",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "073",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8395",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

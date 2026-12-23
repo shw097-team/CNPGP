@@ -1,0 +1,1 @@
+{"case_id": "CNPGP-R8-AC-01", "checks": [{"name": "all-33-upgrade-receipts-real", "observed": {"receipts": 33}, "passed": true}], "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME", "commands": [], "formal_qualification": false, "host_authenticity_verified": false, "passed": true, "worker": "scripts/run_r8_cases.py"}

@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "activation": {
+    "schema_version": 1,
+    "kind": "AES_ACTIVATION_RECEIPT_V2",
+    "ok": true,
+    "status": "LOCAL_TEST_ENV_ONLY",
+    "activation_id": "act2-c3d733858dfeee2f",
+    "profile": "aes-joint",
+    "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F06",
+    "mode": "M1",
+    "goal_binding_digest": "81e16368afd273bbf998c64f48031de501173d16223acab1c1f54c17b144e75f",
+    "goal_digest": "70e11c5dafde0e833953f3b8fe8f7754491a459b92c05fffe8f4ac9aa8dffc41",
+    "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f06",
+    "plan_revision": 1,
+    "plan_digest": "ae0314cf47de521279c0aa1c7c810413c6869fb4908e477694dbdef3c9da4f22",
+    "lane_matrix_digest": "92c0fd4cc9e325388895553aee2fe8e1201038650fc25bc5a22835f5e8a14c7b",
+    "host_capability_digest": null,
+    "ckrs_binding_digest": null,
+    "lanes": [
+      {
+        "base_commit": "40e41f35755fe989c59a972e483603b6a670902a",
+        "canonical_writer": false,
+        "lane_id": "lane-main-F06",
+        "read_only": false,
+        "role": "implementer",
+        "single_lane_reason": "Single Main writer for this work package; all child lanes are read-only research/review.",
+        "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+        "write_scope": [
+          "games/windforge-expedition/scripts/art_direction.gd",
+          "games/windforge-expedition/shaders",
+          "games/windforge-expedition/scripts/main.gd",
+          "generators/reference-pack",
+          "evidence/art-direction",
+          "evidence/golden-art",
+          "evidence/windforge/renders",
+          "scripts/build_art_direction.py",
+          "scripts/verify_dual_art.py",
+          "verification/ART-DIRECTION.md",
+          "AMBP/r8",
+          "evidence/r8",
+          "scripts/run_r8_cases.py",
+          "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R8.md"
+        ]
+      }
+    ],
+    "lane_waves": [
+      1
+    ],
+    "authorized_by": "main",
+    "host_authenticity_verified": false,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "created_at": "2026-12-23T09:51:04Z",
+    "digest": "39da3857ad234e148f3c8c8b5301016c1c17786258fba7d19f2f1f9340cd238d"
+  },
+  "reused": false
+}

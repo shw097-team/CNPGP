@@ -1,0 +1,33 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "-m",
+    "cnpgp.procedural",
+    "terrain",
+    "--seed",
+    "1337",
+    "--size",
+    "16",
+    "--max-height",
+    "32"
+  ],
+  "capability_id": "terrain.generate",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "command": "-B -m cnpgp.procedural terrain --seed 1337 --size 16 --max-height 32",
+  "cwd": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+  "deterministic_repeat_verified": true,
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_COMMAND_EXECUTION_RECEIPT",
+  "passed": true,
+  "repeat_stdout_sha256": "ad243b18e872c4148522eb2f20c2f7e887b8dfbc145fca308d3a2c73ff35f036",
+  "result_digest": "4f9c7c9f6b130669a441c99c7221c75db6e78fe2ae98d9063e0675169cddfa79",
+  "schema_version": 1,
+  "started_at": "2026-12-23T09:55:22Z",
+  "stderr_ref": "evidence/r8/raw/procedural-terrain.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_ref": "evidence/r8/raw/procedural-terrain.stdout.txt",
+  "stdout_sha256": "ad243b18e872c4148522eb2f20c2f7e887b8dfbc145fca308d3a2c73ff35f036"
+}

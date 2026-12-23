@@ -1,0 +1,18 @@
+{
+  "basis": "CLI_VERSION_AND_TREE_READBACK_NOT_ATTESTATION",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "doctor_ref": "evidence/r8/aes-doctor.json",
+  "drift": {
+    "cached_0_7_0_present": true,
+    "cached_0_7_0_tree_sha256": "5419ce27e6eb5779fcafdb7d91f585e83d0dc8855af962ffb55fb73e483d7e46",
+    "consumed": false,
+    "selected": false
+  },
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_CKRS_TREE_READBACK",
+  "plugin_tree_sha256": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
+  "schema_version": 1,
+  "status": "VERIFIED_READBACK",
+  "version": "0.6.0"
+}

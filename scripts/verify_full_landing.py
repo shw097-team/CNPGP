@@ -36,9 +36,22 @@ from cnpgp.full_landing import (  # noqa: E402
 R5_BUNDLE_DIGEST = "5869006a377dc216b458322241fc9d7544e7dbf16e532113738beb55df0a3018"
 R4_BUNDLE_DIGEST = "e7494047899b63ae4372665c52802000a0e0d349093bf126005f7d4ee18d814e"
 R6_BUNDLE_DIGEST = "e14fa2458109a3f455c4ded828c20ac41652cbfe77f382b7c4dac39ba91ef29a"
-EXPECTED_R7_REV = "2026.12.22-r7"
-EXPECTED_R7_STATUS = "CNPGP_FULL_LANDING_VERIFIED_LOCAL_R7"
+R7_BUNDLE_DIGEST = "393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50"
+EXPECTED_R8_REV = "2026.12.23-r8"
+EXPECTED_R8_STATUS = "CNPGP_FULL_LANDING_VERIFIED_LOCAL_R8"
+# Historical names kept as aliases for older importers/tests.
+EXPECTED_R7_REV = EXPECTED_R8_REV
+EXPECTED_R7_STATUS = EXPECTED_R8_STATUS
 REQUIRED_WPS = [f"F{i:02d}" for i in range(2, 11)]
+R8_AC_IDS = [f"CNPGP-R8-AC-{i:02d}" for i in range(1, 13)]
+SOURCE_ACCEPTANCE_IDS = (
+    [f"CNPGP-AC-{i:02d}" for i in range(1, 20)]
+    + [f"U-T{i:02d}" for i in range(1, 34)]
+    + [f"CNPGP-R5-AC-{i:02d}" for i in range(1, 13)]
+    + [f"CNPGP-R6-AC-{i:02d}" for i in range(1, 14)]
+    + [f"CNPGP-R7-AC-{i:02d}" for i in range(1, 7)]
+    + R8_AC_IDS
+)
 
 
 def load_json(path: Path, errors: list[str], label: str) -> Any:
@@ -85,28 +98,18 @@ def validate_sources_and_bundle(root: Path, errors: list[str]) -> dict[str, Any]
     bundle = load_json(root / "AMBP/bundle/bundle.json", errors, "AMBP/bundle/bundle.json")
     if not isinstance(sources, dict) or not isinstance(bundle, dict):
         return {}
-    if sources.get("revision") != EXPECTED_R7_REV or bundle.get("revision") != EXPECTED_R7_REV:
-        errors.append("r7 revision mismatch in sources/bundle")
+    if sources.get("revision") != EXPECTED_R8_REV or bundle.get("revision") != EXPECTED_R8_REV:
+        errors.append("r8 revision mismatch in sources/bundle")
     req_ids = [r.get("id") for r in sources.get("requirements", [])]
-    expected_req = [f"CNPGP-R{i:02d}" for i in range(1, 64)]
+    expected_req = [f"CNPGP-R{i:02d}" for i in range(1, 76)]
     if req_ids != expected_req:
-        errors.append("sources requirements not CNPGP-R01..R63")
+        errors.append("sources requirements not CNPGP-R01..R75")
     case_ids = [c.get("id") for c in sources.get("acceptance_cases", [])]
-    expected_cases = (
-        [f"CNPGP-AC-{i:02d}" for i in range(1, 20)]
-        + [f"U-T{i:02d}" for i in range(1, 34)]
-        + [f"CNPGP-R5-AC-{i:02d}" for i in range(1, 13)]
-        + [f"CNPGP-R6-AC-{i:02d}" for i in range(1, 14)]
-        + [f"CNPGP-R7-AC-{i:02d}" for i in range(1, 7)]
-    )
-    if case_ids != expected_cases:
-        errors.append("sources acceptance_cases not exact 83 sequence")
+    if case_ids != SOURCE_ACCEPTANCE_IDS:
+        errors.append("sources acceptance_cases not exact R8 95 sequence")
     task_ids = [t.get("task_id") for t in sources.get("dag", [])]
-    expected_tasks = [f"T-U{i:02d}" for i in range(0, 12)] + [f"T-R5-{i:02d}" for i in range(0, 11)] + [f"T-R6-{i:02d}" for i in range(0, 11)]
-    # Historical r4 DAG includes T-U00..T-U11 style; don't require the historical
-    # naming pattern beyond uniqueness and r6 tail.
-    if len(task_ids) != len(set(task_ids)) or task_ids[-10:] != [f"T-R7-{i:02d}" for i in range(0, 10)]:
-        errors.append("DAG task uniqueness/r7 tail invalid")
+    if len(task_ids) != 65 or len(task_ids) != len(set(task_ids)) or task_ids[-9:] != [f"T-R8-{i:02d}" for i in range(0, 9)]:
+        errors.append("DAG task uniqueness/r8 tail invalid")
     by_task = {t.get("task_id"): t for t in sources.get("dag", []) if isinstance(t, dict)}
     for tid, task in by_task.items():
         for dep in [x.strip() for x in str(task.get("depends_on") or "").split(",") if x.strip()]:
@@ -168,6 +171,7 @@ def validate_archives(root: Path, errors: list[str]) -> None:
         ("AMBP/archive/bundle-2026.12.21-r4", R4_BUNDLE_DIGEST),
         ("AMBP/archive/bundle-2026.12.21-r5", R5_BUNDLE_DIGEST),
         ("AMBP/archive/bundle-2026.12.21-r6", R6_BUNDLE_DIGEST),
+        ("AMBP/archive/bundle-2026.12.22-r7", R7_BUNDLE_DIGEST),
     ):
         p = root / rel / "bundle.json"
         meta = load_json(p, errors, f"{rel}/bundle.json")
@@ -185,7 +189,9 @@ def validate_archives(root: Path, errors: list[str]) -> None:
         "AMBP/archive/sources-2026.12.21-r4.json",
         "AMBP/archive/sources-2026.12.21-r5.json",
         "AMBP/archive/sources-2026.12.21-r6.json",
+        "AMBP/archive/sources-2026.12.22-r7.json",
         "AMBP/archive/r6-metadata-2026.12.21/current/current-status.json",
+        "AMBP/archive/r7-metadata-2026.12.22/current/current-status.json",
         "AMBP/archive/r5-metadata-2026.12.21/verify_verify_ambp_upgrade.py",
     ):
         if not (root / rel).is_file():
@@ -206,45 +212,111 @@ def validate_archives(root: Path, errors: list[str]) -> None:
             errors.append(f"r4 historical TSV mutated: {rel}")
 
 
+def _check_execution_receipt(root: Path, rel: str, case_id: str, errors: list[str], label: str) -> dict[str, Any] | None:
+    if not safe_rel(rel):
+        errors.append(f"{label} receipt path invalid {case_id}:{rel}")
+        return None
+    rec = load_json(root / rel, errors, f"{label} receipt {case_id}")
+    if not isinstance(rec, dict):
+        return None
+    if rec.get("kind") != "CNPGP_R8_CASE_EXECUTION_RECEIPT" or rec.get("case_id") != case_id:
+        errors.append(f"{label} receipt identity invalid {case_id}")
+    if rec.get("status") != "PASS_LOCAL_R8_EXECUTED" or rec.get("passed") is not True or rec.get("exit_code") != 0:
+        errors.append(f"{label} receipt not PASS {case_id}")
+    argv = rec.get("argv")
+    if not isinstance(argv, list) or len(argv) < 2 or not all(isinstance(a, str) and a for a in argv):
+        errors.append(f"{label} receipt argv invalid {case_id}")
+    if not isinstance(rec.get("cwd"), str) or not Path(rec["cwd"]).is_dir():
+        errors.append(f"{label} receipt cwd invalid {case_id}")
+    for ref_key, hash_key in (("stdout_ref", "stdout_sha256"), ("stderr_ref", "stderr_sha256")):
+        raw_rel = rec.get(ref_key)
+        if not safe_rel(raw_rel) or not (root / raw_rel).is_file():
+            errors.append(f"{label} receipt raw missing {case_id}:{ref_key}")
+            continue
+        if sha256_file(root / raw_rel) != rec.get(hash_key):
+            errors.append(f"{label} receipt raw hash mismatch {case_id}:{ref_key}")
+    wr = rec.get("worker_result")
+    if not isinstance(wr, dict) or wr.get("case_id") != case_id or wr.get("passed") is not True:
+        errors.append(f"{label} receipt worker_result invalid {case_id}")
+    elif not isinstance(wr.get("checks"), list) or not wr["checks"] or not all(
+        isinstance(c, dict) and c.get("passed") is True for c in wr["checks"]
+    ):
+        errors.append(f"{label} receipt has no passed concrete checks {case_id}")
+    return rec
+
+
 def validate_current_truth(root: Path, errors: list[str]) -> dict[str, Any]:
     cur = load_json(root / "AMBP/current/current-status.json", errors, "AMBP/current/current-status.json")
     if not isinstance(cur, dict):
         return {}
-    if cur.get("revision") != EXPECTED_R7_REV:
+    if cur.get("revision") != EXPECTED_R8_REV:
         errors.append("current-status revision mismatch")
-    if cur.get("remaining_holds") != []:
-        errors.append("current-status retains remaining_holds")
-    if cur.get("verification_status") != EXPECTED_R7_STATUS:
+    if cur.get("remaining_holds") != [] or cur.get("blocking_holds", []) != []:
+        errors.append("current-status retains remaining/blocking holds")
+    if cur.get("verification_status") != EXPECTED_R8_STATUS:
         errors.append("current-status verification_status mismatch")
+    optional = cur.get("optional_nonblocking_external")
+    if not isinstance(optional, list) or len(optional) < 5:
+        errors.append("current-status optional_nonblocking_external missing")
     _, life = read_tsv(root / "AMBP/current/lifecycle.tsv", errors, "current/lifecycle.tsv")
     if [r.get("lifecycle_id") for r in life] != [f"{i:03d}" for i in range(1, 101)]:
         errors.append("current lifecycle not 001..100")
+    details: set[str] = set()
+    ref_tuples: set[tuple[str, ...]] = set()
+    distinct_refs: set[str] = set()
     for row in life:
+        lid = row.get("lifecycle_id")
         if row.get("current_disposition") != "VERIFIED_LOCAL_FULL_LANDING" or row.get("execution_status") != "VERIFIED_LOCAL_FULL_LANDING":
-            errors.append(f"lifecycle row not verified {row.get('lifecycle_id')}")
-        if not safe_rel(row.get("evidence_ref")) or not (root / row["evidence_ref"]).is_file():
-            errors.append(f"lifecycle evidence missing {row.get('lifecycle_id')}")
-        expected_ref = f"evidence/lifecycle/{row.get('lifecycle_id')}.json"
+            errors.append(f"lifecycle row not verified {lid}")
+        expected_ref = f"evidence/lifecycle/{lid}.json"
         if row.get("evidence_ref") != expected_ref:
-            errors.append(f"lifecycle evidence not item-specific {row.get('lifecycle_id')}")
+            errors.append(f"lifecycle evidence not item-specific {lid}")
+            continue
+        rec = load_json(root / expected_ref, errors, f"lifecycle receipt {lid}")
+        if not isinstance(rec, dict):
+            continue
+        if rec.get("status") != "VERIFIED_LOCAL_FULL_LANDING" or rec.get("revision") != EXPECTED_R8_REV:
+            errors.append(f"lifecycle receipt status/revision invalid {lid}")
+        chk = rec.get("check")
+        if not isinstance(chk, dict) or chk.get("passed") is not True or chk.get("item") != row.get("item"):
+            errors.append(f"lifecycle receipt check invalid {lid}")
         else:
-            rec = load_json(root / expected_ref, errors, f"lifecycle receipt {row.get('lifecycle_id')}")
-            if isinstance(rec, dict):
-                if rec.get("status") != "VERIFIED_LOCAL_FULL_LANDING":
-                    errors.append(f"lifecycle receipt not verified {row.get('lifecycle_id')}")
-                if not isinstance(rec.get("check"), dict) or rec["check"].get("passed") is not True:
-                    errors.append(f"lifecycle receipt check failed {row.get('lifecycle_id')}")
-                for ref in rec.get("evidence_refs") or []:
-                    if not safe_rel(ref) or not (root / ref).is_file():
-                        errors.append(f"lifecycle receipt ref missing {row.get('lifecycle_id')}:{ref}")
+            detail = str(chk.get("detail", ""))
+            details.add(detail)
+            if lid not in detail or str(row.get("item", "")) not in detail:
+                errors.append(f"lifecycle receipt detail not item-specific {lid}")
+        refs = rec.get("evidence_refs")
+        if not isinstance(refs, list) or len(refs) < 2:
+            errors.append(f"lifecycle receipt refs missing {lid}")
+            refs = []
+        ref_tuples.add(tuple(sorted(refs)))
+        hashes = rec.get("evidence_sha256")
+        if not isinstance(hashes, dict) or set(hashes) != set(refs):
+            errors.append(f"lifecycle receipt hash map invalid {lid}")
+        for ref in refs:
+            if not safe_rel(ref) or not (root / ref).is_file():
+                errors.append(f"lifecycle receipt ref missing {lid}:{ref}")
+                continue
+            distinct_refs.add(ref)
+            if isinstance(hashes, dict) and sha256_file(root / ref) != hashes.get(ref):
+                errors.append(f"lifecycle receipt hash mismatch {lid}:{ref}")
+    if len(details) != 100:
+        errors.append(f"lifecycle detail templates not item-specific: {len(details)}/100")
+    if len(ref_tuples) != 100:
+        errors.append(f"lifecycle ref tuples not unique: {len(ref_tuples)}/100")
+    if len(distinct_refs) < 100:
+        errors.append(f"lifecycle referenced files too narrow: {len(distinct_refs)}")
     _, up = read_tsv(root / "AMBP/current/upgrade-cases.tsv", errors, "current/upgrade-cases.tsv")
     if [r.get("case_id") for r in up] != [f"U-T{i:02d}" for i in range(1, 34)]:
         errors.append("current upgrade cases not U-T01..U-T33")
     for row in up:
-        if row.get("current_disposition") != "PASS_LOCAL_FULL_LANDING" or row.get("execution_status") != "PASS_LOCAL_FULL_LANDING":
-            errors.append(f"upgrade case not verified {row.get('case_id')}")
-        if not (root / row.get("evidence_ref", "")).is_file():
-            errors.append(f"upgrade case evidence missing {row.get('case_id')}")
+        cid = row.get("case_id", "")
+        if row.get("current_disposition") != "PASS_LOCAL_R8_EXECUTED" or row.get("execution_status") != "PASS_LOCAL_R8_EXECUTED":
+            errors.append(f"upgrade case not R8 executed {cid}")
+        expected_ref = f"evidence/r8/upgrade/{cid}.json"
+        if row.get("evidence_ref") != expected_ref:
+            errors.append(f"upgrade case evidence not per-case receipt {cid}")
+        _check_execution_receipt(root, expected_ref, cid, errors, "upgrade")
     _, pd = read_tsv(root / "AMBP/current/pdqs.tsv", errors, "current/pdqs.tsv")
     if [r.get("case_id") for r in pd] != CRITERIA_IDS:
         errors.append("current pdqs not exact 60")
@@ -268,34 +340,139 @@ def validate_current_truth(root: Path, errors: list[str]) -> dict[str, Any]:
     den = cur.get("denominators") or {}
     if not (den.get("lifecycle") or {}).get("complete_all_100") is True or not (den.get("upgrade_cases") or {}).get("complete_all_33") is True:
         errors.append("current-status completion flags invalid")
-    # Requirement coverage R01-R63 exact and evidence refs valid.
-    _, cov = read_tsv(root / "AMBP/r7/requirement-coverage.tsv", errors, "r7/requirement-coverage.tsv")
-    if [r.get("req_id") for r in cov] != [f"CNPGP-R{i:02d}" for i in range(1, 64)]:
-        errors.append("r7 requirement coverage not CNPGP-R01..R63")
+    sources = load_json(root / "AMBP/sources.json", errors, "AMBP/sources.json")
+    expected_cases = {c.get("id"): c.get("expected") for c in (sources or {}).get("acceptance_cases", []) if isinstance(c, dict)}
+    expected_tasks = [t.get("task_id") for t in (sources or {}).get("dag", []) if isinstance(t, dict)]
+    expected_reqs = [r.get("id") for r in (sources or {}).get("requirements", []) if isinstance(r, dict)]
+    # Requirement coverage R01-R75 exact, real case/task traceability.
+    cheader, cov = read_tsv(root / "AMBP/r8/requirement-coverage.tsv", errors, "r8/requirement-coverage.tsv")
+    if not {"r8_case_ids", "task_ids", "evidence_refs"} <= set(cheader):
+        errors.append("r8 requirement-coverage header missing r8_case_ids/task_ids/evidence_refs")
+    if [r.get("req_id") for r in cov] != expected_reqs or len(cov) != 75:
+        errors.append("r8 requirement coverage not exact R01..R75")
+    referenced_tasks: set[str] = set()
+    referenced_cases: set[str] = set()
+    pairs: set[tuple[str, str]] = set()
     for row in cov:
+        cs = [x for x in str(row.get("r8_case_ids", "")).split(";") if x]
+        ts = [x for x in str(row.get("task_ids", "")).split(";") if x]
+        if not cs or not ts:
+            errors.append(f"requirement coverage lacks case/task {row.get('req_id')}")
+        if any(c not in expected_cases for c in cs):
+            errors.append(f"requirement coverage unknown case {row.get('req_id')}")
+        if any(t not in expected_tasks for t in ts):
+            errors.append(f"requirement coverage unknown task {row.get('req_id')}")
+        referenced_tasks.update(ts)
+        referenced_cases.update(cs)
+        pairs.add((row.get("r8_case_ids", ""), row.get("task_ids", "")))
         refs = [x.strip() for x in (row.get("evidence_refs") or "").split(";") if x.strip()]
         if not refs:
             errors.append(f"requirement coverage lacks evidence {row.get('req_id')}")
         for ref in refs:
             if not safe_rel(ref) or not (root / ref).is_file():
                 errors.append(f"requirement coverage evidence missing {row.get('req_id')}:{ref}")
-    # Acceptance cases all reference existing evidence.
-    _, acc = read_tsv(root / "AMBP/r7/acceptance-cases.tsv", errors, "r7/acceptance-cases.tsv")
-    if len(acc) != 83 or [r.get("id") for r in acc[-6:]] != [f"CNPGP-R7-AC-{i:02d}" for i in range(1, 7)]:
-        errors.append("r7 acceptance cases invalid")
+    if referenced_tasks != set(expected_tasks):
+        errors.append(f"requirement coverage does not reference all DAG tasks: {len(referenced_tasks)}/{len(expected_tasks)}")
+    if len(pairs) < 60:
+        errors.append(f"requirement coverage case/task pairs look templated: {len(pairs)}/75 unique")
+    # Acceptance cases: all 95 in R8 executed with per-case receipts and exact oracle.
+    aheader, acc = read_tsv(root / "AMBP/r8/acceptance-cases.tsv", errors, "r8/acceptance-cases.tsv")
+    if not {"id", "oracle", "evidence", "r8_disposition"} <= set(aheader):
+        errors.append("r8 acceptance table header invalid")
+    if [r.get("id") for r in acc] != list(expected_cases.keys()):
+        errors.append("r8 acceptance cases not exact R8 95 sequence")
     for row in acc:
-        ev = row.get("evidence", "")
-        if not safe_rel(ev) or not (root / ev).is_file():
-            errors.append(f"r7 acceptance evidence missing {row.get('id')}:{ev}")
+        cid = row.get("id", "")
+        if row.get("oracle") != expected_cases.get(cid):
+            errors.append(f"r8 acceptance oracle differs from sources expected {cid}")
+        if row.get("r8_disposition") != "PASS_LOCAL_R8_EXECUTED":
+            errors.append(f"r8 acceptance not executed {cid}")
+        exp_ev = f"evidence/r8/acceptance/{cid}.json"
+        if row.get("evidence") != exp_ev:
+            errors.append(f"r8 acceptance evidence not per-case receipt {cid}")
+        _check_execution_receipt(root, exp_ev, cid, errors, "acceptance")
     oirp = load_json(root / "AMBP/OIRP-COVERAGE.json", errors, "OIRP-COVERAGE.json")
     if isinstance(oirp, dict) and oirp.get("unresolved_cr") != []:
         errors.append("OIRP unresolved_cr not empty")
     if isinstance(oirp, dict) and (oirp.get("formal_semantic_closure") is not False):
         errors.append("OIRP closure claim exceeds structural scope")
+    if isinstance(oirp, dict) and oirp.get("revision") != EXPECTED_R8_REV:
+        errors.append("OIRP revision not r8")
     return {
         "lifecycle": len(life), "upgrade_cases": len(up), "pdqs": len(pd), "hard_gates": len(hg),
         "requirements": len(cov), "acceptance_cases": len(acc),
+        "lifecycle_unique_details": len(details), "lifecycle_unique_ref_tuples": len(ref_tuples),
+        "lifecycle_distinct_files": len(distinct_refs),
     }
+
+
+def validate_r8_governance(root: Path, errors: list[str]) -> dict[str, Any]:
+    sem = load_json(root / "AMBP/r8/semantic-audit.json", errors, "r8/semantic-audit.json")
+    out: dict[str, Any] = {}
+    if isinstance(sem, dict):
+        if sem.get("revision") != EXPECTED_R8_REV or sem.get("formal_qualification") is not False or sem.get("host_authenticity_verified") is not False:
+            errors.append("r8 semantic-audit revision/claim boundary invalid")
+        if sem.get("remaining_holds") != [] or sem.get("blocking_holds") != []:
+            errors.append("r8 semantic-audit retains holds")
+        opt = sem.get("optional_nonblocking_external")
+        if not isinstance(opt, list) or len(opt) < 5:
+            errors.append("r8 semantic-audit optional nonblocking list missing")
+        out["optional_nonblocking_external"] = len(opt) if isinstance(opt, list) else 0
+    sb = load_json(root / "AMBP/r8/stack-binding.json", errors, "r8/stack-binding.json")
+    if isinstance(sb, dict):
+        cur = sb.get("current") or {}
+        if (cur.get("aes") or {}).get("version") != "0.11.0" or (cur.get("aes") or {}).get("ambp_revision") != "2026.12.22-r12":
+            errors.append("r8 stack-binding AES version/revision mismatch")
+        ck = cur.get("ckrs") or {}
+        if ck.get("version") != "0.6.0" or ck.get("plugin_tree_sha256") != "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1":
+            errors.append("r8 stack-binding CKRS version/tree mismatch")
+        drift = ck.get("default_profile_drift") or {}
+        if drift.get("version_present_in_cache") != "0.7.0" or drift.get("consumed") is not False:
+            errors.append("r8 stack-binding CKRS 0.7.0 drift not truthfully recorded")
+        if (cur.get("pa_blueprint_compiler") or {}).get("skill_contract") != "0.5.0":
+            errors.append("r8 stack-binding Blueprint Compiler 0.5.0 skill contract mismatch")
+        if (cur.get("pa_fde_stack") or {}).get("skill_contract") != "0.4.0":
+            errors.append("r8 stack-binding FDE 0.4.0 skill contract mismatch")
+    for rel in ("evidence/r8/aes-doctor.json", "evidence/r8/ckrs-tree.json", "evidence/r8/compile-raw.json"):
+        if not (root / rel).is_file():
+            errors.append(f"missing r8 toolchain evidence {rel}")
+    # checkrun contract: current rows clean, legacy marked historical.
+    ch, rows = read_tsv(root / "AMBP/machine/checkrun_contract.tsv", errors, "machine/checkrun_contract.tsv")
+    if "record_class" not in ch:
+        errors.append("checkrun_contract missing record_class column")
+    else:
+        cur_rows = [r for r in rows if r.get("record_class") == "CURRENT_R8"]
+        hist_rows = [r for r in rows if r.get("record_class") == "HISTORICAL_SUPERSEDED"]
+        if len(cur_rows) < 8:
+            errors.append("checkrun_contract current R8 rows missing")
+        if len(hist_rows) < 1:
+            errors.append("checkrun_contract historical rows not marked")
+        for r in cur_rows:
+            blob = " ".join(str(v) for v in r.values())
+            if "HOLD" in blob or "NOT_RUN" in blob:
+                errors.append(f"checkrun_contract current row retains HOLD/NOT_RUN: {r.get('required_check')}")
+            if not str(r.get("current_status", "")).startswith("PASS_LOCAL"):
+                errors.append(f"checkrun_contract current row not PASS: {r.get('required_check')}")
+    # Capability/provider registry through real validator.
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("cnpgp_cap_verifier", root / "scripts/verify_capability_registry.py")
+        if spec is None or spec.loader is None:
+            raise RuntimeError("cannot load capability verifier")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        cres = mod.validate(root)
+        if cres.get("ok") is not True:
+            errors.append("capability registry verifier not ok: " + "; ".join(cres.get("errors", [])[:3]))
+        if cres.get("rfcc_gate_pass_count") != 10:
+            errors.append(f"capability RFCC gates not 10/10: {cres.get('rfcc_gate_pass_count')}")
+        gaps = cres.get("gaps_recorded") or {}
+        if gaps.get("deferred_nonblocking_capabilities") or gaps.get("license_missing_providers"):
+            errors.append("capability gaps remain (DEFER or missing license)")
+        out["capability_gates"] = cres.get("rfcc_gate_pass_count")
+    except Exception as exc:  # noqa: BLE001
+        errors.append(f"capability verification error: {exc}")
+    return out
 
 
 def validate_qa_and_art(root: Path, errors: list[str]) -> dict[str, Any]:
@@ -372,12 +549,12 @@ def validate_aes_and_sbb(root: Path, errors: list[str]) -> dict[str, Any]:
             decisions.append(item)
     registry = load_json(root / "stack/provider-registry.json", errors, "provider-registry.json")
     if len(decisions) == 9 and isinstance(registry, dict):
-        cov = validate_sbb_coverage(decisions, REQUIRED_WPS, root=root, registry=registry, now="2026-12-21T12:00:00Z")
+        cov = validate_sbb_coverage(decisions, REQUIRED_WPS, root=root, registry=registry, now="2026-12-23T12:00:00Z")
         if not cov.get("ok"):
             errors.extend("sbb: " + e for e in cov.get("errors", []))
     completed = 0
     for wp in REQUIRED_WPS:
-        base = root / "evidence/full-landing-2026-12-21/aes/wps" / wp
+        base = root / "evidence/r8/aes/wps" / wp
         started = load_json(base / "started.json", errors, f"AES started {wp}")
         finished = load_json(base / "finished.json", errors, f"AES finished {wp}")
         allow = load_json(base / "verify-grant-allow.json", errors, f"AES allow {wp}")
@@ -403,7 +580,7 @@ def validate_aes_and_sbb(root: Path, errors: list[str]) -> dict[str, Any]:
                 completed += 1
             if isinstance(receipt, dict) and receipt.get("result_digest") != finished.get("result_digest"):
                 errors.append(f"AES finished result digest mismatch {wp}")
-    db_path = root / "evidence/full-landing-2026-12-21/aes/state.db"
+    db_path = root / "evidence/r8/aes/state.db"
     db_counts = {}
     if db_path.is_file():
         try:
@@ -469,30 +646,37 @@ def validate(root: str | Path = ROOT, *, require_local_artifacts: bool = True) -
     bundle = validate_sources_and_bundle(base, errors)
     validate_archives(base, errors)
     current = validate_current_truth(base, errors)
+    governance = validate_r8_governance(base, errors)
     qa = validate_qa_and_art(base, errors)
     aes = validate_aes_and_sbb(base, errors)
     game = validate_game_and_store(base, errors)
     git = validate_immutability(base, errors)
-    if (base / "verification/AMBP-R7-ACCEPTANCE.md").is_file():
-        acceptance_text = (base / "verification/AMBP-R7-ACCEPTANCE.md").read_text(encoding="utf-8", errors="replace")
-        if EXPECTED_R7_STATUS not in acceptance_text:
-            errors.append("r7 acceptance doc missing verified status")
+    acc_doc = base / "verification/AMBP-R8-ACCEPTANCE.md"
+    if acc_doc.is_file():
+        acceptance_text = acc_doc.read_text(encoding="utf-8", errors="replace")
+        if EXPECTED_R8_STATUS not in acceptance_text:
+            errors.append("r8 acceptance doc missing verified status")
     else:
-        errors.append("missing verification/AMBP-R7-ACCEPTANCE.md")
+        errors.append("missing verification/AMBP-R8-ACCEPTANCE.md")
     if (base / "AMBP/MASTER-BLUEPRINT.md").is_file():
-        if EXPECTED_R7_REV not in (base / "AMBP/MASTER-BLUEPRINT.md").read_text(encoding="utf-8", errors="replace"):
-            errors.append("master blueprint not updated to r7")
+        txt = (base / "AMBP/MASTER-BLUEPRINT.md").read_text(encoding="utf-8", errors="replace")
+        if EXPECTED_R8_REV not in txt:
+            errors.append("master blueprint not updated to r8")
     else:
         errors.append("missing AMBP/MASTER-BLUEPRINT.md")
+    for rel in ("AMBP/README.md", "AMBP/HANDOFF-AMBP-R8.md"):
+        if not (base / rel).is_file() or EXPECTED_R8_REV not in (base / rel).read_text(encoding="utf-8", errors="replace"):
+            errors.append(f"{rel} not updated to r8")
     ok = not errors
     return {
         "schema_version": 1, "kind": "CNPGP_FULL_LANDING_VERIFICATION",
-        "status": EXPECTED_R7_STATUS if ok else "FAIL_CLOSED",
+        "status": EXPECTED_R8_STATUS if ok else "FAIL_CLOSED",
         "ok": ok,
         "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
         "formal_qualification": False, "host_authenticity_verified": False,
         "background_only": True, "visible_window_used": False, "physical_input_used": False,
-        "checks": {"bundle": bundle, "current_truth": current, "qa_art": qa, "aes_sbb": aes, "game_store": game, "git_tags": git},
+        "checks": {"bundle": bundle, "current_truth": current, "governance": governance,
+                   "qa_art": qa, "aes_sbb": aes, "game_store": game, "git_tags": git},
         "errors": sorted(set(errors)),
     }
 

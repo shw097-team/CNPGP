@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_CAPABILITY_REGISTRY_VERIFICATION",
+  "revision": "2026.12.23-r8",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "ok": true,
+  "status": "CAPABILITY_REGISTRY_VERIFIED_LOCAL_R8",
+  "rfcc_gates": {
+    "capability_coverage": true,
+    "reuse_assessment": true,
+    "build_justification": true,
+    "provider_traceability": true,
+    "duplicate_tool_identity": true,
+    "license_coverage": true,
+    "provider_qualification": true,
+    "invocation_evidence": true,
+    "integration_regression": true,
+    "unresolved_critical_gap": true
+  },
+  "rfcc_gate_pass_count": 10,
+  "rfcc_gates_total": 10,
+  "rfcc_gates_status": "PASS",
+  "gaps_recorded": {
+    "duplicate_tool_identity_count": 0,
+    "license_coverage_percent": 100.0,
+    "license_missing_providers": [],
+    "deferred_nonblocking_capabilities": [],
+    "critical_gaps": [],
+    "crosswalk_warnings": []
+  },
+  "referenced_providers": [
+    "aes-pa-ases",
+    "blender-cli",
+    "blender-python",
+    "ffmpeg",
+    "git",
+    "gltf-validator",
+    "godot",
+    "godot-agent-kit",
+    "pillow",
+    "python",
+    "trimesh"
+  ],
+  "errors": [],
+  "warnings": []
+}

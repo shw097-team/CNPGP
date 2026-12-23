@@ -1,10 +1,11 @@
-# OIRP CR-OPEN — AMBP r7
+# OIRP CR-OPEN — AMBP r8
 
-CR-01..CR-31 remain historical provenance from r4/r5; `unresolved_cr=[]` in `AMBP/OIRP-COVERAGE.json`.
+Historical CR-01..CR-31 and r6/r7 CR-39..CR-43 remain closed provenance; `unresolved_cr=[]` in `AMBP/OIRP-COVERAGE.json`.
 
-CR-32..CR-38 are closed by r6 receipts; r7 closes audit gaps via CR-39..CR-43:
-- CR-39 PDQS 85/75/80 restored and enforced.
-- CR-40 real QA command/raw execution chain and reviewer subject/build binding.
-- CR-41 WASAPI audio sync, input latency and declared local target hardware.
-- CR-42 100 item-specific lifecycle receipts.
-- CR-43 current truth/OIRP/acceptance/requirement-coverage drift cleanup.
+R8 closes the audit residual findings R-A1..R-D2 via requirements CNPGP-R64..CNPGP-R75 and acceptance cases CNPGP-R8-AC-01..12:
+- R-A1/R-A3: per-case real U-T and acceptance execution receipts.
+- R-A2: real requirement-case-task traceability with oracle = sources expected.
+- R-B1/R-B2: canonical acquisition/provider schema validation.
+- R-B3: code-native terrain/physics/navigation implementation, license 100%, 10/10 RFCC gates.
+- R-C1: 100 unique item-specific lifecycle receipts.
+- R-D1/R-D2: checkrun historical marking, docs/skills truth cleanup.

@@ -44,3 +44,7 @@ description: Use to turn authorized user intent into a playable, genre-appropria
 ## Acceptance refs
 
 - G01, CNPGP-R02/R03/R04, `AMBP/intent-ledger.tsv`.
+
+
+## R8 Current Entry
+- Current AMBP R8: `AMBP/r8/acceptance-cases.tsv`, `AMBP/r8/requirement-coverage.tsv`, `evidence/r8/acceptance/<id>.json`; legacy `AMBP/current/upgrade-cases.tsv` points to per-case `evidence/r8/upgrade/U-Txx.json`.

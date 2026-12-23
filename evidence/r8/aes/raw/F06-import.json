@@ -1,0 +1,62 @@
+{
+  "goal_binding": {
+    "bound_at": "2026-12-23T09:51:04Z",
+    "digest": "81e16368afd273bbf998c64f48031de501173d16223acab1c1f54c17b144e75f",
+    "goal_digest": "70e11c5dafde0e833953f3b8fe8f7754491a459b92c05fffe8f4ac9aa8dffc41",
+    "goal_id": "goal-cnpgp-r8-fullstack-2026-12-23-f06",
+    "goal_key": "0c35902038f2e6b63d7fb5c63ac292436f9e1c3dddffc5021618da45864dab31",
+    "host_authenticity_verified": false,
+    "host_receipt_id": null,
+    "kind": "GOAL_BINDING",
+    "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F06",
+    "native_goal_ref": null,
+    "objective_digest": "30e2d84ceb9c90c426fc3aa1c02c4cea777f9c5bc8f1faf1f3284171f792d6e3",
+    "ok": true,
+    "reused": false,
+    "schema_version": 1,
+    "source": "PORTABLE_GOAL"
+  },
+  "ok": true,
+  "plan_revision": {
+    "actor": "main",
+    "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+    "created_at": "2026-12-23T09:51:04Z",
+    "digest": "ae0314cf47de521279c0aa1c7c810413c6869fb4908e477694dbdef3c9da4f22",
+    "goal_id": "goal-cnpgp-r8-fullstack-2026-12-23-f06",
+    "kind": "PLAN_REVISION",
+    "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F06",
+    "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f06",
+    "revision": 1,
+    "schema_version": 1,
+    "status": "ACTIVE",
+    "tasks": [
+      {
+        "acceptance_ref": "verification/AMBP-R8-ACCEPTANCE.md",
+        "depends_on": [],
+        "expected": "Painted Frontier and Inked Myth profiles switchable in one build with Golden Art Library, original references and real rendered frame AD-VQA",
+        "input_digest": "6b88a4ceaafee398c986ee27b75cb87909f4dc36e23959acce60509a1fc34dda",
+        "lane_id": "lane-main-F06",
+        "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+        "task_id": "F06",
+        "write_scope": [
+          "games/windforge-expedition/scripts/art_direction.gd",
+          "games/windforge-expedition/shaders",
+          "games/windforge-expedition/scripts/main.gd",
+          "generators/reference-pack",
+          "evidence/art-direction",
+          "evidence/golden-art",
+          "evidence/windforge/renders",
+          "scripts/build_art_direction.py",
+          "scripts/verify_dual_art.py",
+          "verification/art-direction.md",
+          "ambp/r8",
+          "evidence/r8",
+          "scripts/run_r8_cases.py",
+          "ambp/owner-authorization-2026-12-23-ambp-r8.md"
+        ]
+      }
+    ]
+  },
+  "reused": false
+}

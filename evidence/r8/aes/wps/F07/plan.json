@@ -1,0 +1,33 @@
+{
+  "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+  "goal_id": "goal-cnpgp-r8-fullstack-2026-12-23-f07",
+  "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F07",
+  "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f07",
+  "tasks": [
+    {
+      "acceptance_ref": "verification/AMBP-R8-ACCEPTANCE.md",
+      "depends_on": [],
+      "expected": "Provider/SBB decisions enforced before effects; every work package has real AES ticket, grant, verify-grant ALLOW/DENY and result",
+      "input_digest": "58fe172336c981280d025f98582281d3b9cce9a7723857c5b0142ab1084e427b",
+      "lane_id": "lane-main-F07",
+      "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+      "task_id": "F07",
+      "write_scope": [
+        "stack",
+        "profiles",
+        "contracts/cac",
+        "scripts/aes_per_wp.py",
+        "scripts/build_toolchain_adjudication.py",
+        "scripts/verify_toolchain_install_adjudication.py",
+        "evidence/sbb-runtime",
+        "evidence/aes-per-wp",
+        "evidence/full-landing-2026-12-21/aes",
+        "evidence/toolchain-install",
+        "AMBP/r8",
+        "evidence/r8",
+        "scripts/run_r8_cases.py",
+        "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R8.md"
+      ]
+    }
+  ]
+}

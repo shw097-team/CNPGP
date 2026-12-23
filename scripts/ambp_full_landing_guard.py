@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Current AMBP r6 full-landing fail-closed guard.
+"""Current AMBP r8 full-landing fail-closed guard.
 
 Runs the full-landing verifier together with the execution-first QA guard and
 returns a single local structural receipt.  Never claims formal qualification,
@@ -37,7 +37,7 @@ def main(argv: list[str] | None = None) -> int:
     ok = bool(full.get("ok")) and bool(qa.get("ok")) and not errors
     result = {
         "schema_version": 1,
-        "kind": "CNPGP_AMBP_R6_FULL_LANDING_GUARD",
+        "kind": "CNPGP_AMBP_R8_FULL_LANDING_GUARD",
         "status": "STRUCTURAL_PASS_ONLY" if ok else "FAIL_CLOSED",
         "ok": ok,
         "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",

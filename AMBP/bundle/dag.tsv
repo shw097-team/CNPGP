@@ -55,3 +55,12 @@ T-R7-06	T-R7-05	scripts/verify_full_landing.py,scripts/cnpgp_domain_guard.py,tes
 T-R7-07	T-R7-06	AMBP/archive/r6-metadata-2026.12.21,AMBP/r7,evidence/repair-r7-2026-12-22	Archive integrity, drift audit, full verifier acceptance
 T-R7-08	T-R7-07	dist,plugin-dist,DELIVERY-MANIFEST.json,docs,verification	Rebuild dist/plugin/manifest/docs and release verification
 T-R7-09	T-R7-08	evidence/repair-r7-2026-12-22/remote-readback.json,.git	Commit, safe push, remote readback, clean worktree
+T-R8-00	T-R7-09	AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R8.md,AMBP/archive/bundle-2026.12.22-r7,AMBP/archive/r7-metadata-2026.12.22	Archive r7 immutable and establish R8 authorization/truth baseline
+T-R8-01	T-R8-00	src/cnpgp/procedural.py,scripts/build_r8_stack.py,stack/,contracts/domain/,tests/test_procedural_capabilities.py	Implement procedural capabilities, canonical provider/SBB schema validation and license closure
+T-R8-02	T-R8-01	scripts/build_r8_evidence.py,evidence/r8/,evidence/lifecycle/	Build real procedural evidence and 100 item-specific lifecycle receipts
+T-R8-03	T-R8-02	scripts/run_r8_cases.py,evidence/r8/acceptance,evidence/r8/upgrade	Execute all 33 U-T and all acceptance cases with per-case raw receipts
+T-R8-04	T-R8-03	AMBP/r8/,AMBP/current/,AMBP/machine/,AMBP/sources.json,scripts/build_ambp_r8.py	Build R8 normative sources, traceability tables, current truth and checkrun contract
+T-R8-05	T-R8-04	AMBP/bundle,scripts/aes_per_wp.py,evidence/r8/aes	Compile R8 bundle with real compiler and rerun per-WP AES 0.11.0 receipts
+T-R8-06	T-R8-05	scripts/verify_full_landing.py,scripts/verify_capability_registry.py,scripts/verify_release.py,tests/	Update fail-closed verifiers/tests and run full regression
+T-R8-07	T-R8-06	DELIVERY-MANIFEST.json,docs/,skills/,HANDOFF.md,AGENTS.md,README.md,verification/	Clean docs/skills legacy refs, rebuild manifest, verify release
+T-R8-08	T-R8-07	evidence/loops/2026-12-23-aes-fullstack-r8/,evidence/r8/remote-readback.json	Commit, safe push, remote readback, loop closeout

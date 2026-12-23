@@ -1,0 +1,30 @@
+{
+  "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+  "goal_id": "goal-cnpgp-r8-fullstack-2026-12-23-f03",
+  "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F03",
+  "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f03",
+  "tasks": [
+    {
+      "acceptance_ref": "verification/AMBP-R8-ACCEPTANCE.md",
+      "depends_on": [],
+      "expected": "Executable fail-closed runtime guards with positive/negative tests and real CLI receipts",
+      "input_digest": "50e612a450d704d4a62abe7d2fc442555f7ed225040548958767ac0bfdc158a5",
+      "lane_id": "lane-main-F03",
+      "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+      "task_id": "F03",
+      "write_scope": [
+        "src/cnpgp",
+        "contracts/domain",
+        "scripts/full_landing_runtime.py",
+        "scripts/ambp_full_landing_guard.py",
+        "scripts/aes_per_wp.py",
+        "tests/test_full_landing_runtime.py",
+        "tests/test_ambp_full_landing_guard.py",
+        "AMBP/r8",
+        "evidence/r8",
+        "scripts/run_r8_cases.py",
+        "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R8.md"
+      ]
+    }
+  ]
+}

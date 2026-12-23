@@ -1,0 +1,33 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "entries": [
+    {
+      "basis": "AES-PA-ASES/LICENSE: PA-ASES Private Product License (v1), private use only; no redistribution.",
+      "license": "LicenseRef-PA-ASES-Private-Product-License-v1",
+      "provider_id": "aes-pa-ases",
+      "source_locator": "C:/Projects/Agent_Workspace/AES_Workspace/AES-PA-ASES/LICENSE"
+    },
+    {
+      "basis": "Blender bundled Python is distributed as part of Blender under GPL-3.0-or-later; crosswalk alias of lock provider blender.",
+      "license": "GPL-3.0-or-later",
+      "provider_id": "blender-python",
+      "source_locator": "stack/provider-identity-crosswalk.json#mappings[blender].aliases"
+    },
+    {
+      "basis": "Git is distributed under GPL-2.0-only (upstream COPYING).",
+      "license": "GPL-2.0-only",
+      "provider_id": "git",
+      "source_locator": "local git --version; upstream Git COPYING"
+    },
+    {
+      "basis": "CPython 3.11.9 is distributed under the Python Software Foundation License Version 2.",
+      "license": "PSF-2.0",
+      "provider_id": "python",
+      "source_locator": "local Python 3.11.9 license metadata"
+    }
+  ],
+  "kind": "CNPGP_PROVIDER_LICENSE_AUDIT",
+  "note": "License facts for registry-referenced providers that are not rows in stack/toolchain.lock.json. No formal qualification or redistribution permission is implied.",
+  "revision": "2026.12.23-r8",
+  "schema_version": 1
+}

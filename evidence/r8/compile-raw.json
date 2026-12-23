@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "-m",
+    "pa_ases",
+    "compile",
+    "--sources",
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\AMBP\\sources.json",
+    "--out",
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\AMBP\\bundle"
+  ],
+  "bundle_digest": "04ea206f25d89f4da8fda26b1fc6f93a47d1964edbe6b66e7452ca7ec03db5f6",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "command": "-B -m pa_ases compile --sources C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\AMBP\\sources.json --out C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\AMBP\\bundle",
+  "compiler": "pa-ases 0.1.0 (Blueprint Compiler 0.5.0 skill contract)",
+  "cwd": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_COMPILE_RECEIPT",
+  "schema_version": 1,
+  "stderr_ref": "evidence/r8/compile-raw.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_ref": "evidence/r8/compile-raw.stdout.txt",
+  "stdout_sha256": "a0d9b00216973f0648c67b44314f473d38129d1245437706a87b3f175c955946"
+}

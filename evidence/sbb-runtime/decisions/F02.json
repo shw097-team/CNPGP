@@ -1,41 +1,27 @@
 {
-  "candidates": [
-    "aes-pa-ases"
-  ],
-  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
-  "created_at": "2026-12-21T00:00:00Z",
-  "decided_by": "main",
-  "decision": "Reuse",
+  "asset_family": null,
+  "capability": "design.compile",
   "decision_id": "SBB-FULL-LANDING-F02",
-  "expires_at": "2027-01-20T00:00:00Z",
-  "formal_qualification_claimed": false,
-  "kind": "CNPGP_ACQUISITION_DECISION",
-  "provider_state": "Qualified",
-  "requirement_refs": [
-    "FULL-LANDING-F02"
+  "decision_reason": "R8 AMBP is compiled by the real pa-ases Compiler from AMBP/sources.json with digest-bound four PACK bundle; reuse is locally verified, not formally qualified.",
+  "depth": "R2",
+  "evidence_refs": [
+    "stack/toolchain.lock.json",
+    "stack/provider-registry.json",
+    "stack/provider-license-audit.json",
+    "evidence/toolchain-install/result.json",
+    "evidence/toolchain-install/ROLLBACK.md"
   ],
-  "research_depth": "R2",
-  "rights": {
-    "conflicts": [],
-    "license": "LicenseRef-CNPGP-Proprietary-Pending",
-    "reviewed": true
-  },
+  "expires_at": "2027-06-30T00:00:00Z",
+  "input_digest": "ba8de7f8174ff80fe223e492e59524528dbd5ebbdbb8b134d8f9f1d1abb4fb6d",
+  "profile": "core",
+  "rejected_candidates": [],
+  "research_handoff_digest": null,
+  "rights_license": "LicenseRef-PA-ASES-Private-Product-License-v1",
+  "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+  "sbb_maturity": "Stage2_ADVISORY",
   "schema_version": 1,
-  "selected": {
-    "digest": "9d4d2081a0802dc73f80588d361fb74ca25a6e7debefe80a591d79009a731cdd",
-    "formal_qualified": false,
-    "license": "LicenseRef-CNPGP-Proprietary-Pending",
-    "origin": "AES 0.9.0 / PA-ASES Blueprint Compiler 0.4.0 local plugin runtime",
-    "provider_id": "aes-pa-ases",
-    "qualification_evidence_ref": "evidence/toolchain-install/result.json",
-    "qualification_level": "LOCAL_RUNTIME_VERIFIED_NOT_FORMAL",
-    "rights_ref": "evidence/toolchain-install/result.json",
-    "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
-    "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
-    "smoke_receipt_ref": "evidence/toolchain-install/result.json",
-    "version": "0.4.0"
-  },
-  "source_policy": "Reuse actual installed/pinned local tools with receipts; no new fourth runtime or unverified provider.",
-  "task_title": "AMBP r6 full-landing blueprint compiler",
-  "work_package_id": "F02"
+  "scope_ref": "scope:cnpgp-r8-full-landing:F02",
+  "selected_candidate": "aes-pa-ases",
+  "state": "Reuse",
+  "technology_state": "Selected"
 }

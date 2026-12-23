@@ -80,3 +80,11 @@
 ## 7. 最終狀態字串
 
 `AMBP_R4_MAIN_PRIMARY_APPROVED_FOR_CONSTRUCTION / INSTALL_ADJUDICATION_VERIFIED_LOCAL_NOT_INSTALL / PRODUCT_V0_1_0_IMMUTABLE / EVIDENCE_TEST_ENV_ONLY / SESSION_CLOSED_CLEAN / NEXT_T-U04B_INSTALL_GATE_HOLD`
+<!-- R8-CURRENT-TRUTH -->
+## R8 CURRENT TRUTH (2026-12-23)
+
+- AMBP revision: `2026.12.23-r8` · verification `CNPGP_FULL_LANDING_VERIFIED_LOCAL_R8` · bundle digest `04ea206f25d89f4da8fda26b1fc6f93a47d1964edbe6b66e7452ca7ec03db5f6`.
+- Current truth: `AMBP/current/current-status.json`, `AMBP/r8/requirement-coverage.tsv`, `AMBP/r8/acceptance-cases.tsv`, `docs/CURRENT-TRUTH-INDEX.md`.
+- Toolchain: AES 0.11.0/r12 · AES-CKRS 0.6.0 explicit (0.7.0 cache drift recorded, not consumed) · Blueprint Compiler 0.5.0 skill + pa-ases 0.1.0 runtime · FDE Stack 0.4.0 skill contract.
+- Product release remains `v0.2.2` / `MAIN_PRIMARY_RELEASED_V0_2_2`; tags and release assets `v0.1.0`..`v0.2.2` immutable.
+- All R-A1..R-D2 audit residuals closed with local evidence under `evidence/r8/`; no core gap/DEFER/candidate remains. External independent evaluation/J5/host signature/Steam/OSS license/protected CI are optional nonblocking and are not claimed passed.

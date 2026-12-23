@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "activation": {
+    "schema_version": 1,
+    "kind": "AES_ACTIVATION_RECEIPT_V2",
+    "ok": true,
+    "status": "LOCAL_TEST_ENV_ONLY",
+    "activation_id": "act2-63b1e89154d96e3d",
+    "profile": "aes-joint",
+    "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F02",
+    "mode": "M1",
+    "goal_binding_digest": "ec49f15e147367f4596543519c65c1d069a7e5e0c34860cc2002bcafc0455f30",
+    "goal_digest": "0b9060e4e31f3a7e7d7f1f1018941f1475472056b9a2f879a8e6f735281acf10",
+    "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f02",
+    "plan_revision": 1,
+    "plan_digest": "de0944f2223d5043875e12da0cc439d904b147975f359926a98fd7394130e27b",
+    "lane_matrix_digest": "1161ba711c1171efce5a7543069d85b91b95243d085bde245bc69af96066e9d1",
+    "host_capability_digest": null,
+    "ckrs_binding_digest": null,
+    "lanes": [
+      {
+        "base_commit": "40e41f35755fe989c59a972e483603b6a670902a",
+        "canonical_writer": false,
+        "lane_id": "lane-main-F02",
+        "read_only": false,
+        "role": "implementer",
+        "single_lane_reason": "Single Main writer for this work package; all child lanes are read-only research/review.",
+        "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+        "write_scope": [
+          "AMBP/sources.json",
+          "AMBP/OIRP-ATOMS.jsonl",
+          "AMBP/OIRP-COVERAGE.json",
+          "AMBP/OIRP-CR-OPEN.md",
+          "AMBP/bundle",
+          "AMBP/current",
+          "AMBP/r6",
+          "AMBP/README.md",
+          "AMBP/MASTER-BLUEPRINT.md",
+          "AMBP/HANDOFF-AMBP-R6.md",
+          "AMBP/OWNER-AUTHORIZATION-2026-12-21-AMBP-R6.md",
+          "AMBP/archive/bundle-2026.12.21-r5",
+          "AMBP/archive/r5-metadata-2026.12.21",
+          "AMBP/archive/sources-2026.12.21-r5.json",
+          "AMBP/machine",
+          "scripts/build_ambp_r6.py",
+          "scripts/verify_ambp_upgrade.py",
+          "tests/test_ambp_r6.py",
+          "AMBP/r8",
+          "evidence/r8",
+          "scripts/run_r8_cases.py",
+          "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R8.md"
+        ]
+      }
+    ],
+    "lane_waves": [
+      1
+    ],
+    "authorized_by": "main",
+    "host_authenticity_verified": false,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "created_at": "2026-12-23T09:50:51Z",
+    "digest": "dd5a19133959db5a54016066899b3c277fb6f9c6b8a9fcab818930482abf38b3"
+  },
+  "reused": false
+}

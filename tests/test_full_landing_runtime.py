@@ -25,35 +25,28 @@ def _write(path: Path, text: str = "evidence\n") -> str:
 
 
 def _decision(tmp: Path) -> dict:
-    for name in ("rights.md", "smoke.json", "rollback.md", "qualification.json"):
-        _write(tmp / "refs" / name, json.dumps({"ok": True}) + "\n")
+    for name in ("evidence.md", "rollback.md"):
+        _write(tmp / "refs" / name, "# ref\n")
     return {
-        "decision_id": "sbb-test-001",
-        "work_package_id": "F04",
-        "requirement_refs": ["CNPGP-R45"],
-        "decision": "Reuse",
-        "research_depth": "R2",
-        "candidates": ["godot-editor"],
-        "selected": {
-            "provider_id": "godot-editor",
-            "version": "4.8.stable.official.6b1d9928d",
-            "digest": "1" * 64,
-            "schema_digest": "2" * 64,
-            "origin": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable",
-            "license": "MIT",
-            "rights_ref": "refs/rights.md",
-            "smoke_receipt_ref": "refs/smoke.json",
-            "rollback_ref": "refs/rollback.md",
-            "qualification_level": "LOCAL_TOOL_SMOKE_VERIFIED_NOT_FORMAL",
-            "qualification_evidence_ref": "refs/qualification.json",
-            "formal_qualified": False,
-        },
-        "rights": {"license": "MIT", "reviewed": True, "conflicts": []},
-        "provider_state": "Qualified",
-        "created_at": "2026-12-21T00:00:00Z",
+        "schema_version": 1,
+        "decision_id": "SBB-TEST-F04",
+        "state": "Reuse",
+        "depth": "R2",
+        "scope_ref": "scope:test:F04",
+        "capability": "design.compile",
+        "profile": "core",
+        "asset_family": None,
+        "input_digest": "a" * 64,
+        "research_handoff_digest": None,
+        "technology_state": "Selected",
+        "sbb_maturity": "Stage2_ADVISORY",
+        "rights_license": "MIT",
+        "decision_reason": "local structural test decision with real evidence",
+        "selected_candidate": "godot-editor",
+        "rejected_candidates": [],
+        "evidence_refs": ["refs/evidence.md"],
         "expires_at": "2099-01-01T00:00:00Z",
-        "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
-        "formal_qualification_claimed": False,
+        "rollback_ref": "refs/rollback.md",
     }
 
 
@@ -104,50 +97,46 @@ def test_sbb_valid_reuse_and_coverage_pass(tmp_path: Path):
     assert validate_acquisition_decision(d, root=tmp_path, now="2026-12-21T12:00:00Z") == []
     reg = {"providers": [{"provider_id": "godot-editor"}]}
     result = validate_sbb_coverage([d], ["F04"], root=tmp_path, registry=reg, now="2026-12-21T12:00:00Z")
-    assert result["ok"] is True
-    assert result["errors"] == []
+    assert result["ok"] is True, result["errors"]
     assert result["checked_work_packages"] == 1
 
 
-def test_sbb_rejects_state_confusion_zero_hash_latest_and_unreviewed_rights(tmp_path: Path):
+def test_sbb_rejects_state_confusion_zero_hash_and_expired(tmp_path: Path):
     d = _decision(tmp_path)
-    d["provider_state"] = "Selected"
-    d["selected"]["digest"] = "0" * 64
-    d["selected"]["version"] = "latest"
-    d["rights"]["reviewed"] = False
+    d["technology_state"] = "Qualified"
     errors = validate_acquisition_decision(d, root=tmp_path, now="2026-12-21T12:00:00Z")
-    assert "SBB_SELECTED_PROVIDER_NOT_QUALIFIED" in errors
-    assert "SBB_PROVIDER_DIGEST_INVALID" in errors
-    assert "SBB_PROVIDER_VERSION_UNRESOLVED" in errors
-    assert "SBB_RIGHTS_NOT_REVIEWED" in errors
-
-
-def test_sbb_rejects_missing_ref_expired_duplicate_and_uncovered_wps(tmp_path: Path):
-    d = _decision(tmp_path)
-    d["expires_at"] = "2026-12-20T00:00:00Z"
-    d["selected"]["smoke_receipt_ref"] = "refs/missing.json"
-    errors = validate_acquisition_decision(d, root=tmp_path, now="2026-12-21T12:00:00Z")
-    assert "SBB_DECISION_EXPIRED" in errors
-    assert "SBB_REF_MISSING:smoke_receipt_ref" in errors
+    assert "SBB_PROVIDER_NOT_QUALIFIED" in errors
     d2 = _decision(tmp_path)
-    d2["work_package_id"] = "F05"
+    d2["input_digest"] = "0" * 64
+    assert "SBB_INPUT_DIGEST_ZERO" in validate_acquisition_decision(d2, root=tmp_path, now="2026-12-21T12:00:00Z")
+    d3 = _decision(tmp_path)
+    d3["expires_at"] = "2026-12-20T00:00:00Z"
+    errors3 = validate_acquisition_decision(d3, root=tmp_path, now="2026-12-21T12:00:00Z")
+    assert "SBB_DECISION_EXPIRED" in errors3
+
+
+def test_sbb_rejects_missing_ref_duplicate_and_uncovered_wps(tmp_path: Path):
+    d = _decision(tmp_path)
+    d["evidence_refs"] = ["refs/missing.json"]
+    errors = validate_acquisition_decision(d, root=tmp_path, now="2026-12-21T12:00:00Z")
+    assert "SBB_REF_MISSING:evidence_refs:refs/missing.json" in errors
+    d2 = _decision(tmp_path)
+    d2["decision_id"] = "SBB-TEST-F05"
     errors2 = validate_sbb_coverage([d2, d2], ["F04", "F06"], now="2026-12-21T12:00:00Z")
     assert errors2["ok"] is False
     assert "SBB_DUPLICATE_WORK_PACKAGE:F05" in errors2["errors"]
-    assert "SBB_MISSING_WORK_PACKAGES:F04,F06" in errors2["errors"][-1] or any("F04" in e for e in errors2["errors"])
+    assert any("F04" in e and "F06" in e for e in errors2["errors"])
 
 
-def test_sbb_defer_reject_cannot_select_and_formal_overclaim_fails(tmp_path: Path):
+def test_sbb_defer_reject_cannot_select_and_schema_blocks_extra_claims(tmp_path: Path):
     d = _decision(tmp_path)
-    d["decision"] = "Defer"
+    d["state"] = "Defer"
     errors = validate_acquisition_decision(d, root=tmp_path, now="2026-12-21T12:00:00Z")
     assert "SBB_DEFER_REJECT_MUST_NOT_SELECT" in errors
     d2 = _decision(tmp_path)
     d2["formal_qualification_claimed"] = True
-    d2["selected"]["formal_qualified"] = True
     errors2 = validate_acquisition_decision(d2, root=tmp_path, now="2026-12-21T12:00:00Z")
-    assert "SBB_FORMAL_OVERCLAIM" in errors2
-    assert "SBB_PROVIDER_FORMAL_OVERCLAIM" in errors2
+    assert any(e.startswith("SBB_SCHEMA_INVALID") for e in errors2)
 
 
 def test_per_wp_grant_valid_and_negative_variants():

@@ -1,0 +1,66 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py",
+    "--worker",
+    "U-T14"
+  ],
+  "case_group": "upgrade",
+  "case_id": "U-T14",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "command": "-B C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py --worker U-T14",
+  "cwd": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+  "duration_ms": 120,
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_CASE_EXECUTION_RECEIPT",
+  "passed": true,
+  "revision": "2026.12.23-r8",
+  "schema_version": 1,
+  "started_at": "2026-12-23T09:56:06Z",
+  "status": "PASS_LOCAL_R8_EXECUTED",
+  "stderr_ref": "evidence/r8/raw/upgrade/U-T14.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 654,
+  "stdout_ref": "evidence/r8/raw/upgrade/U-T14.stdout.txt",
+  "stdout_sha256": "462e6741a9eb514a736c24952754c2349781c566599d9d259c3b1ececab61d0e",
+  "worker_result": {
+    "case_id": "U-T14",
+    "checks": [
+      {
+        "name": "dual-art-report",
+        "observed": {
+          "path": "evidence/art-direction/report.json",
+          "predicate": true
+        },
+        "passed": true
+      },
+      {
+        "name": "golden-painted-frontier",
+        "observed": {
+          "bytes": 8127,
+          "exists": true,
+          "path": "evidence/golden-art/painted-frontier/index.json"
+        },
+        "passed": true
+      },
+      {
+        "name": "golden-inked-myth",
+        "observed": {
+          "bytes": 7895,
+          "exists": true,
+          "path": "evidence/golden-art/inked-myth/index.json"
+        },
+        "passed": true
+      }
+    ],
+    "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+    "commands": [],
+    "formal_qualification": false,
+    "host_authenticity_verified": false,
+    "passed": true,
+    "worker": "scripts/run_r8_cases.py"
+  }
+}

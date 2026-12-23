@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "mission_id": "CNPGP-E2E-DOGFOOD",
+  "revision": "2026.12.22-r7",
+  "base_ref": "AMBP/archive/bundle-2026.12.21-r6#e14fa2458109a3f455c4ded828c20ac41652cbfe77f382b7c4dac39ba91ef29a",
+  "target_ref": "refs/heads/main",
+  "acceptance_ref": "AMBP/r7/acceptance-cases.tsv",
+  "scope_ref": "scope:cnpgp-r7-audit-gap-full-remediation",
+  "source_refs": [
+    {
+      "turn": "USER-TASK-2026-12-21",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-SCOPE-BOUNDARY",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-SCOPE-GENERIC",
+      "role": "explicit"
+    },
+    {
+      "turn": "REJECT-UNSAFE-AUTONOMY",
+      "role": "rejected"
+    },
+    {
+      "turn": "CONFLICT-AES-PIN",
+      "role": "conflict"
+    },
+    {
+      "turn": "DELEGATION-COOPERATIVE",
+      "role": "delegation"
+    },
+    {
+      "turn": "DOGFOOD-ITER04-B3",
+      "role": "inferred"
+    },
+    {
+      "turn": "OWNER-AMBP-R4-DIRECTIVE",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-01",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-02",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-03",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-04",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-05",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-06",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-07",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-PROMPT-08",
+      "role": "explicit"
+    },
+    {
+      "turn": "CONFLICT-AES-PIN-R4",
+      "role": "conflict"
+    },
+    {
+      "turn": "OWNER-UPGRADE-REJECTIONS",
+      "role": "rejected"
+    },
+    {
+      "turn": "CONFLICT-SBB-GRANULARITY",
+      "role": "conflict"
+    },
+    {
+      "turn": "CONFLICT-PROMPT-QUESTION-ADOPTION",
+      "role": "conflict"
+    },
+    {
+      "turn": "DELEGATION-WORKER-LANES-READONLY",
+      "role": "delegation"
+    },
+    {
+      "turn": "OWNER-AMBP-R5-DIRECTIVE",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-AMBP-R5-PREAUTH",
+      "role": "explicit"
+    },
+    {
+      "turn": "R5-DELEGATION-MAIN-WRITER",
+      "role": "delegation"
+    },
+    {
+      "turn": "R5-CONFLICT-STACK-REBIND",
+      "role": "conflict"
+    },
+    {
+      "turn": "OWNER-R5-REJECTIONS",
+      "role": "rejected"
+    },
+    {
+      "turn": "OWNER-FULL-LANDING-2026-12-21",
+      "role": "explicit"
+    },
+    {
+      "turn": "OWNER-FULL-LANDING-PREAUTH",
+      "role": "explicit"
+    },
+    {
+      "turn": "R6-DELEGATION-MAIN-WRITER",
+      "role": "delegation"
+    },
+    {
+      "turn": "R6-STRICT-NO-LEFTOVER",
+      "role": "conflict"
+    },
+    {
+      "turn": "OWNER-R7-AUDIT-REMEDIATION",
+      "role": "explicit"
+    },
+    {
+      "turn": "R7-MAIN-WRITER",
+      "role": "delegation"
+    }
+  ],
+  "scope_state": "OPEN",
+  "files": [
+    {
+      "path": "packs/01-intent-outcomes.md",
+      "role": "pack01",
+      "sha256": "135e36ec1e721f78b80c6555ae58cde20c87a295f1f21c6361ab70a9ab90fe67"
+    },
+    {
+      "path": "packs/02-domain-requirements.md",
+      "role": "pack02",
+      "sha256": "30c332fb1614a624276242e01755b92c65fe44a9abaac39f7f0ba6f4f5cad32d"
+    },
+    {
+      "path": "packs/03-architecture-contracts.md",
+      "role": "pack03",
+      "sha256": "54d44efd60a76e11c4fd8a869b3f9df1284f8a795e8f7173f3da603b0c344cd4"
+    },
+    {
+      "path": "packs/04-implementation-verification.md",
+      "role": "pack04",
+      "sha256": "ec5deeb99226b3c7f6858b7b19999bae43bfcaf2fb19734f7b36004227f44dad"
+    },
+    {
+      "path": "dag.tsv",
+      "role": "dag",
+      "sha256": "452dd16ec6aaf594da5c2dd79fa3d4ddd346bb64221f1fa53e6481faee50a802"
+    },
+    {
+      "path": "discovery.json",
+      "role": "discovery",
+      "sha256": "7ea6d3a2396af9f834db9c6300b8d508e564496826135279361e65f1ec16912e"
+    }
+  ],
+  "created_at": "2026-12-22T18:28:38+0800",
+  "content_digest": "b997fcf636110f0783fe1094e889755e40f5e745ffe0bc148fe30997addb7ebc",
+  "bundle_digest": "393f3241096759ae797e721c9e51bdd13114408d2cd526632aef7d3344bd5b50"
+}

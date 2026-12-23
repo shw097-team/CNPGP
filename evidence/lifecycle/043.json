@@ -1,36 +1,53 @@
 {
+  "artifact": "Progression Systems",
   "check": {
-    "detail": "043 物品、資源及成長系統: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "bytes_checked": 166918,
+    "detail": "043 D09 G04 [Progression Systems] 物品、資源及成長系統: source=N1 L8307; refs=7; bytes=166918; row_sha=cf515d9f91bfa536",
     "item": "物品、資源及成長系統",
-    "name": "item-specific:D09:043",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D09:043",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
-      "games/windforge-expedition/contracts/slice.json",
-      "games/windforge-expedition/scripts/core/game_state.gd",
-      "evidence/windforge/gameplay-cases-results.json"
+      "AMBP/sources.json",
+      "AMBP/OIRP-ATOMS.jsonl",
+      "AMBP/r8/requirement-coverage.tsv",
+      "evidence/windforge/gameplay-cases-results.json",
+      "games/windforge-expedition/shaders/painted_frontier.gdshader",
+      "evidence/r8/aes/wps/F10/plan.json",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "runtime / Godot native",
   "domain_id": "D09",
   "errors": [],
   "evidence_refs": [
-    "games/windforge-expedition/scripts/core/game_state.gd",
-    "evidence/windforge/gut.log",
-    "evidence/render-capture/painted-frontier/report.json",
-    "games/windforge-expedition/contracts/slice.json",
-    "evidence/windforge/gameplay-cases-results.json"
+    "AMBP/sources.json",
+    "AMBP/OIRP-ATOMS.jsonl",
+    "AMBP/r8/requirement-coverage.tsv",
+    "evidence/windforge/gameplay-cases-results.json",
+    "games/windforge-expedition/shaders/painted_frontier.gdshader",
+    "evidence/r8/aes/wps/F10/plan.json",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
+    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
+    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
+    "evidence/r8/aes/wps/F10/plan.json": "1fc25384aaa737f6e107e752bc55102428a61d8663570b7f1c9138ea153cf287",
     "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
-    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
-    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
+    "games/windforge-expedition/shaders/painted_frontier.gdshader": "f300608798944543e447fc78d0bb025bbbad2c1b68f9c4388f771c4df33f9ed9"
   },
+  "gate": "G04",
   "item": "物品、資源及成長系統",
+  "item_digest": "cf515d9f91bfa536115b1619794ff38a8ccb858cc19fd12ea8f9365ac0153afd",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "043",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8307",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

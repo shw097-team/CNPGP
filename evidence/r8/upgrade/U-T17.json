@@ -1,0 +1,64 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py",
+    "--worker",
+    "U-T17"
+  ],
+  "case_group": "upgrade",
+  "case_id": "U-T17",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "command": "-B C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py --worker U-T17",
+  "cwd": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+  "duration_ms": 130,
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_CASE_EXECUTION_RECEIPT",
+  "passed": true,
+  "revision": "2026.12.23-r8",
+  "schema_version": 1,
+  "started_at": "2026-12-23T09:56:06Z",
+  "status": "PASS_LOCAL_R8_EXECUTED",
+  "stderr_ref": "evidence/r8/raw/upgrade/U-T17.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 573,
+  "stdout_ref": "evidence/r8/raw/upgrade/U-T17.stdout.txt",
+  "stdout_sha256": "ffbd03758b0f83cdc2baeee7ab006c672ecb0a035052d53eaad50e47598d7a6f",
+  "worker_result": {
+    "case_id": "U-T17",
+    "checks": [
+      {
+        "name": "gameplay-40",
+        "observed": {
+          "path": "evidence/windforge/gameplay-cases-results.json",
+          "predicate": true
+        },
+        "passed": true
+      },
+      {
+        "name": "gut-10-of-10",
+        "observed": {
+          "exists": true
+        },
+        "passed": true
+      },
+      {
+        "name": "main-script",
+        "observed": {
+          "bytes": 47494,
+          "exists": true,
+          "path": "games/windforge-expedition/scripts/main.gd"
+        },
+        "passed": true
+      }
+    ],
+    "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+    "commands": [],
+    "formal_qualification": false,
+    "host_authenticity_verified": false,
+    "passed": true,
+    "worker": "scripts/run_r8_cases.py"
+  }
+}

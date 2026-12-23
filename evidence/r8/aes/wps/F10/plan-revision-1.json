@@ -1,0 +1,47 @@
+{
+  "actor": "main",
+  "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+  "created_at": "2026-12-23T09:51:11Z",
+  "digest": "c59be99f4ec4809d2ebec3b296f0cd790010c6716ec31412310f27ff988e086a",
+  "goal_id": "goal-cnpgp-r8-fullstack-2026-12-23-f10",
+  "kind": "PLAN_REVISION",
+  "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F10",
+  "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f10",
+  "revision": 1,
+  "schema_version": 1,
+  "status": "ACTIVE",
+  "tasks": [
+    {
+      "acceptance_ref": "verification/AMBP-R8-ACCEPTANCE.md",
+      "depends_on": [],
+      "expected": "Rebuilt dist/plugin-dist/manifest, docs/handoff synchronized, secret scan 0, commit/push/remote readback",
+      "input_digest": "3970af9715d6fb0728207fcfe0046df16a68e4fe52127b1eaa84a7f9674cc8e1",
+      "lane_id": "lane-main-F10",
+      "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+      "task_id": "F10",
+      "write_scope": [
+        "dist",
+        "plugin-dist",
+        "delivery-manifest.json",
+        "readme.md",
+        "agents.md",
+        "handoff.md",
+        "goal.md",
+        "plan.md",
+        "tasks.md",
+        "docs",
+        "verification",
+        "scripts/build_dist.py",
+        "scripts/build_delivery_manifest.py",
+        "scripts/verify_release.py",
+        "evidence/full-landing-2026-12-21/delivery",
+        "evidence/full-landing-2026-12-21/remote-readback.json",
+        "ambp/r8",
+        "evidence/r8",
+        "scripts/run_r8_cases.py",
+        "ambp/owner-authorization-2026-12-23-ambp-r8.md"
+      ]
+    }
+  ]
+}

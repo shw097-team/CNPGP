@@ -1,37 +1,53 @@
 {
+  "artifact": "Style Alignment",
   "check": {
-    "detail": "064 美術一致性及參考對齊: dual-art goldens=7/7 textures+shader verified",
+    "bytes_checked": 52736,
+    "detail": "064 D13 G03/G05 [Style Alignment] 美術一致性及參考對齊: source=N1 L8362; refs=7; bytes=52736; row_sha=39a160a38d9f36e2",
     "item": "美術一致性及參考對齊",
-    "name": "item-specific:D13:064",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D13:064",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
       "evidence/art-direction/report.json",
       "evidence/golden-art/painted-frontier/index.json",
       "evidence/golden-art/inked-myth/index.json",
-      "games/windforge-expedition/assets/textures/painted_brush.png"
+      "generators/reference-pack/art-bible.md",
+      "evidence/r8/aes/results/F10.json",
+      "evidence/r8/aes/results/F06.json",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "AD-VQA",
   "domain_id": "D13",
   "errors": [],
   "evidence_refs": [
     "evidence/art-direction/report.json",
-    "evidence/windforge/ad-vqa/summary.json",
     "evidence/golden-art/painted-frontier/index.json",
     "evidence/golden-art/inked-myth/index.json",
-    "games/windforge-expedition/assets/textures/painted_brush.png"
+    "generators/reference-pack/art-bible.md",
+    "evidence/r8/aes/results/F10.json",
+    "evidence/r8/aes/results/F06.json",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
     "evidence/art-direction/report.json": "666e4b83a74369e16e6cd05767b67bcc4fa9494c22c6b4ce6d09cf80008be16f",
     "evidence/golden-art/inked-myth/index.json": "b2d59c1a6aa336465bb9e191762ad243428a6819dbb7cf10bcafcfdf8b1684b6",
     "evidence/golden-art/painted-frontier/index.json": "0c4ed573475f046792e6755be4a38bda0050321a303ecc9c8ddfb553a59a33bb",
-    "evidence/windforge/ad-vqa/summary.json": "ff1153a5b552e02d7fad2f996a9391be0d54785573f47a82744d5e9e46c1e994",
-    "games/windforge-expedition/assets/textures/painted_brush.png": "49d9f8b192d910f727a684254481e4191f201aaeab593c7563eb9a41f0978ed9"
+    "evidence/r8/aes/results/F06.json": "0c16e6be03ad5c8c08dc359d47912dfe6faf5c00d2470535299e8067e56ea9bc",
+    "evidence/r8/aes/results/F10.json": "11be2463806eb6e69eeb7986c989a533eeebb83ce42ee58f74051aa8fc39f9c5",
+    "generators/reference-pack/art-bible.md": "3275c80b3c63037e50034cb1e99d6d3fa7a11b13b959c90587741922778c8b5f"
   },
+  "gate": "G03/G05",
   "item": "美術一致性及參考對齊",
+  "item_digest": "39a160a38d9f36e2aafd86196bc098271cb83d583f596e9a4704580af1507a23",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "064",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8362",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

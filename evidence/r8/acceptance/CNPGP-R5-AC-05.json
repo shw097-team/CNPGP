@@ -1,0 +1,63 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py",
+    "--worker",
+    "CNPGP-R5-AC-05"
+  ],
+  "case_group": "acceptance",
+  "case_id": "CNPGP-R5-AC-05",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "command": "-B C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py --worker CNPGP-R5-AC-05",
+  "cwd": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+  "duration_ms": 268,
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_CASE_EXECUTION_RECEIPT",
+  "passed": true,
+  "revision": "2026.12.23-r8",
+  "schema_version": 1,
+  "started_at": "2026-12-23T09:57:21Z",
+  "status": "PASS_LOCAL_R8_EXECUTED",
+  "stderr_ref": "evidence/r8/raw/acceptance/CNPGP-R5-AC-05.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 582,
+  "stdout_ref": "evidence/r8/raw/acceptance/CNPGP-R5-AC-05.stdout.txt",
+  "stdout_sha256": "ab383a3460b486f0c57732827b2e59c3d624503cf568ecded37c7f68f69727fd",
+  "worker_result": {
+    "case_id": "CNPGP-R5-AC-05",
+    "checks": [
+      {
+        "name": "sbb-9-canonical-schema-valid-not-qualified",
+        "observed": {
+          "decisions": 9
+        },
+        "passed": true
+      },
+      {
+        "name": "sbb-coverage",
+        "observed": {
+          "path": "evidence/sbb-runtime/coverage.json",
+          "predicate": true
+        },
+        "passed": true
+      },
+      {
+        "name": "provider-matrix-267",
+        "observed": {
+          "path": "stack/provider-registry.json",
+          "predicate": true
+        },
+        "passed": true
+      }
+    ],
+    "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+    "commands": [],
+    "formal_qualification": false,
+    "host_authenticity_verified": false,
+    "passed": true,
+    "worker": "scripts/run_r8_cases.py"
+  }
+}

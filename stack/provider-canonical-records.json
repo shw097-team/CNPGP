@@ -1,0 +1,5246 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "generated_from": [
+    "stack/provider-registry.json",
+    "stack/toolchain.lock.json",
+    "stack/provider-identity-crosswalk.json",
+    "stack/provider-license-audit.json"
+  ],
+  "kind": "CNPGP_PROVIDER_CANONICAL_RECORDS",
+  "records": [
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "actionlint",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "aes",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "aes-cee",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "aes-ckrs",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "design.compile",
+        "game.validate"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": "LicenseRef-PA-ASES-Private-Product-License-v1",
+      "origin": null,
+      "profile": "core",
+      "provider_id": "aes-pa-ases",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "aes-rca-specialist",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "agent",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "aikd",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "ambientcg-com",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "ambp",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "aris",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "assetmaking",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "audacity",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "automated-gdd",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "babylon-js",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "bevy",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "bitecs",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "ec3f3c8b219a91de7bd6afe48d2e5dd46ce2b4e39d057b9ce6a39ba6a2df6820",
+      "expires_at": null,
+      "license": "GPL-3.0-or-later",
+      "origin": "https://download.blender.org/release/Blender5.3/blender-5.3.1-windows-x64.zip",
+      "profile": "extended-on-demand",
+      "provider_id": "blender",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Named",
+      "version": "5.3.1"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "blender-armature",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "geometry.generate",
+        "character.generate",
+        "animation.rig",
+        "animation.generate",
+        "asset.optimize"
+      ],
+      "digest": "ec3f3c8b219a91de7bd6afe48d2e5dd46ce2b4e39d057b9ce6a39ba6a2df6820",
+      "expires_at": null,
+      "license": "GPL-3.0-or-later",
+      "origin": "https://download.blender.org/release/Blender5.3/blender-5.3.1-windows-x64.zip",
+      "profile": "godot-hybrid-3d",
+      "provider_id": "blender-cli",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "5.3.1"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "blender-ik-fk",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "ec3f3c8b219a91de7bd6afe48d2e5dd46ce2b4e39d057b9ce6a39ba6a2df6820",
+      "expires_at": null,
+      "license": "GPL-3.0-or-later",
+      "origin": "https://download.blender.org/release/Blender5.3/blender-5.3.1-windows-x64.zip",
+      "profile": "godot-hybrid-3d",
+      "provider_id": "blender-org",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "5.3.1"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "geometry.generate",
+        "character.generate"
+      ],
+      "digest": "ec3f3c8b219a91de7bd6afe48d2e5dd46ce2b4e39d057b9ce6a39ba6a2df6820",
+      "expires_at": null,
+      "license": "GPL-3.0-or-later",
+      "origin": "https://download.blender.org/release/Blender5.3/blender-5.3.1-windows-x64.zip",
+      "profile": "extended-on-demand",
+      "provider_id": "blender-python",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "5.3.1"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "blender-python-api",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "blender-texture-baking",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "blender-uv",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "bmad",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "cairosvg",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "camera-projection",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "cee",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "chrome-devtools-protocol",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "chromium",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "1960e0e7094e8096ffb55ad6ce80cace4cbacc1f7374425e712c5bb2920fdf88",
+      "expires_at": null,
+      "license": "Local host browser; not redistributed",
+      "origin": "locally installed Microsoft Edge 159.0.4402.72; no download",
+      "profile": "web-code-native",
+      "provider_id": "chromium-edge",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/delivery/restore-instructions.md",
+      "schema_digest": "f87a59436dff8821136242d5a33cad105fa9c73bf7f705c335f828298b086958",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/browser/browser-report.json",
+      "state": "Named",
+      "version": "159.0.4402.72"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "ckrs",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "cloudai-x-skills",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "codex-game-studios",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "comfyui",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "context7",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "011940bf3a5c542728f5bed3ab4914e985fe50485877a7f1523b7b2739aa6176",
+      "expires_at": null,
+      "license": "Apache-2.0",
+      "origin": "https://pypi.org/project/cyclonedx-bom/9.0.2/",
+      "profile": "core",
+      "provider_id": "cyclonedx",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Named",
+      "version": "cyclonedx-bom 9.0.2 / cyclonedx-python-lib 11.14.0"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "dependabot",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "dialogic",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "dialogue-quest-system",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "dinov2",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "docling",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "draum",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "elevenlabs",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "fast-check",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "fastnoiselite",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "audio.generate",
+        "game.package"
+      ],
+      "digest": "d1e2a156261ecc675081943197a85f08f2868784a0af499171ede89353edad31",
+      "expires_at": null,
+      "license": "GPL-3.0-or-later",
+      "origin": "existing local WinGet Gyan.FFmpeg 8.1 full build; copied into ignored isolated root",
+      "profile": "extended-on-demand",
+      "provider_id": "ffmpeg",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "8.1-full_build-www.gyan.dev"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "firecrawl",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "freesound-org",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "gail-wharton-upenn-edu",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "game-ai-kit",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "game-design-patterns",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "game-icons-net",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "gamedev-skills",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "gamedevbench",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "gamefactory-3a",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "gamefactory-3a-audio",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "gamefactory-3a-motion",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "gamefactory-3a-providers",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "gamefactory-3a-vfx",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "gamefactory-gamebench",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "gamerecreationbench",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "gdscript",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "gdunit4",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "gemini",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "geomeshy",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "geometry-nodes",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "gepa",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "gimp",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.qualify"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": "GPL-2.0-only",
+      "origin": null,
+      "profile": "core",
+      "provider_id": "git",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "git-lfs",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "git-worktree",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "github",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "github-actions",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "github-artifact-attestations",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "github-cli",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "gloot",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "glsl",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "gltf-glb",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Selected",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "gltf-transform",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "asset.optimize",
+        "asset.inspect"
+      ],
+      "digest": "e12b0b9fb7018a70c288609b46b3030d18a55ce4c5fa8ccfb45767dabeb477cd",
+      "expires_at": null,
+      "license": "Apache-2.0",
+      "origin": "https://registry.npmjs.org/gltf-validator/-/gltf-validator-2.0.0-dev.3.10.tgz",
+      "profile": "godot-hybrid-3d",
+      "provider_id": "gltf-validator",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "2.0.0-dev.3.10"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "523427b5ecce7e2e6ad7f0896700c7fc1cc5b892e041a6ee716e408836b00b0d",
+      "expires_at": null,
+      "license": "MIT",
+      "origin": "https://github.com/htdt/godogen/archive/07eaa1d11e82dc15bfdee1fcda994ec09cb6d965.zip",
+      "profile": "extended-on-demand",
+      "provider_id": "godogen",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "git-07eaa1d11e82dc15bfdee1fcda994ec09cb6d965"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "godogen-assets",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Selected",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "game.scaffold",
+        "material.generate",
+        "texture.generate",
+        "world.generate",
+        "animation.generate",
+        "vfx.generate",
+        "gameplay.implement",
+        "ui.generate",
+        "game.playtest",
+        "game.profile",
+        "game.package"
+      ],
+      "digest": "8c7728414c31641c0ce9411dc0e00f2f06915890d7fbf94e63b6592379ee491c",
+      "expires_at": null,
+      "license": "MIT",
+      "origin": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip",
+      "profile": "godot-hybrid-3d",
+      "provider_id": "godot",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "4.8.stable.official.6b1d9928d"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "game.playtest"
+      ],
+      "digest": "ba6feafd00167947ea86a1baf760ecff4ba7dde0d0023055bfa002411e8d3468",
+      "expires_at": null,
+      "license": "MIT",
+      "origin": "https://github.com/Godot4-Addons/godot-agent-kit/archive/41b73921cdfc70e1667dd025034dddb722346a00.zip",
+      "profile": "core",
+      "provider_id": "godot-agent-kit",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "0.2.0"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-agent-studio",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-ai-game-workflow",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "godot-ai-mcp",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-animationplayer",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-animationtree",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "godot-asset-library-store",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-astar",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-audiostream-audiobus",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-characterbody",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "godot-cli",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-control-theme",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-cpuparticles",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "godot-export",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "5fa606dfda5c904af25a537d063b204fb3324823f978e90d33c8745a411c8c86",
+      "expires_at": null,
+      "license": "MIT",
+      "origin": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_export_templates.tpz",
+      "profile": "godot-hybrid-3d",
+      "provider_id": "godot-export-templates",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "4.8.stable"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-fileaccess",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-game-skills",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-gameplay-systems",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-gpuparticles3d",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-gridmap",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-inputmap",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "godot-mcp",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "godot-movie-maker",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-multiplayerapi-enet",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-navigationserver",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-physics-jolt",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "godot-profiler",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-resource",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "godot-shader-language",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "godot-shaders",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-skeleton2d",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-skeleton3d",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-standardmaterial",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "godot-standardmaterial3d",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-tilemaplayer",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "godot-translationserver",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "godot-tween",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "google-fonts",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "graphrag-raptor-crag",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "guizang-game-skill",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "85359030b571c60b456284cb004158f423b4215327b65b569988113bfeffe92d",
+      "expires_at": null,
+      "license": "MIT (see upstream repository LICENSE)",
+      "origin": "https://github.com/bitwes/Gut/archive/refs/tags/v9.6.1.zip",
+      "profile": "core",
+      "provider_id": "gut",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "9.6.1"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "html-css-canvas2d",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "httpx",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "hyperresearch",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "hypothesis",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "ink",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "itch-io-butler",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "itch-io-game-assets",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "jsfxr-sfxr",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "json-csv",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "json-schema",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "kaylousberg-itch-io",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "kenney-nl",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "krita",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "ktx2-basis-universal",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "langfuse",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "last30days",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "ldtk",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "limboai",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "lmms",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "lpips",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "machinations",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "manifold",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "markitdown",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "material-maker",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "mcp",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "mda-framework",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "meshoptimizer",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "meshy",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "mirage-engine",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "mixamo",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "nakama",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "native-codex",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "node-js",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "node-js-npm",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "npr",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "numpy",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "obs-studio",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "oirp",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "openai",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "openai-three-webgl-game",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "openclip",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "opencv",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "opengameart-org",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "openpyxl",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "openspec",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "openspiel",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "openssf-scorecard",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "opentelemetry",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "opentelemetry-genai",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "orca",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "osv",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "ab2fb619a98d3288f99d275e4076054abf70d0acdc79b27a88c083533d2aed47",
+      "expires_at": null,
+      "license": "Apache-2.0",
+      "origin": "https://github.com/google/osv-scanner/releases/tag/v2.8.0",
+      "profile": "core",
+      "provider_id": "osv-scanner",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Named",
+      "version": "2.8.0"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "pa-blueprint-compiler",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "pa-fde",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "pandas",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "paperqa2",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "pdfplumber",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "phaser",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "phoenix",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "picg",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "picg-pcg-ai",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "asset.inspect"
+      ],
+      "digest": "c0f03e4d934387d81e70a9117b2f04bc9186d313b0d2e77eee133306586905b5",
+      "expires_at": null,
+      "license": "MIT-CMU",
+      "origin": "https://pypi.org/project/pillow/13.0.0/",
+      "profile": "godot-hybrid-3d",
+      "provider_id": "pillow",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Named",
+      "version": "13.0.0"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "pixi",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "pixijs",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "playwright",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "playwright-cli",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "playwright-cli-skills",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "playwright-skills",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "playwright-test",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "playwright-trace-viewer",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "polyhaven-com",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "pydantic",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "pypdfium2",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "pytest",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "texture.generate",
+        "terrain.generate",
+        "audio.generate",
+        "physics.simulate",
+        "navigation.solve",
+        "game.profile",
+        "game.validate",
+        "provider.qualify"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": "PSF-2.0",
+      "origin": null,
+      "profile": "core",
+      "provider_id": "python",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "python-3-11",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "python-docx",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "python-pptx",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "python-unittest",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "qmd",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "quaternius",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "quaternius-com",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "qwen-image-bench-q-judger",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "rapier",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "rca-fde-execute-assure-deliver",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "recast-navigation-js",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "renderdoc-org",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "renovate",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "replicate",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "2c22e5cb0c7656f06b5286eb7a4f4f3fb767e307ddf7f998938b66b2a71f0182",
+      "expires_at": null,
+      "license": "GPL-3.0-or-later",
+      "origin": "https://pypi.org/project/reuse/6.3.0/",
+      "profile": "core",
+      "provider_id": "reuse-tool",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Named",
+      "version": "6.3.0"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "rlm",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "sbb",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "scikit-image",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "scipy",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "shaderlanguage",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "shadermaterial",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "1d8f61ad747ecc3d375d2a563cebf2991748b7da1a9bda9a500804c3c499e3c0",
+      "expires_at": null,
+      "license": "Apache-2.0",
+      "origin": "https://github.com/slsa-framework/slsa-verifier/releases/tag/v2.7.1",
+      "profile": "core",
+      "provider_id": "slsa",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Named",
+      "version": "2.7.1"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "slsa-actions",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "546146fcd74ad74d670f8e15bba2d911b86aa54e3f699f52599f2c4ca752eb8f",
+      "expires_at": null,
+      "license": "Apache-2.0",
+      "origin": "https://pypi.org/project/spdx-tools/0.8.5/",
+      "profile": "core",
+      "provider_id": "spdx",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Named",
+      "version": "spdx-tools 0.8.5"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "spector-js",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "spritekiln",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "steampipe",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "steampipe-itch-io-butler",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "syft",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "tencent-game-creation-agents",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "three-bvh-csg",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "three-js",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "three-js-animationmixer",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "three-js-game-skills",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "three-js-shadermaterial-glsl",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "three-js-skinnedmesh",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "three-js-webgl2",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "three-mesh-bvh",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "three-quarks",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "threedog-js",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "threenative",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "tiled",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "tone-js",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "tracy",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "asset.inspect"
+      ],
+      "digest": "d85d054d178d3c3317c73f3cd409bcd4f2af02e7a218c412ba63d5e11b49df59",
+      "expires_at": null,
+      "license": "MIT",
+      "origin": "https://pypi.org/project/trimesh/5.2.5/",
+      "profile": "godot-hybrid-3d",
+      "provider_id": "trimesh",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Named",
+      "version": "5.2.5"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "tripo",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "typescript",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "godot-hybrid-3d",
+      "provider_id": "unity-unreal-engine",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "uv-bake",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "vite",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "vitest",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "wasd-engine",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "extended-on-demand",
+      "provider_id": "wave-function-collapse",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "weaver",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "web-audio",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "web-audio-api",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "webgl2",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "webgpu",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "weblate",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "wolffe-three-js-skills",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "xstate",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "yuka",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "ziva",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "core",
+      "provider_id": "zizmor",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": null,
+      "expires_at": null,
+      "license": null,
+      "origin": null,
+      "profile": "web-code-native",
+      "provider_id": "zzfx",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": null,
+      "schema_digest": null,
+      "schema_version": 1,
+      "smoke_receipt_ref": null,
+      "state": "Named",
+      "version": null
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "0fdc7d595c6951320b1d5089233f803fdb6b225f501601a792b481501e0489d6",
+      "expires_at": null,
+      "license": "LicenseRef-CNPGP-Proprietary-Pending",
+      "origin": "code-generated in this repository",
+      "profile": "extended-on-demand",
+      "provider_id": "cnpgp-local-engine",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/delivery/restore-instructions.md",
+      "schema_digest": "402aede78db90c8eabd4616fe093361f1b4cfb04df986ca437567a9886ef00f8",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/dogfood/iter04/summary.json",
+      "state": "Selected",
+      "version": "0.2.2"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "game.playtest"
+      ],
+      "digest": "1960e0e7094e8096ffb55ad6ce80cace4cbacc1f7374425e712c5bb2920fdf88",
+      "expires_at": null,
+      "license": "Local host browser; not redistributed",
+      "origin": "locally installed Microsoft Edge 159.0.4402.72; no download",
+      "profile": "extended-on-demand",
+      "provider_id": "edge-cdp-local",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/delivery/restore-instructions.md",
+      "schema_digest": "f87a59436dff8821136242d5a33cad105fa9c73bf7f705c335f828298b086958",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/browser/browser-report.json",
+      "state": "Selected",
+      "version": "159.0.4402.72"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "8c7728414c31641c0ce9411dc0e00f2f06915890d7fbf94e63b6592379ee491c",
+      "expires_at": null,
+      "license": "MIT",
+      "origin": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip",
+      "profile": "extended-on-demand",
+      "provider_id": "godot-editor",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "4.8.stable.official.6b1d9928d"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "523427b5ecce7e2e6ad7f0896700c7fc1cc5b892e041a6ee716e408836b00b0d",
+      "expires_at": null,
+      "license": "MIT",
+      "origin": "https://github.com/htdt/godogen/archive/07eaa1d11e82dc15bfdee1fcda994ec09cb6d965.zip",
+      "profile": "extended-on-demand",
+      "provider_id": "godogen-skills",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "git-07eaa1d11e82dc15bfdee1fcda994ec09cb6d965"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "546146fcd74ad74d670f8e15bba2d911b86aa54e3f699f52599f2c4ca752eb8f",
+      "expires_at": null,
+      "license": "Apache-2.0",
+      "origin": "https://pypi.org/project/spdx-tools/0.8.5/",
+      "profile": "extended-on-demand",
+      "provider_id": "spdx-tools",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "spdx-tools 0.8.5"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "011940bf3a5c542728f5bed3ab4914e985fe50485877a7f1523b7b2739aa6176",
+      "expires_at": null,
+      "license": "Apache-2.0",
+      "origin": "https://pypi.org/project/cyclonedx-bom/9.0.2/",
+      "profile": "extended-on-demand",
+      "provider_id": "cyclonedx-bom",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "cyclonedx-bom 9.0.2 / cyclonedx-python-lib 11.14.0"
+    },
+    {
+      "active_allowed": false,
+      "capability_ids": [
+        "provider.catalog"
+      ],
+      "digest": "1d8f61ad747ecc3d375d2a563cebf2991748b7da1a9bda9a500804c3c499e3c0",
+      "expires_at": null,
+      "license": "Apache-2.0",
+      "origin": "https://github.com/slsa-framework/slsa-verifier/releases/tag/v2.7.1",
+      "profile": "extended-on-demand",
+      "provider_id": "slsa-verifier",
+      "qualification_status": "NOT_QUALIFIED",
+      "rollback_ref": "evidence/toolchain-install/ROLLBACK.md",
+      "schema_digest": "28f692acd62353eea6739d31b0902a4411d9f3be3a1e31e0f3ef25eb604facfd",
+      "schema_version": 1,
+      "smoke_receipt_ref": "evidence/toolchain-install/result.json",
+      "state": "Selected",
+      "version": "2.7.1"
+    }
+  ],
+  "revision": "2026.12.23-r8",
+  "schema_version": 1,
+  "taxonomy_ref": "stack/capability-taxonomy.json"
+}

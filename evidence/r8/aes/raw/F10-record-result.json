@@ -1,0 +1,17 @@
+{
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "digest": "5e1734b67cab13c47d162520aa972c1a9026c1bf9218e23484d71eb65b20bc1c",
+  "grant_id": "grant-9abc631c9a6bbebb",
+  "host_authenticity_verified": false,
+  "kind": "AES_RESULT_RECEIPT",
+  "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F10",
+  "ok": true,
+  "raw_result_ref": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\evidence\\r8\\aes\\results\\F10.json",
+  "recorded_at": "2026-12-23T09:51:16Z",
+  "recorded_by": "main",
+  "result_digest": "11be2463806eb6e69eeb7986c989a533eeebb83ce42ee58f74051aa8fc39f9c5",
+  "reused": false,
+  "schema_version": 1,
+  "task_id": "F10",
+  "ticket_id": "tkt-b2b33d2d2c5b525e"
+}

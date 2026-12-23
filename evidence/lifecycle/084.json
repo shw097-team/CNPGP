@@ -1,40 +1,53 @@
 {
+  "artifact": "Verified Fixes",
   "check": {
-    "detail": "084 RCA、修補及回歸驗證: GUT 10/10, gameplay 40/40, dogfood report ok",
+    "bytes_checked": 680623,
+    "detail": "084 D17 G07 [Verified Fixes] RCA、修補及回歸驗證: source=N1 L8420; refs=7; bytes=680623; row_sha=b41b81166aa9bdcf",
     "item": "RCA、修補及回歸驗證",
-    "name": "item-specific:D17:084",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D17:084",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
-      "evidence/windforge/gut.log",
-      "evidence/windforge/gameplay-cases-results.json",
-      "evidence/dogfood/fullstack/report.json"
+      "AMBP/OIRP-COVERAGE.json",
+      "evidence/sbb-runtime/coverage.json",
+      "src/cnpgp/evolution.py",
+      "src/cnpgp/triage.py",
+      "evidence/render-capture/inked-myth/keyframes/05-zone0-repaired.png",
+      "games/windforge-expedition/tests/test_game_state.gd",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "FDE Assure / PDQS",
   "domain_id": "D17",
   "errors": [],
   "evidence_refs": [
-    "evidence/windforge/pdqs/rubric.json",
-    "evidence/windforge/qa/execution-records.json",
-    "evidence/repair-r7-2026-12-22/audio-cue-sync.json",
-    "evidence/art-direction/report.json",
-    "evidence/windforge/gut.log",
-    "evidence/windforge/gameplay-cases-results.json",
-    "evidence/dogfood/fullstack/report.json"
+    "AMBP/OIRP-COVERAGE.json",
+    "evidence/sbb-runtime/coverage.json",
+    "src/cnpgp/evolution.py",
+    "src/cnpgp/triage.py",
+    "evidence/render-capture/inked-myth/keyframes/05-zone0-repaired.png",
+    "games/windforge-expedition/tests/test_game_state.gd",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "evidence/art-direction/report.json": "666e4b83a74369e16e6cd05767b67bcc4fa9494c22c6b4ce6d09cf80008be16f",
-    "evidence/dogfood/fullstack/report.json": "b973d51e389941cada3a9b1fe25346cd1438b36f7e9424a3165b9896ccc60655",
-    "evidence/repair-r7-2026-12-22/audio-cue-sync.json": "6806197dd776a506a69c7c5692d3d6cc45283dbf578cc3367f175e1d4c17f39f",
-    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
-    "evidence/windforge/pdqs/rubric.json": "e662bb5b3d21740268fd18c3bcfe4af35a68a57977755b1a54e13c46c93ba3a5",
-    "evidence/windforge/qa/execution-records.json": "10055d97a1b8b8060709418fc0113bd13e51586f78a88c1bf31d85eee1669600"
+    "AMBP/OIRP-COVERAGE.json": "282cffdfae930ec36f3814787fa5394d8d31233200bade8c5115d97d2aaa86c0",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "evidence/render-capture/inked-myth/keyframes/05-zone0-repaired.png": "78080dfffb6988a8ce0786cc7c30736b42c0d39f05ad8bfe7ec4fc4bec1cf0a1",
+    "evidence/sbb-runtime/coverage.json": "18fa2880c9ad8876d2ab59e2f5945d36fe63bf0e2cf2ad4b84fa3e4581323ac5",
+    "games/windforge-expedition/tests/test_game_state.gd": "d60575433b080d9bb1b0776bf111a13a008a8b03d0c9ef6106a2e1af90bede43",
+    "src/cnpgp/evolution.py": "b11243f666d88954d113ce6cf9f0cdaa274bd5191f2584193dc57acf4fd92432",
+    "src/cnpgp/triage.py": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
   },
+  "gate": "G07",
   "item": "RCA、修補及回歸驗證",
+  "item_digest": "b41b81166aa9bdcf460ac4a944dafc63db09284ea130fdadfa8d842f148f2681",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "084",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8420",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

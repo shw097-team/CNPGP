@@ -1,0 +1,39 @@
+{
+  "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+  "goal_id": "goal-cnpgp-r8-fullstack-2026-12-23-f10",
+  "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F10",
+  "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f10",
+  "tasks": [
+    {
+      "acceptance_ref": "verification/AMBP-R8-ACCEPTANCE.md",
+      "depends_on": [],
+      "expected": "Rebuilt dist/plugin-dist/manifest, docs/handoff synchronized, secret scan 0, commit/push/remote readback",
+      "input_digest": "3970af9715d6fb0728207fcfe0046df16a68e4fe52127b1eaa84a7f9674cc8e1",
+      "lane_id": "lane-main-F10",
+      "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+      "task_id": "F10",
+      "write_scope": [
+        "dist",
+        "plugin-dist",
+        "DELIVERY-MANIFEST.json",
+        "README.md",
+        "AGENTS.md",
+        "HANDOFF.md",
+        "GOAL.md",
+        "PLAN.md",
+        "TASKS.md",
+        "docs",
+        "verification",
+        "scripts/build_dist.py",
+        "scripts/build_delivery_manifest.py",
+        "scripts/verify_release.py",
+        "evidence/full-landing-2026-12-21/delivery",
+        "evidence/full-landing-2026-12-21/remote-readback.json",
+        "AMBP/r8",
+        "evidence/r8",
+        "scripts/run_r8_cases.py",
+        "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R8.md"
+      ]
+    }
+  ]
+}

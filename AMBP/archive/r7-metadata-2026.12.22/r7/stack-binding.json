@@ -1,0 +1,21 @@
+{
+  "binding_status": "CURRENT_R7_BOUND_TO_AES_0_9_0_R10",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_CONTROL_RECEIPTS",
+  "current": {
+    "aes": {
+      "ambp_revision": "2026.12.21-r10",
+      "version": "0.9.0"
+    },
+    "ckrs": {
+      "plugin_tree_sha256": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
+      "version": "0.6.0"
+    },
+    "pa_blueprint_compiler": "0.4.0",
+    "pa_fde_stack": "0.2.0"
+  },
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_AMBP_R7_STACK_BINDING",
+  "revision": "2026.12.22-r7",
+  "schema_version": 1
+}

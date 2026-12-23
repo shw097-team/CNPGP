@@ -1,38 +1,47 @@
 {
+  "artifact": "Player Documentation",
   "check": {
-    "detail": "089 操作說明、授權及Credits: interactive HUD/menu/settings/input controls present (overlay moved behind labels)",
+    "bytes_checked": 1293645,
+    "detail": "089 D18 G09 [Player Documentation] 操作說明、授權及Credits: source=N1 L8438; refs=5; bytes=1293645; row_sha=bc66be0d5ce186ce",
     "item": "操作說明、授權及Credits",
-    "name": "item-specific:D18:089",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D18:089",
     "passed": true,
+    "refs_checked": 5,
     "specific_refs": [
       "games/windforge-expedition/scripts/main.gd",
       "evidence/windforge/gut.log",
-      "evidence/render-capture/painted-frontier/report.json"
+      "evidence/render-capture/painted-frontier/keyframes/13-zone1-combat.png",
+      "source/CNPGP_升級_討論.md",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "FDE Deliver / Godot export",
   "domain_id": "D18",
   "errors": [],
   "evidence_refs": [
-    "evidence/delivery-fullstack/report.json",
-    "evidence/delivery-fullstack/install-receipt.json",
-    "evidence/delivery-fullstack/local-private-inventory.json",
     "games/windforge-expedition/scripts/main.gd",
     "evidence/windforge/gut.log",
-    "evidence/render-capture/painted-frontier/report.json"
+    "evidence/render-capture/painted-frontier/keyframes/13-zone1-combat.png",
+    "source/CNPGP_升級_討論.md",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "evidence/delivery-fullstack/install-receipt.json": "8a431555ea8585a3a58b277f230221662e82e972464a888c7854861a6159564e",
-    "evidence/delivery-fullstack/local-private-inventory.json": "e74182c26d6bccc1c60f5a339c7317b5327dd4c4975bf6d21a3ae2d3e26f8dbb",
-    "evidence/delivery-fullstack/report.json": "512dd12488335f9761d93bfab69277c6ea024f84172388bc46fbe9a22698d73d",
-    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "evidence/render-capture/painted-frontier/keyframes/13-zone1-combat.png": "3ce5e9461c630adf1385699286df024c779437621caa418689f60ea2a7b52a54",
     "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
-    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f"
+    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f",
+    "source/CNPGP_升級_討論.md": "70fa2f527cb7676d61145dce0a0c33b6a2232b8a85846c8c76e11812e9719189"
   },
+  "gate": "G09",
   "item": "操作說明、授權及Credits",
+  "item_digest": "bc66be0d5ce186ce41a6c8376b4d7dcede8bfdd7a291dae9b1906aa89d032f5e",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "089",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8438",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

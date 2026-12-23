@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "kind": "CNPGP_FULL_LANDING_VERIFICATION",
+  "status": "CNPGP_FULL_LANDING_VERIFIED_LOCAL_R8",
+  "ok": true,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "background_only": true,
+  "visible_window_used": false,
+  "physical_input_used": false,
+  "checks": {
+    "bundle": {
+      "bundle_digest": "04ea206f25d89f4da8fda26b1fc6f93a47d1964edbe6b66e7452ca7ec03db5f6",
+      "requirements": 75,
+      "acceptance_cases": 95,
+      "dag_tasks": 65
+    },
+    "current_truth": {
+      "lifecycle": 100,
+      "upgrade_cases": 33,
+      "pdqs": 60,
+      "hard_gates": 15,
+      "requirements": 75,
+      "acceptance_cases": 95,
+      "lifecycle_unique_details": 100,
+      "lifecycle_unique_ref_tuples": 100,
+      "lifecycle_distinct_files": 166
+    },
+    "governance": {
+      "optional_nonblocking_external": 5,
+      "capability_gates": 10
+    },
+    "qa_art": {
+      "render": {
+        "painted-frontier": {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.15.8278)",
+          "animation_plays": 298,
+          "art_profile": "painted-frontier",
+          "audio_cue_events": 55,
+          "audio_driver": "WASAPI",
+          "audio_music_played": false,
+          "audio_sync_groups": 2,
+          "audio_sync_max_frame_skew": 0,
+          "audio_sync_resolved": 2,
+          "captures": 24,
+          "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER",
+          "display_driver": "Windows",
+          "draw_calls_max": 271,
+          "enemy_attack_animations": 3,
+          "enemy_death_animations": 4,
+          "fps_from_mean_delta": 54.298,
+          "fps_monitor": 52.0,
+          "frame_time_ms_max": 150.0,
+          "frame_time_ms_mean": 18.416,
+          "frame_time_ms_p95": 16.666,
+          "frame_time_samples": 600,
+          "frames_drawn": 2380,
+          "frames_sampled": 2380,
+          "input_latency_ms_max": 5.61,
+          "input_latency_ms_mean": 0.178,
+          "input_latency_ms_p95": 0.118,
+          "input_latency_samples": 141,
+          "music_play_events": 3,
+          "phase": "END",
+          "primitives_max": 19056,
+          "renderer": "gl_compatibility",
+          "rendering_driver": "opengl3_angle",
+          "samples": 4,
+          "sfx_plays": 55,
+          "vendor": "Google Inc. (NVIDIA)"
+        },
+        "inked-myth": {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.15.8278)",
+          "animation_plays": 298,
+          "art_profile": "inked-myth",
+          "audio_cue_events": 55,
+          "audio_driver": "WASAPI",
+          "audio_music_played": false,
+          "audio_sync_groups": 2,
+          "audio_sync_max_frame_skew": 0,
+          "audio_sync_resolved": 2,
+          "captures": 24,
+          "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER",
+          "display_driver": "Windows",
+          "draw_calls_max": 271,
+          "enemy_attack_animations": 3,
+          "enemy_death_animations": 4,
+          "fps_from_mean_delta": 54.902,
+          "fps_monitor": 33.0,
+          "frame_time_ms_max": 150.0,
+          "frame_time_ms_mean": 18.214,
+          "frame_time_ms_p95": 16.666,
+          "frame_time_samples": 600,
+          "frames_drawn": 2364,
+          "frames_sampled": 2364,
+          "input_latency_ms_max": 10.03,
+          "input_latency_ms_mean": 0.212,
+          "input_latency_ms_p95": 0.112,
+          "input_latency_samples": 141,
+          "music_play_events": 3,
+          "phase": "END",
+          "primitives_max": 19032,
+          "renderer": "gl_compatibility",
+          "rendering_driver": "opengl3_angle",
+          "samples": 4,
+          "sfx_plays": 55,
+          "vendor": "Google Inc. (NVIDIA)"
+        }
+      },
+      "weighted": 85.2
+    },
+    "aes_sbb": {
+      "per_wp_completed": 9,
+      "db_counts": {
+        "plan_revisions": 9,
+        "activations": 9,
+        "dispatch_tickets": 9,
+        "execution_grants": 9,
+        "task_results": 9
+      }
+    },
+    "game_store": {
+      "store_screenshots": 9
+    },
+    "git_tags": {
+      "v0.1.0^{commit}": "6b82f2c0a42a95af2a143a286971e9954dca887c",
+      "v0.2.0^{commit}": "c1011d9db434d4f435d05bf7bdd2951c48d6bf39"
+    }
+  },
+  "errors": []
+}

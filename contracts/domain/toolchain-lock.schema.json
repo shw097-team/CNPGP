@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CNPGP Toolchain Lock v1",
+  "description": "Versioned schema for the pinned local toolchain lock. Canonical per-provider records are projected into stack/provider-canonical-records.json for provider.schema.json validation.",
+  "type": "object",
+  "required": ["schemaVersion", "kind", "status", "formalAdmission", "providers"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "kind": {"const": "CNPGP_LOCAL_PROVIDER_LOCK"},
+    "status": {"type": "string", "minLength": 1},
+    "formalAdmission": {"const": false},
+    "providers": {
+      "type": "array",
+      "minItems": 17,
+      "items": {
+        "type": "object",
+        "required": ["id", "version", "digest", "license", "capabilities", "providerType", "qualificationState", "localTested", "formalQualified"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,95}$"},
+          "version": {"type": "string", "minLength": 1},
+          "digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "license": {"type": "string", "minLength": 1},
+          "capabilities": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+          "providerType": {"type": "string", "minLength": 1},
+          "qualificationState": {"type": "string", "minLength": 1},
+          "localTested": {"type": "boolean"},
+          "formalQualified": {"const": false},
+          "origin": {"type": ["string", "null"]}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,70 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py",
+    "--worker",
+    "U-T22"
+  ],
+  "case_group": "acceptance",
+  "case_id": "U-T22",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "command": "-B C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py --worker U-T22",
+  "cwd": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+  "duration_ms": 1184,
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_CASE_EXECUTION_RECEIPT",
+  "passed": true,
+  "revision": "2026.12.23-r8",
+  "schema_version": 1,
+  "started_at": "2026-12-23T09:57:01Z",
+  "status": "PASS_LOCAL_R8_EXECUTED",
+  "stderr_ref": "evidence/r8/raw/acceptance/U-T22.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 936,
+  "stdout_ref": "evidence/r8/raw/acceptance/U-T22.stdout.txt",
+  "stdout_sha256": "fe3a6cd180e71c0211db3aca7099550703f4ee0a7dffdb1072ccade82a6029c2",
+  "worker_result": {
+    "case_id": "U-T22",
+    "checks": [
+      {
+        "name": "negative-and-evidence-tests",
+        "observed": {
+          "exit_code": 0,
+          "pytest_args": [
+            "tests/test_negative_controls.py",
+            "tests/test_experience_evidence.py"
+          ]
+        },
+        "passed": true
+      }
+    ],
+    "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+    "commands": [
+      {
+        "argv": [
+          "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "-B",
+          "-m",
+          "pytest",
+          "-q",
+          "tests/test_negative_controls.py",
+          "tests/test_experience_evidence.py"
+        ],
+        "duration_s": 1.068,
+        "exit_code": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_tail": "",
+        "stdout_bytes": 80,
+        "stdout_sha256": "06955fb47f16312e5d13266c774a2aa4648c46e423cbe6564a92e25b68e39131",
+        "stdout_tail": "........                                                                 [100%]\n"
+      }
+    ],
+    "formal_qualification": false,
+    "host_authenticity_verified": false,
+    "passed": true,
+    "worker": "scripts/run_r8_cases.py"
+  }
+}

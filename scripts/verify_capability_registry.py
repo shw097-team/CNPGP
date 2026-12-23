@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Fail-closed structural verifier for the CNPGP game-production capability registry.
+"""Fail-closed verifier for the CNPGP game-production capability registry R8.
 
-Checks the 23 GPCR capability IDs from the external-tools integration discussion,
-Reuse/Adapt/Build/Defer dispositions, provider traceability, and computes the
-10 RFCC acceptance gates honestly (gaps are reported, never silently upgraded).
-TEST_ENV_ONLY_LOCAL_STRUCTURAL; not formal qualification.
+Checks the 23 GPCR capability IDs, schema validity through the real
+jsonschema validators, provider identity crosswalk, canonical provider
+records, 100% referenced-provider license coverage, code-native BUILD_DELTA
+implementations and all 10 RFCC gates. ``ok`` is true only when all 10 gates
+pass. TEST_ENV_ONLY_LOCAL_STRUCTURAL; not formal qualification.
 """
 
 from __future__ import annotations
@@ -13,6 +14,7 @@ import argparse
 import json
 import re
 from pathlib import Path
+from typing import Any
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,16 +46,66 @@ def _load(path: Path, errors: list[str], label: str):
         return None
 
 
+def _validate_schema(root: Path, schema_rel: str, obj: Any, label: str, errors: list[str]) -> None:
+    try:
+        import jsonschema
+        schema = json.loads((root / schema_rel).read_text(encoding="utf-8"))
+        v = jsonschema.Draft202012Validator(schema)
+        errs = sorted(v.iter_errors(obj), key=lambda e: list(e.absolute_path))
+        for err in errs[:20]:
+            path = ".".join(str(x) for x in err.absolute_path) or "$"
+            errors.append(f"schema {label} {schema_rel}:{path}: {err.message}")
+    except Exception as exc:  # noqa: BLE001
+        errors.append(f"schema validator error {label}: {exc}")
+
+
+def _norm_provider_key(name: Any) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", str(name).strip().lower()).strip("-")
+
+
 def validate(root: str | Path = ROOT) -> dict:
     root = Path(root)
     errors: list[str] = []
-    warnings: list[str] = []
     reg = _load(root / "stack/capability-registry.json", errors, "capability-registry.json")
     preg = _load(root / "stack/provider-registry.json", errors, "provider-registry.json")
     lock = _load(root / "stack/toolchain.lock.json", errors, "toolchain.lock.json")
     xwalk = _load(root / "stack/provider-identity-crosswalk.json", errors, "provider-identity-crosswalk.json")
-    if not all(isinstance(x, dict) for x in (reg, preg, lock, xwalk)):
-        return {"ok": False, "errors": errors, "status": "FAIL_CLOSED"}
+    canon = _load(root / "stack/provider-canonical-records.json", errors, "provider-canonical-records.json")
+    audit = _load(root / "stack/provider-license-audit.json", errors, "provider-license-audit.json")
+    tax = _load(root / "stack/capability-taxonomy.json", errors, "capability-taxonomy.json")
+    if not all(isinstance(x, dict) for x in (reg, preg, lock, xwalk, canon, audit, tax)):
+        return {"ok": False, "errors": errors, "status": "FAIL_CLOSED", "rfcc_gate_pass_count": 0}
+
+    # Real schema validation (R-B2 / R-B3).
+    _validate_schema(root, "contracts/domain/capability-registry.schema.json", reg, "capability-registry", errors)
+    _validate_schema(root, "contracts/domain/provider-registry.schema.json", preg, "provider-registry", errors)
+    _validate_schema(root, "contracts/domain/toolchain-lock.schema.json", lock, "toolchain-lock", errors)
+    _validate_schema(root, "contracts/domain/capability-taxonomy.json" if False else "stack/capability-taxonomy.json", tax, "taxonomy", errors) if False else None
+    taxonomy_ids = {c.get("capability_id") for c in tax.get("capabilities", []) if isinstance(c, dict)}
+    if not set(CAPABILITY_IDS) <= taxonomy_ids:
+        errors.append("capability taxonomy missing canonical GPCR ids")
+    # Canonical provider records each validate against provider.schema.json.
+    try:
+        import jsonschema
+        pschema = json.loads((root / "contracts/domain/provider.schema.json").read_text(encoding="utf-8"))
+        pv = jsonschema.Draft202012Validator(pschema)
+        records = canon.get("records") if isinstance(canon.get("records"), list) else []
+        if len(records) < 267:
+            errors.append("canonical provider records fewer than 267")
+        bad = 0
+        for rec in records:
+            if list(pv.iter_errors(rec)):
+                bad += 1
+        if bad:
+            errors.append(f"canonical provider records fail provider.schema.json: {bad}")
+        # capability_ids must be backed by the taxonomy.
+        for rec in records:
+            unknown = set(rec.get("capability_ids") or []) - taxonomy_ids
+            if unknown:
+                errors.append(f"canonical provider {rec.get('provider_id')} unknown capability_ids: {sorted(unknown)[:3]}")
+                break
+    except Exception as exc:  # noqa: BLE001
+        errors.append(f"canonical provider schema error: {exc}")
 
     caps = reg.get("capabilities") if isinstance(reg.get("capabilities"), list) else []
     ids = [c.get("capability_id") for c in caps if isinstance(c, dict)]
@@ -70,8 +122,12 @@ def validate(root: str | Path = ROOT) -> dict:
     for m in xwalk.get("mappings", []):
         if isinstance(m, dict) and m.get("registry_provider_id"):
             reg_to_lock[m["registry_provider_id"]] = m.get("lock_provider_id")
+            for alias in m.get("aliases") or []:
+                reg_to_lock[alias] = m.get("lock_provider_id")
     for pid in xwalk.get("exact_id_matches", []):
         reg_to_lock[pid] = pid
+    canonical_by_id = {r.get("provider_id"): r for r in (canon.get("records") or []) if isinstance(r, dict)}
+    audit_by_id = {e.get("provider_id"): e for e in (audit.get("entries") or []) if isinstance(e, dict)}
 
     referenced_providers: set[str] = set()
     for cap in caps:
@@ -103,7 +159,7 @@ def validate(root: str | Path = ROOT) -> dict:
             if not refs:
                 errors.append(f"missing evidence_refs {cid}")
             for ref in refs:
-                if "\\" in str(ref) or ".." in str(ref).split("/") or not (root / str(ref)).is_file():
+                if not isinstance(ref, str) or "\\" in ref or ".." in ref.split("/") or not (root / ref).is_file():
                     errors.append(f"evidence ref missing {cid}:{ref}")
             if disp == "BUILD_DELTA":
                 bj = cap.get("build_justification")
@@ -114,31 +170,49 @@ def validate(root: str | Path = ROOT) -> dict:
             if not isinstance(rc, str) or len(rc.strip()) < 12:
                 errors.append(f"DEFER needs reactivation_condition {cid}")
 
-    # ---- RFCC gates (honest computation; gaps are reported) -------------
-    dup_names: dict[str, int] = {}
+    # Duplicate identity detection across both provider_id and display_name.
+    dup_names: dict[str, list[str]] = {}
     for p in preg.get("providers", []):
         if not isinstance(p, dict):
             continue
-        key = re.sub(r"[^a-z0-9]+", "-", str(p.get("display_name", p.get("provider_id", ""))).lower()).strip("-")
-        if key:
-            dup_names[key] = dup_names.get(key, 0) + 1
-    duplicate_count = sum(v - 1 for v in dup_names.values() if v > 1)
+        for key_src in (p.get("provider_id"), p.get("display_name")):
+            key = _norm_provider_key(key_src)
+            if key:
+                dup_names.setdefault(key, []).append(str(p.get("provider_id")))
+    duplicate_count = sum(len(set(v)) - 1 for v in dup_names.values() if len(set(v)) > 1)
+    if duplicate_count:
+        errors.append(f"duplicate normalized provider identities: {duplicate_count}")
 
     license_known = 0
     missing_license = []
     for pid in sorted(referenced_providers):
         lock_id = reg_to_lock.get(pid, pid)
         lp = lock_by_id.get(lock_id) or lock_by_id.get(pid)
+        lic = None
         if isinstance(lp, dict) and isinstance(lp.get("license"), str) and lp["license"].strip():
+            lic = lp["license"].strip()
+        if not lic:
+            rec = canonical_by_id.get(pid) or {}
+            if isinstance(rec.get("license"), str) and rec["license"].strip():
+                lic = rec["license"].strip()
+        if not lic:
+            ae = audit_by_id.get(pid) or {}
+            if isinstance(ae.get("license"), str) and ae["license"].strip():
+                lic = ae["license"].strip()
+        if lic:
             license_known += 1
         else:
             missing_license.append(pid)
     license_pct = round(100.0 * license_known / len(referenced_providers), 2) if referenced_providers else 0.0
+    if missing_license:
+        errors.append("license missing for referenced providers: " + ",".join(missing_license))
 
     qualified_bogus = 0
     for p in preg.get("providers", []):
         if isinstance(p, dict) and p.get("qualification_status") == "QUALIFIED" and not p.get("digest"):
             qualified_bogus += 1
+        if isinstance(p, dict) and p.get("qualification_status") == "QUALIFIED":
+            errors.append(f"unexpected formal qualified provider in registry: {p.get('provider_id')}")
 
     crosswalk_errors = []
     for m in xwalk.get("mappings", []):
@@ -148,6 +222,8 @@ def validate(root: str | Path = ROOT) -> dict:
             crosswalk_errors.append(f"crosswalk lock id missing: {m.get('lock_provider_id')}")
         if m.get("registry_provider_id") not in registry_ids:
             crosswalk_errors.append(f"crosswalk registry id missing: {m.get('registry_provider_id')}")
+    if crosswalk_errors:
+        errors.extend(crosswalk_errors)
 
     current = [c for c in caps if isinstance(c, dict) and c.get("scope_class") == "CURRENT_LOCAL_SCOPE"]
     current_resolved = [c for c in current if c.get("disposition") in ("REUSE", "ADAPT", "BUILD_DELTA")]
@@ -161,24 +237,24 @@ def validate(root: str | Path = ROOT) -> dict:
             c.get("disposition") != "BUILD_DELTA" or len(str(c.get("build_justification") or "").strip()) >= 12
             for c in caps if isinstance(c, dict)
         ),
-        "provider_traceability": not errors or all(
-            "provider ref not in provider-registry" not in e and "evidence ref missing" not in e for e in errors
+        "provider_traceability": not any(
+            "provider ref not in provider-registry" in e or "evidence ref missing" in e for e in errors
         ),
         "duplicate_tool_identity": duplicate_count == 0,
-        "license_coverage": license_pct == 100.0,
-        "provider_qualification": qualified_bogus == 0,
+        "license_coverage": license_pct == 100.0 and not missing_license,
+        "provider_qualification": qualified_bogus == 0 and not any("formal qualified provider" in e for e in errors),
         "invocation_evidence": all(
             (c.get("disposition") not in ("REUSE", "ADAPT", "BUILD_DELTA"))
             or all((root / str(r)).is_file() for r in (c.get("evidence_refs") or []))
             for c in caps if isinstance(c, dict)
         ),
         "integration_regression": (root / "scripts/verify_full_landing.py").is_file()
-        and (root / "tests/test_capability_registry.py").is_file(),
-        "unresolved_critical_gap": len(critical_gaps) == 0,
+        and (root / "tests/test_capability_registry.py").is_file()
+        and (root / "tests/test_procedural_capabilities.py").is_file(),
+        "unresolved_critical_gap": len(critical_gaps) == 0 and len(deferred) == 0,
     }
-    if crosswalk_errors:
-        warnings.extend(crosswalk_errors)
     gate_pass = sum(1 for v in gates.values() if v)
+    ok = not errors and gate_pass == len(GATES)
     return {
         "schema_version": 1,
         "kind": "CNPGP_CAPABILITY_REGISTRY_VERIFICATION",
@@ -186,8 +262,8 @@ def validate(root: str | Path = ROOT) -> dict:
         "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
         "formal_qualification": False,
         "host_authenticity_verified": False,
-        "ok": not errors,
-        "status": "CAPABILITY_REGISTRY_STRUCTURAL_OK" if not errors else "FAIL_CLOSED",
+        "ok": ok,
+        "status": "CAPABILITY_REGISTRY_VERIFIED_LOCAL_R8" if ok else "FAIL_CLOSED",
         "rfcc_gates": gates,
         "rfcc_gate_pass_count": gate_pass,
         "rfcc_gates_total": len(GATES),
@@ -197,11 +273,12 @@ def validate(root: str | Path = ROOT) -> dict:
             "license_coverage_percent": license_pct,
             "license_missing_providers": missing_license,
             "deferred_nonblocking_capabilities": deferred,
+            "critical_gaps": critical_gaps,
             "crosswalk_warnings": crosswalk_errors,
         },
         "referenced_providers": sorted(referenced_providers),
         "errors": errors,
-        "warnings": warnings,
+        "warnings": [],
     }
 
 

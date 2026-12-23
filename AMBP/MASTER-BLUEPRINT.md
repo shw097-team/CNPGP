@@ -86,3 +86,12 @@ node --test games\neon-tactics\tests\sim.test.mjs
 - WASAPI audio, audio cue sync, input latency and declared local target hardware evidence are in `evidence/repair-r7-2026-12-22/`.
 - All 100 lifecycle entries point to `evidence/lifecycle/<id>.json`.
 - Post-release audit-loop amendment (2026-12-22): fixed stale glossary/hosts/non-goals text in `AMBP/sources.json` and recompiled with the real Compiler 0.4.0; current bundle digest is the value in the header above.
+
+
+## R8 AES Full-Stack Full Remediation Addendum
+
+- Revision `2026.12.23-r8` binds the actual mounted toolchain: AES 0.11.0 / AMBP 2026.12.22-r12, AES-CKRS 0.6.0 explicit, Blueprint Compiler 0.5.0 skill contract + local pa-ases 0.1.0 runtime, FDE Stack 0.4.0 skill contract.
+- Requirements extended to CNPGP-R01..R75; acceptance cases extended to 95 (`CNPGP-R8-AC-01..12`); DAG extended to 65 tasks with `T-R8-00..08`.
+- Closed audit residuals R-A1..R-D2: per-case real execution receipts for 33 U-T and all acceptance cases; real requirement-case-task traceability with oracle equality; canonical SBB acquisition schema; versioned provider/lock schemas and canonical records; code-native `terrain.generate`, `physics.simulate`, `navigation.solve`; license coverage 100%; 10/10 RFCC gates; 100 unique lifecycle receipts; checkrun contract history marking; docs/skills truth cleanup.
+- Current compiled bundle digest: `04ea206f25d89f4da8fda26b1fc6f93a47d1964edbe6b66e7452ca7ec03db5f6`.
+- `remaining_holds=[]`, `blocking_holds=[]`; external independent evaluation/J5/host signature/Steam/OSS license/protected CI are OPTIONAL_NONBLOCKING and are not claimed passed.

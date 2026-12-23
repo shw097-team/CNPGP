@@ -1,38 +1,53 @@
 {
+  "artifact": "Technical Design",
   "check": {
-    "detail": "028 遊戲架構、資料及模組契約: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "bytes_checked": 863382,
+    "detail": "028 D06 G00/G01 [Technical Design] 遊戲架構、資料及模組契約: source=N1 L8255; refs=7; bytes=863382; row_sha=070338cd296a6ce3",
     "item": "遊戲架構、資料及模組契約",
-    "name": "item-specific:D06:028",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D06:028",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
-      "games/windforge-expedition/contracts/slice.json",
-      "games/windforge-expedition/scripts/core/game_state.gd",
-      "evidence/windforge/gameplay-cases-results.json"
+      "AMBP/sources.json",
+      "AMBP/OIRP-ATOMS.jsonl",
+      "AMBP/r8/requirement-coverage.tsv",
+      "evidence/windforge/gameplay-cases-results.json",
+      "evidence/render-capture/inked-myth/keyframes/12-zone1-gate.png",
+      "tests/test_capability_registry.py",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "AES / AMBP",
   "domain_id": "D06",
   "errors": [],
   "evidence_refs": [
     "AMBP/sources.json",
-    "AMBP/r7/stack-binding.json",
-    "evidence/ambp-upgrade-r5/aes-v090-doctor.json",
-    "games/windforge-expedition/contracts/slice.json",
-    "games/windforge-expedition/scripts/core/game_state.gd",
-    "evidence/windforge/gameplay-cases-results.json"
+    "AMBP/OIRP-ATOMS.jsonl",
+    "AMBP/r8/requirement-coverage.tsv",
+    "evidence/windforge/gameplay-cases-results.json",
+    "evidence/render-capture/inked-myth/keyframes/12-zone1-gate.png",
+    "tests/test_capability_registry.py",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "AMBP/r7/stack-binding.json": "cfd23adcb4f4331259aec8bcdc8e9e1c524d53d1285e0e8839d432d87419c4e2",
-    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
-    "evidence/ambp-upgrade-r5/aes-v090-doctor.json": "4377d3e1fcf789ffcdfa9db12723af3450c33192bbc11e7e8d045d737fed143b",
+    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
+    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
+    "evidence/render-capture/inked-myth/keyframes/12-zone1-gate.png": "92a442299ffd13c251781296a65c03c4642b66d6d38dd539cd4d6f279065e9fd",
     "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
-    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
+    "tests/test_capability_registry.py": "59ab54597372126c650273ad27919cd583169dbc9104165f3a56546ce18a600b"
   },
+  "gate": "G00/G01",
   "item": "遊戲架構、資料及模組契約",
+  "item_digest": "070338cd296a6ce35cff8238e23394572b2baa2a965180f244b0b310c2150621",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "028",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8255",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

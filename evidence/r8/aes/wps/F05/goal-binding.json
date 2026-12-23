@@ -1,0 +1,17 @@
+{
+  "bound_at": "2026-12-23T09:51:02Z",
+  "digest": "5a5e4818a3a7209cb262059403fbd811e1919757cca2476e625819322954df2d",
+  "goal_digest": "4be75dea1efd8773d058a94f511fee9bfbb778c3ab25957a5ee4afc1411642fc",
+  "goal_id": "goal-cnpgp-r8-fullstack-2026-12-23-f05",
+  "goal_key": "4dc8c5808b59ad0aeb449f8c28c80629ce050a4b4e4ce7c62ff3218338bc80d4",
+  "host_authenticity_verified": false,
+  "host_receipt_id": null,
+  "kind": "GOAL_BINDING",
+  "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F05",
+  "native_goal_ref": null,
+  "objective_digest": "5c186b50b33ba6046ecee7e8abc6110557fed4680a91fc5c847d4d7d97f557fb",
+  "ok": true,
+  "reused": false,
+  "schema_version": 1,
+  "source": "PORTABLE_GOAL"
+}

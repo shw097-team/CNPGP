@@ -21,6 +21,8 @@ import math
 import re
 from datetime import datetime, timezone
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
 from typing import Any
 
 
@@ -154,117 +156,79 @@ def validate_command_record(
         errors.append(f"{prefix}_RAW_ARGV_MISMATCH:{entry.get('id')}")
 
 
+def _load_domain_schema(name: str) -> dict[str, Any]:
+    import json as _json
+    from pathlib import Path as _Path
+    schema_path = _Path(__file__).resolve().parents[2] / "contracts" / "domain" / name
+    return _json.loads(schema_path.read_text(encoding="utf-8"))
+
+
 def validate_acquisition_decision(
     decision: dict[str, Any],
     *,
     root: str | Path | None = None,
     now: float | str | None = None,
 ) -> list[str]:
-    """Validate one AcquisitionDecision / SBB work-package gate.
+    """Validate one canonical Reuse-First AcquisitionDecision.
 
-    Selected/Installed/Qualified/Active remain distinct.  A Reuse/Adapt
-    decision must select a provider that has actual local qualification
-    evidence, exact version and nonzero content/schema digests, rights, smoke
-    and rollback references, and an unexpired decision.
+    The contract is ``contracts/domain/acquisition-decision.schema.json``
+    (draft 2020-12, additionalProperties=false). Local verification evidence
+    must never promote a provider to Qualified/Active: ``technology_state``
+    Qualified/Active is accepted only when the provider registry carries a
+    matching QUALIFIED qualification record.
     """
     errors: list[str] = []
     if not isinstance(decision, dict):
         return ["SBB_DECISION_NOT_OBJECT"]
-    required = (
-        "decision_id", "work_package_id", "requirement_refs", "decision",
-        "research_depth", "candidates", "rights", "provider_state",
-        "created_at", "expires_at",
-    )
-    for key in required:
-        if key not in decision:
-            errors.append(f"SBB_FIELD_MISSING:{key}")
+    try:
+        import jsonschema
+        validator = jsonschema.Draft202012Validator(_load_domain_schema("acquisition-decision.schema.json"))
+        for err in sorted(validator.iter_errors(decision), key=lambda e: list(e.absolute_path)):
+            path = ".".join(str(x) for x in err.absolute_path) or "$"
+            errors.append(f"SBB_SCHEMA_INVALID:{path}:{err.message}")
+    except Exception as exc:  # noqa: BLE001
+        errors.append(f"SBB_SCHEMA_VALIDATOR_ERROR:{exc}")
     if errors:
         return errors
-    if not isinstance(decision["decision_id"], str) or not decision["decision_id"].strip():
-        errors.append("SBB_DECISION_ID_INVALID")
-    if not isinstance(decision["work_package_id"], str) or not decision["work_package_id"].strip():
-        errors.append("SBB_WORK_PACKAGE_INVALID")
-    reqs = decision["requirement_refs"]
-    if not isinstance(reqs, list) or not reqs or any(not isinstance(x, str) or not x.strip() for x in reqs):
-        errors.append("SBB_REQUIREMENT_REFS_INVALID")
-    if decision["decision"] not in DECISIONS:
-        errors.append("SBB_DECISION_INVALID")
-    if decision["research_depth"] not in RESEARCH_DEPTHS:
-        errors.append("SBB_RESEARCH_DEPTH_INVALID")
-    candidates = decision["candidates"]
-    if not isinstance(candidates, list) or not candidates:
-        errors.append("SBB_CANDIDATES_EMPTY")
-    elif any(not isinstance(c, (str, dict)) or (isinstance(c, str) and not c.strip()) for c in candidates):
-        errors.append("SBB_CANDIDATE_INVALID")
-    if decision["provider_state"] not in PROVIDER_STATES:
-        errors.append("SBB_PROVIDER_STATE_INVALID")
-    rights = decision["rights"]
-    if not isinstance(rights, dict) or rights.get("license") in (None, "", "UNKNOWN"):
-        errors.append("SBB_RIGHTS_UNKNOWN")
-    elif rights.get("reviewed") is not True:
-        errors.append("SBB_RIGHTS_NOT_REVIEWED")
-    elif rights.get("conflicts") not in (None, [], False):
-        errors.append("SBB_RIGHTS_CONFLICT")
-    created = _parse_timestamp(decision["created_at"])
-    expires = _parse_timestamp(decision["expires_at"])
-    if created is None:
-        errors.append("SBB_CREATED_AT_INVALID")
-    if expires is None:
-        errors.append("SBB_EXPIRES_AT_INVALID")
-    elif expires <= _now_epoch(now):
-        errors.append("SBB_DECISION_EXPIRED")
-    if created is not None and expires is not None and created >= expires:
-        errors.append("SBB_DECISION_TTL_INVALID")
-    claim = decision.get("claim_scope")
-    if not isinstance(claim, str) or "TEST_ENV_ONLY" not in claim:
-        errors.append("SBB_CLAIM_CEILING_INVALID")
-    if decision.get("formal_qualification_claimed") is True:
-        errors.append("SBB_FORMAL_OVERCLAIM")
+    if decision.get("input_digest") == "0" * 64:
+        errors.append("SBB_INPUT_DIGEST_ZERO")
 
-    selected = decision.get("selected")
-    if decision["decision"] in ("Defer", "Reject"):
-        if selected not in (None, {}):
-            errors.append("SBB_DEFER_REJECT_MUST_NOT_SELECT")
-    elif decision["decision"] in ("Reuse", "Adapt", "Build Delta"):
-        if not isinstance(selected, dict):
-            errors.append("SBB_SELECTED_MISSING")
-        else:
-            for key in (
-                "provider_id", "version", "digest", "schema_digest", "origin",
-                "license", "rights_ref", "smoke_receipt_ref", "rollback_ref",
-                "qualification_level", "qualification_evidence_ref",
-            ):
-                if key not in selected or selected[key] in (None, ""):
-                    errors.append(f"SBB_SELECTED_FIELD_MISSING:{key}")
-            version = selected.get("version")
-            if version in (None, "", "latest", "UNRESOLVED") or (isinstance(version, str) and version.strip().lower() == "latest"):
-                errors.append("SBB_PROVIDER_VERSION_UNRESOLVED")
-            if not is_nonzero_digest(selected.get("digest")):
-                errors.append("SBB_PROVIDER_DIGEST_INVALID")
-            if not is_nonzero_digest(selected.get("schema_digest")):
-                errors.append("SBB_PROVIDER_SCHEMA_DIGEST_INVALID")
-            if selected.get("license") in (None, "", "UNKNOWN"):
-                errors.append("SBB_PROVIDER_LICENSE_UNKNOWN")
-            if selected.get("formal_qualified") is True:
-                errors.append("SBB_PROVIDER_FORMAL_OVERCLAIM")
-            if decision["decision"] in ("Reuse", "Adapt"):
-                if decision["provider_state"] not in ("Qualified", "Active"):
-                    errors.append("SBB_SELECTED_PROVIDER_NOT_QUALIFIED")
-            if decision["provider_state"] == "Active" and decision["decision"] in ("Reuse", "Adapt"):
-                if not selected.get("active_grant_ref"):
-                    errors.append("SBB_ACTIVE_REQUIRES_GRANT")
-            if selected.get("qualification_level") in ("Selected", "Named", "Installed"):
-                errors.append("SBB_STATE_CONFUSION")
-            elif not isinstance(selected.get("qualification_level"), str) or "LOCAL" not in str(selected.get("qualification_level")):
-                errors.append("SBB_LOCAL_QUALIFICATION_MISSING")
-            if root is not None:
-                base = Path(root).resolve()
-                for ref_key in ("rights_ref", "smoke_receipt_ref", "rollback_ref", "qualification_evidence_ref"):
-                    if not _ref_exists(base, selected.get(ref_key)):
-                        errors.append(f"SBB_REF_MISSING:{ref_key}")
-                if selected.get("active_grant_ref") and not _ref_exists(base, selected.get("active_grant_ref")):
-                    errors.append("SBB_REF_MISSING:active_grant_ref")
-    return sorted(set(errors))
+    expires = decision.get("expires_at")
+    if expires is None:
+        errors.append("SBB_EXPIRES_AT_REQUIRED")
+    else:
+        exp = _parse_timestamp(expires)
+        if exp is None:
+            errors.append("SBB_EXPIRES_AT_INVALID")
+        elif exp <= _now_epoch(now):
+            errors.append("SBB_DECISION_EXPIRED")
+    if root is not None:
+        base = Path(root)
+        for ref in decision.get("evidence_refs") or []:
+            if not isinstance(ref, str) or not ref.strip() or "\\" in ref or ".." in ref.split("/"):
+                errors.append(f"SBB_EVIDENCE_REF_INVALID:{ref}")
+            elif not (base / ref).is_file():
+                errors.append(f"SBB_REF_MISSING:evidence_refs:{ref}")
+    state = decision.get("state")
+    tech = decision.get("technology_state")
+    selected = decision.get("selected_candidate")
+    if state in ("Defer", "Reject") and selected not in (None, ""):
+        errors.append("SBB_DEFER_REJECT_MUST_NOT_SELECT")
+    if state in ("Reuse", "Adapt") and not selected:
+        errors.append("SBB_SELECTED_MISSING")
+    if tech in ("Qualified", "Active"):
+        reg = None
+        if root is not None and (Path(root) / "stack/provider-registry.json").is_file():
+            reg = json.loads((Path(root) / "stack/provider-registry.json").read_text(encoding="utf-8"))
+        elif (ROOT / "stack/provider-registry.json").is_file():
+            reg = json.loads((ROOT / "stack/provider-registry.json").read_text(encoding="utf-8"))
+        qualified = {
+            p.get("provider_id") for p in (reg or {}).get("providers", [])
+            if isinstance(p, dict) and p.get("qualification_status") == "QUALIFIED" and p.get("active_allowed") is True
+        }
+        if selected not in qualified:
+            errors.append("SBB_PROVIDER_NOT_QUALIFIED")
+    return errors
 
 
 def validate_sbb_coverage(
@@ -287,6 +251,10 @@ def validate_sbb_coverage(
             errors.append("SBB_DECISION_NOT_OBJECT")
             continue
         wp = str(item.get("work_package_id", ""))
+        if not wp:
+            did = str(item.get("decision_id", ""))
+            tail = did.rsplit("-", 1)[-1] if "-" in did else ""
+            wp = tail if tail.startswith("F") and tail[1:].isdigit() else did
         if wp in by_wp:
             errors.append(f"SBB_DUPLICATE_WORK_PACKAGE:{wp}")
         by_wp[wp] = item
@@ -306,11 +274,16 @@ def validate_sbb_coverage(
             if isinstance(p, dict) and isinstance(p.get("provider_id"), str)
         }
         for wp, item in by_wp.items():
-            selected = item.get("selected") if isinstance(item, dict) else None
-            if isinstance(selected, dict):
-                pid = selected.get("provider_id")
-                if not isinstance(pid, str) or pid not in known:
-                    errors.append(f"SBB_UNKNOWN_PROVIDER:{wp}:{pid}")
+            selected = item.get("selected_candidate")
+            if isinstance(selected, str) and selected and selected not in known:
+                errors.append(f"SBB_UNKNOWN_PROVIDER:{wp}:{selected}")
+    taxonomy_ids: set[str] = set()
+    if root is not None and (Path(root) / "stack/capability-taxonomy.json").is_file():
+        tax = json.loads((Path(root) / "stack/capability-taxonomy.json").read_text(encoding="utf-8"))
+        taxonomy_ids = {c.get("capability_id") for c in tax.get("capabilities", []) if isinstance(c, dict)}
+        for wp, item in by_wp.items():
+            if taxonomy_ids and item.get("capability") not in taxonomy_ids:
+                errors.append(f"SBB_UNKNOWN_CAPABILITY:{wp}:{item.get('capability')}")
     return {
         "ok": not errors,
         "status": "SBB_RUNTIME_VERIFIED_LOCAL" if not errors else "FAIL_CLOSED",

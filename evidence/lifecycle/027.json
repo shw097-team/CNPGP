@@ -1,38 +1,47 @@
 {
+  "artifact": "Technology Profile",
   "check": {
-    "detail": "027 引擎、語言及工具鏈選型: interactive HUD/menu/settings/input controls present (overlay moved behind labels)",
+    "bytes_checked": 664189,
+    "detail": "027 D06 G00/G01 [Technology Profile] 引擎、語言及工具鏈選型: source=N1 L8254; refs=5; bytes=664189; row_sha=9a8f79f249774416",
     "item": "引擎、語言及工具鏈選型",
-    "name": "item-specific:D06:027",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D06:027",
     "passed": true,
+    "refs_checked": 5,
     "specific_refs": [
       "games/windforge-expedition/scripts/main.gd",
       "evidence/windforge/gut.log",
-      "evidence/render-capture/painted-frontier/report.json"
+      "evidence/render-capture/inked-myth/keyframes/05-zone0-repaired.png",
+      "scripts/verify_fullstack.py",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "AES / AMBP",
   "domain_id": "D06",
   "errors": [],
   "evidence_refs": [
-    "AMBP/sources.json",
-    "AMBP/r7/stack-binding.json",
-    "evidence/ambp-upgrade-r5/aes-v090-doctor.json",
     "games/windforge-expedition/scripts/main.gd",
     "evidence/windforge/gut.log",
-    "evidence/render-capture/painted-frontier/report.json"
+    "evidence/render-capture/inked-myth/keyframes/05-zone0-repaired.png",
+    "scripts/verify_fullstack.py",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "AMBP/r7/stack-binding.json": "cfd23adcb4f4331259aec8bcdc8e9e1c524d53d1285e0e8839d432d87419c4e2",
-    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
-    "evidence/ambp-upgrade-r5/aes-v090-doctor.json": "4377d3e1fcf789ffcdfa9db12723af3450c33192bbc11e7e8d045d737fed143b",
-    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "evidence/render-capture/inked-myth/keyframes/05-zone0-repaired.png": "78080dfffb6988a8ce0786cc7c30736b42c0d39f05ad8bfe7ec4fc4bec1cf0a1",
     "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154",
-    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f"
+    "games/windforge-expedition/scripts/main.gd": "663516f90ecbe2f36014dfe494fe224cf16cd442ead31e5190a4a3837511209f",
+    "scripts/verify_fullstack.py": "76c61d771d2105c33231c30d32a76c91a9cbbae45c50f2a9da7fec8913249b02"
   },
+  "gate": "G00/G01",
   "item": "引擎、語言及工具鏈選型",
+  "item_digest": "9a8f79f24977441698ef051fe9480fcda0484129cf5e39f1e2f2200013dd2796",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "027",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8254",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

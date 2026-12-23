@@ -33,6 +33,8 @@
 - `R6-STRICT-NO-LEFTOVER` [conflict] 本輪 r6 以真實執行證據消除本 local scope 的候選/PLANNED/runtime 缺口；外部平台提交、host/J5/formal 與 OSS 授權仍只能依其權限誠實標示，不冒充完成。
 - `OWNER-R7-AUDIT-REMEDIATION` [explicit] 用戶授權 AES 全棧 LOOP，解決前回合確認檢查與 RCA 提出的全部主要未完成／被降級缺口，把藍圖、AMBP 與鑑定報告全部需求與設計原意完整全量落地。
 - `R7-MAIN-WRITER` [delegation] Main 唯一 canonical writer；子代理只讀研究與 fresh review；r6 archive 與 v0.1.0/v0.2.0 tags immutable。
+- `OWNER-R8-FULLSTACK-LOOP` [explicit] 用戶授權 AES 全棧 LOOP：整合 APGGE RCA、APGGE×AES 鑑定/驗收報告與藍圖，對 CNPGP 全量升級修補，關閉 R-A1..R-D2 全部 OPEN 項目；不可留下候選、PLANNED、未實作核心能力、DEFER 或核心缺口；外部獨立評測/J5/宿主簽章/Steam/OSS license 只列可選待辦非阻斷。
+- `R8-MAIN-WRITER` [delegation] Main 唯一 canonical writer；子代理只讀研究稽核與 fresh review；r4..r7 archive 與 v0.1.0..v0.2.2 tags/assets immutable。
 
 ## 已記錄衝突／取代
 
@@ -62,3 +64,5 @@
 - 不修改 v0.1.0/v0.2.0 tag/Release/assets、r4/r5 archive 或保護 CI/ruleset。
 - 不以 r7 local 85/75/80 evidence 冒充 formal qualification、host attestation、J5、Steam/store 提交、人類偏好或 OSS license 選擇。
 - 不再以任何低於 85/75/80 的自訂 rubric threshold 作為 PDQS PASS；降門檻即 fail-closed。
+- 不以 R8 local structural/evidence 冒充 formal qualification、host attestation、J5、Steam/store 提交、人類偏好、OSS license 法律選擇或 protected CI 變更。
+- 外部獨立評測、J5/宿主簽章、Steam/store/AppID、OSS license 選擇、protected CI 只列 OPTIONAL_NONBLOCKING，不列 HOLD、不阻斷核心交付。

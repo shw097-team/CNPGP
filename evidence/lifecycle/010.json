@@ -1,36 +1,53 @@
 {
+  "artifact": "Technology & Reuse Matrix",
   "check": {
-    "detail": "010 外部技術、工具及合法資源研究: source/OIRP/CKRS/SBB trace and original-input provenance bound",
+    "bytes_checked": 92247,
+    "detail": "010 D02 G00/G01 [Technology & Reuse Matrix] 外部技術、工具及合法資源研究: source=N1 L8203; refs=7; bytes=92247; row_sha=d4bd3fbdae721a7d",
     "item": "外部技術、工具及合法資源研究",
-    "name": "item-specific:D02:010",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D02:010",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
-      "AMBP/sources.json",
       "AMBP/OIRP-COVERAGE.json",
-      "evidence/sbb-runtime/coverage.json"
+      "evidence/sbb-runtime/coverage.json",
+      "src/cnpgp/evolution.py",
+      "src/cnpgp/triage.py",
+      "evidence/r8/aes/wps/F03/lanes.json",
+      "evidence/r8/aes/wps/F08/plan-import.json",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "CKRS + SBB",
   "domain_id": "D02",
   "errors": [],
   "evidence_refs": [
     "AMBP/OIRP-COVERAGE.json",
     "evidence/sbb-runtime/coverage.json",
-    "generators/reference-pack/painted-frontier.json",
-    "generators/reference-pack/inked-myth.json",
-    "AMBP/sources.json"
+    "src/cnpgp/evolution.py",
+    "src/cnpgp/triage.py",
+    "evidence/r8/aes/wps/F03/lanes.json",
+    "evidence/r8/aes/wps/F08/plan-import.json",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "AMBP/OIRP-COVERAGE.json": "c1e6364007a1a93f44a4219dc416567cf0cbca218251a20cb56d224dc7fb1171",
-    "AMBP/sources.json": "36629f5768bff0adf5f5acaf7c9a365c5640917cc4cb058828138a9eadd440d4",
+    "AMBP/OIRP-COVERAGE.json": "282cffdfae930ec36f3814787fa5394d8d31233200bade8c5115d97d2aaa86c0",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "evidence/r8/aes/wps/F03/lanes.json": "896245691f8f7efda3c4d304449ed725a7d70d7d468ce18c2482bcb6cef7d9cd",
+    "evidence/r8/aes/wps/F08/plan-import.json": "107ee495e808c39664c4c0bd523f8ec85985f928f54bb532148b73d15995d181",
     "evidence/sbb-runtime/coverage.json": "18fa2880c9ad8876d2ab59e2f5945d36fe63bf0e2cf2ad4b84fa3e4581323ac5",
-    "generators/reference-pack/inked-myth.json": "1b8c7eb674bfa77a6146f125165fc77a65a3f0e1095e39cc786293c96888f4ff",
-    "generators/reference-pack/painted-frontier.json": "70915cd4cc203d8c35816ae805e31f37160d3ae9cfae9bc1b9b679e6a5dc054d"
+    "src/cnpgp/evolution.py": "b11243f666d88954d113ce6cf9f0cdaa274bd5191f2584193dc57acf4fd92432",
+    "src/cnpgp/triage.py": "9810ece1eef26e71f0b679d1231b9443fcfa4a969cd70bed192acf946d619b97"
   },
+  "gate": "G00/G01",
   "item": "外部技術、工具及合法資源研究",
+  "item_digest": "d4bd3fbdae721a7d066710d130a43e7e35089cdba92f2571c1e723ecd9cd6c84",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "010",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8203",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

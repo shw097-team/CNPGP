@@ -60,6 +60,15 @@
 | T-R7-07 | T-R7-06 | Archive integrity, drift audit, full verifier acceptance |
 | T-R7-08 | T-R7-07 | Rebuild dist/plugin/manifest/docs and release verification |
 | T-R7-09 | T-R7-08 | Commit, safe push, remote readback, clean worktree |
+| T-R8-00 | T-R7-09 | Archive r7 immutable and establish R8 authorization/truth baseline |
+| T-R8-01 | T-R8-00 | Implement procedural capabilities, canonical provider/SBB schema validation and license closure |
+| T-R8-02 | T-R8-01 | Build real procedural evidence and 100 item-specific lifecycle receipts |
+| T-R8-03 | T-R8-02 | Execute all 33 U-T and all acceptance cases with per-case raw receipts |
+| T-R8-04 | T-R8-03 | Build R8 normative sources, traceability tables, current truth and checkrun contract |
+| T-R8-05 | T-R8-04 | Compile R8 bundle with real compiler and rerun per-WP AES 0.11.0 receipts |
+| T-R8-06 | T-R8-05 | Update fail-closed verifiers/tests and run full regression |
+| T-R8-07 | T-R8-06 | Clean docs/skills legacy refs, rebuild manifest, verify release |
+| T-R8-08 | T-R8-07 | Commit, safe push, remote readback, loop closeout |
 
 ## 驗收
 
@@ -124,7 +133,7 @@
 - `CNPGP-R5-AC-07`：Dual-art and Golden/frame-level AD-VQA — two switchable profiles; per-asset per-layer real-frame refs and Golden refs required
 - `CNPGP-R5-AC-08`：Complete Windforge core loop contract — workshop/explore/gather/repair/combat/boss/return loop + 30 cases mapped
 - `CNPGP-R5-AC-09`：Unattended bounded autonomy — no-progress/caps/unknown/HOLD/owner-request rules verified
-- `CNPGP-R5-AC-10`：Current stack binding AES 0.9.0/r10 + CKRS tree — doctor/version/tree match; stale r4/AES0.6/0.7 rejected as current
+- `CNPGP-R5-AC-10`：Current R8 stack binding AES 0.11.0/r12 + CKRS 0.6.0 explicit tree — doctor/version/tree match; stale 0.9.0 or 0.7.0 rejected as current
 - `CNPGP-R5-AC-11`：Handoff/drift/immutability — single current index; r4 archive and v0.1.0/v0.2.0 tags unchanged; remote readback refreshed
 - `CNPGP-R5-AC-12`：Governance proportionality/coverage/overclaim — no new scheduler/store/canonical writer; formal/host/J5 claims rejected; optional remain nonblocking
 - `CNPGP-R6-AC-01`：F2 switches Painted Frontier/Inked Myth in same build; golden frames differ
@@ -145,4 +154,16 @@
 - `CNPGP-R7-AC-03`：real WASAPI driver, audio sync skew<=1, >=20 latency samples, target hardware declared
 - `CNPGP-R7-AC-04`：100 lifecycle rows each point to evidence/lifecycle/<id>.json with per-item checks
 - `CNPGP-R7-AC-05`：R01-R63 coverage; acceptance evidence exists; OIRP unresolved=[]; thresholds aligned
-- `CNPGP-R7-AC-06`：Compiler bundle, tests, renders, verifiers, manifest, push/readback, tags/archives unchanged
+- `CNPGP-R7-AC-06`：R8 regression and immutable delivery — compiler bundle, tests, renders, verifiers, manifest, push/readback, tags and r4..r7 archives unchanged
+- `CNPGP-R8-AC-01`：33 U-T upgrade receipts each record real argv/cwd/exit/raw stdout+stderr SHA-256 under evidence/r8/upgrade
+- `CNPGP-R8-AC-02`：coverage exact req ids; oracle equals sources expected; all cases/tasks valid and every DAG task referenced
+- `CNPGP-R8-AC-03`：all core and R8 acceptance cases executed in R8 with per-case evidence/r8/acceptance receipts; no historical placeholder
+- `CNPGP-R8-AC-04`：9 SBB decisions pass acquisition-decision.schema.json via jsonschema; honest Selected state; no Qualified overclaim
+- `CNPGP-R8-AC-05`：versioned registry/lock schemas validate; canonical provider records validate provider.schema.json; referenced license coverage 100%
+- `CNPGP-R8-AC-06`：terrain/physics/navigation implemented code-native with tests and evidence; 0 DEFER; verify_capability_registry 10/10 gates
+- `CNPGP-R8-AC-07`：100 lifecycle receipts hash valid, unique details/ref tuples, broad real file refs
+- `CNPGP-R8-AC-08`：old NOT_RUN/HOLD rows classed HISTORICAL_SUPERSEDED; current R8 rows contain no HOLD/NOT_RUN
+- `CNPGP-R8-AC-09`：current docs and skills reference R8 entry points and evidence; legacy verifier-state wording corrected
+- `CNPGP-R8-AC-10`：AES 0.11.0/r12 readback; CKRS 0.6.0 explicit tree; Compiler 0.5.0 skill+pa-ases runtime; FDE 0.4.0 skill; drift recorded
+- `CNPGP-R8-AC-11`：external evaluation/J5/host signature/Steam/OSS license/protected CI listed optional nonblocking; no HOLD; no claim passed
+- `CNPGP-R8-AC-12`：r4..r7 archives and tags immutable; R8 bundle compiled; all verifiers/tests green; commit/push/readback

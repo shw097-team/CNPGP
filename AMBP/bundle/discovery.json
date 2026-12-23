@@ -317,6 +317,24 @@
       "refs": [
         "AMBP/OWNER-AUTHORIZATION-2026-12-22-AMBP-R7.md"
       ]
+    },
+    {
+      "turn": "OWNER-R8-FULLSTACK-LOOP",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "用戶授權 AES 全棧 LOOP：整合 APGGE RCA、APGGE×AES 鑑定/驗收報告與藍圖，對 CNPGP 全量升級修補，關閉 R-A1..R-D2 全部 OPEN 項目；不可留下候選、PLANNED、未實作核心能力、DEFER 或核心缺口；外部獨立評測/J5/宿主簽章/Steam/OSS license 只列可選待辦非阻斷。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R8.md"
+      ]
+    },
+    {
+      "turn": "R8-MAIN-WRITER",
+      "speaker": "Main",
+      "role": "delegation",
+      "text": "Main 唯一 canonical writer；子代理只讀研究稽核與 fresh review；r4..r7 archive 與 v0.1.0..v0.2.2 tags/assets immutable。",
+      "refs": [
+        "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R8.md"
+      ]
     }
   ],
   "missing": [],

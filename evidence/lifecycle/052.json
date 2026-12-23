@@ -1,40 +1,53 @@
 {
+  "artifact": "Animation Library",
   "check": {
-    "detail": "052 移動、攻擊及互動動畫: slice contract, deterministic state machine and 40/40 gameplay/negative cases verified",
+    "bytes_checked": 183797,
+    "detail": "052 D11 G02/G05 [Animation Library] 移動、攻擊及互動動畫: source=N1 L8330; refs=7; bytes=183797; row_sha=c141daa46b586967",
     "item": "移動、攻擊及互動動畫",
-    "name": "item-specific:D11:052",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D11:052",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
-      "games/windforge-expedition/contracts/slice.json",
-      "games/windforge-expedition/scripts/core/game_state.gd",
-      "evidence/windforge/gameplay-cases-results.json"
+      "AMBP/sources.json",
+      "AMBP/OIRP-ATOMS.jsonl",
+      "AMBP/r8/requirement-coverage.tsv",
+      "evidence/windforge/gameplay-cases-results.json",
+      "scripts/verify_toolchain_install_adjudication.py",
+      "games/windforge-expedition/export_presets.cfg",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "experience / native",
   "domain_id": "D11",
   "errors": [],
   "evidence_refs": [
-    "evidence/render-capture/painted-frontier/report.json",
-    "evidence/render-capture/inked-myth/report.json",
-    "evidence/repair-r7-2026-12-22/audio-cue-sync.json",
-    "evidence/art-direction/report.json",
-    "games/windforge-expedition/contracts/slice.json",
-    "games/windforge-expedition/scripts/core/game_state.gd",
-    "evidence/windforge/gameplay-cases-results.json"
+    "AMBP/sources.json",
+    "AMBP/OIRP-ATOMS.jsonl",
+    "AMBP/r8/requirement-coverage.tsv",
+    "evidence/windforge/gameplay-cases-results.json",
+    "scripts/verify_toolchain_install_adjudication.py",
+    "games/windforge-expedition/export_presets.cfg",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "evidence/art-direction/report.json": "666e4b83a74369e16e6cd05767b67bcc4fa9494c22c6b4ce6d09cf80008be16f",
-    "evidence/render-capture/inked-myth/report.json": "b811d93073c697f2940ee3b92c7e1c8b3ff183fc6d0cca3e496e08d2aa5d2242",
-    "evidence/render-capture/painted-frontier/report.json": "f3f329a843a30d4fe524c618746b02c79ed96fcd174ac52aca3439d1341bdd01",
-    "evidence/repair-r7-2026-12-22/audio-cue-sync.json": "6806197dd776a506a69c7c5692d3d6cc45283dbf578cc3367f175e1d4c17f39f",
+    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
+    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
     "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "games/windforge-expedition/contracts/slice.json": "1d1b287e22210b78b26897d1e54030e01578fbef3da28dbdbef0905af97b6784",
-    "games/windforge-expedition/scripts/core/game_state.gd": "bd0ba1ed3b3777e3a99998c4933ed3c92d2577863e4b08600d118be9b3568f4d"
+    "games/windforge-expedition/export_presets.cfg": "2143ca4da2098826ce05892ef86348c69ec071f32ea507e979ba24c1066b2d3f",
+    "scripts/verify_toolchain_install_adjudication.py": "cb261fe1d3f8bec5b6f8a8fae8c9cbc4dcff514679602a2663e28fb8837b3bd1"
   },
+  "gate": "G02/G05",
   "item": "移動、攻擊及互動動畫",
+  "item_digest": "c141daa46b5869673ad7fecd99ad873c28ad5289e5e2e1958ed98ae7bae89d18",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "052",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8330",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

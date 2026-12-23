@@ -1,34 +1,53 @@
 {
+  "artifact": "Regression Report",
   "check": {
-    "detail": "075 需求、功能及回歸覆蓋: GUT 10/10, gameplay 40/40, dogfood report ok",
+    "bytes_checked": 702950,
+    "detail": "075 D15 G04/G06/G07 [Regression Report] 需求、功能及回歸覆蓋: source=N1 L8397; refs=7; bytes=702950; row_sha=a8f9b13e10a83d0c",
     "item": "需求、功能及回歸覆蓋",
-    "name": "item-specific:D15:075",
+    "item_digest_matches": "self",
+    "name": "r8-item-specific:D15:075",
     "passed": true,
+    "refs_checked": 7,
     "specific_refs": [
-      "evidence/windforge/gut.log",
+      "AMBP/sources.json",
+      "AMBP/OIRP-ATOMS.jsonl",
+      "AMBP/r8/requirement-coverage.tsv",
       "evidence/windforge/gameplay-cases-results.json",
-      "evidence/dogfood/fullstack/report.json"
+      "evidence/r8/aes/wps/F07/lanes.json",
+      "evidence/render-capture/inked-myth/keyframes/04-zone0-gathered.png",
+      "AMBP/current/lifecycle.tsv"
     ]
   },
   "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "domain": "GUT / real input",
   "domain_id": "D15",
   "errors": [],
   "evidence_refs": [
-    "evidence/windforge/gut.log",
+    "AMBP/sources.json",
+    "AMBP/OIRP-ATOMS.jsonl",
+    "AMBP/r8/requirement-coverage.tsv",
     "evidence/windforge/gameplay-cases-results.json",
-    "evidence/render-capture/painted-frontier/raw/journey-bridge.jsonl",
-    "evidence/dogfood/fullstack/report.json"
+    "evidence/r8/aes/wps/F07/lanes.json",
+    "evidence/render-capture/inked-myth/keyframes/04-zone0-gathered.png",
+    "AMBP/current/lifecycle.tsv"
   ],
   "evidence_sha256": {
-    "evidence/dogfood/fullstack/report.json": "b973d51e389941cada3a9b1fe25346cd1438b36f7e9424a3165b9896ccc60655",
-    "evidence/render-capture/painted-frontier/raw/journey-bridge.jsonl": "576532d024a327fde45b16837034fa906ff511d0d74bd690d90174d770986c21",
-    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7",
-    "evidence/windforge/gut.log": "18b2b1a1cb81d65e882cf4e95d66acf80d877668dcedb25a03df1ec2b535e154"
+    "AMBP/OIRP-ATOMS.jsonl": "01d89efbe45b8ca7a6abdfa0c9747954df792ec46f081402a6cf9d7a557ae099",
+    "AMBP/current/lifecycle.tsv": "7594d30ec389da61e673c442bf40d26acad533382ab720f460219c2ae547759a",
+    "AMBP/r8/requirement-coverage.tsv": "1faa126b5d46c4dfdf4152cd5706425bd04d9d05047262672a53da97638c3537",
+    "AMBP/sources.json": "5d7c7f3c5fc1e30cbf85ab9376f85ee9a35d1000b510770a62a33f4a1936305a",
+    "evidence/r8/aes/wps/F07/lanes.json": "42516c76c84b040c3b416b6427e13a7722f85f8a4ad63bbc43d47b897cae3e4a",
+    "evidence/render-capture/inked-myth/keyframes/04-zone0-gathered.png": "e28170655ed02db04d71188a7b67c9635f346ed75f7bdd8db4c7e5e57fdcea62",
+    "evidence/windforge/gameplay-cases-results.json": "a8b865171c33c2b3a9048a0274cf83f5ca5e7dfb56556efc7d61c47e4391abf7"
   },
+  "gate": "G04/G06/G07",
   "item": "需求、功能及回歸覆蓋",
+  "item_digest": "a8f9b13e10a83d0c8fbd7b59dc0c903204391e549931b6380a3dae0de295cfad",
   "kind": "CNPGP_LIFECYCLE_ITEM_EVIDENCE",
   "lifecycle_id": "075",
-  "revision": "2026.12.22-r7",
+  "revision": "2026.12.23-r8",
   "schema_version": 1,
+  "source_ref": "N1 L8397",
+  "source_status_historical": "PENDING",
   "status": "VERIFIED_LOCAL_FULL_LANDING"
 }

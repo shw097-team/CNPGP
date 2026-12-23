@@ -1,0 +1,57 @@
+{
+  "activation": {
+    "activation_id": "act2-745458280309a33d",
+    "authorized_by": "main",
+    "ckrs_binding_digest": null,
+    "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+    "created_at": "2026-12-23T09:51:06Z",
+    "digest": "23fdc8ea88075cfd596bb9eb0ac66d6699f8954f11fe206dd8fcf9fad2f9ed45",
+    "goal_binding_digest": "16274b70e7cc49a18e40f67e7be0a8b7aef205a50c29728d4e88ba2ee43df872",
+    "goal_digest": "8e410a3eedcc6913fad0b35fa11a326c0dba7d6a48bce6f9cba98473f280bb30",
+    "host_authenticity_verified": false,
+    "host_capability_digest": null,
+    "kind": "AES_ACTIVATION_RECEIPT_V2",
+    "lane_matrix_digest": "8b01c19e35cb274b0cbbbff55f4e25b7997d20fe29275cca69c8fffa5a08cac1",
+    "lane_waves": [
+      1
+    ],
+    "lanes": [
+      {
+        "base_commit": "40e41f35755fe989c59a972e483603b6a670902a",
+        "canonical_writer": false,
+        "lane_id": "lane-main-F07",
+        "read_only": false,
+        "role": "implementer",
+        "single_lane_reason": "Single Main writer for this work package; all child lanes are read-only research/review.",
+        "worktree": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+        "write_scope": [
+          "stack",
+          "profiles",
+          "contracts/cac",
+          "scripts/aes_per_wp.py",
+          "scripts/build_toolchain_adjudication.py",
+          "scripts/verify_toolchain_install_adjudication.py",
+          "evidence/sbb-runtime",
+          "evidence/aes-per-wp",
+          "evidence/full-landing-2026-12-21/aes",
+          "evidence/toolchain-install",
+          "AMBP/r8",
+          "evidence/r8",
+          "scripts/run_r8_cases.py",
+          "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R8.md"
+        ]
+      }
+    ],
+    "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F07",
+    "mode": "M1",
+    "ok": true,
+    "plan_digest": "a9d0c190c39868ed4703f0564de1e072604d244297e4dec9ac57d1dfe5f0a199",
+    "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f07",
+    "plan_revision": 1,
+    "profile": "aes-joint",
+    "schema_version": 1,
+    "status": "LOCAL_TEST_ENV_ONLY"
+  },
+  "ok": true,
+  "reused": false
+}

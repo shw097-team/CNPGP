@@ -1,0 +1,130 @@
+{
+  "argv": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py",
+    "--worker",
+    "CNPGP-R6-AC-13"
+  ],
+  "case_group": "acceptance",
+  "case_id": "CNPGP-R6-AC-13",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+  "command": "-B C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\scripts\\run_r8_cases.py --worker CNPGP-R6-AC-13",
+  "cwd": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace",
+  "duration_ms": 193,
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "CNPGP_R8_CASE_EXECUTION_RECEIPT",
+  "passed": true,
+  "revision": "2026.12.23-r8",
+  "schema_version": 1,
+  "started_at": "2026-12-23T09:57:40Z",
+  "status": "PASS_LOCAL_R8_EXECUTED",
+  "stderr_ref": "evidence/r8/raw/acceptance/CNPGP-R6-AC-13.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 2012,
+  "stdout_ref": "evidence/r8/raw/acceptance/CNPGP-R6-AC-13.stdout.txt",
+  "stdout_sha256": "aa035b8d4a6e4534c862b2e2f7b2128033dea6185b4ea6d199a7781543a735e0",
+  "worker_result": {
+    "case_id": "CNPGP-R6-AC-13",
+    "checks": [
+      {
+        "name": "tag-v0.1.0^{commit}",
+        "observed": {
+          "exit_code": 0,
+          "expected": "6b82f2c0a42a95af2a143a286971e9954dca887c"
+        },
+        "passed": true
+      },
+      {
+        "name": "tag-v0.2.0^{commit}",
+        "observed": {
+          "exit_code": 0,
+          "expected": "c1011d9db434d4f435d05bf7bdd2951c48d6bf39"
+        },
+        "passed": true
+      },
+      {
+        "name": "archive-bundle-2026.12.21-r4",
+        "observed": {
+          "bytes": 3208,
+          "exists": true,
+          "path": "AMBP/archive/bundle-2026.12.21-r4/bundle.json"
+        },
+        "passed": true
+      },
+      {
+        "name": "archive-bundle-2026.12.21-r5",
+        "observed": {
+          "bytes": 3608,
+          "exists": true,
+          "path": "AMBP/archive/bundle-2026.12.21-r5/bundle.json"
+        },
+        "passed": true
+      },
+      {
+        "name": "archive-bundle-2026.12.21-r6",
+        "observed": {
+          "bytes": 3941,
+          "exists": true,
+          "path": "AMBP/archive/bundle-2026.12.21-r6/bundle.json"
+        },
+        "passed": true
+      },
+      {
+        "name": "archive-bundle-2026.12.22-r7",
+        "observed": {
+          "bytes": 4087,
+          "exists": true,
+          "path": "AMBP/archive/bundle-2026.12.22-r7/bundle.json"
+        },
+        "passed": true
+      },
+      {
+        "name": "remote-readback-v022",
+        "observed": {
+          "bytes": 1388,
+          "exists": true,
+          "path": "evidence/release-v0.2.2/remote-readback.json"
+        },
+        "passed": true
+      }
+    ],
+    "claim_scope": "TEST_ENV_ONLY_LOCAL_RENDER_AND_RUNTIME",
+    "commands": [
+      {
+        "argv": [
+          "git",
+          "rev-parse",
+          "v0.1.0^{commit}"
+        ],
+        "duration_s": 0.037,
+        "exit_code": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_tail": "",
+        "stdout_bytes": 41,
+        "stdout_sha256": "249a51fadaf30baca15c9c287de41d8937e934a2e81a9d996b0c66856548134a",
+        "stdout_tail": "6b82f2c0a42a95af2a143a286971e9954dca887c\n"
+      },
+      {
+        "argv": [
+          "git",
+          "rev-parse",
+          "v0.2.0^{commit}"
+        ],
+        "duration_s": 0.036,
+        "exit_code": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_tail": "",
+        "stdout_bytes": 41,
+        "stdout_sha256": "b478a0040012f092b0fdbf51c736084477fd1d3d769b43d80c0f1ff8e6b9b7a5",
+        "stdout_tail": "c1011d9db434d4f435d05bf7bdd2951c48d6bf39\n"
+      }
+    ],
+    "formal_qualification": false,
+    "host_authenticity_verified": false,
+    "passed": true,
+    "worker": "scripts/run_r8_cases.py"
+  }
+}

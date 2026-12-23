@@ -1,0 +1,32 @@
+{
+  "change_reason": "Per-work-package single-task M1 mission; downstream WP are separate missions rather than fake umbrella tickets.",
+  "goal_id": "goal-cnpgp-r8-fullstack-2026-12-23-f04",
+  "mission_id": "CNPGP-R8-FULLSTACK-2026-12-23-F04",
+  "plan_id": "plan-cnpgp-r8-fullstack-2026-12-23-f04",
+  "tasks": [
+    {
+      "acceptance_ref": "verification/AMBP-R8-ACCEPTANCE.md",
+      "depends_on": [],
+      "expected": "Playable workshop-explore-gather-repair-combat-boss-extract loop, save/load, death/retry and 30+ exact prereg cases",
+      "input_digest": "bbe4049e293664280545ddfc47c991bbf75353fd67ecf13de11b65c333ebd25d",
+      "lane_id": "lane-main-F04",
+      "rollback_ref": "AMBP/HANDOFF-AMBP-R6.md",
+      "task_id": "F04",
+      "write_scope": [
+        "games/windforge-expedition",
+        "generators/blender/aaf3d_generator.py",
+        "generators/recipes/windforge-aaf3d-v1.json",
+        "scripts/build_aaf3d.py",
+        "scripts/run_windforge_journey.py",
+        "scripts/deliver_windforge.py",
+        "evidence/windforge",
+        "evidence/assets-3d",
+        "evidence/delivery-fullstack",
+        "AMBP/r8",
+        "evidence/r8",
+        "scripts/run_r8_cases.py",
+        "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R8.md"
+      ]
+    }
+  ]
+}
